@@ -1,0 +1,215 @@
+{
+  "batch": "69",
+  "date": "2026-11-28",
+  "scope": "Antioxidant prevention, acupuncture for nausea and pelvic pain, Iranian zinc trial, and crossover infant colic trial.",
+  "records": [
+    {
+      "id": "CS5-049",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39214380/",
+        "https://www.sciencedirect.com/science/article/pii/S0965229924000670"
+      ],
+      "dimensions": {
+        "identity_version": "2024 systematic review of pregnancy nausea acupuncture; publisher indexed abstract.",
+        "cohort_overlap": "Possible overlap with CS5-048; exact included study matrix not accessible in retrieved excerpts.",
+        "funding_in_kind": "Unresolved: source-specific verification needed.",
+        "commercial_interests": "Unresolved: source-specific verification needed.",
+        "sponsor_role": "Unresolved: source-specific verification needed.",
+        "methodological_bias": "Search May 1 2024 included Chinese databases and registries; authors used GRADE. Western medicine comparison PUQE I² 89%; review-level AMSTAR 2 pending.",
+        "retraction_correction": "Unresolved: source-specific verification needed.",
+        "contradictory_outcomes": "PUQE change vs Western medicine MD −0.80 (95% CI −3.06 to 1.46), 3 studies; not equivalence. Comparator-specific effects must be retained.",
+        "clinical_safety": "No assurance of safety or replacement for necessary hyperemesis treatment.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "No asset reused; text-only appraisal. No reuse permission granted.",
+        "article_applicability": "Nausea adjunct candidate; exact mapping pending."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "CS5-050",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/21529757/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK81134/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3380625/"
+      ],
+      "dimensions": {
+        "identity_version": "Conde-Agudelo et al 2011, DOI 10.1016/j.ajog.2011.02.020; DARE abstract retrieved; PMC challenge blocked full text.",
+        "cohort_overlap": "Nine RCTs, 19810 women; VIP and INTAPP candidate overlap, membership must be confirmed in primary review table.",
+        "funding_in_kind": "NIH affiliation alone does not establish funding; exact statement unresolved.",
+        "commercial_interests": "Unresolved: source-specific verification needed.",
+        "sponsor_role": "Unresolved: source-specific verification needed.",
+        "methodological_bias": "RCT synthesis; subgroup consistency reported but search completeness, trial risk of bias, heterogeneity, and pooled adverse endpoint methods unresolved.",
+        "retraction_correction": "Unresolved: source-specific verification needed.",
+        "contradictory_outcomes": "Preeclampsia 9.6% both arms, RR 1.00 (.92–1.09); hypertension and premature membrane rupture increased; abruption decreased. Other adverse outcomes not significantly different.",
+        "clinical_safety": "No high-dose C/E for preeclampsia prevention; routine prenatal nutrition is a different exposure.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "No asset reused; text-only appraisal. No reuse permission granted.",
+        "article_applicability": "Preeclampsia and supplement safety candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "CS5-051",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/16521674/"
+      ],
+      "dimensions": {
+        "identity_version": "Lund et al 2006, DOI 10.1080/00016340500317153; PubMed abstract.",
+        "cohort_overlap": "Different authors and setting from Kvorning CS5-054; full participant overlap check pending.",
+        "funding_in_kind": "Indexed non-US government research support; exact funding unresolved.",
+        "commercial_interests": "Unresolved: source-specific verification needed.",
+        "sponsor_role": "Unresolved: source-specific verification needed.",
+        "methodological_bias": "Single-blind randomized comparison of superficial (22) and deep (25) needling; median gestation 26 weeks. No untreated arm; self-reported pain; no formal RoB 2.",
+        "retraction_correction": "Unresolved: source-specific verification needed.",
+        "contradictory_outcomes": "Both arms improved in pain and energy/emotional measures; no difference between needling depth modes; cannot establish effect vs natural course or non-needling control.",
+        "clinical_safety": "Small trial cannot establish fetal safety. No self-needling or specific protocol recommendation.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "No asset reused; text-only appraisal. No reuse permission granted.",
+        "article_applicability": "Pelvic girdle pain and physical care candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "CS5-052",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/20207239/",
+        "https://openalex.org/W2161116053"
+      ],
+      "dimensions": {
+        "identity_version": "INTAPP 2010 randomized international antioxidant trial, indexed abstract; full direct page inaccessible.",
+        "cohort_overlap": "Distinct name from UK VIP and WHO VIP; trial-level comparison and review membership unresolved.",
+        "funding_in_kind": "PubMed grant indexing lists Canadian Institutes of Health Research; complete funding and supplies unresolved.",
+        "commercial_interests": "Unresolved: source-specific verification needed.",
+        "sponsor_role": "Unresolved: source-specific verification needed.",
+        "methodological_bias": "Multicenter randomized risk-stratified C/E versus placebo; exact randomization, attrition, outcome definitions and effect estimates not extracted.",
+        "retraction_correction": "Unresolved: source-specific verification needed.",
+        "contradictory_outcomes": "Do not infer individual INTAPP effect from pooled CS5-050. Original result table still required.",
+        "clinical_safety": "Retain prevention and safety hold; no high-dose antioxidant recommendation.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "No asset reused; text-only appraisal. No reuse permission granted.",
+        "article_applicability": "Preeclampsia prevention candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "CS5-053",
+      "source_urls": [
+        "https://journals.sagepub.com/doi/10.1177/10538127241301682",
+        "https://pubmed.ncbi.nlm.nih.gov/40509803/"
+      ],
+      "dimensions": {
+        "identity_version": "Li et al 2025 network meta-analysis DOI 10.1177/10538127241301682; publisher abstract restricted full text.",
+        "cohort_overlap": "Eight studies, 864 participants; potential overlap with CS5-051 and 054, membership not verified from references alone.",
+        "funding_in_kind": "Unresolved: source-specific verification needed.",
+        "commercial_interests": "Authors declare no potential conflicts in indexed declaration; underlying trial interests unresolved.",
+        "sponsor_role": "Unresolved: source-specific verification needed.",
+        "methodological_bias": "Search ends Sep 30 2022 despite 2025 publication; authors rate two studies high risk (concealment/blinding), six low risk. Network transitivity, consistency, ranking uncertainty and formal AMSTAR 2 unresolved.",
+        "retraction_correction": "Unresolved: source-specific verification needed.",
+        "contradictory_outcomes": "Real and sham acupuncture similar for pain, both favored over standard care; other outcomes favor real acupuncture according to authors. Ranking is not proof of meaningful superiority.",
+        "clinical_safety": "Adverse outcome details unresolved; no blanket safety statement.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "No asset reused; text-only appraisal. No reuse permission granted.",
+        "article_applicability": "Pregnancy-related low back pain candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "CS5-054",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/14995919/"
+      ],
+      "dimensions": {
+        "identity_version": "Kvorning et al 2004 DOI 10.1111/j.0001-6349.2004.0215.x; PubMed abstract.",
+        "cohort_overlap": "72 women at three southern Swedish maternity wards; distinct author group from Lund; formal overlap check pending.",
+        "funding_in_kind": "Unresolved: source-specific verification needed.",
+        "commercial_interests": "Unresolved: source-specific verification needed.",
+        "sponsor_role": "Unresolved: source-specific verification needed.",
+        "methodological_bias": "Randomized 37 versus 35, weeks 24–37, no sham control; self-reported weekly VAS. Expectancy and attention bias possible; full attrition and protocol unknown.",
+        "retraction_correction": "Unresolved: source-specific verification needed.",
+        "contradictory_outcomes": "Pain VAS decreased in 60% vs 14%, activity bother improved in 43% vs 9% (both p<.01); no serious events reported. Compare active-vs-sham evidence separately.",
+        "clinical_safety": "Small sample and limited event ascertainment cannot exclude rare harm.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "No asset reused; text-only appraisal. No reuse permission granted.",
+        "article_applicability": "Late-pregnancy pelvic/back pain adjunct candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "CS5-055",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/26365330/"
+      ],
+      "dimensions": {
+        "identity_version": "Sorouri et al 2016 DOI 10.3109/14767058.2015.1079615; Iranian randomized trial abstract.",
+        "cohort_overlap": "540 pregnant women randomized in Rasht 2010–2012; other reports and zinc review membership unresolved.",
+        "funding_in_kind": "Unresolved: source-specific verification needed.",
+        "commercial_interests": "Unresolved: source-specific verification needed.",
+        "sponsor_role": "Unresolved: source-specific verification needed.",
+        "methodological_bias": "Equal randomized comparison with iron/folate in both arms, additional zinc sulfate in experimental group from week 16; baseline zinc status, masking, attrition and power unknown.",
+        "retraction_correction": "Unresolved: source-specific verification needed.",
+        "contradictory_outcomes": "Birthweight 3262±390 vs 3272±403 g, p=.780; no significant differences in listed pregnancy outcomes; null does not show equivalence or exclude benefit in deficiency.",
+        "clinical_safety": "Do not recommend extra zinc indiscriminately or infer no need for zinc; baseline nutrition and total intake matter.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "No asset reused; text-only appraisal. No reuse permission granted.",
+        "article_applicability": "Prenatal micronutrient safety and deficiency candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "CS5-056",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/8008533/",
+        "https://publications.aap.org/pediatrics/article/94/1/29/59096/Simethicone-in-the-Treatment-of-Infant-Colic-A",
+        "https://clinician.nejm.org/simethicone-no-better-placebo-colic-JW199407190000004"
+      ],
+      "dimensions": {
+        "identity_version": "Metcalf et al 1994 Pediatrics DOI 10.1542/peds.94.1.29; indexed publisher abstract and secondary synopsis.",
+        "cohort_overlap": "83 infants, 166 treatment periods; crossover repeated measures not 166 independent infants; review membership pending.",
+        "funding_in_kind": "Unresolved: source-specific verification needed.",
+        "commercial_interests": "Unresolved: source-specific verification needed.",
+        "sponsor_role": "Unresolved: source-specific verification needed.",
+        "methodological_bias": "Double-blind placebo crossover, 3–10 day periods; carryover, washout and paired statistical methods not verified; full article purchase restricted.",
+        "retraction_correction": "Unresolved: source-specific verification needed.",
+        "contradictory_outcomes": "Secondary synopsis reports no efficacy advantage over placebo; exact primary estimates and paired analysis not yet verified.",
+        "clinical_safety": "No routine efficacy claim; colic diagnosis and red flags require evaluation; trial cannot establish universal safety.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "No asset reused; text-only appraisal. No reuse permission granted.",
+        "article_applicability": "Infant crying/colic treatment candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    }
+  ],
+  "limitations": "Abstract and indexed source-level deep appraisal only. Formal bias/integrity and complete disclosures remain unresolved. No full appraisals or releases."
+}
