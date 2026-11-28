@@ -1,0 +1,202 @@
+{
+  "batch": "78",
+  "date": "2026-11-28",
+  "target": 500,
+  "attempted": 20,
+  "usable": 11,
+  "failed": 9,
+  "full_appraisals": 0,
+  "bulk_api_tests": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A30005170%20OR%20EXT_ID%3A34383914%20OR%20EXT_ID%3A27225316&format=json",
+      "result": "inaccessible via web retrieval"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=30005170,34383914,27225316&retmode=json",
+      "result": "inaccessible via web retrieval"
+    }
+  ],
+  "limitations": "480 target records not attempted in this pilot. Indexed title/abstract or visible PubMed disclosures only. No full appraisal, integrity clearance or clinical release.",
+  "records": [
+    {
+      "id": "CS5-001",
+      "pmid": "30005170",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/30005170/",
+      "status": "partial_external_recheck",
+      "finding": "PubMed indexed record confirms 60-person randomized safety trial, DOI 10.1177/0890334418787474; author affiliation Traditional Medicinals. No detected intervention-related adverse events is not proof of rare-event safety or efficacy. Funding and sponsor role unresolved.",
+      "integrity": "systematic retraction/correction check not completed",
+      "full_appraisal": false
+    },
+    {
+      "id": "CS5-002",
+      "pmid": "34383914",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/34383914/",
+      "status": "partial_external_recheck",
+      "finding": "Indexed PubMed title confirms systematic review on omega-3 supplementation and child neurodevelopment; detailed disclosures unresolved.",
+      "integrity": "systematic retraction/correction check not completed",
+      "full_appraisal": false
+    },
+    {
+      "id": "CS5-003",
+      "pmid": "27225316",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/27225316/",
+      "status": "partial_external_recheck",
+      "finding": "Indexed abstract confirms DOMInO six-year follow-up; primary IgE-associated allergy outcome null, adjusted RR 1.04 (95% CI 0.82–1.33); secondary sensitization result not equivalent to clinical allergy prevention. Funding category non-US government, exact grants and COI unresolved.",
+      "integrity": "systematic retraction/correction check not completed",
+      "full_appraisal": false
+    },
+    {
+      "id": "CS5-004",
+      "pmid": "30696573",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/30696573/",
+      "status": "retrieval_failed_one_line_page",
+      "finding": "Direct PubMed retrieval returned only HHS vulnerability disclosure link; identity and disclosure not newly verified.",
+      "integrity": "systematic retraction/correction check not completed",
+      "full_appraisal": false
+    },
+    {
+      "id": "CS5-005",
+      "pmid": "37080296",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/37080296/",
+      "status": "retrieval_failed_one_line_page",
+      "finding": "Direct PubMed retrieval returned only HHS vulnerability disclosure link; identity and disclosure not newly verified.",
+      "integrity": "systematic retraction/correction check not completed",
+      "full_appraisal": false
+    },
+    {
+      "id": "CS5-006",
+      "pmid": "26165398",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/26165398/",
+      "status": "partial_external_recheck",
+      "finding": "PubMed abstract identifies EMPOWaR trial funding through MRC/NIHR EME; indexed grants include Wellcome and Chief Scientist Office. No significant birthweight percentile effect in obese pregnant women without diabetes. Full COI and sponsor role unresolved.",
+      "integrity": "systematic retraction/correction check not completed",
+      "full_appraisal": false
+    },
+    {
+      "id": "CS5-007",
+      "pmid": "26921136",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/26921136/",
+      "status": "partial_external_recheck",
+      "finding": "PubMed abstract identifies MRC/NIHR EME programme with Scottish and Welsh contributions; ISRCTN14568373 links OPPTIMUM report. In-kind disclosure corroborated in companion HTA report, not independently extracted from this publication.",
+      "integrity": "systematic retraction/correction check not completed",
+      "full_appraisal": false
+    },
+    {
+      "id": "CS5-008",
+      "pmid": "29945711",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/29945711/",
+      "status": "partial_external_recheck",
+      "finding": "HTA report identifies same OPPTIMUM registration; MRC funding and NIHR management; Besins Healthcare donated drugs, lead author disclosed external GSK/Dilafor consultancy, other authors disclosed commercial fees/grants and patent. No significant primary obstetric, neonatal or childhood effects reported; full sponsor role and formal appraisal pending.",
+      "integrity": "systematic retraction/correction check not completed",
+      "full_appraisal": false
+    },
+    {
+      "id": "CS5-009",
+      "pmid": "38471724",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/38471724/",
+      "status": "retrieval_failed_one_line_page",
+      "finding": "Direct PubMed retrieval returned only HHS vulnerability disclosure link; identity and disclosure not newly verified.",
+      "integrity": "systematic retraction/correction check not completed",
+      "full_appraisal": false
+    },
+    {
+      "id": "CS5-010",
+      "pmid": "37490086",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/37490086/",
+      "status": "retrieval_failed_one_line_page",
+      "finding": "Direct PubMed retrieval returned only HHS vulnerability disclosure link; identity and disclosure not newly verified.",
+      "integrity": "systematic retraction/correction check not completed",
+      "full_appraisal": false
+    },
+    {
+      "id": "CS5-011",
+      "pmid": "32023372",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/32023372/",
+      "status": "retrieval_failed_one_line_page",
+      "finding": "Direct PubMed retrieval returned only HHS vulnerability disclosure link; identity and disclosure not newly verified.",
+      "integrity": "systematic retraction/correction check not completed",
+      "full_appraisal": false
+    },
+    {
+      "id": "CS5-012",
+      "pmid": "30528218",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/30528218/",
+      "status": "retrieval_failed_one_line_page",
+      "finding": "Direct PubMed retrieval returned only HHS vulnerability disclosure link; identity and disclosure not newly verified.",
+      "integrity": "systematic retraction/correction check not completed",
+      "full_appraisal": false
+    },
+    {
+      "id": "CS5-013",
+      "pmid": "40665107",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40665107/",
+      "status": "retrieval_failed_one_line_page",
+      "finding": "Direct PubMed retrieval returned only HHS vulnerability disclosure link; identity and disclosure not newly verified.",
+      "integrity": "systematic retraction/correction check not completed",
+      "full_appraisal": false
+    },
+    {
+      "id": "CS5-014",
+      "pmid": "38236281",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/38236281/",
+      "status": "partial_external_recheck",
+      "finding": "PubMed title verifies GDM treatment meta-analysis, not prevention; no conflict-of-interest text found in retrieved page search, not proof of absence.",
+      "integrity": "systematic retraction/correction check not completed",
+      "full_appraisal": false
+    },
+    {
+      "id": "CS5-015",
+      "pmid": "36936217",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/36936217/",
+      "status": "retrieval_failed_one_line_page",
+      "finding": "Direct PubMed retrieval returned only HHS vulnerability disclosure link; identity and disclosure not newly verified.",
+      "integrity": "systematic retraction/correction check not completed",
+      "full_appraisal": false
+    },
+    {
+      "id": "CS5-016",
+      "pmid": "26813209",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/26813209/",
+      "status": "partial_external_recheck",
+      "finding": "VDAART three-year report confirms NCT00920621; multiple author disclosures include NIH grants and commercial fees/grants from respiratory pharmaceutical firms. Three-year asthma/wheeze difference not statistically significant. Exact trial funding and sponsor role pending.",
+      "integrity": "systematic retraction/correction check not completed",
+      "full_appraisal": false
+    },
+    {
+      "id": "CS5-017",
+      "pmid": "41204244",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41204244/",
+      "status": "partial_external_recheck",
+      "finding": "PubMed abstract conclusion reports no significant respiratory/allergy outcome effect; authors declare no competing interests. Funding, overlapping cohorts and review methods pending.",
+      "integrity": "systematic retraction/correction check not completed",
+      "full_appraisal": false
+    },
+    {
+      "id": "CS5-018",
+      "pmid": "28276151",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/28276151/",
+      "status": "partial_external_recheck",
+      "finding": "PubMed title verifies singleton preterm birth network review; funding text not located, not evidence of no funding.",
+      "integrity": "systematic retraction/correction check not completed",
+      "full_appraisal": false
+    },
+    {
+      "id": "CS5-019",
+      "pmid": "40334982",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40334982/",
+      "status": "partial_external_recheck",
+      "finding": "PubMed title verifies IPD meta-analysis after arrested preterm labor; conflict statement not located, not evidence of absence.",
+      "integrity": "systematic retraction/correction check not completed",
+      "full_appraisal": false
+    },
+    {
+      "id": "CS5-020",
+      "pmid": "29260226",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/29260226/",
+      "status": "retrieval_failed_one_line_page",
+      "finding": "Direct PubMed retrieval returned only HHS vulnerability disclosure link; identity and disclosure not newly verified.",
+      "integrity": "systematic retraction/correction check not completed",
+      "full_appraisal": false
+    }
+  ]
+}
