@@ -6960,7 +6960,7 @@
         "SPRING"
       ],
       "audit_batch": "31",
-      "deep_appraisal_batch": "73",
+      "deep_appraisal_batch": "74",
       "deep_appraisal_status": "in_progress"
     },
     {
@@ -7360,7 +7360,7 @@
       "identity_group": null,
       "cohort_family_candidates": [],
       "audit_batch": "59",
-      "deep_appraisal_batch": "73",
+      "deep_appraisal_batch": "74",
       "deep_appraisal_status": "in_progress"
     },
     {
@@ -15623,7 +15623,7 @@
         "SPRING"
       ],
       "audit_batch": "31",
-      "deep_appraisal_batch": "73",
+      "deep_appraisal_batch": "74",
       "deep_appraisal_status": "in_progress"
     },
     {
@@ -33791,6 +33791,12 @@
       "scope": "Version-integrity and disclosure rechecks: vitamin D review mismatch, SPRING registry-to-publication linkage, colic commercial disclosures and LEAP erratum.",
       "commit": "5c62a878779858cebb288e87e2fbdf95b652714c",
       "file": "BATCH_73_VERSION_INTEGRITY_AND_DISCLOSURE_RECHECK.json"
+    },
+    {
+      "batch": "74",
+      "scope": "SPRING original full-text recovery and disclosure verification; randomized denominator discrepancy flagged. LEAP correction independently corroborated.",
+      "commit": "52235f0cc92a577b11be2fd0438a1b401bf3ae50",
+      "file": "BATCH_74_SPRING_FULL_TEXT_DISCLOSURES.json"
     }
   ],
   "next_batches": {
