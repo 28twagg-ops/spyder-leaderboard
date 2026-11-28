@@ -6960,7 +6960,7 @@
         "SPRING"
       ],
       "audit_batch": "31",
-      "deep_appraisal_batch": "61",
+      "deep_appraisal_batch": "73",
       "deep_appraisal_status": "in_progress"
     },
     {
@@ -7360,7 +7360,7 @@
       "identity_group": null,
       "cohort_family_candidates": [],
       "audit_batch": "59",
-      "deep_appraisal_batch": "61",
+      "deep_appraisal_batch": "73",
       "deep_appraisal_status": "in_progress"
     },
     {
@@ -10397,7 +10397,7 @@
         "LEAP"
       ],
       "audit_batch": "55",
-      "deep_appraisal_batch": "63",
+      "deep_appraisal_batch": "73",
       "deep_appraisal_status": "in_progress"
     },
     {
@@ -12086,7 +12086,7 @@
       "identity_group": "IDG-065",
       "cohort_family_candidates": [],
       "audit_batch": "48",
-      "deep_appraisal_batch": "66",
+      "deep_appraisal_batch": "73",
       "deep_appraisal_status": "in_progress"
     },
     {
@@ -15623,7 +15623,7 @@
         "SPRING"
       ],
       "audit_batch": "31",
-      "deep_appraisal_batch": "61",
+      "deep_appraisal_batch": "73",
       "deep_appraisal_status": "in_progress"
     },
     {
@@ -15807,7 +15807,7 @@
       "identity_group": "IDG-065",
       "cohort_family_candidates": [],
       "audit_batch": "42",
-      "deep_appraisal_batch": "66",
+      "deep_appraisal_batch": "73",
       "deep_appraisal_status": "in_progress"
     },
     {
@@ -19036,7 +19036,7 @@
         "Colic probiotics"
       ],
       "audit_batch": "49",
-      "deep_appraisal_batch": "61",
+      "deep_appraisal_batch": "73",
       "deep_appraisal_status": "in_progress"
     },
     {
@@ -33785,6 +33785,12 @@
       "scope": "Resolve source-specific disclosure, sponsor-role and exact-alias dimensions for four existing folate appraisals using original full text.",
       "commit": "3e27586701c2f2167b11c65c2b1442214441dc79",
       "file": "BATCH_72_FOLATE_DISCLOSURE_AND_OVERLAP_CLOSURE.json"
+    },
+    {
+      "batch": "73",
+      "scope": "Version-integrity and disclosure rechecks: vitamin D review mismatch, SPRING registry-to-publication linkage, colic commercial disclosures and LEAP erratum.",
+      "commit": "5c62a878779858cebb288e87e2fbdf95b652714c",
+      "file": "BATCH_73_VERSION_INTEGRITY_AND_DISCLOSURE_RECHECK.json"
     }
   ],
   "next_batches": {
