@@ -20,8 +20,8 @@
     "hold_entries": 18,
     "exceptions": [],
     "full_external_appraisals": 0,
-    "partial_external_audit_records": 1384,
-    "pending_without_new_external_audit": 53,
+    "partial_external_audit_records": 1396,
+    "pending_without_new_external_audit": 41,
     "uncounted_integrity_holds_rechecked": 4,
     "archive_dispositions_complete": 1437,
     "archive_dispositions_pending": 0,
@@ -76,15 +76,16 @@
     "traditional_inventory_partial_checks": 111,
     "international_inventory_partial_checks": 201,
     "additional_version_holds": 2,
-    "additional_indexed_identity_or_source_checks_since_batch_28": 617,
+    "additional_indexed_identity_or_source_checks_since_batch_28": 629,
     "inherited_source_linkage_records": 47,
-    "direct_partial_external_records": 1337,
+    "direct_partial_external_records": 1349,
     "additional_retraction_exclusions_batch_44": 1,
     "media_identity_checks_batches_46_47": 40,
     "media_identity_checks_batches_52_53": 45,
     "media_identity_checks_batch_55": 8,
     "additional_correction_holds_batch_56": 1,
-    "additional_correction_holds_batch_57": 1
+    "additional_correction_holds_batch_57": 1,
+    "media_identity_checks_batch_58": 6
   },
   "manifest": [
     {
@@ -12805,7 +12806,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -12813,7 +12814,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "58"
     },
     {
       "id": "P2-13",
@@ -13541,7 +13543,7 @@
         "P3-E04",
         "P3-E05"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -13549,7 +13551,8 @@
       "disposition": "hold_identity_overlap_review",
       "disposition_batch": "02",
       "identity_group": "IDG-054",
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "58"
     },
     {
       "id": "P3-05",
@@ -14668,7 +14671,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -14678,7 +14681,8 @@
       "identity_group": "IDG-053",
       "cohort_family_candidates": [
         "Cornell choline"
-      ]
+      ],
+      "audit_batch": "58"
     },
     {
       "id": "P4-10",
@@ -15049,7 +15053,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -15057,7 +15061,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "58"
     },
     {
       "id": "P4-24",
@@ -15290,7 +15295,7 @@
         "P5-E06",
         "P5-E07"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -15300,7 +15305,8 @@
       "identity_group": "IDG-060",
       "cohort_family_candidates": [
         "Calcium"
-      ]
+      ],
+      "audit_batch": "58"
     },
     {
       "id": "P5-08",
@@ -19285,7 +19291,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -19293,7 +19299,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "58"
     },
     {
       "id": "P7-58",
@@ -27150,7 +27157,7 @@
       "file": 13,
       "index": 82,
       "url": "https://www.youtube.com/watch?v=yVGImDt08l4",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27158,7 +27165,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "58"
     },
     {
       "id": "MED3-084",
@@ -27721,7 +27729,7 @@
       "file": 14,
       "index": 15,
       "url": "https://www.epsjv.fiocruz.br/podcast/agosto-dourado-voce-sabia-que-a-amamentacao-reduz-o-risco-de-alguns-tipos-de-cancer",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27729,7 +27737,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "58"
     },
     {
       "id": "MED3-B02-017",
@@ -27851,7 +27860,7 @@
       "file": 14,
       "index": 23,
       "url": "https://www.crumii.com/categories/srhrandowomensmedical/321",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27859,7 +27868,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "58"
     },
     {
       "id": "MED3-B02-025",
@@ -27916,7 +27926,7 @@
       "file": 14,
       "index": 27,
       "url": "https://www.europe1.fr/emissions/sage-meuf-le-podcast-maternite-qui-vous-accompagne-pendant-votre-grossesse-et-apres-laccouchement/est-ce-vraiment-mieux-dallaiter-mon-bebe-69379",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27924,7 +27934,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "58"
     },
     {
       "id": "MED3-B02-029",
@@ -28031,7 +28042,7 @@
       "file": 14,
       "index": 34,
       "url": "https://afro.who.int/countries/cameroon/news/when-science-protects-most-vulnerable-interview-professor-anne-esther-njom-nlend-cameroon",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -28039,7 +28050,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "58"
     },
     {
       "id": "MED3-B02-036",
@@ -28081,7 +28093,7 @@
       "file": 14,
       "index": 37,
       "url": "https://afro.who.int/countries/central-african-republic/news/regina-patricia-pepa-midwife-taking-challenges-help-women-central-african-republic",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -28089,7 +28101,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "58"
     },
     {
       "id": "MED3-B02-039",
@@ -33446,6 +33459,12 @@
       "scope": "Research source identity; corrected RCOG guideline, CaPE protocol and dependent review flags",
       "commit": "39d8c22b878926785b6bab49cc5a73d322b33951",
       "file": "BATCH_57_TRIAL_PROTOCOLS_GUIDELINES_AND_ENVIRONMENT.json"
+    },
+    {
+      "batch": "58",
+      "scope": "Source identities, sponsor disclosures, duplicate research and international media provenance; exact audio/claims pending",
+      "commit": "6624d2ebd4445dab27bdd9c2f1bd0c35aaa99103",
+      "file": "BATCH_58_COMMERCIAL_DISCLOSURES_AND_MEDIA.json"
     }
   ],
   "next_batches": {
