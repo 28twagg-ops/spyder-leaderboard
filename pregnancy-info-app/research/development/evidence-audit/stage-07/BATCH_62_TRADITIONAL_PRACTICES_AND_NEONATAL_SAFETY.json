@@ -1,0 +1,203 @@
+{
+  "batch": "62",
+  "date": "2026-11-28",
+  "scope": "Deeper outcome, safety, methods and disclosure review of traditional therapies and neonatal practices. Full appraisal criteria remain unresolved; no clinical release.",
+  "records": [
+    {
+      "id": "P7-03",
+      "source_urls": [
+        "https://link.springer.com/article/10.1186/1475-2891-13-20",
+        "https://pubmed.ncbi.nlm.nih.gov/24642205/",
+        "https://pubmed.ncbi.nlm.nih.gov/39343171/",
+        "https://pubmed.ncbi.nlm.nih.gov/42322087/"
+      ],
+      "dimensions": {
+        "identity_version": "Viljoen et al. 2014, DOI 10.1186/1475-2891-13-20; 12 trials, 1278 participants.",
+        "cohort_overlap": "2024 umbrella review reports 22 independent studies across 7 meta-analyses, 49% overall overlap; do not add review participant totals.",
+        "funding_in_kind": "Librarian and reviewer contributions acknowledged; review funding not established in retrieved sections.",
+        "commercial_interests": "Authors declare no competing interests; individual trial manufacturer involvement pending.",
+        "sponsor_role": "Unresolved for review and primary trials.",
+        "methodological_bias": "English-only selection; 11 parallel trials and one crossover; varying symptom scales, doses, short follow-up; review-level independent appraisal incomplete.",
+        "retraction_correction": "No comprehensive primary trial integrity or version check.",
+        "contradictory_outcomes": "Potential nausea improvement, no clear reduction in vomiting; miscarriage RR vs placebo 3.14 (0.65–15.11), very imprecise. Later umbrella reviews support nausea relief but dose and long-term safety remain uncertain.",
+        "clinical_safety": "Do not interpret nonsignificance as proof of pregnancy safety; severe vomiting/dehydration needs clinical assessment; no supplement dosing clearance.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "EV-ART-017 candidate; separate nausea, vomiting, adverse events and hyperemesis."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-04",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38311315/",
+        "https://pubmed.ncbi.nlm.nih.gov/40536112/",
+        "https://pubmed.ncbi.nlm.nih.gov/42381193/",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/1471-0528.70298"
+      ],
+      "dimensions": {
+        "identity_version": "RCOG Green-top 69 2024; corrections 2025 DOI 10.1111/1471-0528.18258 and 2026 DOI 10.1111/1471-0528.70298.",
+        "cohort_overlap": "Guideline and its corrections are one version family; not primary trial counts.",
+        "funding_in_kind": "Guideline funding unresolved.",
+        "commercial_interests": "Author and panel disclosure extraction unresolved.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "Guideline evidence grading and individual recommendations not fully appraised; correction-sensitive clinical algorithms require source reconciliation.",
+        "retraction_correction": "2026 publisher notice explicitly identifies incorrect IV fluid/potassium instruction in Appendix Vb; full corrected text and 2025 correction not retrieved. Version hold maintained.",
+        "contradictory_outcomes": "Do not use superseded protocol details; distinguish routine NVP from HG.",
+        "clinical_safety": "Block any clinical dosing/IV fluid algorithm or automated decision until both corrections and clinical review completed.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "EV-ART-017; nonprocedural educational scope only until corrected."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-06",
+      "source_urls": [
+        "https://link.springer.com/article/10.1186/s12906-021-03230-4",
+        "https://pubmed.ncbi.nlm.nih.gov/38649906/",
+        "https://pubmed.ncbi.nlm.nih.gov/30969204/",
+        "https://ods.od.nih.gov/factsheets/pregnancy-HealthProfessional/"
+      ],
+      "dimensions": {
+        "identity_version": "Bowman et al. 2021 integrative review, 13 studies spanning 1941–2016.",
+        "cohort_overlap": "Separate animal/in vitro, clinical RCT, observational and case evidence; later 2024 study by same first author is distinct study but not independent investigator replication. Review membership overlap pending.",
+        "funding_in_kind": "Review lists funding N/A; librarian assistance acknowledged.",
+        "commercial_interests": "First author discloses contemporaneous PhD observational study of raspberry leaf; intellectual/research interest, not demonstrated commercial tie.",
+        "sponsor_role": "No commercial sponsor declared; independent confirmation unresolved.",
+        "methodological_bias": "Mixed designs and formulations; old lab studies, very limited human trials; nonrandomized associations vulnerable to confounding by indication.",
+        "retraction_correction": "No exhaustive included-trial integrity screen.",
+        "contradictory_outcomes": "Human RCT cited by NIH ODS did not demonstrate differences in labour duration or delivery mode; observational cesarean association adjusted OR 3.47 (1.45–8.28) does not establish causation; 2024 observational authors explicitly caution against inferring safety.",
+        "clinical_safety": "Not evidence to recommend self-induction or declare a safe dose; clinical review needed.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "EV-ART-022; cultural context and uncertainty, no induction recommendation."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-50",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/27809380/",
+        "https://www.cdc.gov/mmwr/volumes/66/wr/mm6625a4.htm",
+        "https://doi.org/10.1542/peds.2021-055554"
+      ],
+      "dimensions": {
+        "identity_version": "Gryder et al. randomized double-blind pilot, 23 healthy participants; placenta capsules versus beef placebo.",
+        "cohort_overlap": "Separate iron status study from other placenta-related trials; overlap with other same investigator reports unresolved.",
+        "funding_in_kind": "Original funding and in-kind details unresolved.",
+        "commercial_interests": "Unresolved.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "Pilot sample not powered for rare infection or broad benefit; participants consumed recommended dietary iron; outcome-specific, no generalization to iron deficiency.",
+        "retraction_correction": "Original version and correction check unresolved.",
+        "contradictory_outcomes": "No significant improvement in postpartum iron status; CDC 2017 case report documents recurrent neonatal GBS with matching strains in placenta capsules, alternate transmission not excluded.",
+        "clinical_safety": "No evidence to endorse placenta capsules as iron treatment; infection risk cannot be excluded by the small trial.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "Postpartum nutrition and newborn safety article candidates."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-53",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/36334724/",
+        "https://www.sciencedirect.com/science/article/pii/S2589933322002233",
+        "https://pubmed.ncbi.nlm.nih.gov/41018687/",
+        "https://pubmed.ncbi.nlm.nih.gov/29064974/"
+      ],
+      "dimensions": {
+        "identity_version": "Randomized clinical trial at Liuyang Maternal and Child Health Care Hospital, Hunan, China, 120 enrolled, 117 analyzed; two-year outcomes.",
+        "cohort_overlap": "2025 ACTIVATE protocol is a different planned cohort, no outcome evidence; related microbiome reports not yet mapped.",
+        "funding_in_kind": "Funding and products unresolved.",
+        "commercial_interests": "Unresolved.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "Single site, selected term cesarean participants, limited rare-event power, allergy risk score not established allergy diagnosis; protocol comparison pending.",
+        "retraction_correction": "No comprehensive correction screen.",
+        "contradictory_outcomes": "No significant BMI, microbiota or allergy-risk differences over follow-up per authors; six-month BMI difference −0.31 kg/m² (−0.91 to 0.28), allergy score difference 0 (−1 to 1). No reported intervention-related adverse events does not establish safety.",
+        "clinical_safety": "Potential pathogen exposure; ACOG limits practice to approved research pending adequate data; do not offer DIY instructions.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "EV-ART-052; no routine-use recommendation."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-56",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/29064974/",
+        "https://doi.org/10.1097/aog.0000000000002402",
+        "https://pubmed.ncbi.nlm.nih.gov/29064968/",
+        "https://doi.org/10.1542/peds.2021-055554",
+        "https://pubmed.ncbi.nlm.nih.gov/36334724/"
+      ],
+      "dimensions": {
+        "identity_version": "ACOG Committee Opinion 725, 2017; PMID 29064968 summary same guidance.",
+        "cohort_overlap": "Guideline/summary not new cohort; primary trials assessed separately.",
+        "funding_in_kind": "Funding unresolved.",
+        "commercial_interests": "Panel disclosures unresolved.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "Committee opinion rather than original comparative trial; later evidence and current official reaffirmation need direct verification.",
+        "retraction_correction": "Current authoritative version not yet confirmed.",
+        "contradictory_outcomes": "2023 trial did not establish benefit; later ACTIVATE protocol not outcomes.",
+        "clinical_safety": "Restrict vaginal seeding to approved research until adequate evidence; no recommendation or procedure instructions.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "EV-ART-052; retain global clinical hold."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-57",
+      "source_urls": [
+        "https://publications.aap.org/pediatrics/article/149/2/e2021055554/184545/",
+        "https://pubmed.ncbi.nlm.nih.gov/35104357/",
+        "https://www.cdc.gov/mmwr/volumes/66/wr/mm6625a4.htm",
+        "https://pubmed.ncbi.nlm.nih.gov/36334724/"
+      ],
+      "dimensions": {
+        "identity_version": "AAP clinical report 2022, e2021055554.",
+        "cohort_overlap": "Policy synthesis draws on primary studies and cases; not independent primary evidence.",
+        "funding_in_kind": "Report states no external funding.",
+        "commercial_interests": "Full panel and institutional disclosure details unresolved.",
+        "sponsor_role": "No external funding declared; other involvement unresolved.",
+        "methodological_bias": "Narrative clinical report, not randomized trial or formal systematic estimate; cases identify plausible hazards but do not estimate absolute incidence.",
+        "retraction_correction": "Current policy version and individual primary evidence integrity pending.",
+        "contradictory_outcomes": "Distinguish first-stage water immersion comfort from underwater delivery; lotus birth case reports and placentophagy infection signal; later vaginal seeding RCT no established benefit.",
+        "clinical_safety": "Avoid endorsement of risky newborn practices; distinguish case-level hazards from quantified risk and review current guidance.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "EV-ART-037/052 candidates; all safety gates retained."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    }
+  ]
+}
