@@ -2301,7 +2301,7 @@
       "identity_group": "IDG-015",
       "cohort_family_candidates": [],
       "audit_batch": "26",
-      "deep_appraisal_batch": "63",
+      "deep_appraisal_batch": "72",
       "deep_appraisal_status": "in_progress"
     },
     {
@@ -2376,7 +2376,7 @@
       "identity_group": "IDG-017",
       "cohort_family_candidates": [],
       "audit_batch": "26",
-      "deep_appraisal_batch": "63",
+      "deep_appraisal_batch": "72",
       "deep_appraisal_status": "in_progress"
     },
     {
@@ -15221,7 +15221,7 @@
       "cohort_family_candidates": [],
       "audit_batch": "38",
       "inherited_source_record": "S085",
-      "deep_appraisal_batch": "63",
+      "deep_appraisal_batch": "72",
       "deep_appraisal_status": "in_progress"
     },
     {
@@ -15280,7 +15280,7 @@
       "cohort_family_candidates": [],
       "audit_batch": "38",
       "inherited_source_record": "S088",
-      "deep_appraisal_batch": "63",
+      "deep_appraisal_batch": "72",
       "deep_appraisal_status": "in_progress"
     },
     {
@@ -33779,6 +33779,12 @@
       "scope": "Completion-first gap work: CDC source version and reference reconciliation; FDA closure verification and five unresolved access retries.",
       "commit": "a7d3182743bd79edda9c981acf1c434a2f3e12ed",
       "file": "BATCH_71_COMPLETION_FIRST_SOURCE_RECHECK.json"
+    },
+    {
+      "batch": "72",
+      "scope": "Resolve source-specific disclosure, sponsor-role and exact-alias dimensions for four existing folate appraisals using original full text.",
+      "commit": "3e27586701c2f2167b11c65c2b1442214441dc79",
+      "file": "BATCH_72_FOLATE_DISCLOSURE_AND_OVERLAP_CLOSURE.json"
     }
   ],
   "next_batches": {
