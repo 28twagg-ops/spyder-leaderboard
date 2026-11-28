@@ -1,0 +1,74 @@
+{
+  "batch": "50",
+  "stage": 7,
+  "date": "2026-11-28",
+  "scope": "Exact URL duplicate-source reconciliation",
+  "count": 5,
+  "counted_ids": [
+    "P2-28",
+    "P7-35",
+    "P7-36",
+    "P2-16",
+    "P2-21"
+  ],
+  "records": [
+    {
+      "id": "P2-28",
+      "source": "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/choosing-a-formula.html",
+      "linked_record": "P1-13",
+      "linked_batch": "42",
+      "scope": "Exact URL linkage to prior indexed check, no fresh verification or independent evidence.",
+      "article_applicability": "Claim-specific applicability unresolved.",
+      "clinical_review": false,
+      "publish": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-35",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41255263/",
+      "linked_record": "DR014",
+      "linked_batch": "40",
+      "scope": "Exact URL linkage to prior indexed check, no fresh verification or independent evidence.",
+      "article_applicability": "Claim-specific applicability unresolved.",
+      "clinical_review": false,
+      "publish": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-36",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/30146709/",
+      "linked_record": "DR015",
+      "linked_batch": "40",
+      "scope": "Exact URL linkage to prior indexed check, no fresh verification or independent evidence.",
+      "article_applicability": "Claim-specific applicability unresolved.",
+      "clinical_review": false,
+      "publish": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P2-16",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41099785/",
+      "linked_record": "P1-07",
+      "linked_batch": "48",
+      "scope": "Exact URL linkage to prior indexed check, no fresh verification or independent evidence.",
+      "article_applicability": "Claim-specific applicability unresolved.",
+      "clinical_review": false,
+      "publish": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P2-21",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/34099398/",
+      "linked_record": "P1-11",
+      "linked_batch": "48",
+      "scope": "Exact URL linkage to prior indexed check, no fresh verification or independent evidence.",
+      "article_applicability": "Claim-specific applicability unresolved.",
+      "clinical_review": false,
+      "publish": false,
+      "automation_allowed": false
+    }
+  ],
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false
+}
