@@ -1,0 +1,63 @@
+name: Everwell evidence retrieval
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: Maximum retrieval groups (0 = all pending)
+        default: '0'
+        required: true
+      refresh:
+        description: Refresh previously retrieved groups
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/everwell-evidence-retrieval.yml'
+permissions:
+  contents: write
+concurrency:
+  group: everwell-evidence-retrieval
+  cancel-in-progress: false
+jobs:
+  retrieve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    defaults:
+      run:
+        working-directory: pregnancy-info-app/research/development/evidence-audit/stage-07/
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate inventory and parser
+        run: python retrieve_evidence.py --self-test
+      - name: Retrieve evidence candidates
+        env:
+          LIMIT: ${{ inputs.limit || '0' }}
+          REFRESH: ${{ inputs.refresh || false }}
+        run: |
+          args=(--limit "$LIMIT")
+          if [ "$REFRESH" = true ]; then args+=(--refresh); fi
+          python retrieve_evidence.py "${args[@]}"
+      - name: Save results even if retrieval fails
+        if: always()
+        run: |
+          if [ ! -d retrieval-results ]; then exit 0; fi
+          git config user.name "everwell-evidence-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- retrieval-results/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Everwell: save automated evidence retrieval candidates"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Preserve retrieval artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: everwell-evidence-candidates
+          path: pregnancy-info-app/research/development/evidence-audit/stage-07/retrieval-results/
+          if-no-files-found: warn
