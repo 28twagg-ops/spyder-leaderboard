@@ -20,8 +20,8 @@
     "hold_entries": 18,
     "exceptions": [],
     "full_external_appraisals": 0,
-    "partial_external_audit_records": 1235,
-    "pending_without_new_external_audit": 202,
+    "partial_external_audit_records": 1294,
+    "pending_without_new_external_audit": 143,
     "uncounted_integrity_holds_rechecked": 4,
     "archive_dispositions_complete": 1437,
     "archive_dispositions_pending": 0,
@@ -76,11 +76,12 @@
     "traditional_inventory_partial_checks": 111,
     "international_inventory_partial_checks": 201,
     "additional_version_holds": 2,
-    "additional_indexed_identity_or_source_checks_since_batch_28": 468,
+    "additional_indexed_identity_or_source_checks_since_batch_28": 527,
     "inherited_source_linkage_records": 47,
-    "direct_partial_external_records": 1188,
+    "direct_partial_external_records": 1247,
     "additional_retraction_exclusions_batch_44": 1,
-    "media_identity_checks_batches_46_47": 40
+    "media_identity_checks_batches_46_47": 40,
+    "media_identity_checks_batches_52_53": 45
   },
   "manifest": [
     {
@@ -11494,7 +11495,7 @@
       "outcomes": [
         "DR-N08"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -11502,7 +11503,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "51"
     },
     {
       "id": "DR019",
@@ -11540,7 +11542,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -11548,7 +11550,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "51"
     },
     {
       "id": "DR021",
@@ -12174,7 +12177,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -12182,7 +12185,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "51"
     },
     {
       "id": "P1-04",
@@ -12938,7 +12942,7 @@
       "outcomes": [
         "P2-E05"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -12948,7 +12952,8 @@
       "identity_group": "IDG-072",
       "cohort_family_candidates": [
         "BABITT"
-      ]
+      ],
+      "audit_batch": "51"
     },
     {
       "id": "P2-18",
@@ -13179,7 +13184,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -13187,7 +13192,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "51"
     },
     {
       "id": "P2-27",
@@ -13554,7 +13560,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -13562,7 +13568,8 @@
       "disposition": "hold_identity_overlap_review",
       "disposition_batch": "02",
       "identity_group": "IDG-042",
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "51"
     },
     {
       "id": "P3-07",
@@ -13862,7 +13869,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -13870,7 +13877,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "51"
     },
     {
       "id": "P3-18",
@@ -13971,7 +13979,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -13979,7 +13987,8 @@
       "disposition": "hold_identity_overlap_review",
       "disposition_batch": "02",
       "identity_group": "IDG-029",
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "51"
     },
     {
       "id": "P3-22",
@@ -14310,7 +14319,7 @@
       "candidates": [],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -14318,7 +14327,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "51"
     },
     {
       "id": "P3-35",
@@ -14667,7 +14677,7 @@
       "candidates": [],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -14677,7 +14687,8 @@
       "identity_group": null,
       "cohort_family_candidates": [
         "Cornell choline"
-      ]
+      ],
+      "audit_batch": "51"
     },
     {
       "id": "P4-12",
@@ -17819,7 +17830,7 @@
         "P7-E03",
         "P7-E04"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -17827,7 +17838,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "51"
     },
     {
       "id": "P7-06",
@@ -18111,7 +18123,7 @@
       "candidates": [],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -18119,7 +18131,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "51"
     },
     {
       "id": "P7-17",
@@ -18324,7 +18337,7 @@
       "outcomes": [
         "P7-E26"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -18332,7 +18345,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "51"
     },
     {
       "id": "P7-25",
@@ -18455,7 +18469,7 @@
       "outcomes": [
         "P7-E27"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -18463,7 +18477,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "51"
     },
     {
       "id": "P7-30",
@@ -26149,7 +26164,7 @@
       "file": 13,
       "index": 29,
       "url": "https://podcasts.apple.com/gb/podcast/waterbirth/id1523178579?i=1000668258282",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26157,7 +26172,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "52"
     },
     {
       "id": "MED3-031",
@@ -26165,7 +26181,7 @@
       "file": 13,
       "index": 30,
       "url": "https://podcasts.apple.com/ca/podcast/placentas-and-cord-blood/id1523178579?i=1000547076355",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26173,7 +26189,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "52"
     },
     {
       "id": "MED3-032",
@@ -26181,7 +26198,7 @@
       "file": 13,
       "index": 31,
       "url": "https://podcasts.apple.com/sg/podcast/early-labour/id1523178579?i=1000622892541",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26189,7 +26206,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "52"
     },
     {
       "id": "MED3-033",
@@ -26197,7 +26215,7 @@
       "file": 13,
       "index": 32,
       "url": "https://podcasts.apple.com/ie/podcast/reclaiming-childbirth-as-a-rite-of-passage/id1523178579?i=1000513216711",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26205,7 +26223,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "52"
     },
     {
       "id": "MED3-034",
@@ -26298,7 +26317,7 @@
       "file": 13,
       "index": 38,
       "url": "https://lilynicholsrdn.com/9-gestational-diabetes-myths/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26306,7 +26325,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "52"
     },
     {
       "id": "MED3-040",
@@ -26331,7 +26351,7 @@
       "file": 13,
       "index": 40,
       "url": "https://lilynicholsrdn.com/5-year-anniversary-real-food-for-pregnancy/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26339,7 +26359,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "52"
     },
     {
       "id": "MED3-042",
@@ -26347,7 +26368,7 @@
       "file": 13,
       "index": 41,
       "url": "https://lilynicholsrdn.com/early-gestational-diabetes-screening/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26355,7 +26376,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "52"
     },
     {
       "id": "MED3-043",
@@ -26363,7 +26385,7 @@
       "file": 13,
       "index": 42,
       "url": "https://realfoodforpregnancy.com/book/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26371,7 +26393,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "52"
     },
     {
       "id": "MED3-044",
@@ -26764,7 +26787,7 @@
       "file": 13,
       "index": 66,
       "url": "https://podcasts.ox.ac.uk/professor-jose-villar",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26772,7 +26795,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "52"
     },
     {
       "id": "MED3-068",
@@ -26780,7 +26804,7 @@
       "file": 13,
       "index": 67,
       "url": "https://podcasts.ox.ac.uk/professor-marian-knight",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26788,7 +26812,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "52"
     },
     {
       "id": "MED3-069",
@@ -26796,7 +26821,7 @@
       "file": 13,
       "index": 68,
       "url": "https://podcasts.ox.ac.uk/maternal-capital-and-offspring-development",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26804,7 +26829,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "52"
     },
     {
       "id": "MED3-070",
@@ -26812,7 +26838,7 @@
       "file": 13,
       "index": 69,
       "url": "https://www.podcasts.ox.ac.uk/childhood-nutrition-and-immunity-0",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26820,7 +26846,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "52"
     },
     {
       "id": "MED3-071",
@@ -26844,7 +26871,7 @@
       "file": 13,
       "index": 71,
       "url": "https://www.whynothome.com/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26852,7 +26879,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "52"
     },
     {
       "id": "MED3-073",
@@ -26860,7 +26888,7 @@
       "file": 13,
       "index": 72,
       "url": "https://www.thebusinessof.life/the-business-of-being-born",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26868,7 +26896,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "52"
     },
     {
       "id": "MED3-074",
@@ -26876,7 +26905,7 @@
       "file": 13,
       "index": 73,
       "url": "https://bornforthis.us/about/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26884,7 +26913,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "52"
     },
     {
       "id": "MED3-075",
@@ -26892,7 +26922,7 @@
       "file": 13,
       "index": 74,
       "url": "https://thebirthhour.com/a-midwifes-birth-stories-and-honoring-the-lying-in-period/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26900,7 +26930,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "52"
     },
     {
       "id": "MED3-076",
@@ -26908,7 +26939,7 @@
       "file": 13,
       "index": 75,
       "url": "https://thebirthhour.com/hospital-birth-story-with-midwife-and-postpartum-depression-discussion/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26916,7 +26947,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "52"
     },
     {
       "id": "MED3-077",
@@ -26924,7 +26956,7 @@
       "file": 13,
       "index": 76,
       "url": "https://onehealthtrust.org/news-media/podcasts/air-pollution-depression-and-pregnancy/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26932,7 +26964,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "52"
     },
     {
       "id": "MED3-078",
@@ -26940,7 +26973,7 @@
       "file": 13,
       "index": 77,
       "url": "https://sph.umich.edu/podcast/coronavirus/pregnancy-during-the-coronavirus-pandemic.html",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26948,7 +26981,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "52"
     },
     {
       "id": "MED3-079",
@@ -26956,7 +26990,7 @@
       "file": 13,
       "index": 78,
       "url": "https://sph.brown.edu/news/2025-02-11/hiph-forever-chemicals",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26964,7 +26998,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "52"
     },
     {
       "id": "MED3-080",
@@ -26988,7 +27023,7 @@
       "file": 13,
       "index": 80,
       "url": "https://pehsu.net/pediatric-environmental-health-radio-episode-4-healthy-pregnancy/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26996,7 +27031,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "52"
     },
     {
       "id": "MED3-082",
@@ -27004,7 +27040,7 @@
       "file": 13,
       "index": 81,
       "url": "https://podcasts.apple.com/au/podcast/physio-discussed-a-practical-guide-to-exercise/id1533280935?i=1000679190068",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27012,7 +27048,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "52"
     },
     {
       "id": "MED3-083",
@@ -27240,7 +27277,7 @@
       "file": 13,
       "index": 95,
       "url": "https://www.inserm.fr/podcast/la-petite-fille-et-lespolluants-les-volontaires-s01e01/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27248,7 +27285,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "MED3-097",
@@ -27256,7 +27294,7 @@
       "file": 13,
       "index": 96,
       "url": "https://www.inserm.fr/actualite/reportage/perturbateurs-endocriniens-peut-on-diminuer-notre-exposition/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27264,7 +27302,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "MED3-098",
@@ -27272,7 +27311,7 @@
       "file": 13,
       "index": 97,
       "url": "https://presse.inserm.fr/perturbateurs-endocriniens-lexposition-au-methylparabene-et-au-bisphenol-s-pendant-la-grossesse-pourrait-etre-associee-a-des-troubles-du-comportement-chez-lenfant/71575/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27280,7 +27319,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "MED3-099",
@@ -27288,7 +27328,7 @@
       "file": 13,
       "index": 98,
       "url": "https://presse.inserm.fr/lexposition-pendant-la-grossesse-a-certains-phtalates-et-phenols-pourrait-etre-associee-a-une-diminution-du-qi-des-enfants-a-3-ans/73531/?year_id=2026",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27296,7 +27336,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "MED3-100",
@@ -27304,7 +27345,7 @@
       "file": 13,
       "index": 99,
       "url": "https://presse.inserm.fr/des-molecules-couramment-utilisees-pourraient-perturber-la-fonction-thyroidienne-de-la-femme-enceinte/65825/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27312,7 +27353,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "MED3-101",
@@ -27320,7 +27362,7 @@
       "file": 13,
       "index": 100,
       "url": "https://portaldeboaspraticas.iff.fiocruz.br/atencao-mulher/fiocruz-apresenta-resultados-ineditos-sobre-gestacao-parto-e-nascimento-no-rj/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27328,7 +27370,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "MED3-B02-001",
@@ -27449,7 +27492,7 @@
       "file": 14,
       "index": 7,
       "url": "https://www.spreaker.com/episode/ep-126-guia-completa-del-embarazo-peso-alimentacion-epidural-y-posparto-naza-olivera--70440082",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27457,7 +27500,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "MED3-B02-009",
@@ -27465,7 +27509,7 @@
       "file": 14,
       "index": 8,
       "url": "https://www.spreaker.com/episode/neuromaternal-la-maternidad-nos-cambia-empezando-por-el-cerebro-con-la-dra-susana-carmona-neuromaternal--60025490",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27473,7 +27517,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "MED3-B02-010",
@@ -27481,7 +27526,7 @@
       "file": 14,
       "index": 9,
       "url": "https://www.spreaker.com/episode/lactancia-y-embarazo-con-dolores-sevillano--51637636",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27489,7 +27534,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "MED3-B02-011",
@@ -27497,7 +27543,7 @@
       "file": 14,
       "index": 10,
       "url": "https://www.spreaker.com/episode/relacion-entre-el-parto-y-la-lactancia-materna-entrevista-a-chiqui-de-cos--48234679",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27505,7 +27551,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "MED3-B02-012",
@@ -27513,7 +27560,7 @@
       "file": 14,
       "index": 11,
       "url": "https://www.spreaker.com/episode/con-ovarios-una-lucha-contra-el-abuso-medico--64714248",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27521,7 +27568,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "MED3-B02-013",
@@ -27529,7 +27577,7 @@
       "file": 14,
       "index": 12,
       "url": "https://www.spreaker.com/episode/e14-mitos-de-redes-vs-ciencia-la-verdad-sobre-el-ultrasonido-dra-maria-amparo-podcast--75079837",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27537,7 +27585,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "MED3-B02-014",
@@ -27545,7 +27594,7 @@
       "file": 14,
       "index": 13,
       "url": "https://www.canalsaude.fiocruz.br/videos/2686?lang=en",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27553,7 +27602,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "MED3-B02-015",
@@ -27561,7 +27611,7 @@
       "file": 14,
       "index": 14,
       "url": "https://educare.fiocruz.br/resource/show?id=3lIRgzhY",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27569,7 +27619,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "MED3-B02-016",
@@ -27593,7 +27644,7 @@
       "file": 14,
       "index": 16,
       "url": "https://portaldeboaspraticas.iff.fiocruz.br/atencao-mulher/o-cuidado-em-rede-e-a-prevencao-da-morte-materna-e-perinatal/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27601,7 +27652,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "MED3-B02-018",
@@ -27609,7 +27661,7 @@
       "file": 14,
       "index": 17,
       "url": "https://ideiasus.fiocruz.br/praticas/projeto-florescer-gestacao-um-processo-que-transforma/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27617,7 +27669,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "MED3-B02-019",
@@ -27737,7 +27790,7 @@
       "file": 14,
       "index": 25,
       "url": "https://podcasts.apple.com/id/podcast/pendekatan-holistik-untuk-kehamilan-persalinan-tia/id1502436322?i=1000656026352",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27745,7 +27798,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "MED3-B02-027",
@@ -27801,7 +27855,7 @@
       "file": 14,
       "index": 29,
       "url": "https://www.gesund-ins-leben.de/netzwerk-gesund-ins-leben/aktuelle-meldungen/meldungen-2022/neues-video-breast-crawl/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27809,7 +27863,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "MED3-B02-031",
@@ -27817,7 +27872,7 @@
       "file": 14,
       "index": 30,
       "url": "https://www.kindergesundheit-info.de/infomaterial-service/nachrichten/artikel/artikel/neue-nzfh-filme-informieren-ueber-stillbeginn-und-schwere-gefuehle-vor-und-nach-der-geburt/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27825,7 +27880,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "MED3-B02-032",
@@ -27865,7 +27921,7 @@
       "file": 14,
       "index": 33,
       "url": "https://afro.who.int/countries/sierra-leone/news/uncertainty-confidence-how-breastfeeding-support-transforming-care-mothers-and-newborns-sierra-leone",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27873,7 +27929,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "MED3-B02-035",
@@ -27897,7 +27954,7 @@
       "file": 14,
       "index": 35,
       "url": "https://afro.who.int/countries/senegal/news/senegal-transforms-childbirth-experience-through-who-recommended-care-models",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27905,7 +27962,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "MED3-B02-037",
@@ -27913,7 +27971,7 @@
       "file": 14,
       "index": 36,
       "url": "https://www.afro.who.int/countries/cote-divoire/news/aissata-coulibaly-serving-women-heart-life",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27921,7 +27979,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "MED3-B02-038",
@@ -27945,7 +28004,7 @@
       "file": 14,
       "index": 38,
       "url": "https://www.afro.who.int/news/midwives-south-sudan-provide-lifeline-times-calm-and-crisis",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27953,7 +28012,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "53"
     },
     {
       "id": "UP4-001",
@@ -33251,6 +33311,24 @@
       "scope": "Exact URL duplicate-source reconciliation",
       "commit": "8bbdf6d78413ceeea8775efa95e73bacfbede63b",
       "file": "BATCH_50_INHERITED_SOURCE_LINKS.json"
+    },
+    {
+      "batch": "51",
+      "scope": "Open-access indexed study identities, design boundaries and dependent evidence",
+      "commit": "2cdc5b3933d7988219137a0bdd5fccfe0cb7aba4",
+      "file": "BATCH_51_OPEN_ACCESS_RESEARCH_IDENTITIES.json"
+    },
+    {
+      "batch": "52",
+      "scope": "Direct media and commercial publication landing-page checks; claims and rights explicitly pending",
+      "commit": "116563971ec6c93298427e8c5a1989b2c1d84c86",
+      "file": "BATCH_52_ENGLISH_LANGUAGE_MEDIA_PROVENANCE.json"
+    },
+    {
+      "batch": "53",
+      "scope": "Direct French, Portuguese, German, Spanish, Indonesian and WHO regional media identity checks; translation and claim verification pending",
+      "commit": "c0a8812d38bdc34bb7baa488fccde99fba6e7e17",
+      "file": "BATCH_53_MULTILINGUAL_INTERNATIONAL_MEDIA_PROVENANCE.json"
     }
   ],
   "next_batches": {
@@ -33269,7 +33347,7 @@
     "archive_disposition_pass": "complete",
     "full_original_source_verification": "incomplete",
     "clinical_release": "held",
-    "note": "Preliminary coverage is source identity and selected source checks, not complete appraisal. Inherited exact-URL matches count as record linkage, not independent studies. PED-CASCADE correction notice identified. No release gates lifted.",
+    "note": "Preliminary record coverage includes direct source identity, limited design checks and inherited exact-URL linkage. Media landing pages are provenance only, not transcript, claim, translation or rights checks. No full appraisals or release approvals. Inaccessible sources remain pending; clinical and integrity holds retained.",
     "visual_publisher_policy_pass": "complete_for_57_expansion_visuals",
     "contradictory_evidence_identity_screen": "83 of 83 publication records have partial external checks; not formal appraisals",
     "underpublished_identity_screen": "75 of 75 records have partial external checks; two embargo/withheld access holds recorded; not formal appraisals"
