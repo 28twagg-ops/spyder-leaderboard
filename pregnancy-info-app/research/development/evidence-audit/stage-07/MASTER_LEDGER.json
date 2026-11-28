@@ -91,7 +91,7 @@
     "media_identity_checks_batch_60": 9,
     "preliminary_screening_attempted_records": 1437,
     "preliminary_screening_unresolved_access_records": 5,
-    "deep_appraisal_started_records": 69,
+    "deep_appraisal_started_records": 77,
     "deep_appraisal_integrity_rechecks_batch_61": 4,
     "downstream_review_leads_batch_61": 8,
     "downstream_dependency_leads_batch_66": 10
@@ -30260,7 +30260,9 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "10"
+      "audit_batch": "10",
+      "deep_appraisal_batch": "68",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "CS5-038",
@@ -30297,7 +30299,9 @@
       "identity_group": null,
       "cohort_family_candidates": [],
       "audit_batch": "09",
-      "additional_safety_flag": "Serious adverse events in infant lansoprazole trial; no recommendation use pending full safety appraisal."
+      "additional_safety_flag": "Serious adverse events in infant lansoprazole trial; no recommendation use pending full safety appraisal.",
+      "deep_appraisal_batch": "68",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "CS5-040",
@@ -30352,7 +30356,9 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "07"
+      "audit_batch": "07",
+      "deep_appraisal_batch": "68",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "CS5-043",
@@ -30372,7 +30378,9 @@
       "cohort_family_candidates": [
         "Adelaide nausea trial (possible overlap)"
       ],
-      "audit_batch": "10"
+      "audit_batch": "10",
+      "deep_appraisal_batch": "68",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "CS5-044",
@@ -30389,7 +30397,9 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "10"
+      "audit_batch": "10",
+      "deep_appraisal_batch": "68",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "CS5-045",
@@ -30409,7 +30419,9 @@
       "cohort_family_candidates": [
         "Adelaide nausea trial (possible overlap)"
       ],
-      "audit_batch": "10"
+      "audit_batch": "10",
+      "deep_appraisal_batch": "68",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "CS5-046",
@@ -30426,7 +30438,9 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "10"
+      "audit_batch": "10",
+      "deep_appraisal_batch": "68",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "CS5-047",
@@ -30462,7 +30476,9 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "10"
+      "audit_batch": "10",
+      "deep_appraisal_batch": "68",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "CS5-049",
@@ -33723,6 +33739,12 @@
       "scope": "Neonatal probiotic and donor milk safety, RSV efficacy and commercial funding, acetaminophen confounding",
       "commit": "e0b1899d310483515551c4030bf67d292924e642",
       "file": "BATCH_67_NEONATAL_SAFETY_AND_MEDICATION_APPRAISAL.json"
+    },
+    {
+      "batch": "68",
+      "scope": "Contradictory evidence on acupuncture, infant lansoprazole, antioxidant prevention and Japanese acetaminophen cohort; confirmed Adelaide cohort overlap.",
+      "commit": "a9c77ad89a5c7f3e74b6e5e7d4d2666c78045b08",
+      "file": "BATCH_68_CONTRADICTORY_NAUSEA_REFLUX_AND_ANTIOXIDANTS.json"
     }
   ],
   "next_batches": {
