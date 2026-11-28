@@ -1,0 +1,322 @@
+{
+  "batch": "74",
+  "date": "2026-11-28",
+  "scope": "SPRING original full-text recovery and disclosure verification; randomized denominator discrepancy flagged. LEAP correction independently corroborated.",
+  "records": [
+    {
+      "id": "R001",
+      "source_urls": [
+        "https://publications.qimrberghofer.edu.au/Attachment/Download/1493",
+        "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+        "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+        "https://pubmed.ncbi.nlm.nih.gov/23442391/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10911140/"
+      ],
+      "dimensions": {
+        "identity_version": {
+          "status": "verified",
+          "finding": "Callaway et al Diabetes Care 2019;42:364–371, DOI 10.2337/dc18-2248; institutional full-text PDF matched to PubMed.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+            "https://publications.qimrberghofer.edu.au/Attachment/Download/1493"
+          ]
+        },
+        "cohort_overlap": {
+          "status": "verified",
+          "finding": "R001/P5-13 are exact PMID aliases; R017 is the associated registry, not an independent trial. OFFSPRING follow-up uses consenting SPRING participants; no independent cohort counting.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC10911140/"
+          ]
+        },
+        "funding_in_kind": {
+          "status": "verified",
+          "finding": "Trial received NHMRC APP1028575 and Royal Brisbane and Women's Hospital Foundation support. Chr. Hansen A/S supplied intervention and placebo capsules.",
+          "locators": [
+            "https://publications.qimrberghofer.edu.au/Attachment/Download/1493 p.370 Funding and Acknowledgments"
+          ]
+        },
+        "commercial_interests": {
+          "status": "verified",
+          "finding": "Original article declares no relevant potential conflicts while explicitly acknowledging manufacturer in-kind support. The donation is a commercial relationship, not evidence of misconduct.",
+          "locators": [
+            "https://publications.qimrberghofer.edu.au/Attachment/Download/1493 p.370 Duality of Interest"
+          ]
+        },
+        "sponsor_role": {
+          "status": "verified",
+          "finding": "Article describes a university–supplier agreement protecting investigator independence, investigator-led design/analysis, independent statistician and guarantor with complete data access. Agreement itself not inspected; claims attributed to authors.",
+          "locators": [
+            "https://publications.qimrberghofer.edu.au/Attachment/Download/1493 pp.366,370"
+          ]
+        },
+        "methodological_bias": {
+          "status": "unresolved",
+          "finding": "Random sequence computer generated; opaque envelopes, matched capsules, masked staff and participants. OGTT endpoint objective; recruitment window extended and target reduced. Figure 1 on p.365 gives 433 randomized (214 placebo/219 intervention) versus text p.366 giving 436; 411 analyzed. Missing outcome exclusions and secondary outcome multiplicity need independent formal RoB 2 adjudication. Screenshot confirms 848 assessed, not 846 in parsed text.",
+          "locators": [
+            "https://publications.qimrberghofer.edu.au/Attachment/Download/1493 pp.365–366 Figure 1 and Trial Conduct"
+          ]
+        },
+        "retraction_correction": {
+          "status": "unresolved",
+          "finding": "PubMed original article and targeted DOI search yielded no specific notice in retrieved results; not an exhaustive integrity search. Randomized denominator discrepancy remains unresolved.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+            "https://publications.qimrberghofer.edu.au/Attachment/Download/1493"
+          ]
+        },
+        "contradictory_outcomes": {
+          "status": "verified",
+          "finding": "Primary GDM counts 25/204 placebo vs 38/207 probiotic (p=.10); preeclampsia numerical imbalance p=.09. Earlier positive Luoto trial discussed, populations/timing differ. This formulation did not demonstrate GDM prevention; no causal harm claim.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+            "https://publications.qimrberghofer.edu.au/Attachment/Download/1493 pp.369–370 Discussion"
+          ]
+        },
+        "clinical_safety": {
+          "status": "verified",
+          "finding": "Retain no routine preventive recommendation based on this trial; subgroup, formulation and timing boundaries; clinical review required.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/"
+          ]
+        },
+        "media_trace": {
+          "status": "not_applicable",
+          "finding": "Text-only trial/registry appraisal."
+        },
+        "visual_rights": {
+          "status": "not_applicable",
+          "finding": "No figure or diagram selected for reuse. Publisher PDF permission is limited and no app reuse granted."
+        },
+        "article_applicability": {
+          "status": "unresolved",
+          "finding": "Ledger has no assigned article for these IDs; candidate prevention evidence, exact article claim mapping not confirmed.",
+          "locators": [
+            "MASTER_LEDGER.json"
+          ]
+        }
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P5-13",
+      "source_urls": [
+        "https://publications.qimrberghofer.edu.au/Attachment/Download/1493",
+        "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+        "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+        "https://pubmed.ncbi.nlm.nih.gov/23442391/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10911140/"
+      ],
+      "dimensions": {
+        "identity_version": {
+          "status": "verified",
+          "finding": "Callaway et al Diabetes Care 2019;42:364–371, DOI 10.2337/dc18-2248; institutional full-text PDF matched to PubMed.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+            "https://publications.qimrberghofer.edu.au/Attachment/Download/1493"
+          ]
+        },
+        "cohort_overlap": {
+          "status": "verified",
+          "finding": "R001/P5-13 are exact PMID aliases; R017 is the associated registry, not an independent trial. OFFSPRING follow-up uses consenting SPRING participants; no independent cohort counting.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC10911140/"
+          ]
+        },
+        "funding_in_kind": {
+          "status": "verified",
+          "finding": "Trial received NHMRC APP1028575 and Royal Brisbane and Women's Hospital Foundation support. Chr. Hansen A/S supplied intervention and placebo capsules.",
+          "locators": [
+            "https://publications.qimrberghofer.edu.au/Attachment/Download/1493 p.370 Funding and Acknowledgments"
+          ]
+        },
+        "commercial_interests": {
+          "status": "verified",
+          "finding": "Original article declares no relevant potential conflicts while explicitly acknowledging manufacturer in-kind support. The donation is a commercial relationship, not evidence of misconduct.",
+          "locators": [
+            "https://publications.qimrberghofer.edu.au/Attachment/Download/1493 p.370 Duality of Interest"
+          ]
+        },
+        "sponsor_role": {
+          "status": "verified",
+          "finding": "Article describes a university–supplier agreement protecting investigator independence, investigator-led design/analysis, independent statistician and guarantor with complete data access. Agreement itself not inspected; claims attributed to authors.",
+          "locators": [
+            "https://publications.qimrberghofer.edu.au/Attachment/Download/1493 pp.366,370"
+          ]
+        },
+        "methodological_bias": {
+          "status": "unresolved",
+          "finding": "Random sequence computer generated; opaque envelopes, matched capsules, masked staff and participants. OGTT endpoint objective; recruitment window extended and target reduced. Figure 1 on p.365 gives 433 randomized (214 placebo/219 intervention) versus text p.366 giving 436; 411 analyzed. Missing outcome exclusions and secondary outcome multiplicity need independent formal RoB 2 adjudication. Screenshot confirms 848 assessed, not 846 in parsed text.",
+          "locators": [
+            "https://publications.qimrberghofer.edu.au/Attachment/Download/1493 pp.365–366 Figure 1 and Trial Conduct"
+          ]
+        },
+        "retraction_correction": {
+          "status": "unresolved",
+          "finding": "PubMed original article and targeted DOI search yielded no specific notice in retrieved results; not an exhaustive integrity search. Randomized denominator discrepancy remains unresolved.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+            "https://publications.qimrberghofer.edu.au/Attachment/Download/1493"
+          ]
+        },
+        "contradictory_outcomes": {
+          "status": "verified",
+          "finding": "Primary GDM counts 25/204 placebo vs 38/207 probiotic (p=.10); preeclampsia numerical imbalance p=.09. Earlier positive Luoto trial discussed, populations/timing differ. This formulation did not demonstrate GDM prevention; no causal harm claim.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+            "https://publications.qimrberghofer.edu.au/Attachment/Download/1493 pp.369–370 Discussion"
+          ]
+        },
+        "clinical_safety": {
+          "status": "verified",
+          "finding": "Retain no routine preventive recommendation based on this trial; subgroup, formulation and timing boundaries; clinical review required.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/"
+          ]
+        },
+        "media_trace": {
+          "status": "not_applicable",
+          "finding": "Text-only trial/registry appraisal."
+        },
+        "visual_rights": {
+          "status": "not_applicable",
+          "finding": "No figure or diagram selected for reuse. Publisher PDF permission is limited and no app reuse granted."
+        },
+        "article_applicability": {
+          "status": "unresolved",
+          "finding": "Ledger has no assigned article for these IDs; candidate prevention evidence, exact article claim mapping not confirmed.",
+          "locators": [
+            "MASTER_LEDGER.json"
+          ]
+        }
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "R017",
+      "source_urls": [
+        "https://publications.qimrberghofer.edu.au/Attachment/Download/1493",
+        "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+        "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+        "https://pubmed.ncbi.nlm.nih.gov/23442391/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10911140/"
+      ],
+      "dimensions": {
+        "identity_version": {
+          "status": "verified",
+          "finding": "ANZCTR SPRING registration ACTRN12611001208998, distinct registry record linked to 2019 results.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+            "https://publications.qimrberghofer.edu.au/Attachment/Download/1493"
+          ]
+        },
+        "cohort_overlap": {
+          "status": "verified",
+          "finding": "R001/P5-13 are exact PMID aliases; R017 is the associated registry, not an independent trial. OFFSPRING follow-up uses consenting SPRING participants; no independent cohort counting.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC10911140/"
+          ]
+        },
+        "funding_in_kind": {
+          "status": "verified",
+          "finding": "Trial received NHMRC APP1028575 and Royal Brisbane and Women's Hospital Foundation support. Chr. Hansen A/S supplied intervention and placebo capsules.",
+          "locators": [
+            "https://publications.qimrberghofer.edu.au/Attachment/Download/1493 p.370 Funding and Acknowledgments"
+          ]
+        },
+        "commercial_interests": {
+          "status": "verified",
+          "finding": "Original article declares no relevant potential conflicts while explicitly acknowledging manufacturer in-kind support. The donation is a commercial relationship, not evidence of misconduct.",
+          "locators": [
+            "https://publications.qimrberghofer.edu.au/Attachment/Download/1493 p.370 Duality of Interest"
+          ]
+        },
+        "sponsor_role": {
+          "status": "verified",
+          "finding": "Article describes a university–supplier agreement protecting investigator independence, investigator-led design/analysis, independent statistician and guarantor with complete data access. Agreement itself not inspected; claims attributed to authors.",
+          "locators": [
+            "https://publications.qimrberghofer.edu.au/Attachment/Download/1493 pp.366,370"
+          ]
+        },
+        "methodological_bias": {
+          "status": "unresolved",
+          "finding": "Random sequence computer generated; opaque envelopes, matched capsules, masked staff and participants. OGTT endpoint objective; recruitment window extended and target reduced. Figure 1 on p.365 gives 433 randomized (214 placebo/219 intervention) versus text p.366 giving 436; 411 analyzed. Missing outcome exclusions and secondary outcome multiplicity need independent formal RoB 2 adjudication. Screenshot confirms 848 assessed, not 846 in parsed text.",
+          "locators": [
+            "https://publications.qimrberghofer.edu.au/Attachment/Download/1493 pp.365–366 Figure 1 and Trial Conduct"
+          ]
+        },
+        "retraction_correction": {
+          "status": "unresolved",
+          "finding": "PubMed original article and targeted DOI search yielded no specific notice in retrieved results; not an exhaustive integrity search. Randomized denominator discrepancy remains unresolved.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+            "https://publications.qimrberghofer.edu.au/Attachment/Download/1493"
+          ]
+        },
+        "contradictory_outcomes": {
+          "status": "verified",
+          "finding": "Primary GDM counts 25/204 placebo vs 38/207 probiotic (p=.10); preeclampsia numerical imbalance p=.09. Earlier positive Luoto trial discussed, populations/timing differ. This formulation did not demonstrate GDM prevention; no causal harm claim.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+            "https://publications.qimrberghofer.edu.au/Attachment/Download/1493 pp.369–370 Discussion"
+          ]
+        },
+        "clinical_safety": {
+          "status": "verified",
+          "finding": "Retain no routine preventive recommendation based on this trial; subgroup, formulation and timing boundaries; clinical review required.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/"
+          ]
+        },
+        "media_trace": {
+          "status": "not_applicable",
+          "finding": "Text-only trial/registry appraisal."
+        },
+        "visual_rights": {
+          "status": "not_applicable",
+          "finding": "No figure or diagram selected for reuse. Publisher PDF permission is limited and no app reuse granted."
+        },
+        "article_applicability": {
+          "status": "unresolved",
+          "finding": "Ledger has no assigned article for these IDs; candidate prevention evidence, exact article claim mapping not confirmed.",
+          "locators": [
+            "MASTER_LEDGER.json"
+          ]
+        }
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    }
+  ],
+  "additional_rechecks": [
+    {
+      "id": "PED-CORRECTION",
+      "source_urls": [
+        "https://www.nejm.org/doi/full/10.1056/NEJMx150044",
+        "https://doi.org/10.1056/NEJMOA1414850"
+      ],
+      "finding": "Indexed publisher correction explicitly changes Figure 3 legend unit and formula; original publisher page flags correction. Direct full-text correction and article fetch returned 403; no full closure or figure reuse.",
+      "status": "unresolved"
+    }
+  ],
+  "limitations": "Independent bias assessment, integrity coverage and article mapping remain open. No completed appraisals claimed; all holds preserved."
+}
