@@ -1,0 +1,99 @@
+{
+  "key": "pmid:35919277",
+  "record_ids": [
+    "S097"
+  ],
+  "retrieved_at": "2026-11-28T20:42:52.022006+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "35919277",
+      "title": "The Effect of Probiotics or Synbiotics on the Hypertensive Disorders of Pregnant Women with Gestational Diabetes: A Systematic Review and Meta-analysis.",
+      "ids": {
+        "pubmed": "35919277",
+        "pmc": "PMC9339131",
+        "doi": "10.34172/jcs.2021.027"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "grants": [],
+      "coi_statement": "The authors declare that they have no competing interests.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of Midwifery, Student Research Committee, Faculty of Nursing and Midwifery, Tabriz University of Medical Sciences, Tabriz, Iran.",
+        "Department of Physical Medicine and Rehabilitation Research Centre, Aging Research Institute, Tabriz University of Medical Sciences, Tabriz, Iran.",
+        "Department of Midwifery, Faculty of Nursing and Midwifery, Tabriz University of Medical Sciences, Tabriz, Iran.",
+        "Department of Library, Faculty of Nursing and Midwifery, Tabriz University of Medical Sciences, Tabriz, Iran.",
+        "Department of Midwifery, Faculty of Nursing and Midwifery, Tabriz University of Medical Sciences, Tabriz, Iran."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.34172/jcs.2021.027",
+      "title": [
+        "The Effect of Probiotics or Synbiotics on the Hypertensive Disorders of Pregnant Women with Gestational Diabetes: A Systematic Review and Meta-analysis"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            5,
+            29
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC9339131",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "s8",
+          "heading": "Conflict of Interests",
+          "text_sha256": "08a32bc8a73c29438ff5c49bb3c6dbd2d2aaa45ac0b652a8b736630ea03ce600",
+          "characters": 80
+        },
+        {
+          "tag": "sec",
+          "id": "s11",
+          "heading": "Funding",
+          "text_sha256": "c620e6a52770ebabba32f42e6343e2b903057c38d877e4daa2a837d5eaf4ebc6",
+          "characters": 23
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36334724%2C27647715%2C28692728%2C27464222%2C38157500%2C25705822%2C38804779%2C37018474%2C11242425%2C35919277%2C29803269%2C29950456%2C29880769%2C34806474%2C42661515%2C28092795%2C31569012%2C30913204%2C25626053%2C38837198%2C43039027%2C38164031%2C42564875%2C12055537%2C24201679%2C37368465%2C39499517%2C42957052%2C42349909%2C18326610%2C22665104%2C22152147%2C28779492%2C31006806%2C26607935%2C37031691%2C42421698%2C42945948%2C40651277%2C42379486%2C41532604%2C41903730%2C37187309%2C30475967%2C32966683%2C42335027%2C22897396%2C33123091%2C32160632%2C29049303%2C31335871%2C33202607%2C39064649%2C32414066%2C31141972%2C9800927%2C16188778%2C10217083%2C41916664%2C25869369%2C39582246%2C41632478%2C25266222%2C35965610%2C34403137%2C39021147%2C32087121%2C43039015%2C39536734%2C31394530%2C25823187%2C39162627%2C24598885%2C27356547%2C30003521%2C28402324%2C41850742%2C43022896%2C23587190%2C30089075%2C32773651%2C33226277%2C43008915%2C41955175%2C41447986%2C28063899%2C42002200%2C21752462%2C24950759%2C39854391%2C25784955%2C29474479%2C27473676%2C27405396%2C25340337%2C23435303%2C27438294%2C25833980%2C28275100%2C33704494&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:30.714250+00:00",
+      "sha256": "d5b1843b29eb03faa25887df9a4c79b4c96557ae3e151a240fbfab0c0f922a38"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.34172%2Fjcs.2021.027",
+      "retrieved_at": "2026-11-28T20:42:52.639922+00:00",
+      "sha256": "38e5b544ae536989d6f711d725b76123a9ca587e5118c7a40010032fd689fbc3"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9339131/fullTextXML",
+      "retrieved_at": "2026-11-28T20:42:54.834751+00:00",
+      "sha256": "50fb99428ec3dfb0cbbd43c194770e156ccde8d0d7ebf44ade51b22b8cf2c23f"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

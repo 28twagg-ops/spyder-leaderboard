@@ -1,0 +1,117 @@
+{
+  "key": "doi:10.3389/fphar.2025.1567930",
+  "record_ids": [
+    "TH2-006"
+  ],
+  "retrieved_at": "2026-11-28T21:34:25.694735+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "40417217",
+      "pmcid": "PMC12099448",
+      "doi": "10.3389/fphar.2025.1567930",
+      "title": "An ethnopharmacological survey of herbal medicines use among pregnant and postpartum women in Souss Massa (Morocco).",
+      "authorString": "Bouqoufi A, Lahlou L, Ait El Hadj F, Boujraf S, Abdessadek M, Khabbal Y.",
+      "pubYear": "2025",
+      "isOpenAccess": "Y",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": null,
+      "authorIdList": null,
+      "commentCorrectionList": null
+    },
+    "crossref": {
+      "DOI": "10.3389/fphar.2025.1567930",
+      "title": [
+        "An ethnopharmacological survey of herbal medicines use among pregnant and postpartum women in Souss Massa (Morocco)"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                5,
+                9
+              ]
+            ],
+            "date-time": "2025-05-09T00:00:00Z",
+            "timestamp": 1746748800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            5,
+            9
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC12099448",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "s3-7",
+          "heading": "Disclosure, satisfaction, and side effects of herbal medicine use in pregnancy",
+          "text_sha256": "eeb52486a50b83f14f5a58a93c6ef76305becc5c1263e1c25720bb48842c70ed",
+          "characters": 501
+        },
+        {
+          "tag": "sec",
+          "id": "funding-statement1",
+          "heading": "Funding Statement",
+          "text_sha256": "d88e47570ed67cd8965c3cf2e31d787c4c33aa7c9888c6bbc1ce5dde404a5feb",
+          "characters": 130
+        },
+        {
+          "tag": "sec",
+          "id": "s10",
+          "heading": "Conflict of interest",
+          "text_sha256": "4c55501f8b06bfb6cc262d14716e2b68efe42d1a4cda285e7331f00870e8a8df",
+          "characters": 192
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.3389%2Ffphar.2025.1567930%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T21:34:26.712571+00:00",
+      "sha256": "463f13c05ad62ee95b25119d25202a3485b7de9058f77124d47821e13dd01fc2"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.3389%2Ffphar.2025.1567930",
+      "retrieved_at": "2026-11-28T21:34:27.329908+00:00",
+      "sha256": "5bf2044d3757360bb28f7d8bc80bb68bad3e85d0f380f10b21b8fdcc30f2f28d"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12099448/fullTextXML",
+      "retrieved_at": "2026-11-28T21:34:35.988040+00:00",
+      "sha256": "bdd9f79004eebffbda815645ccce689808dd90fdfd8b877cd8c09e62a88e129b"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

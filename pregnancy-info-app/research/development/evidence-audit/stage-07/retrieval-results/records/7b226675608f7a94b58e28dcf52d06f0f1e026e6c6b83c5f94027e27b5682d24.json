@@ -1,0 +1,205 @@
+{
+  "key": "pmid:41488590",
+  "record_ids": [
+    "I1-B02-011"
+  ],
+  "retrieved_at": "2026-11-28T21:10:36.735664+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "41488590",
+      "title": "Single-blinded, stratified, dose ranging trial to assess pharmacokinetics and identify optimal dose of vitamin B12 in pregnancy in Tanzania.",
+      "ids": {
+        "pubmed": "41488590",
+        "pmc": "PMC12759048",
+        "doi": "10.12688/gatesopenres.15991.2"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Clinical Trial Protocol",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [
+        {
+          "id": "INV-016930",
+          "agency": "Gates Foundation",
+          "country": "United States"
+        }
+      ],
+      "coi_statement": "No competing interests were disclosed.",
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT05426395"
+      ],
+      "affiliations": [
+        "Ifakara Health Institute, Dar es Salaam, Tanzania.",
+        "Department of Global Health, The Milken Institute School of Public Health, The George Washington University, Washington, District of Columbia, 20052, USA.",
+        "Department of Exercise and Nutrition Science, The Milken Institute School of Public Health, The George Washington University, Washington, District of Columbia, 20052, USA.",
+        "Department of Nutritional Sciences and Toxicology, University of California Berkeley, Berkeley, California, 94720, USA.",
+        "Department of Clinical Pharmacology, Muhimbili University of Health and Allied Sciences, Dar es Salaam, Tanzania.",
+        "Center for Translational Medicine, School of Pharmacy, University of Maryland Baltimore, Baltimore, Maryland, 21201, USA.",
+        "Ifakara Health Institute, Dar es Salaam, Tanzania.",
+        "Department of Obstetrics and Gynecology, Muhimbili University of Health and Allied Sciences, Dar es Salaam, Tanzania.",
+        "Division of Maternal-Fetal Medicine, Department of Obstetrics & Gynecology, The George Washington University, Washington, District of Columbia, 20052, USA.",
+        "Division of Maternal-Fetal Medicine, Department of Obstetrics and Gynecology, Inova Health System, Falls Church, VA, 22042, USA.",
+        "Department of Nutritional Sciences, The Pennsylvania State University, University Park, Pennsylvania, 16802, USA.",
+        "Ross and Carol Nese College of Nursing, The Pennsylvania State University - University Park Campus, University Park, Pennsylvania, 16802, USA.",
+        "Department of Nutritional Sciences, The Pennsylvania State University, University Park, Pennsylvania, 16802, USA.",
+        "Computational Biology Institute, Departments of Biostatistics and Bioinformatics, The Milken Institute School of Public Health, The George Washington University, Washington, District of Columbia, 20052, USA.",
+        "Department of Nutritional Sciences, The Pennsylvania State University, University Park, Pennsylvania, 16802, USA.",
+        "Center for Translational Medicine, School of Pharmacy, University of Maryland Baltimore, Baltimore, Maryland, 21201, USA.",
+        "Ifakara Health Institute, Dar es Salaam, Tanzania.",
+        "Department of Global Health, The Milken Institute School of Public Health, The George Washington University, Washington, District of Columbia, 20052, USA.",
+        "Department of Exercise and Nutrition Science, The Milken Institute School of Public Health, The George Washington University, Washington, District of Columbia, 20052, USA."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.12688/gatesopenres.15991.2",
+      "title": [
+        "Single-blinded, stratified, dose ranging trial to assess pharmacokinetics and identify optimal dose of vitamin B12 in pregnancy in Tanzania"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "name": "Gates Foundation",
+          "award": [
+            "INV-016930"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "INV-016930"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/0456r8d26",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        }
+      ],
+      "relation": {
+        "has-version": [
+          {
+            "id-type": "doi",
+            "id": "10.12688/gatesopenres.15991.1",
+            "asserted-by": "subject"
+          }
+        ],
+        "has-review": [
+          {
+            "id-type": "doi",
+            "id": "10.21956/gatesopenres.17759.r39860",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.21956/gatesopenres.17759.r39958",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.21956/gatesopenres.17759.r39958",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.21956/gatesopenres.17759.r39860",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "update-to": [
+        {
+          "DOI": "10.12688/gatesopenres.15991.1",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                17
+              ]
+            ],
+            "date-time": "2025-09-17T00:00:00Z",
+            "timestamp": 1758067200000
+          }
+        }
+      ],
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                17
+              ]
+            ],
+            "date-time": "2025-09-17T00:00:00Z",
+            "timestamp": 1758067200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            9,
+            17
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC12759048",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "funding-statement1",
+          "heading": "Funding Statement",
+          "text_sha256": "0025826275aabade411c223af43956073ad0b8d5c0284f6777e2d8526ee02176",
+          "characters": 338
+        }
+      ],
+      "license_candidates": [
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42435808%2C29210520%2C28698916%2C30753625%2C25646337%2C34543432%2C28237085%2C28029926%2C33506965%2C37696621%2C39196551%2C30181143%2C30418579%2C24111502%2C41771441%2C21353220%2C30513445%2C30771607%2C12600867%2C19939985%2C34151973%2C9605804%2C32651998%2C28115667%2C31618430%2C41488590%2C19696205%2C32692805%2C38417549%2C28615372%2C41831611%2C33668050%2C36925072%2C30161206%2C28623904%2C33693757%2C27918586%2C20120792%2C27281806%2C20715595%2C27604770%2C21807696%2C34543890%2C26262896%2C36074245%2C25926416%2C26303808%2C41725074%2C42941376%2C34768563%2C41073992%2C33006501%2C29117764%2C22398174%2C43020746%2C40197635%2C41813052%2C41540240%2C28044049%2C29030386%2C32203234%2C30111722%2C28242860%2C30101329%2C28576897%2C39821586%2C42276953%2C29855271%2C42103157%2C39899612%2C26348751%2C41092685%2C40454163%2C29258549%2C41010522%2C42054043%2C42452940%2C42428974%2C35005038%2C39607079%2C41585845%2C17391562%2C34218184%2C36007302%2C29751442%2C37121346%2C34225757%2C42431301%2C36530934%2C38169488%2C37413928%2C38614630%2C42241937%2C42270650%2C37164515%2C37660633%2C41474812%2C39729872%2C42396264%2C35627403&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:36.823776+00:00",
+      "sha256": "e23351678bce8fee870ffdb023f97961c7f14507a014174071a7c538c6d283c8"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.12688%2Fgatesopenres.15991.2",
+      "retrieved_at": "2026-11-28T21:10:37.523968+00:00",
+      "sha256": "bcfdeeba1758106379fb905947ac09954a8d1c7ec6072fd7e3e10bbd779c1cf7"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12759048/fullTextXML",
+      "retrieved_at": "2026-11-28T21:11:08.194914+00:00",
+      "sha256": "5b64077719cb3d38aa07606dafc6d33dcc7821127afe7f2534a651666ff42333"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

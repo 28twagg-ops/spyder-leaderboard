@@ -1,0 +1,194 @@
+{
+  "key": "pmid:37696621",
+  "record_ids": [
+    "I1-B01-087"
+  ],
+  "retrieved_at": "2026-11-28T21:04:10.656217+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "37696621",
+      "title": "Atopic and non-atopic effects of fish oil supplementation during pregnancy.",
+      "ids": {
+        "pubmed": "37696621",
+        "mid": "NIHMS1927062",
+        "pmc": "PMC10777305",
+        "doi": "10.1136/thorax-2022-219725",
+        "pii": "thorax-2022-219725"
+      },
+      "publication_types": [
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ],
+      "grants": [
+        {
+          "id": "R01 HL129735",
+          "agency": "NHLBI NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "U19 AI162310",
+          "agency": "NIAID NIH HHS",
+          "country": "United States"
+        }
+      ],
+      "coi_statement": "Competing interests: None declared.",
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT00798226"
+      ],
+      "affiliations": [
+        "COPSAC, Copenhagen Prospective Studies on Asthma in Childhood, Copenhagen University Hospital - Herlev and Gentofte, Gentofte, Denmark.",
+        "COPSAC, Copenhagen Prospective Studies on Asthma in Childhood, Copenhagen University Hospital - Herlev and Gentofte, Gentofte, Denmark.",
+        "COPSAC, Copenhagen Prospective Studies on Asthma in Childhood, Copenhagen University Hospital - Herlev and Gentofte, Gentofte, Denmark.",
+        "Department of Food Science, Faculty of Science, University of Copenhagen, Copenhagen, Denmark.",
+        "COPSAC, Copenhagen Prospective Studies on Asthma in Childhood, Copenhagen University Hospital - Herlev and Gentofte, Gentofte, Denmark.",
+        "COPSAC, Copenhagen Prospective Studies on Asthma in Childhood, Copenhagen University Hospital - Herlev and Gentofte, Gentofte, Denmark.",
+        "Department of Pediatrics, Slagelse Sygehus, Slagelse, Denmark.",
+        "Department of Clinical Medicine, University of Copenhagen, Copenhagen, Denmark.",
+        "COPSAC, Copenhagen Prospective Studies on Asthma in Childhood, Copenhagen University Hospital - Herlev and Gentofte, Gentofte, Denmark.",
+        "COPSAC, Copenhagen Prospective Studies on Asthma in Childhood, Copenhagen University Hospital - Herlev and Gentofte, Gentofte, Denmark.",
+        "COPSAC, Copenhagen Prospective Studies on Asthma in Childhood, Copenhagen University Hospital - Herlev and Gentofte, Gentofte, Denmark.",
+        "COPSAC, Copenhagen Prospective Studies on Asthma in Childhood, Copenhagen University Hospital - Herlev and Gentofte, Gentofte, Denmark.",
+        "Department of Clinical Medicine, University of Copenhagen, Copenhagen, Denmark.",
+        "COPSAC, Copenhagen Prospective Studies on Asthma in Childhood, Copenhagen University Hospital - Herlev and Gentofte, Gentofte, Denmark.",
+        "Department of Human Genetics, University of Chicago, Chicago, Illinois, USA.",
+        "Department of Kinesiology and Human Health, University of Waterloo, Waterloo, Ontario, Canada.",
+        "COPSAC, Copenhagen Prospective Studies on Asthma in Childhood, Copenhagen University Hospital - Herlev and Gentofte, Gentofte, Denmark.",
+        "Department of Pediatrics, Slagelse Sygehus, Slagelse, Denmark.",
+        "Department of Human Genetics, University of Chicago, Chicago, Illinois, USA.",
+        "COPSAC, Copenhagen Prospective Studies on Asthma in Childhood, Copenhagen University Hospital - Herlev and Gentofte, Gentofte, Denmark.",
+        "COPSAC, Copenhagen Prospective Studies on Asthma in Childhood, Copenhagen University Hospital - Herlev and Gentofte, Gentofte, Denmark kb@copsac.com.",
+        "Department of Clinical Medicine, University of Copenhagen, Copenhagen, Denmark."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1136/thorax-2022-219725",
+      "title": [
+        "Atopic and non-atopic effects of fish oil supplementation during pregnancy"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "name": "National Institute of Health",
+          "award": [
+            "129735"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "129735"
+              ]
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100007398",
+          "name": "Danish Council for Strategic Research",
+          "doi-asserted-by": "crossref",
+          "award": [
+            "0603-00280B"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "0603-00280B"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100007398",
+              "id-type": "DOI",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "name": "The Lundbeck Foundation",
+          "award": [
+            "R16-A1694"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "R16-A1694"
+              ]
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100010663",
+          "name": "H2020 European Research Council",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "946228"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "946228"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100010663",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "name": "The Ministry of Health",
+          "award": [
+            "903516"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "903516"
+              ]
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            9,
+            11
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42435808%2C29210520%2C28698916%2C30753625%2C25646337%2C34543432%2C28237085%2C28029926%2C33506965%2C37696621%2C39196551%2C30181143%2C30418579%2C24111502%2C41771441%2C21353220%2C30513445%2C30771607%2C12600867%2C19939985%2C34151973%2C9605804%2C32651998%2C28115667%2C31618430%2C41488590%2C19696205%2C32692805%2C38417549%2C28615372%2C41831611%2C33668050%2C36925072%2C30161206%2C28623904%2C33693757%2C27918586%2C20120792%2C27281806%2C20715595%2C27604770%2C21807696%2C34543890%2C26262896%2C36074245%2C25926416%2C26303808%2C41725074%2C42941376%2C34768563%2C41073992%2C33006501%2C29117764%2C22398174%2C43020746%2C40197635%2C41813052%2C41540240%2C28044049%2C29030386%2C32203234%2C30111722%2C28242860%2C30101329%2C28576897%2C39821586%2C42276953%2C29855271%2C42103157%2C39899612%2C26348751%2C41092685%2C40454163%2C29258549%2C41010522%2C42054043%2C42452940%2C42428974%2C35005038%2C39607079%2C41585845%2C17391562%2C34218184%2C36007302%2C29751442%2C37121346%2C34225757%2C42431301%2C36530934%2C38169488%2C37413928%2C38614630%2C42241937%2C42270650%2C37164515%2C37660633%2C41474812%2C39729872%2C42396264%2C35627403&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:36.823776+00:00",
+      "sha256": "e23351678bce8fee870ffdb023f97961c7f14507a014174071a7c538c6d283c8"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1136%2Fthorax-2022-219725",
+      "retrieved_at": "2026-11-28T21:04:11.259845+00:00",
+      "sha256": "42e08a8717821168353fa2175c4654f21d9413332c7fdc48aa233373fe4a6e9b"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10777305/fullTextXML",
+      "retrieved_at": "2026-11-28T21:05:05.277761+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

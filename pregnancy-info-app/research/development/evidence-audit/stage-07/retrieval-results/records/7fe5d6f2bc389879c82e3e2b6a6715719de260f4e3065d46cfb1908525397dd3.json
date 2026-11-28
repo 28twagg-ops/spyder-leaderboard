@@ -1,0 +1,67 @@
+{
+  "key": "doi:10.1071/hc15947",
+  "record_ids": [
+    "N324"
+  ],
+  "retrieved_at": "2026-11-28T22:03:25.591320+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": null,
+    "crossref": {
+      "DOI": "10.1071/hc15947",
+      "title": [
+        "Collagen supplements"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                5,
+                21
+              ]
+            ],
+            "date-time": "2025-05-21T00:00:00Z",
+            "timestamp": 1747785600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 1981,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            12,
+            18
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1071%2Fhc15947%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:03:29.091267+00:00",
+      "sha256": "ab97d1be572223837008c07d66817b33a0e0bde5bedf987efb1ebac2edb13ca6",
+      "error": "no unique exact match"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1071%2Fhc15947",
+      "retrieved_at": "2026-11-28T22:03:29.676146+00:00",
+      "sha256": "d98499b3ecd1c1b0f2a1cabab710765f79aca16dc6e072dfcf9e531423045a6c"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

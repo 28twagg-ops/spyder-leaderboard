@@ -1,0 +1,261 @@
+{
+  "key": "pmid:35965610",
+  "record_ids": [
+    "I1-B01-041"
+  ],
+  "retrieved_at": "2026-11-28T20:53:13.780472+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "35965610",
+      "title": "Early Stimulation and Nutrition: The Impacts of a Scalable Intervention.",
+      "ids": {
+        "pubmed": "35965610",
+        "pmc": "PMC9372035",
+        "doi": "10.1093/jeea/jvac005",
+        "pii": "jvac005"
+      },
+      "publication_types": [
+        "Journal Article"
+      ],
+      "grants": [],
+      "coi_statement": null,
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Yale, USA; IFS, UK; and FAIR at NHH, Norway.",
+        "Bangor University, UK; and University of the West Indies, Jamaica.",
+        "CEDE, Universidad de los Andes, Colombia.",
+        "Yale, USA; JPal, USA; and IFS, UK.",
+        "Fundación Éxito, Colombia.",
+        "Inter-American Development Bank, USA."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1093/jeea/jvac005",
+      "title": [
+        "Early Stimulation and Nutrition: The Impacts of a Scalable Intervention"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/501100004828",
+          "name": "Grand Challenges Canada",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "0462-03-10"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "0462-03-10"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100004828",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "name": "Fundación Éxito"
+        },
+        {
+          "DOI": "10.13039/100010663",
+          "name": "European Research Council",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "695300"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "695300"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100010663",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000002",
+          "name": "National Institutes of Health",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "R01HD7210"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "R01HD7210"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000002",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "name": "Cowles Foundation"
+        },
+        {
+          "DOI": "10.13039/100006699",
+          "name": "Institution for Social and Policy Studies, Yale University",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100006699",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100003986",
+          "name": "Jacobs Foundation",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "ISRCTN93757590"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "ISRCTN93757590"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100003986",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100006070",
+          "name": "Universidad de los Andes",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "287/2014"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "287/2014"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100006070",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000765",
+          "name": "University College London",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "2168/011"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2168/011"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000765",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                1,
+                28
+              ]
+            ],
+            "date-time": "2022-01-28T00:00:00Z",
+            "timestamp": 1643328000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            1,
+            28
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC9372035",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "81bf7c801539d163a19e8478461da503a335afc858513a4f36ca5273d32451c0",
+          "characters": 440
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36334724%2C27647715%2C28692728%2C27464222%2C38157500%2C25705822%2C38804779%2C37018474%2C11242425%2C35919277%2C29803269%2C29950456%2C29880769%2C34806474%2C42661515%2C28092795%2C31569012%2C30913204%2C25626053%2C38837198%2C43039027%2C38164031%2C42564875%2C12055537%2C24201679%2C37368465%2C39499517%2C42957052%2C42349909%2C18326610%2C22665104%2C22152147%2C28779492%2C31006806%2C26607935%2C37031691%2C42421698%2C42945948%2C40651277%2C42379486%2C41532604%2C41903730%2C37187309%2C30475967%2C32966683%2C42335027%2C22897396%2C33123091%2C32160632%2C29049303%2C31335871%2C33202607%2C39064649%2C32414066%2C31141972%2C9800927%2C16188778%2C10217083%2C41916664%2C25869369%2C39582246%2C41632478%2C25266222%2C35965610%2C34403137%2C39021147%2C32087121%2C43039015%2C39536734%2C31394530%2C25823187%2C39162627%2C24598885%2C27356547%2C30003521%2C28402324%2C41850742%2C43022896%2C23587190%2C30089075%2C32773651%2C33226277%2C43008915%2C41955175%2C41447986%2C28063899%2C42002200%2C21752462%2C24950759%2C39854391%2C25784955%2C29474479%2C27473676%2C27405396%2C25340337%2C23435303%2C27438294%2C25833980%2C28275100%2C33704494&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:30.714250+00:00",
+      "sha256": "d5b1843b29eb03faa25887df9a4c79b4c96557ae3e151a240fbfab0c0f922a38"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1093%2Fjeea%2Fjvac005",
+      "retrieved_at": "2026-11-28T20:53:14.402328+00:00",
+      "sha256": "efdc6e15c935b2f037e8a38b7701b950008a011f434111541c0caa7f21caefb2"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9372035/fullTextXML",
+      "retrieved_at": "2026-11-28T20:53:30.278808+00:00",
+      "sha256": "964abab70212d81bc75245d6797fe750cb779452e9ccc28453f98dd845e706c5"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

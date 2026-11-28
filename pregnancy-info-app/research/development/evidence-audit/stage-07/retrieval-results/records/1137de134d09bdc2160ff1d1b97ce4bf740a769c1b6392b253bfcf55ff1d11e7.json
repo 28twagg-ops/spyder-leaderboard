@@ -1,0 +1,187 @@
+{
+  "key": "pmid:27281806",
+  "record_ids": [
+    "I1-B02-024"
+  ],
+  "retrieved_at": "2026-11-28T21:13:33.254788+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "27281806",
+      "title": "Neither Preconceptional Weekly Multiple Micronutrient nor Iron-Folic Acid Supplements Affect Birth Size and Gestational Age Compared with a Folic Acid Supplement Alone in Rural Vietnamese Women: A Randomized Controlled Trial.",
+      "ids": {
+        "pubmed": "27281806",
+        "doi": "10.3945/jn.115.223420",
+        "pii": "S0022-3166(23)00661-2"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [],
+      "coi_statement": null,
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT01665378"
+      ],
+      "affiliations": [
+        "Hubert Department of Global Health, Rollins School of Public Health, Emory University, Atlanta, GA; uramakr@emory.edu.",
+        "International Food Policy Research Institute, Hanoi, Vietnam; Thai Nguyen University of Pharmacy and Medicine, Thai Nguyen, Vietnam;",
+        "Hubert Department of Global Health, Rollins School of Public Health, Emory University, Atlanta, GA;",
+        "Thai Nguyen University of Pharmacy and Medicine, Thai Nguyen, Vietnam;",
+        "Hubert Department of Global Health, Rollins School of Public Health, Emory University, Atlanta, GA;",
+        "Thai Nguyen University of Pharmacy and Medicine, Thai Nguyen, Vietnam;",
+        "Thai Nguyen University of Pharmacy and Medicine, Thai Nguyen, Vietnam;",
+        "Thai Nguyen University of Pharmacy and Medicine, Thai Nguyen, Vietnam;",
+        "Micronutrient Initiative, Ottawa, Canada;",
+        "The Mathile Institute for the Advancement of Human Nutrition, Dayton, OH; and.",
+        "Global Alliance for Improved Nutrition, Geneva, Switzerland.",
+        "Hubert Department of Global Health, Rollins School of Public Health, Emory University, Atlanta, GA;"
+      ]
+    },
+    "crossref": {
+      "DOI": "10.3945/jn.115.223420",
+      "title": [
+        "Neither Preconceptional Weekly Multiple Micronutrient nor Iron–Folic Acid Supplements Affect Birth Size and Gestational Age Compared with a Folic Acid Supplement Alone in Rural Vietnamese Women: A Randomized Controlled Trial"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "name": "Nestle Nutrition Institute"
+        },
+        {
+          "DOI": "10.13039/501100003653",
+          "name": "NIH",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100003653",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000199",
+          "name": "USDA",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100000199",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100007822",
+          "name": "Almond Board of California",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100007822",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "name": "California Walnut Commission"
+        },
+        {
+          "name": "Harvest Plus"
+        },
+        {
+          "name": "Nestle Foundation"
+        },
+        {
+          "DOI": "10.13039/100000865",
+          "name": "Bill & Melinda Gates Foundation",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100000865",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100005977",
+          "name": "Kaiser Permanente",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100005977",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2016-07-01T00:00:00Z",
+            "timestamp": 1467331200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                1,
+                30
+              ]
+            ],
+            "date-time": "2023-01-30T00:00:00Z",
+            "timestamp": 1675036800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 2404,
+          "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2016,
+            7
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42435808%2C29210520%2C28698916%2C30753625%2C25646337%2C34543432%2C28237085%2C28029926%2C33506965%2C37696621%2C39196551%2C30181143%2C30418579%2C24111502%2C41771441%2C21353220%2C30513445%2C30771607%2C12600867%2C19939985%2C34151973%2C9605804%2C32651998%2C28115667%2C31618430%2C41488590%2C19696205%2C32692805%2C38417549%2C28615372%2C41831611%2C33668050%2C36925072%2C30161206%2C28623904%2C33693757%2C27918586%2C20120792%2C27281806%2C20715595%2C27604770%2C21807696%2C34543890%2C26262896%2C36074245%2C25926416%2C26303808%2C41725074%2C42941376%2C34768563%2C41073992%2C33006501%2C29117764%2C22398174%2C43020746%2C40197635%2C41813052%2C41540240%2C28044049%2C29030386%2C32203234%2C30111722%2C28242860%2C30101329%2C28576897%2C39821586%2C42276953%2C29855271%2C42103157%2C39899612%2C26348751%2C41092685%2C40454163%2C29258549%2C41010522%2C42054043%2C42452940%2C42428974%2C35005038%2C39607079%2C41585845%2C17391562%2C34218184%2C36007302%2C29751442%2C37121346%2C34225757%2C42431301%2C36530934%2C38169488%2C37413928%2C38614630%2C42241937%2C42270650%2C37164515%2C37660633%2C41474812%2C39729872%2C42396264%2C35627403&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:36.823776+00:00",
+      "sha256": "e23351678bce8fee870ffdb023f97961c7f14507a014174071a7c538c6d283c8"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.3945%2Fjn.115.223420",
+      "retrieved_at": "2026-11-28T21:13:33.847715+00:00",
+      "sha256": "6c039d30ce182240a242f85f7168a28ce95d50e1828aa811497789ac5be84d63"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

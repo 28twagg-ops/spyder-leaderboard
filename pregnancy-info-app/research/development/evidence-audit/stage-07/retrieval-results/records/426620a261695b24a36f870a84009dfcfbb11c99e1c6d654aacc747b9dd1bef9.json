@@ -1,0 +1,109 @@
+{
+  "key": "doi:10.1002/14651858.cd007079.pub4",
+  "record_ids": [
+    "H027"
+  ],
+  "retrieved_at": "2026-11-28T21:57:26.620780+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "39560075",
+      "pmcid": "PMC11574946",
+      "doi": "10.1002/14651858.cd007079.pub4",
+      "title": "Calcium supplementation (other than for preventing or treating hypertension) for improving pregnancy and infant outcomes.",
+      "authorString": "Kongwattanakul K, Duangkum C, Ngamjarus C, Lumbiganon P, Cuthbert A, Weeks J, Sothornwit J.",
+      "pubYear": "2024",
+      "isOpenAccess": "N",
+      "pubTypeList": {
+        "pubType": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "systematic-review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": null,
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3787-9971"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "25922862",
+            "reference": "Cochrane Database Syst Rev. 2015 Feb 25;(2):CD007079. doi: 10.1002/14651858.CD007079.pub3.",
+            "type": "Update of",
+            "orderIn": 1
+          }
+        ]
+      }
+    },
+    "crossref": {
+      "DOI": "10.1002/14651858.cd007079.pub4",
+      "title": [
+        "Calcium supplementation (other than for preventing or treating hypertension) for improving pregnancy and infant outcomes"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": [
+        {
+          "DOI": "10.1002/14651858.cd007079.pub3",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2024,
+                11,
+                19
+              ]
+            ],
+            "date-time": "2024-11-19T00:00:00Z",
+            "timestamp": 1731974400000
+          }
+        }
+      ],
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            11,
+            19
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2F14651858.cd007079.pub4%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T21:57:33.454880+00:00",
+      "sha256": "8ca7f068ad7e4b45f9cb86c67296ad01254eb0c0fedc0d62ef243a49e5a16f7b"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1002%2F14651858.cd007079.pub4",
+      "retrieved_at": "2026-11-28T21:57:34.081628+00:00",
+      "sha256": "610b67414f2a9bc868067380138213659c323a49769c697fbe0adaf49faf47a7"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11574946/fullTextXML",
+      "retrieved_at": "2026-11-28T21:58:06.731856+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

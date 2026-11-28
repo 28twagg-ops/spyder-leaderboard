@@ -1,0 +1,156 @@
+{
+  "key": "pmid:41691192",
+  "record_ids": [
+    "S060"
+  ],
+  "retrieved_at": "2026-11-28T22:25:54.272310+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "41691192",
+      "title": "Physical activity during pregnancy and gestational weight gain depending on pre-pregnancy body mass index: systematic review and meta-analysis.",
+      "ids": {
+        "pubmed": "41691192",
+        "pmc": "PMC13011772",
+        "doi": "10.1186/s12884-026-08713-1",
+        "pii": "10.1186/s12884-026-08713-1"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "grants": [
+        {
+          "id": "2023.14896.PEX",
+          "agency": "FCT - Foundation for Science and Technology (Portugal)",
+          "country": ""
+        }
+      ],
+      "coi_statement": "Declarations. Ethics approval and consent to participate: Not applicable. Consent for publication: Not applicable. Competing interests: The authors declare no competing interests.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "GICAF Research Group, Department of Education, Research and Evaluation Methods, Universidad Pontificia Comillas, Madrid, Spain.",
+        "ESDRM - Department of Physical Activity and Health, Sport Sciences School of Rio Maior, Santarém Polytechnic University, Rio Maior, Portugal. ritasantosrocha@esdrm.ipsantarem.pt.",
+        "SPRINT - Sport Physical Activity and Health Research & Innovation Center, Rio Maior, Portugal. ritasantosrocha@esdrm.ipsantarem.pt.",
+        "AFIPE Research Group, Faculty of Physical Activity and Sport Sciences-INEF, Universidad Politécnica de Madrid, Madrid, Spain.",
+        "AFIPE Research Group, Faculty of Physical Activity and Sport Sciences-INEF, Universidad Politécnica de Madrid, Madrid, Spain.",
+        "Departamento de Comunicación y Educación, Universidad Loyola Andalucía, Seville, Spain.",
+        "AFIPE Research Group, Faculty of Physical Activity and Sport Sciences-INEF, Universidad Politécnica de Madrid, Madrid, Spain."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1186/s12884-026-08713-1",
+      "title": [
+        "Physical activity during pregnancy and gestational weight gain depending on pre-pregnancy body mass index: systematic review and meta-analysis"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "name": "FCT - Foundation for Science and Technology",
+          "award": [
+            "2023.14896.PEX"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2023.14896.PEX"
+              ]
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                2,
+                14
+              ]
+            ],
+            "date-time": "2026-02-14T00:00:00Z",
+            "timestamp": 1771027200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                23
+              ]
+            ],
+            "date-time": "2026-03-23T00:00:00Z",
+            "timestamp": 1774224000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 37,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            14
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC13011772",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "notes2",
+          "heading": "Funding",
+          "text_sha256": "f3212329d799133c6e7bbd2e45e95ac3c8791af59b737ec76ffaa2781c58b761",
+          "characters": 212
+        },
+        {
+          "tag": "sec",
+          "id": "FPar3",
+          "heading": "Competing interests",
+          "text_sha256": "7bfe28de05be8da548226aebbc70953f72ff8d8e98e8c1b97020f5e127f5027a",
+          "characters": 62
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40324552%2C43047302%2C43047141%2C19083576%2C37286390%2C39694630%2C41995773%2C41006087%2C32282525%2C40139673%2C23633325%2C15778231%2C18947338%2C39793406%2C32427792%2C11835115%2C17567299%2C38323220%2C39666696%2C33970913%2C30737957%2C26720437%2C39102255%2C32202633%2C23980148%2C24205353%2C23134891%2C35168196%2C31749301%2C36582056%2C24947106%2C27342433%2C32371428%2C16817682%2C30224365%2C37448202%2C42374462%2C40965861%2C31509674%2C39145520%2C39209303%2C29030199%2C25255817%2C34559686%2C22863639%2C23237514%2C24731892%2C19793585%2C19291041%2C37432180%2C23949208%2C26362110%2C36547800%2C30618025%2C38820425%2C34796595%2C39516426%2C28560300%2C33411130%2C22148016%2C24612027%2C7956336%2C40489856%2C29351646%2C41771244%2C34595502%2C33993065%2C39780504%2C26892694%2C33471362%2C31642725%2C38037580%2C38340172%2C20354434%2C29049351%2C19692299%2C34511096%2C22425198%2C35041662%2C33914901%2C29648647%2C28854715%2C27125230%2C37719091%2C27192672%2C30337460%2C34928300%2C32217980%2C41691192%2C42707116%2C28724518%2C31477075%2C42483283%2C38148108%2C38191239%2C38864285%2C12576255%2C36418566%2C24983687%2C34936023&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:40.953871+00:00",
+      "sha256": "355706fb14998ecc1eabe585ee6e0807b50169f2bbb720bb97c75b2045247f3f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1186%2Fs12884-026-08713-1",
+      "retrieved_at": "2026-11-28T22:25:55.047026+00:00",
+      "sha256": "cb908398468e55a73d58c36cd9ae9786522b47e4297175930a1b27b88c4fa91e"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13011772/fullTextXML",
+      "retrieved_at": "2026-11-28T22:25:57.058265+00:00",
+      "sha256": "188562833caa168aa74d912d0a0429520a963a208caa980d3857fca33b81569f"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

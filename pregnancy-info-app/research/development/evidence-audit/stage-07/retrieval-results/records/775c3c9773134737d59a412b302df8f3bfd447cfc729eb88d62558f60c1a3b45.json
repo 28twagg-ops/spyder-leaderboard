@@ -1,0 +1,190 @@
+{
+  "key": "pmid:28276151",
+  "record_ids": [
+    "CS5-018"
+  ],
+  "retrieved_at": "2026-11-28T20:18:02.527817+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "28276151",
+      "title": "Effectiveness of progesterone, cerclage and pessary for preventing preterm birth in singleton pregnancies: a systematic review and network meta-analysis.",
+      "ids": {
+        "pubmed": "28276151",
+        "doi": "10.1111/1471-0528.14624"
+      },
+      "publication_types": [
+        "Comparative Study",
+        "Journal Article",
+        "Systematic Review",
+        "Network Meta-Analysis"
+      ],
+      "grants": [],
+      "coi_statement": null,
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of Obstetrics and Gynaecology, McMaster University, Hamilton, ON, Canada.",
+        "Department of Obstetrics and Gynaecology, McMaster University, Hamilton, ON, Canada.",
+        "Department of Clinical Epidemiology & Biostatistics, McMaster University, Hamilton, ON, Canada.",
+        "Department of Clinical Epidemiology & Biostatistics, McMaster University, Hamilton, ON, Canada.",
+        "Department of Obstetrics and Gynaecology, University of Adelaide, Adelaide, SA, Australia.",
+        "Sunnybrook Health Sciences Centre, Toronto, ON, Canada.",
+        "Department of Paediatrics, University of Toronto, Toronto, ON, Canada.",
+        "The Society of Obstetricians and Gynaecologists of Canada, Ottawa, ON, Canada.",
+        "Department of Obstetrics and Gynaecology, University of Ottawa, Ottawa, ON, Canada.",
+        "Department of Obstetrics and Gynaecology, University of Toyama, Toyama, Japan.",
+        "Department of Family and Community Medicine, University of Toronto, Toronto, ON, Canada.",
+        "Midwifery Education Program, McMaster University, Hamilton, ON, Canada.",
+        "Department of Paediatrics, McMaster University, Hamilton, ON, Canada.",
+        "The First Affiliated Hospital of Xi'an Jiaotong University, Xi'an, Shaanxi Province, China.",
+        "Canadian Premature Babies Foundation, Sherwood Park, AB, Canada.",
+        "Maternal Fetal Medicine Clinic, Windsor Regional Hospital, Windsor, ON, Canada.",
+        "Save the Mothers, Uganda Christian University, Mukono, Uganda.",
+        "Department of Obstetrics and Gynaecology, McMaster University, Hamilton, ON, Canada."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1111/1471-0528.14624",
+      "title": [
+        "Effectiveness of progesterone, cerclage and pessary for preventing preterm birth in singleton pregnancies: a systematic review and network meta‐analysis"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/501100000024",
+          "name": "Canadian Institutes of Health Research",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "RN281576–362279"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "RN281576–362279"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000024",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000925",
+          "name": "National Health and Medical Research Council",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "627005"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "627005"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000925",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100009776",
+          "name": "McMaster University",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100009776",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000024",
+          "name": "Canadian Institutes of Health Research",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "#950‐229920"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "#950‐229920"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000024",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {
+        "has-review": [
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.727384432.793534024",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                4,
+                17
+              ]
+            ],
+            "date-time": "2017-04-17T00:00:00Z",
+            "timestamp": 1492387200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            4,
+            17
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30005170%2C34383914%2C27225316%2C30696573%2C37080296%2C26165398%2C26921136%2C29945711%2C38471724%2C37490086%2C32023372%2C30528218%2C40665107%2C38236281%2C36936217%2C26813209%2C41204244%2C28276151%2C40334982%2C29260226%2C40535465%2C27444208%2C20091317%2C24690625%2C28940481%2C32102827%2C30269876%2C33315632%2C33294117%2C26840133%2C40792481%2C36440058%2C29439395%2C28657417%2C42371637%2C42773841%2C11165579%2C38592388%2C19054529%2C42660286%2C41207796%2C16616557%2C12481955%2C40898607%2C11843784%2C29355951%2C42500177%2C38298660%2C39214380%2C21529757%2C16521674%2C20207239%2C40509803%2C14995919%2C26365330%2C8008533%2C23158465%2C33874955%2C33990364%2C21121927%2C36717966%2C11159288%2C34555257%2C19691620%2C22365343%2C26044853%2C34617008%2C28158597%2C37119443%2C24947281%2C31856928%2C19808634%2C27631535%2C12396997%2C33227646%2C26165396%2C34578873%2C42494300%2C23083673%2C29415330%2C24522442%2C41494781%2C27935767%2C37844331%2C43012372%2C35871956%2C18458209%2C34962672%2C28324081%2C1677062%2C38197817%2C38447676%2C30659070%2C34308309%2C42848825%2C24642205%2C29800212%2C33040570%2C29279326%2C27809380&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:29.290717+00:00",
+      "sha256": "4d070c0ddf74ed3878091d7e5282f313c49d0dfdf5c87573b8414252d8d272cc"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1111%2F1471-0528.14624",
+      "retrieved_at": "2026-11-28T20:18:03.152588+00:00",
+      "sha256": "f2fbd650c46b333e9ec28300b278206b005d7dff33374d4a28cddbdad9be2e97"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

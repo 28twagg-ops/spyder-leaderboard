@@ -1,0 +1,224 @@
+{
+  "key": "pmid:34617008",
+  "record_ids": [
+    "CS5-067"
+  ],
+  "retrieved_at": "2026-11-28T20:27:21.668513+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "34617008",
+      "title": "Cardiovascular Safety of Metoclopramide Compared to Domperidone: A Population-Based Cohort Study.",
+      "ids": {
+        "pubmed": "34617008",
+        "pmc": "PMC8489520",
+        "doi": "10.1093/jcag/gwaa041",
+        "pii": "gwaa041"
+      },
+      "publication_types": [
+        "Journal Article"
+      ],
+      "grants": [],
+      "coi_statement": null,
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Division of Nephrology, Department of Medicine, Western University, London, Ontario, Canada.",
+        "Division of Nephrology, Department of Medicine, Western University, London, Ontario, Canada.",
+        "Department of Epidemiology and Biostatistics, Western University, London, Ontario, Canada.",
+        "ICES, London, Ontario, Canada.",
+        "ICES, London, Ontario, Canada.",
+        "ICES, London, Ontario, Canada.",
+        "Division of Nephrology, Department of Medicine, Western University, London, Ontario, Canada.",
+        "Department of Epidemiology and Biostatistics, Western University, London, Ontario, Canada.",
+        "ICES, London, Ontario, Canada."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1093/jcag/gwaa041",
+      "title": [
+        "Cardiovascular Safety of Metoclopramide Compared to Domperidone: A Population-Based Cohort Study"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/501100000226",
+          "name": "Ontario Ministry of Health and Long-Term Care",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100000226",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100010564",
+          "name": "Academic Medical Organization of Southwestern Ontario",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100010564",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100008093",
+          "name": "Schulich School of Medicine and Dentistry",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100008093",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100004381",
+          "name": "Western University",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100004381",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100008958",
+          "name": "Lawson Health Research Institute",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100008958",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000024",
+          "name": "Canadian Institutes of Health Research",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100000024",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100010564",
+          "name": "AMOSO",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100010564",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000226",
+          "name": "MOHLTC",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100000226",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                12,
+                18
+              ]
+            ],
+            "date-time": "2020-12-18T00:00:00Z",
+            "timestamp": 1608249600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            12,
+            18
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC8489520",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "26e819f83fd152d004e283ebd334e9290502e95e4a40ad86907d38dd44574031",
+          "characters": 404
+        },
+        {
+          "tag": "sec",
+          "id": "s0105",
+          "heading": "Funding",
+          "text_sha256": "41097470b780ee208f42d0857fa21d0c286ce9653a6d5b90f0daf9cc9e3014c6",
+          "characters": 1200
+        },
+        {
+          "tag": "sec",
+          "id": "s0106",
+          "heading": "Conflict of Interest",
+          "text_sha256": "6da1df39f261243b33c5e6f338a540d6217bd195df6ebb3f976f5b373a86179b",
+          "characters": 48
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30005170%2C34383914%2C27225316%2C30696573%2C37080296%2C26165398%2C26921136%2C29945711%2C38471724%2C37490086%2C32023372%2C30528218%2C40665107%2C38236281%2C36936217%2C26813209%2C41204244%2C28276151%2C40334982%2C29260226%2C40535465%2C27444208%2C20091317%2C24690625%2C28940481%2C32102827%2C30269876%2C33315632%2C33294117%2C26840133%2C40792481%2C36440058%2C29439395%2C28657417%2C42371637%2C42773841%2C11165579%2C38592388%2C19054529%2C42660286%2C41207796%2C16616557%2C12481955%2C40898607%2C11843784%2C29355951%2C42500177%2C38298660%2C39214380%2C21529757%2C16521674%2C20207239%2C40509803%2C14995919%2C26365330%2C8008533%2C23158465%2C33874955%2C33990364%2C21121927%2C36717966%2C11159288%2C34555257%2C19691620%2C22365343%2C26044853%2C34617008%2C28158597%2C37119443%2C24947281%2C31856928%2C19808634%2C27631535%2C12396997%2C33227646%2C26165396%2C34578873%2C42494300%2C23083673%2C29415330%2C24522442%2C41494781%2C27935767%2C37844331%2C43012372%2C35871956%2C18458209%2C34962672%2C28324081%2C1677062%2C38197817%2C38447676%2C30659070%2C34308309%2C42848825%2C24642205%2C29800212%2C33040570%2C29279326%2C27809380&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:29.290717+00:00",
+      "sha256": "4d070c0ddf74ed3878091d7e5282f313c49d0dfdf5c87573b8414252d8d272cc"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1093%2Fjcag%2Fgwaa041",
+      "retrieved_at": "2026-11-28T20:27:22.349481+00:00",
+      "sha256": "e6a1f62397d451654f173a9a6721ba0fd36ddd0c4a2c1e618cd042aa2651c559"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8489520/fullTextXML",
+      "retrieved_at": "2026-11-28T20:27:40.928599+00:00",
+      "sha256": "61678f0e3a120085ffc18748eaceacc92d84d1ef7eb2931b2fea8509d02ad3a3"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

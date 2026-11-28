@@ -1,0 +1,236 @@
+{
+  "key": "pmid:31335871",
+  "record_ids": [
+    "I1-B01-028"
+  ],
+  "retrieved_at": "2026-11-28T20:50:30.136496+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "31335871",
+      "title": "Mediterranean-style diet in pregnant women with metabolic risk factors (ESTEEM): A pragmatic multicentre randomised trial.",
+      "ids": {
+        "pubmed": "31335871",
+        "pmc": "PMC6650045",
+        "doi": "10.1371/journal.pmed.1002857",
+        "pii": "PMEDICINE-D-19-00518"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Pragmatic Clinical Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [],
+      "coi_statement": "The authors have declared that no competing interests exist.",
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT02218931"
+      ],
+      "affiliations": [
+        "BARC (Barts Research Centre for Women's Health), Women's Health Research Unit, Blizard Institute, Barts and the London School of Medicine and Dentistry, Queen Mary University of London, London, United Kingdom.",
+        "Warwick Medical School, University of Warwick, Coventry, United Kingdom.",
+        "BARC (Barts Research Centre for Women's Health), Women's Health Research Unit, Blizard Institute, Barts and the London School of Medicine and Dentistry, Queen Mary University of London, London, United Kingdom.",
+        "BARC (Barts Research Centre for Women's Health), Women's Health Research Unit, Blizard Institute, Barts and the London School of Medicine and Dentistry, Queen Mary University of London, London, United Kingdom.",
+        "Pragmatic Clinical Trials Unit, Blizard Institute, Barts and the London School of Medicine and Dentistry, Queen Mary University of London, London, United Kingdom.",
+        "BARC (Barts Research Centre for Women's Health), Women's Health Research Unit, Blizard Institute, Barts and the London School of Medicine and Dentistry, Queen Mary University of London, London, United Kingdom.",
+        "Diabetes & Nutritional Sciences Division, Faculty of Life Sciences & Medicine, King's College, London, United Kingdom.",
+        "BARC (Barts Research Centre for Women's Health), Women's Health Research Unit, Blizard Institute, Barts and the London School of Medicine and Dentistry, Queen Mary University of London, London, United Kingdom.",
+        "Maternity Dietetic Service, Women's and Children's Services, Barts NHS Trust, London, United Kingdom.",
+        "BARC (Barts Research Centre for Women's Health), Women's Health Research Unit, Blizard Institute, Barts and the London School of Medicine and Dentistry, Queen Mary University of London, London, United Kingdom.",
+        "Department of Clinical Epidemiology, Biostatistics and Bioinformatics, Academic Medical Center, Amsterdam, the Netherlands.",
+        "Department of Obstetrics and Gynaecology, Academic Medical Center, Amsterdam, the Netherlands.",
+        "Department of Preventive Medicine and Public Health, University of Navarra, Pamplona, Spain.",
+        "CIBERobn, Instituto de Salud Carlos III, Madrid, Spain.",
+        "IDISNA, Navarra Institute for Health Research, Pamplona, Spain.",
+        "Barts Diabetes and Obesity Research Group, Blizard Institute, Barts and the London School of Medicine and Dentistry, Queen Mary University of London, London, United Kingdom.",
+        "Pragmatic Clinical Trials Unit, Blizard Institute, Barts and the London School of Medicine and Dentistry, Queen Mary University of London, London, United Kingdom.",
+        "BARC (Barts Research Centre for Women's Health), Women's Health Research Unit, Blizard Institute, Barts and the London School of Medicine and Dentistry, Queen Mary University of London, London, United Kingdom.",
+        "Multidisciplinary Evidence Synthesis Hub (mEsh), Blizard Institute, Barts and the London School of Medicine, Queen Mary University London, London, United Kingdom.",
+        "BARC (Barts Research Centre for Women's Health), Women's Health Research Unit, Blizard Institute, Barts and the London School of Medicine and Dentistry, Queen Mary University of London, London, United Kingdom.",
+        "Multidisciplinary Evidence Synthesis Hub (mEsh), Blizard Institute, Barts and the London School of Medicine, Queen Mary University London, London, United Kingdom."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1371/journal.pmed.1002857",
+      "title": [
+        "Mediterranean-style diet in pregnant women with metabolic risk factors (ESTEEM): A pragmatic multicentre randomised trial"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100015652",
+          "name": "Barts Charity",
+          "doi-asserted-by": "crossref",
+          "award": [
+            "212563"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "212563"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100015652",
+              "id-type": "DOI",
+              "asserted-by": "crossref"
+            }
+          ]
+        }
+      ],
+      "relation": {
+        "has-part": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.g001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.g002",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.t001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.t002",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.t003",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.t004",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.t005",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.s001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.s002",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.s003",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.s004",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.s005",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.s006",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.s007",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.s008",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.s009",
+            "asserted-by": "subject"
+          }
+        ]
+      },
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                7,
+                23
+              ]
+            ],
+            "date-time": "2019-07-23T00:00:00Z",
+            "timestamp": 1563840000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            7,
+            23
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC6650045",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "funding-statement1",
+          "heading": "Funding Statement",
+          "text_sha256": "2a50f012b2f22851136c5a14209bb972902204d1bc643483c2102dbbf0f884e9",
+          "characters": 403
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36334724%2C27647715%2C28692728%2C27464222%2C38157500%2C25705822%2C38804779%2C37018474%2C11242425%2C35919277%2C29803269%2C29950456%2C29880769%2C34806474%2C42661515%2C28092795%2C31569012%2C30913204%2C25626053%2C38837198%2C43039027%2C38164031%2C42564875%2C12055537%2C24201679%2C37368465%2C39499517%2C42957052%2C42349909%2C18326610%2C22665104%2C22152147%2C28779492%2C31006806%2C26607935%2C37031691%2C42421698%2C42945948%2C40651277%2C42379486%2C41532604%2C41903730%2C37187309%2C30475967%2C32966683%2C42335027%2C22897396%2C33123091%2C32160632%2C29049303%2C31335871%2C33202607%2C39064649%2C32414066%2C31141972%2C9800927%2C16188778%2C10217083%2C41916664%2C25869369%2C39582246%2C41632478%2C25266222%2C35965610%2C34403137%2C39021147%2C32087121%2C43039015%2C39536734%2C31394530%2C25823187%2C39162627%2C24598885%2C27356547%2C30003521%2C28402324%2C41850742%2C43022896%2C23587190%2C30089075%2C32773651%2C33226277%2C43008915%2C41955175%2C41447986%2C28063899%2C42002200%2C21752462%2C24950759%2C39854391%2C25784955%2C29474479%2C27473676%2C27405396%2C25340337%2C23435303%2C27438294%2C25833980%2C28275100%2C33704494&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:30.714250+00:00",
+      "sha256": "d5b1843b29eb03faa25887df9a4c79b4c96557ae3e151a240fbfab0c0f922a38"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1371%2Fjournal.pmed.1002857",
+      "retrieved_at": "2026-11-28T20:50:30.753929+00:00",
+      "sha256": "b7b24e8cafdb4f9967c759c83fe4c32d0afbfac8d85dcc9013efd419eef2e66b"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6650045/fullTextXML",
+      "retrieved_at": "2026-11-28T20:50:43.767588+00:00",
+      "sha256": "08b066668771f19ea9fb472b730eef54207353a79319d180a5bd5a960c5b0a0c"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

@@ -1,0 +1,114 @@
+{
+  "key": "doi:10.1002/14651858.cd008873.pub5",
+  "record_ids": [
+    "P5-17",
+    "S090"
+  ],
+  "retrieved_at": "2026-11-28T20:36:32.438915+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "39077939",
+      "pmcid": "PMC11287789",
+      "doi": "10.1002/14651858.cd008873.pub5",
+      "title": "Vitamin D supplementation for women during pregnancy.",
+      "authorString": "Palacios C, Kostiuk LL, Cuthbert A, Weeks J.",
+      "pubYear": "2024",
+      "isOpenAccess": "N",
+      "pubTypeList": {
+        "pubType": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "systematic-review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": null,
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9437-0376"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3787-9971"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "31348529",
+            "reference": "Cochrane Database Syst Rev. 2019 Jul 26;7:CD008873. doi: 10.1002/14651858.CD008873.pub4.",
+            "type": "Update of",
+            "orderIn": 1
+          }
+        ]
+      }
+    },
+    "crossref": {
+      "DOI": "10.1002/14651858.cd008873.pub5",
+      "title": [
+        "Vitamin D supplementation for women during pregnancy"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": [
+        {
+          "DOI": "10.1002/14651858.cd008873.pub4",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2024,
+                7,
+                30
+              ]
+            ],
+            "date-time": "2024-07-30T00:00:00Z",
+            "timestamp": 1722297600000
+          }
+        }
+      ],
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            7,
+            30
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2F14651858.cd008873.pub5%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T20:36:33.643724+00:00",
+      "sha256": "16bbb04eacd100d411f2d5310df738cadadff4f770e1cc40c57ba8e021960222"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1002%2F14651858.cd008873.pub5",
+      "retrieved_at": "2026-11-28T20:36:34.278935+00:00",
+      "sha256": "89262bdafba9d875e61a549de9c3d4a54bb4750715bfa755e4ba2df8d7f22adb"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11287789/fullTextXML",
+      "retrieved_at": "2026-11-28T20:37:20.326223+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

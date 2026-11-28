@@ -1,0 +1,229 @@
+{
+  "key": "pmid:26921136",
+  "record_ids": [
+    "CS5-007"
+  ],
+  "retrieved_at": "2026-11-28T20:14:36.990026+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "26921136",
+      "title": "Vaginal progesterone prophylaxis for preterm birth (the OPPTIMUM study): a multicentre, randomised, double-blind trial.",
+      "ids": {
+        "pubmed": "26921136",
+        "pmc": "PMC5406617",
+        "doi": "10.1016/S0140-6736(16)00350-0",
+        "pii": "S0140-6736(16)00350-0"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [
+        {
+          "id": "MR/N022556/1",
+          "agency": "Medical Research Council",
+          "country": "United Kingdom"
+        },
+        {
+          "id": "G0501681",
+          "agency": "Medical Research Council",
+          "country": "United Kingdom"
+        },
+        {
+          "id": "G1002033",
+          "agency": "Medical Research Council",
+          "country": "United Kingdom"
+        },
+        {
+          "id": "",
+          "agency": "Chief Scientist Office",
+          "country": "United Kingdom"
+        },
+        {
+          "id": "G0700452",
+          "agency": "Medical Research Council",
+          "country": "United Kingdom"
+        }
+      ],
+      "coi_statement": null,
+      "integrity_links": [
+        {
+          "type": "CommentIn",
+          "pmid": "26921135",
+          "source": "Lancet. 2016 May 21;387(10033):2066-2068. doi: 10.1016/S0140-6736(16)00543-2."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "27440592",
+          "source": "BJOG. 2016 Aug;123(9):1510. doi: 10.1111/1471-0528.14159."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "27440593",
+          "source": "BJOG. 2016 Aug;123(9):1511. doi: 10.1111/1471-0528.14161."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "27650091",
+          "source": "Lancet. 2016 Sep 17;388(10050):1159-60. doi: 10.1016/S0140-6736(16)31614-2."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "27650092",
+          "source": "Lancet. 2016 Sep 17;388(10050):1159. doi: 10.1016/S0140-6736(16)31612-9."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "27650093",
+          "source": "Lancet. 2016 Sep 17;388(10050):1160. doi: 10.1016/S0140-6736(16)31016-9."
+        },
+        {
+          "type": "ErratumIn",
+          "pmid": "30663595",
+          "source": "Lancet. 2019 Jan 19;393(10168):228. doi: 10.1016/S0140-6736(18)32625-4."
+        },
+        {
+          "type": "ErratumIn",
+          "pmid": "31007201",
+          "source": "Lancet. 2019 Apr 20;393(10181):1596. doi: 10.1016/S0140-6736(19)30860-8."
+        }
+      ],
+      "registry_candidates": [
+        "ISRCTN14568373"
+      ],
+      "affiliations": [
+        "Tommy's Centre for Maternal and Fetal Health, MRC Centre for Maternal and Fetal Health, University of Edinburgh, Edinburgh, UK. Electronic address: jane.norman@ed.ac.uk.",
+        "University College London, London, UK.",
+        "Robertson Centre for Biostatistics, Institute of Health and Wellbeing, University of Glasgow, Glasgow, UK.",
+        "Women's Health Academic Centre, King's College London, London, UK.",
+        "Imperial College London, London, UK.",
+        "Queen Mary University of London, London, UK.",
+        "Medical School, University of Newcastle, Newcastle, UK.",
+        "Robertson Centre for Biostatistics, Institute of Health and Wellbeing, University of Glasgow, Glasgow, UK.",
+        "Division of Health Sciences, Warwick Medical School, University of Warwick, Coventry, UK.",
+        "University College London, London, UK.",
+        "University of Manchester School of Nursing, University of Manchester, Manchester, UK.",
+        "Tommy's Centre for Maternal and Fetal Health, MRC Centre for Maternal and Fetal Health, University of Edinburgh, Edinburgh, UK.",
+        "Centre for Healthcare Randomised Trials, Health Services Research Unit, University of Aberdeen, Aberdeen, UK."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1016/s0140-6736(16)00350-0",
+      "title": [
+        "Vaginal progesterone prophylaxis for preterm birth (the OPPTIMUM study): a multicentre, randomised, double-blind trial"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": [
+        {
+          "DOI": "10.1016/s0140-6736(19)30860-8",
+          "type": "erratum",
+          "label": "Erratum",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2019,
+                4,
+                20
+              ]
+            ],
+            "date-time": "2019-04-20T00:00:00Z",
+            "timestamp": 1555718400000
+          }
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                5,
+                1
+              ]
+            ],
+            "date-time": "2016-05-01T00:00:00Z",
+            "timestamp": 1462060800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                2,
+                22
+              ]
+            ],
+            "date-time": "2016-02-22T00:00:00Z",
+            "timestamp": 1456099200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2016,
+            5
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC5406617",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "sec5",
+          "heading": "Funding",
+          "text_sha256": "a38b8cd6dd933cd0cb5d691e509302decb909998590f5201efcfd41257e72480",
+          "characters": 327
+        },
+        {
+          "tag": "sec",
+          "id": "cesec80",
+          "heading": "Role of the funding source",
+          "text_sha256": "2178d99d6edafd3399b7a8b2fced8f41770ae3a248c2bf3dab13dd79eddf76d2",
+          "characters": 351
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30005170%2C34383914%2C27225316%2C30696573%2C37080296%2C26165398%2C26921136%2C29945711%2C38471724%2C37490086%2C32023372%2C30528218%2C40665107%2C38236281%2C36936217%2C26813209%2C41204244%2C28276151%2C40334982%2C29260226%2C40535465%2C27444208%2C20091317%2C24690625%2C28940481%2C32102827%2C30269876%2C33315632%2C33294117%2C26840133%2C40792481%2C36440058%2C29439395%2C28657417%2C42371637%2C42773841%2C11165579%2C38592388%2C19054529%2C42660286%2C41207796%2C16616557%2C12481955%2C40898607%2C11843784%2C29355951%2C42500177%2C38298660%2C39214380%2C21529757%2C16521674%2C20207239%2C40509803%2C14995919%2C26365330%2C8008533%2C23158465%2C33874955%2C33990364%2C21121927%2C36717966%2C11159288%2C34555257%2C19691620%2C22365343%2C26044853%2C34617008%2C28158597%2C37119443%2C24947281%2C31856928%2C19808634%2C27631535%2C12396997%2C33227646%2C26165396%2C34578873%2C42494300%2C23083673%2C29415330%2C24522442%2C41494781%2C27935767%2C37844331%2C43012372%2C35871956%2C18458209%2C34962672%2C28324081%2C1677062%2C38197817%2C38447676%2C30659070%2C34308309%2C42848825%2C24642205%2C29800212%2C33040570%2C29279326%2C27809380&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:29.290717+00:00",
+      "sha256": "4d070c0ddf74ed3878091d7e5282f313c49d0dfdf5c87573b8414252d8d272cc"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1016%2FS0140-6736%2816%2900350-0",
+      "retrieved_at": "2026-11-28T20:14:37.645244+00:00",
+      "sha256": "1cbd09caaa985000c92b173f01542bdfa4a8cbe99b05bba1be57ffcae6a9516f"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5406617/fullTextXML",
+      "retrieved_at": "2026-11-28T20:14:49.247538+00:00",
+      "sha256": "b3612db6427e30d1973f482cabfa59248b43493c1bf0e08aef33b161730bf3ac"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

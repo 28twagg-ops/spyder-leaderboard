@@ -1,0 +1,128 @@
+{
+  "key": "pmid:23435303",
+  "record_ids": [
+    "I1-B01-073"
+  ],
+  "retrieved_at": "2026-11-28T21:01:28.631158+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "23435303",
+      "title": "Outcomes of home visits for pregnant mothers and their infants: a cluster randomized controlled trial.",
+      "ids": {
+        "pubmed": "23435303",
+        "mid": "NIHMS532954",
+        "pmc": "PMC3904359",
+        "doi": "10.1097/QAD.0b013e3283601b53"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [
+        {
+          "id": "MH58107",
+          "agency": "NIMH NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "R01 AA017104",
+          "agency": "NIAAA NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "UL1TR000124",
+          "agency": "NCATS NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "1R01AA017104",
+          "agency": "NIAAA NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "UL1 TR000124",
+          "agency": "NCATS NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "5P30AI028697",
+          "agency": "NIAID NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "P30 MH058107",
+          "agency": "NIMH NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "P30 AI028697",
+          "agency": "NIAID NIH HHS",
+          "country": "United States"
+        }
+      ],
+      "coi_statement": "Competing Interests, Financial Disclosure, and Licensing. No authors have any competing interests. All authors have completed the Authorship Responsibility, Financial Disclosure, and Copyright Transfer form and declare no conflicts of interest: no support from any organisation for the submitted work, no financial relationships with any organisations that might have an interest in the submitted work in the previous three years, no other relationships or activities that could appear to have influenced the submitted work. The funder had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript. The Corresponding Author has the right to grant on behalf of all authors and does grant on behalf of all authors, a worldwide licence to the Publishers and its licensees in perpetuity, in all forms, formats and media (whether known now or created in the future), to i) publish, reproduce, distribute, display and store the Contribution, ii) translate the Contribution into other languages, create adaptations, reprints, include within collections and create summaries, extracts and/or abstracts of the Contribution, iii) create any other derivative work(s) based on the Contribution, iv) to exploit all subsidiary rights in the Contribution, v) the inclusion of electronic links from the Contribution to third party material where-ever it may be located; and, vi) licence any third party to do any or all of the above.",
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT00996528"
+      ],
+      "affiliations": [
+        "Philani Maternal, Child Health and Nutrition Project, Cape Town, South Africa."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1097/qad.0b013e3283601b53",
+      "title": [
+        "Outcomes of home visits for pregnant mothers and their infants"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {
+        "has-review": [
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.717985777.793473116",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2013,
+            6,
+            1
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36334724%2C27647715%2C28692728%2C27464222%2C38157500%2C25705822%2C38804779%2C37018474%2C11242425%2C35919277%2C29803269%2C29950456%2C29880769%2C34806474%2C42661515%2C28092795%2C31569012%2C30913204%2C25626053%2C38837198%2C43039027%2C38164031%2C42564875%2C12055537%2C24201679%2C37368465%2C39499517%2C42957052%2C42349909%2C18326610%2C22665104%2C22152147%2C28779492%2C31006806%2C26607935%2C37031691%2C42421698%2C42945948%2C40651277%2C42379486%2C41532604%2C41903730%2C37187309%2C30475967%2C32966683%2C42335027%2C22897396%2C33123091%2C32160632%2C29049303%2C31335871%2C33202607%2C39064649%2C32414066%2C31141972%2C9800927%2C16188778%2C10217083%2C41916664%2C25869369%2C39582246%2C41632478%2C25266222%2C35965610%2C34403137%2C39021147%2C32087121%2C43039015%2C39536734%2C31394530%2C25823187%2C39162627%2C24598885%2C27356547%2C30003521%2C28402324%2C41850742%2C43022896%2C23587190%2C30089075%2C32773651%2C33226277%2C43008915%2C41955175%2C41447986%2C28063899%2C42002200%2C21752462%2C24950759%2C39854391%2C25784955%2C29474479%2C27473676%2C27405396%2C25340337%2C23435303%2C27438294%2C25833980%2C28275100%2C33704494&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:30.714250+00:00",
+      "sha256": "d5b1843b29eb03faa25887df9a4c79b4c96557ae3e151a240fbfab0c0f922a38"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1097%2FQAD.0b013e3283601b53",
+      "retrieved_at": "2026-11-28T21:01:29.446288+00:00",
+      "sha256": "12f602196adc77c26637d917c40d5bbcd0b9df080b488001199cf6a1481ecf3b"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3904359/fullTextXML",
+      "retrieved_at": "2026-11-28T21:02:10.346905+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

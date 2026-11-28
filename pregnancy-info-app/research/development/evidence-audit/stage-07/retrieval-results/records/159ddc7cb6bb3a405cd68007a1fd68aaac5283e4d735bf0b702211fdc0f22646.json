@@ -1,0 +1,103 @@
+{
+  "key": "doi:10.1002/14651858.cd000066.pub2",
+  "record_ids": [
+    "P3-01",
+    "S001"
+  ],
+  "retrieved_at": "2026-11-28T22:11:34.195951+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "23152199",
+      "pmcid": "PMC10001689",
+      "doi": "10.1002/14651858.cd000066.pub2",
+      "title": "Topical preparations for preventing stretch marks in pregnancy.",
+      "authorString": "Brennan M, Young G, Devane D.",
+      "pubYear": "2012",
+      "isOpenAccess": "N",
+      "pubTypeList": {
+        "pubType": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "systematic-review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": null,
+      "authorIdList": null,
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "10796111",
+            "reference": "Cochrane Database Syst Rev. 2000;(2):CD000066. doi: 10.1002/14651858.CD000066.",
+            "type": "Update of",
+            "orderIn": 1
+          }
+        ]
+      }
+    },
+    "crossref": {
+      "DOI": "10.1002/14651858.cd000066.pub2",
+      "title": [
+        "Topical preparations for preventing stretch marks in pregnancy"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": [
+        {
+          "DOI": "10.1002/14651858.cd000066",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2012,
+                11,
+                14
+              ]
+            ],
+            "date-time": "2012-11-14T00:00:00Z",
+            "timestamp": 1352851200000
+          }
+        }
+      ],
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2012,
+            11,
+            14
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2F14651858.cd000066.pub2%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:11:35.105975+00:00",
+      "sha256": "e6753afc19e78b4c43a6ca2457217181565c3cd25637d5cf19eeeb62846f948f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1002%2F14651858.cd000066.pub2",
+      "retrieved_at": "2026-11-28T22:11:35.905133+00:00",
+      "sha256": "f8561297d1ff22c1d1ba36e5ef2e98d8cbb48afc6bb6f14730eb1a3eb8d66472"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10001689/fullTextXML",
+      "retrieved_at": "2026-11-28T22:12:11.284842+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

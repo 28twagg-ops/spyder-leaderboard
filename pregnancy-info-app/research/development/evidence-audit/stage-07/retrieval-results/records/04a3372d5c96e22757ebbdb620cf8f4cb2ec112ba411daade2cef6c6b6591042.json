@@ -1,0 +1,117 @@
+{
+  "key": "pmid:42769172",
+  "record_ids": [
+    "DR016"
+  ],
+  "retrieved_at": "2026-11-28T21:53:15.324278+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "42769172",
+      "title": "Electrical stimulation and biofeedback combined with pelvic floor muscle training for pelvic floor dysfunction in postpartum women: a systematic review and meta-analysis.",
+      "ids": {
+        "pubmed": "42769172",
+        "pmc": "PMC13590322",
+        "doi": "10.3389/fphys.2026.1832015"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "grants": [],
+      "coi_statement": "The author(s) declared that this work was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Institute of Artificial Intelligence in Sports, Capital University of Physical Education Sports, Beijing, China.",
+        "Army Health Service Training Base, Army Medical University, Chongqing, China.",
+        "Department of Obstetrics and Gynecology, People's Hospital of Wenshan Prefecture, Wenshan, China.",
+        "Radiology Department, Yunnan Cancer Hospital, Kunming, China.",
+        "Radiology Department, Wenshan City Maternal and Child Health Care Hospital, Wenshan, China.",
+        "Guangzhou College of Commerce, Guangzhou, China."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.3389/fphys.2026.1832015",
+      "title": [
+        "Electrical stimulation and biofeedback combined with pelvic floor muscle training for pelvic floor dysfunction in postpartum women: a systematic review and meta-analysis"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                9,
+                7
+              ]
+            ],
+            "date-time": "2026-09-07T00:00:00Z",
+            "timestamp": 1788739200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            7
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC13590322",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "funding-statement1",
+          "heading": "Funding Statement",
+          "text_sha256": "e4a57676ff1840ad7ca86adef40f6ade6186ff05969341cef310dd60ab13d812",
+          "characters": 117
+        },
+        {
+          "tag": "sec",
+          "id": "s10",
+          "heading": "Conflict of interest",
+          "text_sha256": "fe35d4d312b69c0d2097c2b2ea418b11fb6fac41f1d35ff464d053da701ce088",
+          "characters": 192
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=19782445%2C24535321%2C24330413%2C26980526%2C15170766%2C21742280%2C17992658%2C37978929%2C24269772%2C30876425%2C17293070%2C33782702%2C34249557%2C33794888%2C37452524%2C37419451%2C32559607%2C27769265%2C40902861%2C41984478%2C40610191%2C39721768%2C42417057%2C42430734%2C40847529%2C41567325%2C40249390%2C31572213%2C21487130%2C41373320%2C38008749%2C38472049%2C41255263%2C30146709%2C42769172%2C41255349%2C39436396%2C23022745%2C15499956%2C32659162%2C42684922%2C30293400%2C39500542%2C39375006%2C34850238%2C32119763%2C9241285%2C8987323%2C25527661%2C39408296%2C39471303%2C37093575%2C40426315%2C24100511%2C39694629%2C41017756%2C40909193%2C36331580%2C41401824%2C36934160%2C30614013%2C38886011%2C40959760%2C35202976%2C16305268%2C40575499%2C41558839%2C39356541%2C42431130%2C29947134%2C29217669%2C31910279%2C41995887%2C20113691%2C27802480%2C38432526%2C36852780%2C41099785%2C34099398%2C40460216%2C24698713%2C17020911%2C23178060%2C34645600%2C36792145%2C28107288%2C28281303%2C19881391%2C26956579%2C40640001%2C41249012%2C35590259%2C23759503%2C12671117%2C16856040%2C3517799%2C22966034%2C23633323%2C18715434%2C22594386&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:39.611056+00:00",
+      "sha256": "b91bd08387bb914c37f39adbc09b2b11961922ebc8d3603bfe06515e84b103ba"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.3389%2Ffphys.2026.1832015",
+      "retrieved_at": "2026-11-28T21:53:16.172644+00:00",
+      "sha256": "836a2edab68ecb933fd64c9d6d9b84e12275f5852a8c1ca994aced123237b1a4"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13590322/fullTextXML",
+      "retrieved_at": "2026-11-28T21:53:26.759639+00:00",
+      "sha256": "d2466bf20ae2763eda0baf72ac26b44d81e7e3556fd66d17ae05c6e89b2e1363"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

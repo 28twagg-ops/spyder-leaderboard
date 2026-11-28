@@ -1,0 +1,199 @@
+{
+  "key": "doi:10.1007/s10995-026-04236-5",
+  "record_ids": [
+    "DR002"
+  ],
+  "retrieved_at": "2026-11-28T21:49:35.264494+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "41712055",
+      "pmcid": "PMC12999885",
+      "doi": "10.1007/s10995-026-04236-5",
+      "title": "Preconception Interventions in Women at High Risk of Developing Gestational Diabetes: A Systematic Review.",
+      "authorString": "George CV, Bhatia D, Righton O, El Dirani Z, White SL, Poston L, Quotah O, Schoenaker DAJM, Lavelle F, Timon CM, Flynn AC, Dunne P.",
+      "pubYear": "2026",
+      "isOpenAccess": "Y",
+      "pubTypeList": {
+        "pubType": [
+          "Systematic Review",
+          "review-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "National Institute for Health Research (NIHR)",
+            "grantId": "NIHR203319",
+            "orderIn": 0
+          },
+          {
+            "agency": "Royal College of Surgeons in Ireland",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institute for Health Research (NIHR)",
+            "grantId": "NIHR302955",
+            "orderIn": 0
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7979-0508"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1211-0261"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3610-3816"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4913-9682"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5778-6003"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7652-990X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9621-0672"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1100-2821"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0006-5306-8414"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0007-1120-4569"
+          }
+        ]
+      },
+      "commentCorrectionList": null
+    },
+    "crossref": {
+      "DOI": "10.1007/s10995-026-04236-5",
+      "title": [
+        "Preconception Interventions in Women at High Risk of Developing Gestational Diabetes: A Systematic Review"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100012921",
+          "name": "Royal College of Surgeons in Ireland",
+          "doi-asserted-by": "crossref",
+          "id": [
+            {
+              "id": "10.13039/100012921",
+              "id-type": "DOI",
+              "asserted-by": "crossref"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2026-02-01T00:00:00Z",
+            "timestamp": 1769904000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                2,
+                19
+              ]
+            ],
+            "date-time": "2026-02-19T00:00:00Z",
+            "timestamp": 1771459200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 18,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            2
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC12999885",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "notes2",
+          "heading": "Funding",
+          "text_sha256": "722211cbec132eff1a1bdfc985575bf0cee54c7ff75e6053935c636d8a3189ed",
+          "characters": 213
+        },
+        {
+          "tag": "sec",
+          "id": "FPar4",
+          "heading": "Conflict of interest",
+          "text_sha256": "17bf191505eb32d770487f2bb3fc95c139828bed49a1790da443685d49ae6d82",
+          "characters": 64
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1007%2Fs10995-026-04236-5%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T21:49:36.517176+00:00",
+      "sha256": "5956c32f7e2ceb446767c985e70c9cad2671fc3f01d210e950ffd067748913c1"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1007%2Fs10995-026-04236-5",
+      "retrieved_at": "2026-11-28T21:49:37.177116+00:00",
+      "sha256": "a588e48ef93759e79d3dbd127f3079bc3546834f1e2f84fd2f2a87c4633b149d"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12999885/fullTextXML",
+      "retrieved_at": "2026-11-28T21:50:04.508998+00:00",
+      "sha256": "1087943c86a149eec241586c4432cdbbdacf3eabd34414187e7206ae1c8dc20a"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

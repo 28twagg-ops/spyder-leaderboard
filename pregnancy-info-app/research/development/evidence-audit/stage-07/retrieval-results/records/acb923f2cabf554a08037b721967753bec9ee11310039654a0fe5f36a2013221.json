@@ -1,0 +1,183 @@
+{
+  "key": "pmid:32087126",
+  "record_ids": [
+    "PED-BEEP"
+  ],
+  "retrieved_at": "2026-11-28T23:00:31.606809+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "32087126",
+      "title": "Daily emollient during infancy for prevention of eczema: the BEEP randomised controlled trial.",
+      "ids": {
+        "pubmed": "32087126",
+        "pmc": "PMC7086156",
+        "doi": "10.1016/S0140-6736(19)32984-8",
+        "pii": "S0140-6736(19)32984-8"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Pragmatic Clinical Trial"
+      ],
+      "grants": [
+        {
+          "id": "",
+          "agency": "Wellcome Trust",
+          "country": "United Kingdom"
+        },
+        {
+          "id": "CDF-2014-07-037",
+          "agency": "Department of Health",
+          "country": "United Kingdom"
+        }
+      ],
+      "coi_statement": null,
+      "integrity_links": [
+        {
+          "type": "CommentIn",
+          "pmid": "32087123",
+          "source": "Lancet. 2020 Mar 21;395(10228):923-924. doi: 10.1016/S0140-6736(19)33174-5."
+        }
+      ],
+      "registry_candidates": [],
+      "affiliations": [
+        "Centre of Evidence Based Dermatology, University of Nottingham, Nottingham, UK.",
+        "Nottingham Clinical Trials Unit, University of Nottingham, Nottingham, UK.",
+        "Nottingham Clinical Trials Unit, University of Nottingham, Nottingham, UK.",
+        "Nottingham Clinical Trials Unit, University of Nottingham, Nottingham, UK.",
+        "Centre of Evidence Based Dermatology, University of Nottingham, Nottingham, UK.",
+        "Skin Research Group, School of Medicine, University of Dundee, Dundee, UK; Department of Dermatology, Ninewells Hospital and Medical School, Dundee, UK.",
+        "Population Health Sciences, University of Bristol, Bristol, UK.",
+        "Rotherham NHS Foundation Trust, UK.",
+        "Department of Dermatology, Oregon Health and Science University, Portland, OR, USA.",
+        "Sheffield Dermatology Research, Department of Infection and Immunity, University of Sheffield, Sheffield, UK.",
+        "Health Economics Group, Norwich Medical School, University of East Anglia, Norwich Research Park, Norwich, UK.",
+        "Unit for Population-Based Dermatology Research, St John's Institute of Dermatology, Guy's & St Thomas' NHS Foundation Trust and King's College London, London, UK.",
+        "Nottingham Clinical Trials Unit, University of Nottingham, Nottingham, UK.",
+        "Nottingham Clinical Trials Unit, University of Nottingham, Nottingham, UK.",
+        "Nottingham Clinical Trials Unit, University of Nottingham, Nottingham, UK.",
+        "Centre of Evidence Based Dermatology, University of Nottingham, Nottingham, UK.",
+        "Sheffield Children's Hospital, Sheffield, UK.",
+        "National Heart and Lung Institute, Imperial College London, London, UK.",
+        "St George's, University of London, London, UK.",
+        "Centre of Evidence Based Dermatology, University of Nottingham, Nottingham, UK; National Heart and Lung Institute, Imperial College London, London, UK.",
+        "Centre of Evidence Based Dermatology, University of Nottingham, Nottingham, UK. Electronic address: hywel.williams@nottingham.ac.uk."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1016/s0140-6736(19)32984-8",
+      "title": [
+        "Daily emollient during infancy for prevention of eczema: the BEEP randomised controlled trial"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2020-03-01T00:00:00Z",
+            "timestamp": 1583020800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2020-03-01T00:00:00Z",
+            "timestamp": 1583020800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                12,
+                10
+              ]
+            ],
+            "date-time": "2019-12-10T00:00:00Z",
+            "timestamp": 1575936000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            3
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC7086156",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "sec5",
+          "heading": "Funding",
+          "text_sha256": "a11e488d0bc9d39a8568bb485a44e498a5549ac90b7a94e0a1313a71719bf150",
+          "characters": 75
+        },
+        {
+          "tag": "sec",
+          "id": "cesec80",
+          "heading": "Role of the funding source",
+          "text_sha256": "ad4501b889cd9e8eb3691c87409a60b866a24b37158f1a23365ff1d41cf9ba05",
+          "characters": 647
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35253295%2C39549917%2C11375230%2C29046273%2C1307234%2C25523279%2C11275030%2C15051552%2C25414888%2C39343171%2C31937153%2C40212279%2C26215715%2C41365815%2C22174426%2C23682615%2C43048788%2C38779373%2C35983466%2C27386466%2C30095630%2C42181655%2C34564840%2C30601234%2C28188151%2C42429937%2C40852404%2C26477632%2C35399341%2C41612579%2C26018758%2C42603043%2C23117270%2C29396468%2C42008245%2C12655910%2C19147637%2C15994688%2C17079762%2C41421601%2C19935025%2C23631579%2C18519992%2C19701034%2C36876161%2C42634996%2C28492048%2C35965909%2C9820259%2C24901279%2C26836801%2C38897685%2C29683911%2C42219800%2C39242994%2C41237450%2C40011016%2C29673874%2C41856159%2C38387036%2C23633020%2C37266593%2C35426735%2C25895506%2C27066123%2C34383792%2C35136878%2C8289849%2C32466864%2C16122896%2C38862966%2C41550351%2C26162104%2C25133362%2C23808916%2C39587534%2C37675058%2C24646819%2C30878323%2C32034969%2C37068907%2C41083953%2C36934466%2C40018828%2C25443629%2C27884128%2C41224804%2C41988841%2C34038632%2C35726558%2C27221288%2C38754454%2C40603555%2C31367035%2C33214530%2C40706055%2C32087126%2C40699587%2C37019542%2C40252729&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:42.184031+00:00",
+      "sha256": "411a7eb7594b8e4672b994cac56dc67c1c6fe73a68eb653518e03dd556a89466"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1016%2FS0140-6736%2819%2932984-8",
+      "retrieved_at": "2026-11-28T23:00:32.206126+00:00",
+      "sha256": "cabf8193a00cae8eb824d7aec2739e601806938a70fc6b2a720823538afc33c0"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7086156/fullTextXML",
+      "retrieved_at": "2026-11-28T23:00:50.604607+00:00",
+      "sha256": "2f78fa9c5d99a153cb2b7467a4762f249f4091cb5e0cf2cb70975f7a6e43a89f"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

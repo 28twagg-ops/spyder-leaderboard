@@ -1,0 +1,171 @@
+{
+  "key": "pmid:38423547",
+  "record_ids": [
+    "TH2-074"
+  ],
+  "retrieved_at": "2026-11-28T21:44:00.070218+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "38423547",
+      "title": "Impact of topical applications of sunflower seed oil on neonatal mortality and morbidity in southern Nepal: a community-based, cluster-randomised trial.",
+      "ids": {
+        "pubmed": "38423547",
+        "pmc": "PMC10910473",
+        "doi": "10.1136/bmjgh-2023-013691",
+        "pii": "bmjgh-2023-013691"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "grants": [
+        {
+          "id": "R01 HD060712",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "R01 HD092411",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        }
+      ],
+      "coi_statement": "Competing interests: None declared.",
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT01177111"
+      ],
+      "affiliations": [
+        "Department of International Health, Johns Hopkins Bloomberg School of Public Health, Baltimore, Maryland, USA jkatz1@jhu.edu.",
+        "Nepal Nutrition Intervention Project, Kathmandu, Nepal.",
+        "Institute of Medicine, Tribhuvan University, Kirtipur, Nepal.",
+        "Department of International Health, Johns Hopkins Bloomberg School of Public Health, Baltimore, Maryland, USA.",
+        "Cincinnati Children's Hospital Medical Center, Cincinnati, Ohio, USA.",
+        "Tribhuvan University, Kirtipur, Nepal.",
+        "Global Health, George Washington University School of Public Health and Health Services, Washington, District of Columbia, USA.",
+        "Department of International Health, Johns Hopkins Bloomberg School of Public Health, Baltimore, Maryland, USA.",
+        "Department of International Health, Johns Hopkins Bloomberg School of Public Health, Baltimore, Maryland, USA.",
+        "Nepal Nutrition Intervention Project, Kathmandu, Nepal.",
+        "Department of International Health, Johns Hopkins Bloomberg School of Public Health, Baltimore, Maryland, USA."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1136/bmjgh-2023-013691",
+      "title": [
+        "Impact of topical applications of sunflower seed oil on neonatal mortality and morbidity in southern Nepal: a community-based, cluster-randomised trial"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "name": "National Institute for Child Health and Human Development",
+          "award": [
+            "R01HD060712"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "R01HD060712"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "National Institute for Child Health and Human Development",
+          "award": [
+            "R01HD092411"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "R01HD092411"
+              ]
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000865",
+          "name": "Bill & Melinda Gates Foundation",
+          "doi-asserted-by": "crossref",
+          "award": [
+            "OPP1084399"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "OPP1084399"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000865",
+              "id-type": "DOI",
+              "asserted-by": "crossref"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                2,
+                29
+              ]
+            ],
+            "date-time": "2024-02-29T00:00:00Z",
+            "timestamp": 1709164800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 28,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            2
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC10910473",
+      "disclosure_section_candidates": [],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30636636%2C32725809%2C35815097%2C42027115%2C32412417%2C39352942%2C42808599%2C33782086%2C36866469%2C41578268%2C42491974%2C26241428%2C38636537%2C42269702%2C41736089%2C34551744%2C43052803%2C41732926%2C25660465%2C31810217%2C40269899%2C38886787%2C36959588%2C16901666%2C29624949%2C36521900%2C19367345%2C21705765%2C37082394%2C12424164%2C19919700%2C40750871%2C29661239%2C24742223%2C19248648%2C41034748%2C19135261%2C37903136%2C38379023%2C16977638%2C27018256%2C39153470%2C20047722%2C36054950%2C37659150%2C36797354%2C21569234%2C34192598%2C25449451%2C19737413%2C33450288%2C16419446%2C34429308%2C21040536%2C36332962%2C37645589%2C12342712%2C42270156%2C33119079%2C27456151%2C25116652%2C26167656%2C36927859%2C41593435%2C26182983%2C34261513%2C42158244%2C30998436%2C9313183%2C41439093%2C42958690%2C43069103%2C32581815%2C41519415%2C39515097%2C31734622%2C12186200%2C17985826%2C36409192%2C12113324%2C26551528%2C15781099%2C18310201%2C38423547%2C33791313%2C32726727%2C23132403%2C31060983%2C36189713%2C35038990%2C34949629%2C29524774%2C9037932%2C36069564%2C32524605%2C8844924%2C29973241%2C39293822%2C36813231%2C22706624&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:38.313946+00:00",
+      "sha256": "89db8e74dfd375efd9331cc460eeb2572f8456f8f3c9baab488973362a0b932f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1136%2Fbmjgh-2023-013691",
+      "retrieved_at": "2026-11-28T21:44:00.660661+00:00",
+      "sha256": "d43f020e930ba8f2f57089bbffa647d5c2db36489f8b67442c204bab2417824e"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10910473/fullTextXML",
+      "retrieved_at": "2026-11-28T21:44:05.493099+00:00",
+      "sha256": "5ed99009f3b35378cea640bf0fdf085bc3a57184d30651632b190d165fe95a44"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

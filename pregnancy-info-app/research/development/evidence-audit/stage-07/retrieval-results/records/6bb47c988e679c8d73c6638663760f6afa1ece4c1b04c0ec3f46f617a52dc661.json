@@ -1,0 +1,158 @@
+{
+  "key": "doi:10.1002/14651858.cd003766.pub6",
+  "record_ids": [
+    "S169"
+  ],
+  "retrieved_at": "2026-11-28T22:43:35.137963+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "28681500",
+      "pmcid": "PMC6483123",
+      "doi": "10.1002/14651858.cd003766.pub6",
+      "title": "Continuous support for women during childbirth.",
+      "authorString": "Bohren MA, Hofmeyr GJ, Sakala C, Fukuzawa RK, Cuthbert A.",
+      "pubYear": "2017",
+      "isOpenAccess": "N",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review",
+          "systematic-review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "World Health Organization",
+            "acronym": "WHO_",
+            "grantId": "001",
+            "orderIn": 0
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4179-4682"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "23076901",
+            "reference": "Cochrane Database Syst Rev. 2012 Oct 17;10:CD003766. doi: 10.1002/14651858.CD003766.pub4.",
+            "type": "Update of",
+            "orderIn": 1
+          },
+          {
+            "source": "MED",
+            "id": "23857334",
+            "reference": "Cochrane Database Syst Rev. 2013 Jul 15;7:CD003766. doi: 10.1002/14651858.CD003766.pub5.",
+            "type": "Update of",
+            "orderIn": 2
+          }
+        ]
+      }
+    },
+    "crossref": {
+      "DOI": "10.1002/14651858.cd003766.pub6",
+      "title": [
+        "Continuous support for women during childbirth"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": [
+        {
+          "DOI": "10.1002/14651858.cd003766.pub5",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2017,
+                7,
+                6
+              ]
+            ],
+            "date-time": "2017-07-06T00:00:00Z",
+            "timestamp": 1499299200000
+          }
+        }
+      ],
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                7,
+                6
+              ]
+            ],
+            "date-time": "2017-07-06T00:00:00Z",
+            "timestamp": 1499299200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                7,
+                6
+              ]
+            ],
+            "date-time": "2017-07-06T00:00:00Z",
+            "timestamp": 1499299200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            7,
+            6
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2F14651858.cd003766.pub6%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:44:23.830212+00:00",
+      "sha256": "ebe7aa8f92dec23a0c0d270da65f84d9a10740b885c71f8bf318beb666a2fb9f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1002%2F14651858.cd003766.pub6",
+      "retrieved_at": "2026-11-28T22:44:24.450115+00:00",
+      "sha256": "50b6c2b5ea275dc4ea6c2e9eee3ba02647e263a0c6361f729a97d098fcd3f089"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6483123/fullTextXML",
+      "retrieved_at": "2026-11-28T22:45:39.987992+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

@@ -1,0 +1,112 @@
+{
+  "key": "doi:10.1002/14651858.cd007950.pub3",
+  "record_ids": [
+    "P5-01",
+    "S085"
+  ],
+  "retrieved_at": "2026-11-28T20:34:17.869261+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "26662928",
+      "pmcid": "PMC8783750",
+      "doi": "10.1002/14651858.cd007950.pub3",
+      "title": "Effects and safety of periconceptional oral folate supplementation for preventing birth defects.",
+      "authorString": "De-Regil LM, Peña-Rosas JP, Fernández-Gaxiola AC, Rayco-Solon P.",
+      "pubYear": "2015",
+      "isOpenAccess": "N",
+      "pubTypeList": {
+        "pubType": [
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review",
+          "systematic-review",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ]
+      },
+      "grantsList": null,
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6737-9831"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "20927767",
+            "reference": "Cochrane Database Syst Rev. 2010 Oct 06;(10):CD007950. doi: 10.1002/14651858.CD007950.pub2.",
+            "type": "Update of",
+            "orderIn": 1
+          }
+        ]
+      }
+    },
+    "crossref": {
+      "DOI": "10.1002/14651858.cd007950.pub3",
+      "title": [
+        "Effects and safety of periconceptional oral folate supplementation for preventing birth defects"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": [
+        {
+          "DOI": "10.1002/14651858.cd007950.pub2",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2015,
+                12,
+                14
+              ]
+            ],
+            "date-time": "2015-12-14T00:00:00Z",
+            "timestamp": 1450051200000
+          }
+        }
+      ],
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2015,
+            12,
+            14
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2F14651858.cd007950.pub3%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T20:34:19.492967+00:00",
+      "sha256": "21e1899cb9d028b0eafcc675811d4827acfab89caa1f6086b75fb1d149223d16"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1002%2F14651858.cd007950.pub3",
+      "retrieved_at": "2026-11-28T20:34:20.266798+00:00",
+      "sha256": "5ea6c59fd8e21e92953ab900ad741959a99a50c5d99099a1c92429bb9117d70b"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8783750/fullTextXML",
+      "retrieved_at": "2026-11-28T20:35:08.976074+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

@@ -1,0 +1,195 @@
+{
+  "key": "pmid:34192598",
+  "record_ids": [
+    "TH2-038"
+  ],
+  "retrieved_at": "2026-11-28T21:40:56.564425+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "34192598",
+      "title": "Traditional plant use during lactation and postpartum recovery: Infant development and maternal health roles.",
+      "ids": {
+        "pubmed": "34192598",
+        "doi": "10.1016/j.jep.2021.114377",
+        "pii": "S0378-8741(21)00606-1"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "grants": [],
+      "coi_statement": null,
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of Nutrition, School of Public Health and Health Sciences, University of Massachusetts Amherst, Amherst, MA, 01003, USA. Electronic address: lsibeko@umass.edu.",
+        "School of Human Nutrition, McGill University, Ste. Anne de Bellevue, QC, H9X 3V9, Canada. Electronic address: tim.johns@mcgill.ca.",
+        "Department of Nutrition, School of Public Health and Health Sciences, University of Massachusetts Amherst, Amherst, MA, 01003, USA. Electronic address: lcordeiro@umass.edu."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1016/j.jep.2021.114377",
+      "title": [
+        "Traditional plant use during lactation and postpartum recovery: Infant development and maternal health roles"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100010496",
+          "name": "Department of Food Science, University of Massachusetts Amherst",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100010496",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2021-10-01T00:00:00Z",
+            "timestamp": 1633046400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2021-10-01T00:00:00Z",
+            "timestamp": 1633046400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2021-10-01T00:00:00Z",
+            "timestamp": 1633046400000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-017"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2021-10-01T00:00:00Z",
+            "timestamp": 1633046400000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2021-10-01T00:00:00Z",
+            "timestamp": 1633046400000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-012"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2021-10-01T00:00:00Z",
+            "timestamp": 1633046400000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2021-10-01T00:00:00Z",
+            "timestamp": 1633046400000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-004"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            10
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30636636%2C32725809%2C35815097%2C42027115%2C32412417%2C39352942%2C42808599%2C33782086%2C36866469%2C41578268%2C42491974%2C26241428%2C38636537%2C42269702%2C41736089%2C34551744%2C43052803%2C41732926%2C25660465%2C31810217%2C40269899%2C38886787%2C36959588%2C16901666%2C29624949%2C36521900%2C19367345%2C21705765%2C37082394%2C12424164%2C19919700%2C40750871%2C29661239%2C24742223%2C19248648%2C41034748%2C19135261%2C37903136%2C38379023%2C16977638%2C27018256%2C39153470%2C20047722%2C36054950%2C37659150%2C36797354%2C21569234%2C34192598%2C25449451%2C19737413%2C33450288%2C16419446%2C34429308%2C21040536%2C36332962%2C37645589%2C12342712%2C42270156%2C33119079%2C27456151%2C25116652%2C26167656%2C36927859%2C41593435%2C26182983%2C34261513%2C42158244%2C30998436%2C9313183%2C41439093%2C42958690%2C43069103%2C32581815%2C41519415%2C39515097%2C31734622%2C12186200%2C17985826%2C36409192%2C12113324%2C26551528%2C15781099%2C18310201%2C38423547%2C33791313%2C32726727%2C23132403%2C31060983%2C36189713%2C35038990%2C34949629%2C29524774%2C9037932%2C36069564%2C32524605%2C8844924%2C29973241%2C39293822%2C36813231%2C22706624&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:38.313946+00:00",
+      "sha256": "89db8e74dfd375efd9331cc460eeb2572f8456f8f3c9baab488973362a0b932f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1016%2Fj.jep.2021.114377",
+      "retrieved_at": "2026-11-28T21:40:57.170042+00:00",
+      "sha256": "61e9e5d3fa407fb45e4c136a142fd81c2b1a218e44f52065d631c684cb6014b9"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

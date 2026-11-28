@@ -1,0 +1,72 @@
+{
+  "key": "pmid:38452322",
+  "record_ids": [
+    "P7-37"
+  ],
+  "retrieved_at": "2026-11-28T23:10:35.899377+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "38452322",
+      "title": "A Systematic Review on Treatment Outcomes of Striae.",
+      "ids": {
+        "pubmed": "38452322",
+        "doi": "10.1097/DSS.0000000000004151",
+        "pii": "00042728-202406000-00010"
+      },
+      "publication_types": [
+        "Systematic Review",
+        "Journal Article"
+      ],
+      "grants": [],
+      "coi_statement": null,
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of Medicine, McGill University, Montréal, Quebec, Canada.",
+        "Department of Medicine, Université de Montréal, Montréal, Quebec, Canada.",
+        "Department of Medicine, McGill University, Montréal, Quebec, Canada.",
+        "Toronto Dermatology Centre, North York, Ontario, Canada.",
+        "Toronto Dermatology Centre, North York, Ontario, Canada."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1097/dss.0000000000004151",
+      "title": [
+        "A Systematic Review on Treatment Outcomes of Striae"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            3,
+            7
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16002379%2C21507776%2C16451864%2C25861095%2C26694022%2C33778349%2C40847085%2C36706898%2C42034152%2C35816333%2C40132438%2C38331533%2C21450549%2C23443238%2C26947464%2C16256977%2C33395930%2C37128027%2C39692326%2C41761215%2C35730943%2C30213473%2C36214599%2C38169489%2C39500369%2C41480069%2C41686766%2C23411620%2C41875434%2C30927411%2C41386450%2C42494870%2C40724308%2C40500396%2C41740971%2C38452322%2C43060992%2C25444531%2C41007111%2C39211929%2C38091329%2C34186487%2C37327780%2C37074174%2C42666712%2C42026527&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:43.294412+00:00",
+      "sha256": "8005be893f8bb91ce9a104804376b9b68072139e94085a6afebdc724f72e2c4f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1097%2FDSS.0000000000004151",
+      "retrieved_at": "2026-11-28T23:10:36.571138+00:00",
+      "sha256": "feb902f88e7339cb1ff76fede98f74da2793243b629e0f80976c20cba2c6e235"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

@@ -1,0 +1,110 @@
+{
+  "key": "doi:10.1002/14651858.cd001139.pub4",
+  "record_ids": [
+    "P3-34"
+  ],
+  "retrieved_at": "2026-11-28T22:15:10.935562+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "26422811",
+      "pmcid": "PMC7053516",
+      "doi": "10.1002/14651858.cd001139.pub4",
+      "title": "Interventions for preventing and treating low-back and pelvic pain during pregnancy.",
+      "authorString": "Liddle SD, Pennick V.",
+      "pubYear": "2015",
+      "isOpenAccess": "N",
+      "pubTypeList": {
+        "pubType": [
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review",
+          "systematic-review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": null,
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8151-641X"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "23904227",
+            "reference": "Cochrane Database Syst Rev. 2013 Aug 01;(8):CD001139. doi: 10.1002/14651858.CD001139.pub3.",
+            "type": "Update of",
+            "orderIn": 1
+          }
+        ]
+      }
+    },
+    "crossref": {
+      "DOI": "10.1002/14651858.cd001139.pub4",
+      "title": [
+        "Interventions for preventing and treating low-back and pelvic pain during pregnancy"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": [
+        {
+          "DOI": "10.1002/14651858.cd001139.pub3",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2015,
+                9,
+                30
+              ]
+            ],
+            "date-time": "2015-09-30T00:00:00Z",
+            "timestamp": 1443571200000
+          }
+        }
+      ],
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2015,
+            9,
+            30
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2F14651858.cd001139.pub4%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:15:16.577701+00:00",
+      "sha256": "58a6a3cf94b52c11e1831123cd1430de008192278358930fd8dc8cfabe3dd548"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1002%2F14651858.cd001139.pub4",
+      "retrieved_at": "2026-11-28T22:15:17.177528+00:00",
+      "sha256": "74fb74827e535de530b5e7d9105a4003cab6e4f928e0f03a72ec9990819ccc9b"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7053516/fullTextXML",
+      "retrieved_at": "2026-11-28T22:15:47.834425+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

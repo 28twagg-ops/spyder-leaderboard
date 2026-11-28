@@ -1,0 +1,234 @@
+{
+  "key": "pmid:36189713",
+  "record_ids": [
+    "TH2-079"
+  ],
+  "retrieved_at": "2026-11-28T21:44:40.162082+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "36189713",
+      "title": "Traditional Midwifery Contribution to Safe Birth in Cultural Safety: Narrative Evaluation of an Intervention in Guerrero, Mexico.",
+      "ids": {
+        "pubmed": "36189713",
+        "pmc": "PMC11143758",
+        "doi": "10.1177/0272684X221120481"
+      },
+      "publication_types": [
+        "Evaluation Study",
+        "Journal Article"
+      ],
+      "grants": [],
+      "coi_statement": "Declaration of Conflicting InterestsThe authors declared no potential conflicts of interest with respect to the research, authorship, and/or publication of this article.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "CIET-PRAM, Department of Family Medicine, Faculty of Medicine and Health Sciences, McGill University, Montreal, Canada.",
+        "Grupo de Estudios en Sistemas Tradicionales de Salud, Universidad del Rosario, Bogotá, Colombia.",
+        "Centro de Investigación de Enfermedades Tropicales, Universidad Autónoma de Guerrero, Acapulco, México.",
+        "Centro de Investigación de Enfermedades Tropicales, Universidad Autónoma de Guerrero, Acapulco, México.",
+        "Centro de Investigación de Enfermedades Tropicales, Universidad Autónoma de Guerrero, Acapulco, México.",
+        "Centro de Investigación de Enfermedades Tropicales, Universidad Autónoma de Guerrero, Acapulco, México.",
+        "Grupo de Estudios en Sistemas Tradicionales de Salud, Universidad del Rosario, Bogotá, Colombia.",
+        "CIET-PRAM, Department of Family Medicine, Faculty of Medicine and Health Sciences, McGill University, Montreal, Canada.",
+        "CIET-PRAM, Department of Family Medicine, Faculty of Medicine and Health Sciences, McGill University, Montreal, Canada.",
+        "Centro de Investigación de Enfermedades Tropicales, Universidad Autónoma de Guerrero, Acapulco, México."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1177/0272684x221120481",
+      "title": [
+        "Traditional Midwifery Contribution to Safe Birth in Cultural Safety: Narrative Evaluation of an Intervention in Guerrero, Mexico"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100017703",
+          "name": "Fundación CeiBA",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "NA"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "NA"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100017703",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100003141",
+          "name": "Consejo Nacional de Ciencia y Tecnología",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "PDCPN-2013-214858"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "PDCPN-2013-214858"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100003141",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000025",
+          "name": "Institute of Aboriginal Peoples Health",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "201804HI9-406583-290461"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "201804HI9-406583-290461"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000025",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "name": "The Quebec Population Health Research Network",
+          "award": [
+            "NA"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "NA"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Faculty of Medicine and Health Sciences of McGill University",
+          "award": [
+            "NA"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "NA"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Center of Intercultural Medical Studies",
+          "award": [
+            "NA"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "NA"
+              ]
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000156",
+          "name": "Fonds de Recherche du Québec - Santé",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "IVASA1701"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "IVASA1701"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000156",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                10,
+                3
+              ]
+            ],
+            "date-time": "2022-10-03T00:00:00Z",
+            "timestamp": 1664755200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            10,
+            3
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC11143758",
+      "disclosure_section_candidates": [],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30636636%2C32725809%2C35815097%2C42027115%2C32412417%2C39352942%2C42808599%2C33782086%2C36866469%2C41578268%2C42491974%2C26241428%2C38636537%2C42269702%2C41736089%2C34551744%2C43052803%2C41732926%2C25660465%2C31810217%2C40269899%2C38886787%2C36959588%2C16901666%2C29624949%2C36521900%2C19367345%2C21705765%2C37082394%2C12424164%2C19919700%2C40750871%2C29661239%2C24742223%2C19248648%2C41034748%2C19135261%2C37903136%2C38379023%2C16977638%2C27018256%2C39153470%2C20047722%2C36054950%2C37659150%2C36797354%2C21569234%2C34192598%2C25449451%2C19737413%2C33450288%2C16419446%2C34429308%2C21040536%2C36332962%2C37645589%2C12342712%2C42270156%2C33119079%2C27456151%2C25116652%2C26167656%2C36927859%2C41593435%2C26182983%2C34261513%2C42158244%2C30998436%2C9313183%2C41439093%2C42958690%2C43069103%2C32581815%2C41519415%2C39515097%2C31734622%2C12186200%2C17985826%2C36409192%2C12113324%2C26551528%2C15781099%2C18310201%2C38423547%2C33791313%2C32726727%2C23132403%2C31060983%2C36189713%2C35038990%2C34949629%2C29524774%2C9037932%2C36069564%2C32524605%2C8844924%2C29973241%2C39293822%2C36813231%2C22706624&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:38.313946+00:00",
+      "sha256": "89db8e74dfd375efd9331cc460eeb2572f8456f8f3c9baab488973362a0b932f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1177%2F0272684X221120481",
+      "retrieved_at": "2026-11-28T21:44:40.929750+00:00",
+      "sha256": "6ea12faefa1aa6502ef8967f2487917e06b002b821ccdbfd8e8e8d1f5e60f047"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11143758/fullTextXML",
+      "retrieved_at": "2026-11-28T21:45:01.500530+00:00",
+      "sha256": "d55db9fce7cc95206ca54de60d159a979bc2a44ddc5f5278f8d59cb11f6d87df"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

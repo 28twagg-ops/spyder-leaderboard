@@ -1,0 +1,157 @@
+{
+  "key": "pmid:37068907",
+  "record_ids": [
+    "R006"
+  ],
+  "retrieved_at": "2026-11-28T22:58:08.032912+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "37068907",
+      "title": "Identifying women who may benefit from higher dose omega-3 supplementation during pregnancy to reduce their risk of prematurity: exploratory analyses from the ORIP trial.",
+      "ids": {
+        "pubmed": "37068907",
+        "pmc": "PMC10111924",
+        "doi": "10.1136/bmjopen-2022-070220",
+        "pii": "bmjopen-2022-070220"
+      },
+      "publication_types": [
+        "Randomized Controlled Trial",
+        "Multicenter Study",
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [],
+      "coi_statement": "Competing interests: RAG has received supplies from Croda UK, prepared supplies for a trial for Efamol/Wassen UK and holds a patent (WO2013/104025A1) on stabilising and analysing fatty acids in a biological sample stored on solid media, owned by Adelaide Research and Innovation, The University of Adelaide, and licensed to Xerion. SKT, FH, SD and ISZ are employees of Société des Produits Nestlé (SPN). MM has received supplies from Croda UK and prepared supplies for a trial for Efamol/Wassen UK.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "SAHMRI Women and Kids, South Australian Health and Medical Research Institute, Adelaide, South Australia, Australia lisa.yelland@sahmri.com.",
+        "School of Public Health, The University of Adelaide, Adelaide, South Australia, Australia.",
+        "SAHMRI Women and Kids, South Australian Health and Medical Research Institute, Adelaide, South Australia, Australia.",
+        "School of Public Health, The University of Adelaide, Adelaide, South Australia, Australia.",
+        "SAHMRI Women and Kids, South Australian Health and Medical Research Institute, Adelaide, South Australia, Australia.",
+        "School of Agriculture, Food and Wine, The University of Adelaide, Adelaide, South Australia, Australia.",
+        "College of Business, Government and Law, Flinders University, Adelaide, South Australia, Australia.",
+        "Scientific Affairs, Nestlé Product Technology Center-Nutrition, Société des Produits Nestlé S.A, Vevey, Switzerland.",
+        "Nestlé Research, Société des Produits Nestlé S.A, Beijing, China.",
+        "Nestlé Research, Société des Produits Nestlé S.A, Singapore.",
+        "SAHMRI Women and Kids, South Australian Health and Medical Research Institute, Adelaide, South Australia, Australia.",
+        "School of Medicine, The University of Adelaide, Adelaide, South Australia, Australia.",
+        "Nestlé Product Technology Center-Nutrition, Société des Produits Nestlé S.A, Vevey, Switzerland.",
+        "SAHMRI Women and Kids, South Australian Health and Medical Research Institute, Adelaide, South Australia, Australia.",
+        "School of Medicine, The University of Adelaide, Adelaide, South Australia, Australia."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1136/bmjopen-2022-070220",
+      "title": [
+        "Identifying women who may benefit from higher dose omega-3 supplementation during pregnancy to reduce their risk of prematurity: exploratory analyses from the ORIP trial"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "name": "Société des Produits Nestlé SA",
+          "award": [
+            "N/A"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "N/A"
+              ]
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000925",
+          "name": "National Health and Medical Research Council",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "APP1135155"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "APP1135155"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000925",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                4,
+                17
+              ]
+            ],
+            "date-time": "2023-04-17T00:00:00Z",
+            "timestamp": 1681689600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 16,
+          "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            4
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC10111924",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "9cef53fcf40af696ce88a4706f7ebc518f1f7ec04d43d484acfab81e5de361dd",
+          "characters": 129
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35253295%2C39549917%2C11375230%2C29046273%2C1307234%2C25523279%2C11275030%2C15051552%2C25414888%2C39343171%2C31937153%2C40212279%2C26215715%2C41365815%2C22174426%2C23682615%2C43048788%2C38779373%2C35983466%2C27386466%2C30095630%2C42181655%2C34564840%2C30601234%2C28188151%2C42429937%2C40852404%2C26477632%2C35399341%2C41612579%2C26018758%2C42603043%2C23117270%2C29396468%2C42008245%2C12655910%2C19147637%2C15994688%2C17079762%2C41421601%2C19935025%2C23631579%2C18519992%2C19701034%2C36876161%2C42634996%2C28492048%2C35965909%2C9820259%2C24901279%2C26836801%2C38897685%2C29683911%2C42219800%2C39242994%2C41237450%2C40011016%2C29673874%2C41856159%2C38387036%2C23633020%2C37266593%2C35426735%2C25895506%2C27066123%2C34383792%2C35136878%2C8289849%2C32466864%2C16122896%2C38862966%2C41550351%2C26162104%2C25133362%2C23808916%2C39587534%2C37675058%2C24646819%2C30878323%2C32034969%2C37068907%2C41083953%2C36934466%2C40018828%2C25443629%2C27884128%2C41224804%2C41988841%2C34038632%2C35726558%2C27221288%2C38754454%2C40603555%2C31367035%2C33214530%2C40706055%2C32087126%2C40699587%2C37019542%2C40252729&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:42.184031+00:00",
+      "sha256": "411a7eb7594b8e4672b994cac56dc67c1c6fe73a68eb653518e03dd556a89466"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1136%2Fbmjopen-2022-070220",
+      "retrieved_at": "2026-11-28T22:58:08.627065+00:00",
+      "sha256": "c68a7697fc363a90c0c5202fa6c75fc9875081b044b3ddb968eaf34ff6badc87"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10111924/fullTextXML",
+      "retrieved_at": "2026-11-28T22:58:21.119270+00:00",
+      "sha256": "10762885887cee6a291650de7d239be7574d18c194e5a28f1dd2a82a632c2a46"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

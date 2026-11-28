@@ -1,0 +1,299 @@
+{
+  "key": "pmid:37413928",
+  "record_ids": [
+    "I1-B04-009"
+  ],
+  "retrieved_at": "2026-11-28T21:23:11.013546+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "37413928",
+      "title": "Effects of a LPG stove and fuel intervention on adverse maternal outcomes: A multi-country randomized controlled trial conducted by the Household Air Pollution Intervention Network (HAPIN).",
+      "ids": {
+        "pubmed": "37413928",
+        "pmc": "PMC10445187",
+        "doi": "10.1016/j.envint.2023.108059",
+        "pii": "S0160-4120(23)00332-X"
+      },
+      "publication_types": [
+        "Randomized Controlled Trial",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [
+        {
+          "id": "T42 OH008429",
+          "agency": "NIOSH CDC HHS",
+          "country": "United States"
+        },
+        {
+          "id": "UM1 HL134590",
+          "agency": "NHLBI NIH HHS",
+          "country": "United States"
+        }
+      ],
+      "coi_statement": "Declaration of Competing Interest The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "School of Nursing, University of California, San Francisco, San Francisco, CA, USA.",
+        "School of Nursing, University of California, San Francisco, San Francisco, CA, USA.",
+        "School of Nursing, University of California, San Francisco, San Francisco, CA, USA.",
+        "Department of Global Health and Population, Harvard T. H. Chan School of Public Health, Harvard University, Boston, MA, USA.",
+        "Department of Biostatistics and Bioinformatics, Rollins School of Public Health, Emory University, Atlanta, GA, USA.",
+        "Gangarosa Department of Environmental Health, Rollins School of Public Health, Emory University, Atlanta, GA, USA.",
+        "Department of Biostatistics and Bioinformatics, Rollins School of Public Health, Emory University, Atlanta, GA, USA.",
+        "Division of Environmental Health Sciences, School of Public Health, University of California, Berkeley, CA, USA.",
+        "Center for Health Studies, Universidad del Valle de Guatemala, Guatemala City, Guatemala.",
+        "Center for Health Studies, Universidad del Valle de Guatemala, Guatemala City, Guatemala; Department of Environmental Health Science, College of Public Health, University of Georgia, Athens, GA, USA.",
+        "Center for Health Studies, Universidad del Valle de Guatemala, Guatemala City, Guatemala.",
+        "Center for Health Studies, Universidad del Valle de Guatemala, Guatemala City, Guatemala.",
+        "Eagle Research Centre, Kigali, Rwanda.",
+        "Department of Disease Control, London School of Hygiene and Tropical Medicine, London, UK.",
+        "Center for Global Non-Communicable Disease Research and Training, Johns Hopkins University, Baltimore MD, USA.",
+        "Department of Environmental Health Engineering, ICMR Center for Advanced Research on Air Quality, Climate and Health, Sri Ramachandra Institute for Higher Education and Research (Deemed University), Chennai, India.",
+        "Department of Environmental Health Engineering, ICMR Center for Advanced Research on Air Quality, Climate and Health, Sri Ramachandra Institute for Higher Education and Research (Deemed University), Chennai, India.",
+        "Division of Environmental Health Sciences, School of Public Health, University of California, Berkeley, CA, USA.",
+        "Berkeley Air Monitoring Group, Berkeley, CA, USA.",
+        "Berkeley Air Monitoring Group, Berkeley, CA, USA.",
+        "Nuffield Department of Women's and Reproductive Health, University of Oxford, Oxford, UK.",
+        "Nuffield Department of Women's and Reproductive Health, University of Oxford, Oxford, UK.",
+        "Cardiovascular Division, Department of Medicine, Washington University in St. Louis, St. Louis, MO, USA.",
+        "Berkeley Air Monitoring Group, Berkeley, CA, USA.",
+        "Center for Global Non-Communicable Disease Research and Training, Johns Hopkins University, Baltimore MD, USA; Center for Global Non-Communicable Disease Research and Training, School of Medicine, Johns Hopkins University, Baltimore, MD, USA.",
+        "Cardiovascular Division, Department of Medicine, Washington University in St. Louis, St. Louis, MO, USA.",
+        "Department of Biostatistics and Bioinformatics, Rollins School of Public Health, Emory University, Atlanta, GA, USA.",
+        "Department of Environmental Health Science, College of Public Health, University of Georgia, Athens, GA, USA.",
+        "Division of Epidemiology and Population Studies, Fogarty International Center, National Institutes of Health, Bethesda, MD, USA, Division of Pulmonary and Critical Care, Johns Hopkins University School of Medicine, Baltimore, MD, USA.",
+        "Center for Global Non-Communicable Disease Research and Training, Johns Hopkins University, Baltimore MD, USA; Center for Global Non-Communicable Disease Research and Training, School of Medicine, Johns Hopkins University, Baltimore, MD, USA.",
+        "Department of Environmental and Radiological Health Sciences, Colorado State University, Fort Collins, CO, USA.",
+        "Gangarosa Department of Environmental Health, Rollins School of Public Health, Emory University, Atlanta, GA, USA.",
+        "Gangarosa Department of Environmental Health, Rollins School of Public Health, Emory University, Atlanta, GA, USA; Nell Hodgson Woodruff School of Nursing, Emory University, Atlanta, GA, USA. Electronic address: Lisa.thompson@emory.edu."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1016/j.envint.2023.108059",
+      "title": [
+        "Effects of a LPG stove and fuel intervention on adverse maternal outcomes: A multi-country randomized controlled trial conducted by the Household Air Pollution Intervention Network (HAPIN)"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100000061",
+          "name": "Fogarty International Center",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100000061",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000002",
+          "name": "National Institutes of Health",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "1UM1HL134590"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "1UM1HL134590"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000002",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000066",
+          "name": "National Institute of Environmental Health Sciences",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100000066",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000050",
+          "name": "National Heart, Lung, and Blood Institute",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100000050",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000071",
+          "name": "National Institute of Child Health and Human Development",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100000071",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000865",
+          "name": "Bill and Melinda Gates Foundation",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "OPP1131279"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "OPP1131279"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000865",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100009633",
+          "name": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100009633",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000054",
+          "name": "National Cancer Institute",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100000054",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                8,
+                1
+              ]
+            ],
+            "date-time": "2023-08-01T00:00:00Z",
+            "timestamp": 1690848000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                8,
+                1
+              ]
+            ],
+            "date-time": "2023-08-01T00:00:00Z",
+            "timestamp": 1690848000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                21
+              ]
+            ],
+            "date-time": "2023-06-21T00:00:00Z",
+            "timestamp": 1687305600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            8
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC10445187",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": null,
+          "heading": "Declaration of Competing Interest",
+          "text_sha256": "0c12f636ae00a48dc1646f79de7e3d8b5bc09dc01c173c45d789aef517188ed8",
+          "characters": 203
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42435808%2C29210520%2C28698916%2C30753625%2C25646337%2C34543432%2C28237085%2C28029926%2C33506965%2C37696621%2C39196551%2C30181143%2C30418579%2C24111502%2C41771441%2C21353220%2C30513445%2C30771607%2C12600867%2C19939985%2C34151973%2C9605804%2C32651998%2C28115667%2C31618430%2C41488590%2C19696205%2C32692805%2C38417549%2C28615372%2C41831611%2C33668050%2C36925072%2C30161206%2C28623904%2C33693757%2C27918586%2C20120792%2C27281806%2C20715595%2C27604770%2C21807696%2C34543890%2C26262896%2C36074245%2C25926416%2C26303808%2C41725074%2C42941376%2C34768563%2C41073992%2C33006501%2C29117764%2C22398174%2C43020746%2C40197635%2C41813052%2C41540240%2C28044049%2C29030386%2C32203234%2C30111722%2C28242860%2C30101329%2C28576897%2C39821586%2C42276953%2C29855271%2C42103157%2C39899612%2C26348751%2C41092685%2C40454163%2C29258549%2C41010522%2C42054043%2C42452940%2C42428974%2C35005038%2C39607079%2C41585845%2C17391562%2C34218184%2C36007302%2C29751442%2C37121346%2C34225757%2C42431301%2C36530934%2C38169488%2C37413928%2C38614630%2C42241937%2C42270650%2C37164515%2C37660633%2C41474812%2C39729872%2C42396264%2C35627403&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:36.823776+00:00",
+      "sha256": "e23351678bce8fee870ffdb023f97961c7f14507a014174071a7c538c6d283c8"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1016%2Fj.envint.2023.108059",
+      "retrieved_at": "2026-11-28T21:23:11.808837+00:00",
+      "sha256": "d249f74eb2cd17239f983ea3691c1619f9b72e8cd847b949efc00bb62a135bca"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10445187/fullTextXML",
+      "retrieved_at": "2026-11-28T21:23:20.208765+00:00",
+      "sha256": "df7959112b82b9862b486f2d3486ec4c7c5093f5e4f910c11bba0bec72b910bd"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

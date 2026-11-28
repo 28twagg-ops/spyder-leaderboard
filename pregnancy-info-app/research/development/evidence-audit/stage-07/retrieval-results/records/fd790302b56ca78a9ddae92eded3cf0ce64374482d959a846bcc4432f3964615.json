@@ -1,0 +1,124 @@
+{
+  "key": "pmid:30003521",
+  "record_ids": [
+    "I1-B01-052"
+  ],
+  "retrieved_at": "2026-11-28T20:56:09.065408+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "30003521",
+      "title": "Effect of Maternal Vitamin B12 Supplementation on Cognitive Outcomes in South Indian Children: A Randomized Controlled Clinical Trial.",
+      "ids": {
+        "pubmed": "30003521",
+        "doi": "10.1007/s10995-018-2605-z",
+        "pii": "10.1007/s10995-018-2605-z"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "grants": [
+        {
+          "id": "5/7/900/12-RCH",
+          "agency": "Indian Council of Medical Research",
+          "country": ""
+        }
+      ],
+      "coi_statement": null,
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Division of Mental Health & Neurosciences, St John's National Academy of Health Sciences, St John's Research Institute, Bengaluru, Karnataka, 560034, India.",
+        "Division of Epidemiology, Biostatistics and Population Health, St John's Research Institute, Bengaluru, Karnataka, India.",
+        "Department of Biostatistics, Harvard TH Chan School of Public Health, Boston, MA, USA.",
+        "Division of Mental Health & Neurosciences, St John's National Academy of Health Sciences, St John's Research Institute, Bengaluru, Karnataka, 560034, India.",
+        "Department of Neurology, Boston Children's Hospital, Harvard Medical School, Boston, MA, USA.",
+        "Division of Nutrition, St John's Research Institute, Bengaluru, Karnataka, India.",
+        "Department of Physiology, St Johns Medical College, Bengaluru, Karnataka, India.",
+        "Division of Nutrition, St John's Research Institute, Bengaluru, Karnataka, India.",
+        "Division of Gastroenterology, Hepatology and Nutrition, Center for Nutrition, Boston Children's Hospital, Boston, MA, USA.",
+        "Division of Mental Health & Neurosciences, St John's National Academy of Health Sciences, St John's Research Institute, Bengaluru, Karnataka, 560034, India. srinivas@sjri.res.in.",
+        "Department of Psychiatry, St John's Medical College, Bengaluru, Karnataka, India. srinivas@sjri.res.in."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1007/s10995-018-2605-z",
+      "title": [
+        "Effect of Maternal Vitamin B12 Supplementation on Cognitive Outcomes in South Indian Children: A Randomized Controlled Clinical Trial"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/501100001411",
+          "name": "Indian Council of Medical Research",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "5/7/900/12-RCH"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "5/7/900/12-RCH"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100001411",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                7,
+                12
+              ]
+            ],
+            "date-time": "2018-07-12T00:00:00Z",
+            "timestamp": 1531353600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            7,
+            12
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36334724%2C27647715%2C28692728%2C27464222%2C38157500%2C25705822%2C38804779%2C37018474%2C11242425%2C35919277%2C29803269%2C29950456%2C29880769%2C34806474%2C42661515%2C28092795%2C31569012%2C30913204%2C25626053%2C38837198%2C43039027%2C38164031%2C42564875%2C12055537%2C24201679%2C37368465%2C39499517%2C42957052%2C42349909%2C18326610%2C22665104%2C22152147%2C28779492%2C31006806%2C26607935%2C37031691%2C42421698%2C42945948%2C40651277%2C42379486%2C41532604%2C41903730%2C37187309%2C30475967%2C32966683%2C42335027%2C22897396%2C33123091%2C32160632%2C29049303%2C31335871%2C33202607%2C39064649%2C32414066%2C31141972%2C9800927%2C16188778%2C10217083%2C41916664%2C25869369%2C39582246%2C41632478%2C25266222%2C35965610%2C34403137%2C39021147%2C32087121%2C43039015%2C39536734%2C31394530%2C25823187%2C39162627%2C24598885%2C27356547%2C30003521%2C28402324%2C41850742%2C43022896%2C23587190%2C30089075%2C32773651%2C33226277%2C43008915%2C41955175%2C41447986%2C28063899%2C42002200%2C21752462%2C24950759%2C39854391%2C25784955%2C29474479%2C27473676%2C27405396%2C25340337%2C23435303%2C27438294%2C25833980%2C28275100%2C33704494&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:30.714250+00:00",
+      "sha256": "d5b1843b29eb03faa25887df9a4c79b4c96557ae3e151a240fbfab0c0f922a38"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1007%2Fs10995-018-2605-z",
+      "retrieved_at": "2026-11-28T20:56:09.720424+00:00",
+      "sha256": "27745fbe6e93dbf1f4105750498dd10726d9c57dc2019a77f4e099c3e22835e4"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

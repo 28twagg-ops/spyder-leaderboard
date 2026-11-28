@@ -1,0 +1,173 @@
+{
+  "key": "pmid:29474479",
+  "record_ids": [
+    "I1-B01-069"
+  ],
+  "retrieved_at": "2026-11-28T21:00:53.448009+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "29474479",
+      "title": "Exclusive breastfeeding promotion and neuropsychological outcomes in 5-8 year old children from Uganda and Burkina Faso: Results from the PROMISE EBF cluster randomized trial.",
+      "ids": {
+        "pubmed": "29474479",
+        "pmc": "PMC5824999",
+        "doi": "10.1371/journal.pone.0191001",
+        "pii": "PONE-D-17-28281"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [],
+      "coi_statement": "Competing Interests: The authors have declared that no competing interests exist.",
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT01882335"
+      ],
+      "affiliations": [
+        "Department of Paediatrics and Child Health, School of Medicine, College of Health Sciences, Makerere University, Kampala, Uganda.",
+        "Centre for Intervention Science in Maternal and Child Health (CISMAC), Centre for International health, Department of Global Public Health and Primary Health Care, Faculty of Medicine and Odontology, University of Bergen, Bergen, Norway.",
+        "Centre for Intervention Science in Maternal and Child Health (CISMAC), Centre for International health, Department of Global Public Health and Primary Health Care, Faculty of Medicine and Odontology, University of Bergen, Bergen, Norway.",
+        "School of Public Health, College of Health Sciences, Makerere University, Kampala, Uganda.",
+        "Centre MURAZ, Ministry of Health, Bobo-Dioulasso, Burkina Faso.",
+        "Centre for International Health, Department of Global Public Health and Primary Health Care, Faculty of Medicine and Odontology, University of Bergen, Bergen, Norway.",
+        "Department of Paediatrics and Child Health, School of Medicine, College of Health Sciences, Makerere University, Kampala, Uganda.",
+        "Department of Psychiatry, School of Medicine, College of Health Sciences, Makerere University, Kampala, Uganda.",
+        "Centre MURAZ, Ministry of Health, Bobo-Dioulasso, Burkina Faso.",
+        "Centre for International Health, Department of Global Public Health and Primary Health Care, Faculty of Medicine and Odontology, University of Bergen, Bergen, Norway.",
+        "Centre for International Health, Department of Global Public Health and Primary Health Care, Faculty of Medicine and Odontology, University of Bergen, Bergen, Norway.",
+        "Department of Psychiatry, Michigan State University, East Lansing, Michigan, United States of America.",
+        "Division of Neuropsychology, Department of Psychiatry, University of Michigan, Ann Arbor, Michigan, United States of America.",
+        "Department of Child and Adolescent Psychiatry, Haukeland University Hospital, Bergen, Norway.",
+        "Identitea, Nairobi, Kenya.",
+        "Department of Paediatrics and Child Health, School of Medicine, College of Health Sciences, Makerere University, Kampala, Uganda.",
+        "Centre for International Health, Department of Global Public Health and Primary Health Care, Faculty of Medicine and Odontology, University of Bergen, Bergen, Norway.",
+        "Department of Psychiatry, School of Medicine, College of Health Sciences, Makerere University, Kampala, Uganda.",
+        "Centre for International Health, Department of Global Public Health and Primary Health Care, Faculty of Medicine and Odontology, University of Bergen, Bergen, Norway.",
+        "Centre MURAZ, Ministry of Health, Bobo-Dioulasso, Burkina Faso."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1371/journal.pone.0191001",
+      "title": [
+        "Exclusive breastfeeding promotion and neuropsychological outcomes in 5-8 year old children from Uganda and Burkina Faso: Results from the PROMISE EBF cluster randomized trial"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "name": "Grand Challenges Canada (CA): Saving Brains Program",
+          "award": [
+            "0064-03"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "0064-03"
+              ]
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100005416",
+          "name": "Research Council of Norway",
+          "doi-asserted-by": "crossref",
+          "award": [
+            "See the Child"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "See the Child"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100005416",
+              "id-type": "DOI",
+              "asserted-by": "crossref"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                2,
+                23
+              ]
+            ],
+            "date-time": "2018-02-23T00:00:00Z",
+            "timestamp": 1519344000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            2,
+            23
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC5824999",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "3f1ef665d5dbb5b41ec7b855c4e99bb6d1709a8dfea011c42b39bead5ecb0164",
+          "characters": 881
+        },
+        {
+          "tag": "sec",
+          "id": "sec017",
+          "heading": "Role of the funding source",
+          "text_sha256": "ab5a3415439cd1f66a16c4a692a22abef757c3453dbbe5c74fd07226a8dfc3e1",
+          "characters": 790
+        }
+      ],
+      "license_candidates": [
+        {
+          "{http://www.w3.org/1999/xlink}href": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36334724%2C27647715%2C28692728%2C27464222%2C38157500%2C25705822%2C38804779%2C37018474%2C11242425%2C35919277%2C29803269%2C29950456%2C29880769%2C34806474%2C42661515%2C28092795%2C31569012%2C30913204%2C25626053%2C38837198%2C43039027%2C38164031%2C42564875%2C12055537%2C24201679%2C37368465%2C39499517%2C42957052%2C42349909%2C18326610%2C22665104%2C22152147%2C28779492%2C31006806%2C26607935%2C37031691%2C42421698%2C42945948%2C40651277%2C42379486%2C41532604%2C41903730%2C37187309%2C30475967%2C32966683%2C42335027%2C22897396%2C33123091%2C32160632%2C29049303%2C31335871%2C33202607%2C39064649%2C32414066%2C31141972%2C9800927%2C16188778%2C10217083%2C41916664%2C25869369%2C39582246%2C41632478%2C25266222%2C35965610%2C34403137%2C39021147%2C32087121%2C43039015%2C39536734%2C31394530%2C25823187%2C39162627%2C24598885%2C27356547%2C30003521%2C28402324%2C41850742%2C43022896%2C23587190%2C30089075%2C32773651%2C33226277%2C43008915%2C41955175%2C41447986%2C28063899%2C42002200%2C21752462%2C24950759%2C39854391%2C25784955%2C29474479%2C27473676%2C27405396%2C25340337%2C23435303%2C27438294%2C25833980%2C28275100%2C33704494&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:30.714250+00:00",
+      "sha256": "d5b1843b29eb03faa25887df9a4c79b4c96557ae3e151a240fbfab0c0f922a38"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1371%2Fjournal.pone.0191001",
+      "retrieved_at": "2026-11-28T21:00:54.048129+00:00",
+      "sha256": "659e154be935408b34cd6adac7709492ace37367a5d7bdc8aba9e0702e449f28"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5824999/fullTextXML",
+      "retrieved_at": "2026-11-28T21:00:59.950109+00:00",
+      "sha256": "a1aac5c71a6ad8e174b6f298a38fcc231beee583636aac7ec0152ee5666e9e95"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

@@ -1,0 +1,208 @@
+{
+  "key": "doi:10.1371/journal.pmed.1005274",
+  "record_ids": [
+    "GE001"
+  ],
+  "retrieved_at": "2026-11-28T20:32:23.316399+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "42848825",
+      "pmcid": "PMC13660990",
+      "doi": "10.1371/journal.pmed.1005274",
+      "title": "Genotype-informed docosahexaenoic acid dosing based on the FADS Indel to reduce preterm and prolonged gestation: A secondary analysis of the ADORE randomized trial.",
+      "authorString": "Li YN, Kothapalli KSD, Carlson SE, Gajewski BJ, DeFranco EA, Brenna JT.",
+      "pubYear": "2026",
+      "isOpenAccess": "Y",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "NICHD NIH HHS",
+            "acronym": "HD",
+            "grantId": "R01 HD083292",
+            "orderIn": 0
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7589-8247"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9494-4245"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-0164-5703"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0854-1023"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0006-2119-2250"
+          }
+        ]
+      },
+      "commentCorrectionList": null
+    },
+    "crossref": {
+      "DOI": "10.1371/journal.pmed.1005274",
+      "title": [
+        "Genotype-informed docosahexaenoic acid dosing based on the FADS Indel to reduce preterm and prolonged gestation: A secondary analysis of the ADORE randomized trial"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100000071",
+          "name": "National Institute of Child Health and Human Development",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "R01HD083292"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "R01HD083292"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000071",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": [
+        {
+          "DOI": "10.1371/journal.pmed.1005274",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                13
+              ]
+            ],
+            "date-time": "2026-10-13T00:00:00Z",
+            "timestamp": 1791849600000
+          }
+        }
+      ],
+      "updated-by": [
+        {
+          "DOI": "10.1371/journal.pmed.1005274",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                13
+              ]
+            ],
+            "date-time": "2026-10-13T00:00:00Z",
+            "timestamp": 1791849600000
+          }
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                8
+              ]
+            ],
+            "date-time": "2026-10-08T00:00:00Z",
+            "timestamp": 1791417600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            8
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC13660990",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "sec014",
+          "heading": "Use of AI disclosure",
+          "text_sha256": "97a6360f227a24d25dd6c7e99efdf2970e519db1cf13a5fb90fa42495579390e",
+          "characters": 500
+        },
+        {
+          "tag": "sec",
+          "id": "funding-statement1",
+          "heading": "Funding Statement",
+          "text_sha256": "0abeadec0afb8fb46cf0e1528510b13117135e0caf3cdf79d16705e60439560d",
+          "characters": 190
+        }
+      ],
+      "license_candidates": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1371%2Fjournal.pmed.1005274%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T20:32:28.765150+00:00",
+      "sha256": "5065fdcd792ef98598a637339053cc58eeeac86a7df2e67376da645bf55820b6"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1371%2Fjournal.pmed.1005274",
+      "retrieved_at": "2026-11-28T20:32:29.383319+00:00",
+      "sha256": "5fecc2616201595f951cf66fede7163dfbd473347a035344f943635d8593ff2f"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13660990/fullTextXML",
+      "retrieved_at": "2026-11-28T20:32:51.973637+00:00",
+      "sha256": "42d080723fb9ea6b0fc5ff7a6ba3e50b4f0f48b68f014b0bd7b2ff5e778793eb"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

@@ -1,0 +1,121 @@
+{
+  "key": "doi:10.1002/14651858.cd002971.pub6",
+  "record_ids": [
+    "PED-DONOR"
+  ],
+  "retrieved_at": "2026-11-28T20:39:10.637765+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "39239939",
+      "pmcid": "PMC11378496",
+      "doi": "10.1002/14651858.cd002971.pub6",
+      "title": "Donor human milk for preventing necrotising enterocolitis in very preterm or very low-birthweight infants.",
+      "authorString": "Quigley M, Embleton ND, Meader N, McGuire W.",
+      "pubYear": "2024",
+      "isOpenAccess": "N",
+      "pubTypeList": {
+        "pubType": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "systematic-review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "National Institute for Health Research (NIHR)",
+            "grantId": "NIHR133131",
+            "orderIn": 0
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9332-6605"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8058-6181"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "31322731",
+            "reference": "Cochrane Database Syst Rev. 2019 Jul 19;7:CD002971. doi: 10.1002/14651858.CD002971.pub5.",
+            "type": "Update of",
+            "orderIn": 1
+          }
+        ]
+      }
+    },
+    "crossref": {
+      "DOI": "10.1002/14651858.cd002971.pub6",
+      "title": [
+        "Donor human milk for preventing necrotising enterocolitis in very preterm or very low-birthweight infants"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": [
+        {
+          "DOI": "10.1002/14651858.cd002971.pub5",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2024,
+                9,
+                6
+              ]
+            ],
+            "date-time": "2024-09-06T00:00:00Z",
+            "timestamp": 1725580800000
+          }
+        }
+      ],
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            9,
+            6
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2F14651858.cd002971.pub6%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T20:39:13.051166+00:00",
+      "sha256": "26eac33dfd38b27cf48af05864a4745f0582c3b165fb56890b3626e8fccdea6d"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1002%2F14651858.cd002971.pub6",
+      "retrieved_at": "2026-11-28T20:39:13.642625+00:00",
+      "sha256": "178b34fee7193ef1673ac939d39f5c4021a02972b74af3f3af4aa6ea48083355"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11378496/fullTextXML",
+      "retrieved_at": "2026-11-28T20:40:08.185455+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

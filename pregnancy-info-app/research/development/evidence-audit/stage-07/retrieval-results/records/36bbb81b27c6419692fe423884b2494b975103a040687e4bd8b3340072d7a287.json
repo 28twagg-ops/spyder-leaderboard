@@ -1,0 +1,134 @@
+{
+  "key": "pmid:29855271",
+  "record_ids": [
+    "I1-B03-023"
+  ],
+  "retrieved_at": "2026-11-28T21:19:55.978082+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "29855271",
+      "title": "Effect of maternal supplement beverage with and without probiotics during pregnancy and lactation on maternal and infant health: a randomized controlled trial in the Philippines.",
+      "ids": {
+        "pubmed": "29855271",
+        "pmc": "PMC5984298",
+        "doi": "10.1186/s12884-018-1828-8",
+        "pii": "10.1186/s12884-018-1828-8"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "grants": [],
+      "coi_statement": "ETHICS APPROVAL AND CONSENT TO PARTICIPATE: The study was performed in accordance with the Helsinki Declaration and complied with Good Clinical Practices as laid out in the International Conference on Harmonization guidelines. It was approved by the institution’s Ethics Committee (University of the Philippines Manila – National Institutes of Health Ethics Review Board; protocol number NIH 2009–027). Participants provided written informed consent to share data and participation was voluntary. COMPETING INTERESTS: VG and JM received a study grant from Nestlé Nutrition for this study. SP, JB, KV and SV are Nestlé employees. PUBLISHER’S NOTE: Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT01073033"
+      ],
+      "affiliations": [
+        "Department of Pediatrics, Philippines General Hospital, City, Manila, Philippines.",
+        "Institute of Nutritional Science, Nestlé Research Center, Vers-chez-les-Blanc, 1000, 26, Lausanne, Switzerland. jalil.benyacoub@rdls.nestle.com.",
+        "Internal Medicine & Infectious Diseases, Philippines General Hospital, Manila, Philippines.",
+        "Clinical Research, Nestlé Nutrition, Vevey, Switzerland.",
+        "Institute of Nutritional Science, Nestlé Research Center, Vers-chez-les-Blanc, 1000, 26, Lausanne, Switzerland.",
+        "Janssen R&D LLC, Welsh & McKean Roads, Springhouse, PA, 19477, USA.",
+        "Department of Obstetrics & Gynecology, Philippines General Hospital, Manila, Philippines."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1186/s12884-018-1828-8",
+      "title": [
+        "Effect of maternal supplement beverage with and without probiotics during pregnancy and lactation on maternal and infant health: a randomized controlled trial in the Philippines"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "name": "Nestec Ltd."
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                5,
+                31
+              ]
+            ],
+            "date-time": "2018-05-31T00:00:00Z",
+            "timestamp": 1527724800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            5,
+            31
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC5984298",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "fd5d5d714cb01183c118161ef7a8bdddd3ebd30378412c9964c8a3cb2377c5ad",
+          "characters": 11
+        },
+        {
+          "tag": "sec",
+          "id": "FPar6",
+          "heading": "Funding",
+          "text_sha256": "887ca1ffd14a2d102156c1ef801c91a5e604927628c154511ebd3d234020232f",
+          "characters": 39
+        },
+        {
+          "tag": "sec",
+          "id": "FPar9",
+          "heading": "Competing interests",
+          "text_sha256": "e946fd8ecdbe41de89cdf188ca8105372e0947c2adf8e39092e181fd79954e1a",
+          "characters": 129
+        }
+      ],
+      "license_candidates": [
+        {
+          "license-type": "OpenAccess"
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42435808%2C29210520%2C28698916%2C30753625%2C25646337%2C34543432%2C28237085%2C28029926%2C33506965%2C37696621%2C39196551%2C30181143%2C30418579%2C24111502%2C41771441%2C21353220%2C30513445%2C30771607%2C12600867%2C19939985%2C34151973%2C9605804%2C32651998%2C28115667%2C31618430%2C41488590%2C19696205%2C32692805%2C38417549%2C28615372%2C41831611%2C33668050%2C36925072%2C30161206%2C28623904%2C33693757%2C27918586%2C20120792%2C27281806%2C20715595%2C27604770%2C21807696%2C34543890%2C26262896%2C36074245%2C25926416%2C26303808%2C41725074%2C42941376%2C34768563%2C41073992%2C33006501%2C29117764%2C22398174%2C43020746%2C40197635%2C41813052%2C41540240%2C28044049%2C29030386%2C32203234%2C30111722%2C28242860%2C30101329%2C28576897%2C39821586%2C42276953%2C29855271%2C42103157%2C39899612%2C26348751%2C41092685%2C40454163%2C29258549%2C41010522%2C42054043%2C42452940%2C42428974%2C35005038%2C39607079%2C41585845%2C17391562%2C34218184%2C36007302%2C29751442%2C37121346%2C34225757%2C42431301%2C36530934%2C38169488%2C37413928%2C38614630%2C42241937%2C42270650%2C37164515%2C37660633%2C41474812%2C39729872%2C42396264%2C35627403&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:36.823776+00:00",
+      "sha256": "e23351678bce8fee870ffdb023f97961c7f14507a014174071a7c538c6d283c8"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1186%2Fs12884-018-1828-8",
+      "retrieved_at": "2026-11-28T21:19:56.575030+00:00",
+      "sha256": "b6a5c97518e09d9e527882f7015aa0d85a07c4c4df9ff6700aa048bcda7e760d"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5984298/fullTextXML",
+      "retrieved_at": "2026-11-28T21:20:02.909983+00:00",
+      "sha256": "8b0d93ee6143c5e96fda049945593644cd45c69a2cae7809a96070383d4dd3a4"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

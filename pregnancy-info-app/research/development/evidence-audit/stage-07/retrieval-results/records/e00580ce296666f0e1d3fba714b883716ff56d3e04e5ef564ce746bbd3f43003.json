@@ -1,0 +1,67 @@
+{
+  "key": "doi:10.1007/s10648-018-9456-4",
+  "record_ids": [
+    "UX06"
+  ],
+  "retrieved_at": "2026-11-28T22:56:35.211464+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": null,
+    "crossref": {
+      "DOI": "10.1007/s10648-018-9456-4",
+      "title": [
+        "A Meta-analysis of the Segmenting Effect"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                1,
+                4
+              ]
+            ],
+            "date-time": "2019-01-04T00:00:00Z",
+            "timestamp": 1546560000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            1,
+            4
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1007%2Fs10648-018-9456-4%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:56:45.076864+00:00",
+      "sha256": "892718c3bd14c25a0708fcd131ee2fd6c9bc439806c94b915d222a0f4f25475e",
+      "error": "no unique exact match"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1007%2Fs10648-018-9456-4",
+      "retrieved_at": "2026-11-28T22:56:45.665811+00:00",
+      "sha256": "c091ef188f5f174ec068d1ea7f90b9792b300dd7c4ff7543bdbaafb99414b19c"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

@@ -1,0 +1,139 @@
+{
+  "key": "pmid:36959588",
+  "record_ids": [
+    "TH2-002"
+  ],
+  "retrieved_at": "2026-11-28T21:33:50.899064+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "36959588",
+      "title": "Sociocultural practices and beliefs during pregnancy, childbirth, and postpartum among indigenous pastoralist women of reproductive age in Manyara, Tanzania: a descriptive qualitative study.",
+      "ids": {
+        "pubmed": "36959588",
+        "pmc": "PMC10035110",
+        "doi": "10.1186/s12905-023-02277-4",
+        "pii": "10.1186/s12905-023-02277-4"
+      },
+      "publication_types": [
+        "Journal Article"
+      ],
+      "grants": [],
+      "coi_statement": "The authors declare that they have no competing interests.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of Nursing Management and Education, School of Nursing and Public Health, University of Dodoma, Dodoma, Tanzania.",
+        "Department of Community Health Nursing, School of Nursing, Muhimbili University of Health and Allied Sciences, Dar es Salaam, Tanzania. pendostellam@gmail.com.",
+        "Department of Nursing Management, School of Nursing, Muhimbili University of Health and Allied Sciences, Dar es Salaam, Tanzania.",
+        "Department of Public Health, School of Nursing and Public Health, University of Dodoma, Dodoma, Tanzania."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1186/s12905-023-02277-4",
+      "title": [
+        "Sociocultural practices and beliefs during pregnancy, childbirth, and postpartum among indigenous pastoralist women of reproductive age in Manyara, Tanzania: a descriptive qualitative study"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {
+        "has-preprint": [
+          {
+            "id-type": "doi",
+            "id": "10.21203/rs.3.rs-2381795/v1",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                3,
+                23
+              ]
+            ],
+            "date-time": "2023-03-23T00:00:00Z",
+            "timestamp": 1679529600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                3,
+                23
+              ]
+            ],
+            "date-time": "2023-03-23T00:00:00Z",
+            "timestamp": 1679529600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            3,
+            23
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC10035110",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "notes2",
+          "heading": "Funding",
+          "text_sha256": "55ceddf8412b1a30a0d17b3fb5dc793c4f975f22bc1f1531538ca8c7cfdfee52",
+          "characters": 111
+        },
+        {
+          "tag": "sec",
+          "id": "FPar4",
+          "heading": "Competing interests",
+          "text_sha256": "4fc578c51b0796c054db49930f168dacf7c72566a6e2842f192a946bc393ae95",
+          "characters": 77
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30636636%2C32725809%2C35815097%2C42027115%2C32412417%2C39352942%2C42808599%2C33782086%2C36866469%2C41578268%2C42491974%2C26241428%2C38636537%2C42269702%2C41736089%2C34551744%2C43052803%2C41732926%2C25660465%2C31810217%2C40269899%2C38886787%2C36959588%2C16901666%2C29624949%2C36521900%2C19367345%2C21705765%2C37082394%2C12424164%2C19919700%2C40750871%2C29661239%2C24742223%2C19248648%2C41034748%2C19135261%2C37903136%2C38379023%2C16977638%2C27018256%2C39153470%2C20047722%2C36054950%2C37659150%2C36797354%2C21569234%2C34192598%2C25449451%2C19737413%2C33450288%2C16419446%2C34429308%2C21040536%2C36332962%2C37645589%2C12342712%2C42270156%2C33119079%2C27456151%2C25116652%2C26167656%2C36927859%2C41593435%2C26182983%2C34261513%2C42158244%2C30998436%2C9313183%2C41439093%2C42958690%2C43069103%2C32581815%2C41519415%2C39515097%2C31734622%2C12186200%2C17985826%2C36409192%2C12113324%2C26551528%2C15781099%2C18310201%2C38423547%2C33791313%2C32726727%2C23132403%2C31060983%2C36189713%2C35038990%2C34949629%2C29524774%2C9037932%2C36069564%2C32524605%2C8844924%2C29973241%2C39293822%2C36813231%2C22706624&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:38.313946+00:00",
+      "sha256": "89db8e74dfd375efd9331cc460eeb2572f8456f8f3c9baab488973362a0b932f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1186%2Fs12905-023-02277-4",
+      "retrieved_at": "2026-11-28T21:33:51.556270+00:00",
+      "sha256": "73bc0e14836903bfb41fef48c0639b6d374080333db4465b4154238b59041ba8"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10035110/fullTextXML",
+      "retrieved_at": "2026-11-28T21:34:00.410468+00:00",
+      "sha256": "4f64ae81880979c56b7bed77830d61e46ad1453170c7bbedb07fecdbc8994dec"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

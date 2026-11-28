@@ -1,0 +1,140 @@
+{
+  "key": "doi:10.1136/bmj-2022-071075",
+  "record_ids": [
+    "P1-05"
+  ],
+  "retrieved_at": "2026-11-28T22:04:20.006117+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "36792145",
+      "pmcid": "PMC9930154",
+      "doi": "10.1136/bmj-2022-071075",
+      "title": "Health and nutrition claims for infant formula: international cross sectional survey.",
+      "authorString": "Cheung KY, Petrou L, Helfer B, Porubayeva E, Dolgikh E, Ali S, Ali I, Archibald-Durham L, Brockway MM, Bugaeva P, Chooniedass R, Comberiati P, Cortés-Macías E, D'Elios S, Feketea G, Hsu P, Kana MA, Kriulina T, Kunii Y, Madaki C, Omer R, Peroni D, Prokofiev J, Simpson MR, Shimojo N, Siziba LP, Genuneit J, Thakor S, Waris M, Yuan Q, Zaman S, Young BE, Bugos B, Greenhawt M, Levin ME, Zheng J, Boyle RJ, Munblit D.",
+      "pubYear": "2023",
+      "isOpenAccess": "Y",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": null,
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5209-9733"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9652-6856"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4773-252X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4793-3129"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5766-7610"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7902-1562"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2439-7981"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2763-6343"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "36792116",
+            "reference": "BMJ. 2023 Feb 15;380:310. doi: 10.1136/bmj.p310",
+            "type": "Comment in",
+            "orderIn": 1
+          }
+        ]
+      }
+    },
+    "crossref": {
+      "DOI": "10.1136/bmj-2022-071075",
+      "title": [
+        "Health and nutrition claims for infant formula: international cross sectional survey"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                2,
+                15
+              ]
+            ],
+            "date-time": "2023-02-15T00:00:00Z",
+            "timestamp": 1676419200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            2,
+            15
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC9930154",
+      "disclosure_section_candidates": [],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1136%2Fbmj-2022-071075%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:04:25.165019+00:00",
+      "sha256": "baf10881e78c561e744488431d59d9efdac357d007f21f2a066b6c0bc5e42811"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1136%2Fbmj-2022-071075",
+      "retrieved_at": "2026-11-28T22:04:25.761559+00:00",
+      "sha256": "0e35327f73c8f266f51a2442f9353211da9504386e22b0ca6de1cbdb426ca4d2"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9930154/fullTextXML",
+      "retrieved_at": "2026-11-28T22:04:41.683778+00:00",
+      "sha256": "0cb65699dc4614c3eaf2e0169180a4777e998e48bf6ddad7c8c344c7c0732402"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

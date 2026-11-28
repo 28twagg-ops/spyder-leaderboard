@@ -1,0 +1,108 @@
+{
+  "key": "pmid:38091329",
+  "record_ids": [
+    "P7-49"
+  ],
+  "retrieved_at": "2026-11-28T23:11:09.943166+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "38091329",
+      "title": "The effectiveness of mother-led infant massage on symptoms of maternal postnatal depression: A systematic review.",
+      "ids": {
+        "pubmed": "38091329",
+        "pmc": "PMC10718423",
+        "doi": "10.1371/journal.pone.0294156",
+        "pii": "PONE-D-23-16809"
+      },
+      "publication_types": [
+        "Systematic Review",
+        "Journal Article"
+      ],
+      "grants": [],
+      "coi_statement": "The author(s) have declared no competing interests.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of Nursing and Midwifery, University of Limerick, Limerick, Ireland.",
+        "Department of Nursing and Midwifery, University of Limerick, Limerick, Ireland.",
+        "Department of Nursing and Midwifery, University of Limerick, Limerick, Ireland."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1371/journal.pone.0294156",
+      "title": [
+        "The effectiveness of mother-led infant massage on symptoms of maternal postnatal depression: A systematic review"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                12,
+                13
+              ]
+            ],
+            "date-time": "2023-12-13T00:00:00Z",
+            "timestamp": 1702425600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            12,
+            13
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC10718423",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "funding-statement1",
+          "heading": "Funding Statement",
+          "text_sha256": "7eba5401a71fc4e23c5aa76d98df92f232e3f87f951f2ef96ad8bc680cb07445",
+          "characters": 74
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16002379%2C21507776%2C16451864%2C25861095%2C26694022%2C33778349%2C40847085%2C36706898%2C42034152%2C35816333%2C40132438%2C38331533%2C21450549%2C23443238%2C26947464%2C16256977%2C33395930%2C37128027%2C39692326%2C41761215%2C35730943%2C30213473%2C36214599%2C38169489%2C39500369%2C41480069%2C41686766%2C23411620%2C41875434%2C30927411%2C41386450%2C42494870%2C40724308%2C40500396%2C41740971%2C38452322%2C43060992%2C25444531%2C41007111%2C39211929%2C38091329%2C34186487%2C37327780%2C37074174%2C42666712%2C42026527&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:43.294412+00:00",
+      "sha256": "8005be893f8bb91ce9a104804376b9b68072139e94085a6afebdc724f72e2c4f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1371%2Fjournal.pone.0294156",
+      "retrieved_at": "2026-11-28T23:11:10.570205+00:00",
+      "sha256": "9fde6da3abad6ab28a7916e26611c864bc270468c47b3f83c3bd72390602d39c"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10718423/fullTextXML",
+      "retrieved_at": "2026-11-28T23:11:15.810444+00:00",
+      "sha256": "f796bbc47bb26e8b7f40fe10e686f0df9e5f77fab944a956403534e7e7c5c6dc"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

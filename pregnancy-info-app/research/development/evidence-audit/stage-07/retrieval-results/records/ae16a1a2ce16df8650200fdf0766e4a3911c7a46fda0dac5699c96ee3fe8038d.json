@@ -1,0 +1,71 @@
+{
+  "key": "doi:10.3390/cosmetics12020079",
+  "record_ids": [
+    "S014"
+  ],
+  "retrieved_at": "2026-11-28T22:20:09.409935+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": null,
+    "crossref": {
+      "DOI": "10.3390/cosmetics12020079",
+      "title": [
+        "The Oral Intake of Specific Bovine-Derived Bioactive Collagen Peptides Has a Stimulatory Effect on Dermal Matrix Synthesis and Improves Various Clinical Skin Parameters"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "name": "GELITA GmbH"
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                4,
+                14
+              ]
+            ],
+            "date-time": "2025-04-14T00:00:00Z",
+            "timestamp": 1744588800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            4,
+            14
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.3390%2Fcosmetics12020079%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:20:22.466466+00:00",
+      "sha256": "14caccfcbad3bf001d8020c17b3fc8d21da0cfdbff10c779197e74a3efc5a75b",
+      "error": "no unique exact match"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.3390%2Fcosmetics12020079",
+      "retrieved_at": "2026-11-28T22:20:23.084915+00:00",
+      "sha256": "7be144998715eb67155f66c8109de6c0c99e481f4518d96d1235e778d4cbcd07"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

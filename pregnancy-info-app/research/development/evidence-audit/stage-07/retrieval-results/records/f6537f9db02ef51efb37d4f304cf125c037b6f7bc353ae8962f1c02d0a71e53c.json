@@ -1,0 +1,97 @@
+{
+  "key": "pmid:19367345",
+  "record_ids": [
+    "TH2-013"
+  ],
+  "retrieved_at": "2026-11-28T21:34:35.993247+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "19367345",
+      "title": "The sources of Eucharius Rösslin's 'Rosegarden for pregnant women and midwives' (1513).",
+      "ids": {
+        "pubmed": "19367345",
+        "pmc": "PMC2668903",
+        "doi": "10.1017/s0025727300000193"
+      },
+      "publication_types": [
+        "Biography",
+        "Historical Article",
+        "Journal Article"
+      ],
+      "grants": [
+        {
+          "id": "",
+          "agency": "Wellcome Trust",
+          "country": "United Kingdom"
+        }
+      ],
+      "coi_statement": null,
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of History, Box 874302, Arizona State University Tempe, AZ 85287-4302, USA. monica.green@asu.edu"
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1017/s0025727300000193",
+      "title": [
+        "The Sources of Eucharius Rösslin's ‘Rosegarden for Pregnant Women and Midwives’ (1513)"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                12,
+                7
+              ]
+            ],
+            "date-time": "2011-12-07T00:00:00Z",
+            "timestamp": 1323216000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 980,
+          "URL": "https://www.cambridge.org/core/terms"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2009,
+            4
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30636636%2C32725809%2C35815097%2C42027115%2C32412417%2C39352942%2C42808599%2C33782086%2C36866469%2C41578268%2C42491974%2C26241428%2C38636537%2C42269702%2C41736089%2C34551744%2C43052803%2C41732926%2C25660465%2C31810217%2C40269899%2C38886787%2C36959588%2C16901666%2C29624949%2C36521900%2C19367345%2C21705765%2C37082394%2C12424164%2C19919700%2C40750871%2C29661239%2C24742223%2C19248648%2C41034748%2C19135261%2C37903136%2C38379023%2C16977638%2C27018256%2C39153470%2C20047722%2C36054950%2C37659150%2C36797354%2C21569234%2C34192598%2C25449451%2C19737413%2C33450288%2C16419446%2C34429308%2C21040536%2C36332962%2C37645589%2C12342712%2C42270156%2C33119079%2C27456151%2C25116652%2C26167656%2C36927859%2C41593435%2C26182983%2C34261513%2C42158244%2C30998436%2C9313183%2C41439093%2C42958690%2C43069103%2C32581815%2C41519415%2C39515097%2C31734622%2C12186200%2C17985826%2C36409192%2C12113324%2C26551528%2C15781099%2C18310201%2C38423547%2C33791313%2C32726727%2C23132403%2C31060983%2C36189713%2C35038990%2C34949629%2C29524774%2C9037932%2C36069564%2C32524605%2C8844924%2C29973241%2C39293822%2C36813231%2C22706624&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:38.313946+00:00",
+      "sha256": "89db8e74dfd375efd9331cc460eeb2572f8456f8f3c9baab488973362a0b932f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1017%2Fs0025727300000193",
+      "retrieved_at": "2026-11-28T21:34:36.610684+00:00",
+      "sha256": "0fa17b0b2da764003a4440f5ba626e7c0e31a52d309162f0c838e8004b4506ee"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2668903/fullTextXML",
+      "retrieved_at": "2026-11-28T21:35:21.533868+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

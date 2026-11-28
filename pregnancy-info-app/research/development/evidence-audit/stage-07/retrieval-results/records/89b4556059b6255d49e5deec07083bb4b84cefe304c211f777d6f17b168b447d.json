@@ -1,0 +1,169 @@
+{
+  "key": "pmid:27444208",
+  "record_ids": [
+    "CS5-022"
+  ],
+  "retrieved_at": "2026-11-28T20:19:07.722520+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "27444208",
+      "title": "Vaginal progesterone decreases preterm birth ≤ 34 weeks of gestation in women with a singleton pregnancy and a short cervix: an updated meta-analysis including data from the OPPTIMUM study.",
+      "ids": {
+        "pubmed": "27444208",
+        "pmc": "PMC5053235",
+        "doi": "10.1002/uog.15953"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Systematic Review"
+      ],
+      "grants": [],
+      "coi_statement": null,
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Perinatology Research Branch, Program for Perinatal Research and Obstetrics, Division of Intramural Research, Eunice Kennedy Shriver National Institute of Child Health and Human Development, National Institutes of Health, Department of Health and Human Services, Bethesda, MD and Detroit, MI, USA. romeror@mail.nih.gov.",
+        "Department of Obstetrics and Gynecology, University of Michigan, Ann Arbor, MI, USA. romeror@mail.nih.gov.",
+        "Department of Epidemiology and Biostatistics, Michigan State University, East Lansing, MI, USA. romeror@mail.nih.gov.",
+        "Center for Molecular Medicine and Genetics, Wayne State University, Detroit, MI, USA. romeror@mail.nih.gov.",
+        "Harris Birthright Research Centre for Fetal Medicine, King's College Hospital, London, UK.",
+        "Perinatology Research Branch, Program for Perinatal Research and Obstetrics, Division of Intramural Research, Eunice Kennedy Shriver National Institute of Child Health and Human Development, National Institutes of Health, Department of Health and Human Services, Bethesda, MD and Detroit, MI, USA.",
+        "Department of Obstetrics and Gynecology, University of Kentucky, Lexington, KY, USA.",
+        "Department of Obstetrics and Gynecology, Zeynep Kamil Women and Children Diseases Education and Research Hospital, Uskudar, Istanbul, Turkey.",
+        "Departamento de Obstetrícia e Ginecologia, Hospital do Servidor Publico Estadual 'Francisco Morato de Oliveira' and School of Medicine, University of São Paulo, São Paulo, Brazil.",
+        "Center for Biomedical Research, Population Council, New York, NY, USA.",
+        "Perinatology Research Branch, Program for Perinatal Research and Obstetrics, Division of Intramural Research, Eunice Kennedy Shriver National Institute of Child Health and Human Development, National Institutes of Health, Department of Health and Human Services, Bethesda, MD and Detroit, MI, USA.",
+        "Department of Obstetrics and Gynecology, Wayne State University School of Medicine, Detroit, MI, USA."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1002/uog.15953",
+      "title": [
+        "Vaginal progesterone decreases preterm birth ≤ 34 weeks of gestation in women with a singleton pregnancy and a short cervix: an updated meta‐analysis including data from the\n            <scp>OPPTIMUM</scp>\n            study"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100000002",
+          "name": "National Institutes of Health",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100000002",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                7,
+                19
+              ]
+            ],
+            "date-time": "2016-07-19T00:00:00Z",
+            "timestamp": 1468886400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                7,
+                19
+              ]
+            ],
+            "date-time": "2016-07-19T00:00:00Z",
+            "timestamp": 1468886400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2016,
+            7,
+            19
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC5053235",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "eda2d5f61a1c91b2a9b2537db3e82878a303b79aaebf32009bd43d42afc8cb6c",
+          "characters": 114
+        },
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "de7d5a3bf89e34b5683ae2631ff3d7b16957d7de0e836696a78ddd533918219b",
+          "characters": 29
+        },
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "77f4c161d1fbca7d0bcdd63c1f525bb916be7251a54ad5ef2355f4405a844c1d",
+          "characters": 39
+        },
+        {
+          "tag": "sec",
+          "id": "uog15953-sec-0022",
+          "heading": "Disclosures",
+          "text_sha256": "5f4b1efe8895e0c0e62efe85d27dd42de8c5fc3b6b65d5fe2e5a396d860c227e",
+          "characters": 628
+        }
+      ],
+      "license_candidates": [
+        {
+          "license-type": "creativeCommonsBy-nc-nd"
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30005170%2C34383914%2C27225316%2C30696573%2C37080296%2C26165398%2C26921136%2C29945711%2C38471724%2C37490086%2C32023372%2C30528218%2C40665107%2C38236281%2C36936217%2C26813209%2C41204244%2C28276151%2C40334982%2C29260226%2C40535465%2C27444208%2C20091317%2C24690625%2C28940481%2C32102827%2C30269876%2C33315632%2C33294117%2C26840133%2C40792481%2C36440058%2C29439395%2C28657417%2C42371637%2C42773841%2C11165579%2C38592388%2C19054529%2C42660286%2C41207796%2C16616557%2C12481955%2C40898607%2C11843784%2C29355951%2C42500177%2C38298660%2C39214380%2C21529757%2C16521674%2C20207239%2C40509803%2C14995919%2C26365330%2C8008533%2C23158465%2C33874955%2C33990364%2C21121927%2C36717966%2C11159288%2C34555257%2C19691620%2C22365343%2C26044853%2C34617008%2C28158597%2C37119443%2C24947281%2C31856928%2C19808634%2C27631535%2C12396997%2C33227646%2C26165396%2C34578873%2C42494300%2C23083673%2C29415330%2C24522442%2C41494781%2C27935767%2C37844331%2C43012372%2C35871956%2C18458209%2C34962672%2C28324081%2C1677062%2C38197817%2C38447676%2C30659070%2C34308309%2C42848825%2C24642205%2C29800212%2C33040570%2C29279326%2C27809380&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:29.290717+00:00",
+      "sha256": "4d070c0ddf74ed3878091d7e5282f313c49d0dfdf5c87573b8414252d8d272cc"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1002%2Fuog.15953",
+      "retrieved_at": "2026-11-28T20:19:08.345443+00:00",
+      "sha256": "3f251439a27c7a1104b076760e7c846ea73316bc421577ae98ddc7d073218876"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5053235/fullTextXML",
+      "retrieved_at": "2026-11-28T20:19:18.044446+00:00",
+      "sha256": "220efe38749f8e4244175828866558da6f4b001c6828b3497abbc00771510156"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

@@ -1,0 +1,49 @@
+{
+  "key": "doi:10.1097/jwh.0000000000000236",
+  "record_ids": [
+    "S135"
+  ],
+  "retrieved_at": "2026-11-28T22:37:07.442664+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": null,
+    "crossref": {
+      "DOI": "10.1097/jwh.0000000000000236",
+      "title": [
+        "Clinical Practice Guidelines for Pelvic Girdle Pain in the Postpartum Population"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1097%2Fjwh.0000000000000236%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:37:08.380761+00:00",
+      "sha256": "e8f4509ff0adb3cbc912e903bcdf20f22f7bd4a90533e09e4b78388dfded5363",
+      "error": "no unique exact match"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1097%2Fjwh.0000000000000236",
+      "retrieved_at": "2026-11-28T22:37:09.062535+00:00",
+      "sha256": "5ca9221c8c3cb4289228190070758857059254c7a2512b389a749982154c5b45"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

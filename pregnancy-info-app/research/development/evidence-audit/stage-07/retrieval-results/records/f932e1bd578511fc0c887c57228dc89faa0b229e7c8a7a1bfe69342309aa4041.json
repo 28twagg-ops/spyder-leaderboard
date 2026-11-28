@@ -1,0 +1,156 @@
+{
+  "key": "doi:10.3758/s13423-024-02615-z",
+  "record_ids": [
+    "UX15"
+  ],
+  "retrieved_at": "2026-11-28T22:56:46.887462+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "39806242",
+      "pmcid": "PMC12325498",
+      "doi": "10.3758/s13423-024-02615-z",
+      "title": "Do we feel colours? A systematic review of 128 years of psychological research linking colours and emotions.",
+      "authorString": "Jonauskaite D, Mohr C.",
+      "pubYear": "2025",
+      "isOpenAccess": "Y",
+      "pubTypeList": {
+        "pubType": [
+          "Systematic Review",
+          "review-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Swiss National Science Foundation",
+            "grantId": "182138",
+            "orderIn": 0
+          },
+          {
+            "agency": "University of Lausanne",
+            "orderIn": 0
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3720-7115"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7513-9766"
+          }
+        ]
+      },
+      "commentCorrectionList": null
+    },
+    "crossref": {
+      "DOI": "10.3758/s13423-024-02615-z",
+      "title": [
+        "Do we feel colours? A systematic review of 128 years of psychological research linking colours and emotions"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/501100006390",
+          "name": "University of Lausanne",
+          "doi-asserted-by": "crossref",
+          "id": [
+            {
+              "id": "10.13039/501100006390",
+              "id-type": "DOI",
+              "asserted-by": "crossref"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                1,
+                13
+              ]
+            ],
+            "date-time": "2025-01-13T00:00:00Z",
+            "timestamp": 1736726400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                1,
+                13
+              ]
+            ],
+            "date-time": "2025-01-13T00:00:00Z",
+            "timestamp": 1736726400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            1,
+            13
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC12325498",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "784ddd05101cd02d83ee0f79c55672e49bbbc402b7a1b037898bc5cd30a0946b",
+          "characters": 76
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.3758%2Fs13423-024-02615-z%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:57:07.921114+00:00",
+      "sha256": "d3449a2957b20f658a7b8a9fbd3828338ba9db187decfa681690193e387e774d"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.3758%2Fs13423-024-02615-z",
+      "retrieved_at": "2026-11-28T22:57:08.538588+00:00",
+      "sha256": "d11a7daec43ec1e380d0ef8e172a804ca4de920c3ff99ed294de56350b1568b2"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12325498/fullTextXML",
+      "retrieved_at": "2026-11-28T22:57:10.626906+00:00",
+      "sha256": "18a6025a1f0c5bff61e2c4906f581b834b4a27e22fa931daf0b45fa0762199e8"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

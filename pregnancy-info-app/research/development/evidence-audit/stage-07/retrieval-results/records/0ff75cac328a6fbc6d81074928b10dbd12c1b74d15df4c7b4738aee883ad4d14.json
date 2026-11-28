@@ -1,0 +1,187 @@
+{
+  "key": "pmid:22425198",
+  "record_ids": [
+    "S049"
+  ],
+  "retrieved_at": "2026-11-28T22:23:44.138265+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "22425198",
+      "title": "A prospective cohort study of physical activity and time to pregnancy.",
+      "ids": {
+        "pubmed": "22425198",
+        "mid": "NIHMS360162",
+        "pmc": "PMC3340509",
+        "doi": "10.1016/j.fertnstert.2012.02.025",
+        "pii": "S0015-0282(12)00259-2"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [
+        {
+          "id": "R21 HD050264",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "R21-050264",
+          "agency": "PHS HHS",
+          "country": "United States"
+        }
+      ],
+      "coi_statement": "We have no conflicts of interest to declare.",
+      "integrity_links": [
+        {
+          "type": "CommentIn",
+          "pmid": "22950105",
+          "source": "Sportverletz Sportschaden. 2012 Jun;26(2):62."
+        }
+      ],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of Epidemiology, Boston University School of Public Health, Boston, Massachusetts, USA. lwise@bu.edu"
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1016/j.fertnstert.2012.02.025",
+      "title": [
+        "A prospective cohort study of physical activity and time to pregnancy"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100008392",
+          "name": "Sundhed og Sygdom, Det Frie Forskningsråd",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "271-07-0338"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "271-07-0338"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100008392",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000071",
+          "name": "National Institute of Child Health and Human Development",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "R21-050264"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "R21-050264"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000071",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2012,
+                5,
+                1
+              ]
+            ],
+            "date-time": "2012-05-01T00:00:00Z",
+            "timestamp": 1335830400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2012,
+                5,
+                1
+              ]
+            ],
+            "date-time": "2012-05-01T00:00:00Z",
+            "timestamp": 1335830400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                5,
+                27
+              ]
+            ],
+            "date-time": "2022-05-27T00:00:00Z",
+            "timestamp": 1653609600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 3678,
+          "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2012,
+            5
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40324552%2C43047302%2C43047141%2C19083576%2C37286390%2C39694630%2C41995773%2C41006087%2C32282525%2C40139673%2C23633325%2C15778231%2C18947338%2C39793406%2C32427792%2C11835115%2C17567299%2C38323220%2C39666696%2C33970913%2C30737957%2C26720437%2C39102255%2C32202633%2C23980148%2C24205353%2C23134891%2C35168196%2C31749301%2C36582056%2C24947106%2C27342433%2C32371428%2C16817682%2C30224365%2C37448202%2C42374462%2C40965861%2C31509674%2C39145520%2C39209303%2C29030199%2C25255817%2C34559686%2C22863639%2C23237514%2C24731892%2C19793585%2C19291041%2C37432180%2C23949208%2C26362110%2C36547800%2C30618025%2C38820425%2C34796595%2C39516426%2C28560300%2C33411130%2C22148016%2C24612027%2C7956336%2C40489856%2C29351646%2C41771244%2C34595502%2C33993065%2C39780504%2C26892694%2C33471362%2C31642725%2C38037580%2C38340172%2C20354434%2C29049351%2C19692299%2C34511096%2C22425198%2C35041662%2C33914901%2C29648647%2C28854715%2C27125230%2C37719091%2C27192672%2C30337460%2C34928300%2C32217980%2C41691192%2C42707116%2C28724518%2C31477075%2C42483283%2C38148108%2C38191239%2C38864285%2C12576255%2C36418566%2C24983687%2C34936023&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:40.953871+00:00",
+      "sha256": "355706fb14998ecc1eabe585ee6e0807b50169f2bbb720bb97c75b2045247f3f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1016%2Fj.fertnstert.2012.02.025",
+      "retrieved_at": "2026-11-28T22:23:44.745720+00:00",
+      "sha256": "1733052e8f61e3e2ee026afbf6938d0b43905e207a1a973a4fb34d92c9cb5e12"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3340509/fullTextXML",
+      "retrieved_at": "2026-11-28T22:24:14.858384+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

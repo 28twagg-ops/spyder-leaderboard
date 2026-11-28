@@ -1,0 +1,116 @@
+{
+  "key": "pmid:34595502",
+  "record_ids": [
+    "S035"
+  ],
+  "retrieved_at": "2026-11-28T22:21:58.576892+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "34595502",
+      "title": "European Hernia Society guidelines on management of rectus diastasis.",
+      "ids": {
+        "pubmed": "34595502",
+        "pmc": "PMC10364860",
+        "doi": "10.1093/bjs/znab128",
+        "pii": "6378260"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "grants": [],
+      "coi_statement": null,
+      "integrity_links": [
+        {
+          "type": "CommentIn",
+          "pmid": "34791061",
+          "source": "Br J Surg. 2022 Feb 1;109(2):e42. doi: 10.1093/bjs/znab393."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "34791089",
+          "source": "Br J Surg. 2022 Feb 1;109(2):e41. doi: 10.1093/bjs/znab392."
+        }
+      ],
+      "registry_candidates": [],
+      "affiliations": [
+        "General Surgery Unit, Fundación Alcorcón University Hospital, Rey Juan Carlos University, Alcorcón, Spain.",
+        "Department of Surgery, Gastro Unit, Herlev Hospital, Zealand University Hospital and University of Copenhagen, Copenhagen, Denmark.",
+        "General and Hepatopancreatobiliary Surgery and Liver Transplantation, Ghent University Hospital, Ghent, Belgium.",
+        "Department of General, Laparoscopic and Robotic Surgery, AORN dei Colli, Monaldi Hospital, Naples, Italy.",
+        "Abdominal Wall Surgery Unit, Val d'Hebrón University Hospital, Universidad Autónoma de Barcelona, Barcelona, Spain.",
+        "Surgery, Catharina Hospital, Eindhoven, the Netherlands.",
+        "Department of Plastic Surgery, The London Clinic and St Thomas' Hospital, London, UK.",
+        "Surgical Department, Skåne University Hospital Malmö, Lund University, Sweden."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1093/bjs/znab128",
+      "title": [
+        "European Hernia Society guidelines on management of rectus diastasis"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2021-10-01T00:00:00Z",
+            "timestamp": 1633046400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            10,
+            1
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC10364860",
+      "disclosure_section_candidates": [],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40324552%2C43047302%2C43047141%2C19083576%2C37286390%2C39694630%2C41995773%2C41006087%2C32282525%2C40139673%2C23633325%2C15778231%2C18947338%2C39793406%2C32427792%2C11835115%2C17567299%2C38323220%2C39666696%2C33970913%2C30737957%2C26720437%2C39102255%2C32202633%2C23980148%2C24205353%2C23134891%2C35168196%2C31749301%2C36582056%2C24947106%2C27342433%2C32371428%2C16817682%2C30224365%2C37448202%2C42374462%2C40965861%2C31509674%2C39145520%2C39209303%2C29030199%2C25255817%2C34559686%2C22863639%2C23237514%2C24731892%2C19793585%2C19291041%2C37432180%2C23949208%2C26362110%2C36547800%2C30618025%2C38820425%2C34796595%2C39516426%2C28560300%2C33411130%2C22148016%2C24612027%2C7956336%2C40489856%2C29351646%2C41771244%2C34595502%2C33993065%2C39780504%2C26892694%2C33471362%2C31642725%2C38037580%2C38340172%2C20354434%2C29049351%2C19692299%2C34511096%2C22425198%2C35041662%2C33914901%2C29648647%2C28854715%2C27125230%2C37719091%2C27192672%2C30337460%2C34928300%2C32217980%2C41691192%2C42707116%2C28724518%2C31477075%2C42483283%2C38148108%2C38191239%2C38864285%2C12576255%2C36418566%2C24983687%2C34936023&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:40.953871+00:00",
+      "sha256": "355706fb14998ecc1eabe585ee6e0807b50169f2bbb720bb97c75b2045247f3f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1093%2Fbjs%2Fznab128",
+      "retrieved_at": "2026-11-28T22:21:59.231208+00:00",
+      "sha256": "35ec0d0814914d5c34c702b856c783cbba571df2cbc12aded75814e2d3e09c3f"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10364860/fullTextXML",
+      "retrieved_at": "2026-11-28T22:22:10.384671+00:00",
+      "sha256": "cfba3f0b48e7deab27fe2be5b3fd0f99294ddc151aad2904d677455a84c2fadf"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

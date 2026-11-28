@@ -1,0 +1,178 @@
+{
+  "key": "pmid:39666696",
+  "record_ids": [
+    "P3-35",
+    "S031"
+  ],
+  "retrieved_at": "2026-11-28T22:15:47.834943+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "39666696",
+      "title": "Effect of hypopressive and conventional abdominal exercises on postpartum diastasis recti: A randomized controlled trial.",
+      "ids": {
+        "pubmed": "39666696",
+        "pmc": "PMC11637234",
+        "doi": "10.1371/journal.pone.0314274",
+        "pii": "PONE-D-24-26829"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "grants": [],
+      "coi_statement": "The authors have declared that no competing interests exist.",
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT05439668"
+      ],
+      "affiliations": [
+        "Faculty of Physical Therapy, Department on Functional Biology and Health Science, University of Vigo, Pontevedra, Spain.",
+        "Galicia Sur Health Research Institute, Clinical Physiotherapy Group, Vigo, Spain.",
+        "Faculty of Physical Therapy, Department on Functional Biology and Health Science, University of Vigo, Pontevedra, Spain.",
+        "Galicia Sur Health Research Institute, Clinical Physiotherapy Group, Vigo, Spain.",
+        "Faculty of Physical Therapy, Department on Functional Biology and Health Science, University of Vigo, Pontevedra, Spain.",
+        "Galicia Sur Health Research Institute, Clinical Physiotherapy Group, Vigo, Spain.",
+        "Faculty of Human Kinetics, Interdisciplinary Centre for the Study of Human Performance, Biomechanics and Functional Morphology Laboratory, University of Lisbon, Lisbon, Portugal."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1371/journal.pone.0314274",
+      "title": [
+        "Effect of hypopressive and conventional abdominal exercises on postpartum diastasis recti: A randomized controlled trial"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {
+        "has-part": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pone.0314274.g001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pone.0314274.g002",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pone.0314274.t001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pone.0314274.t002",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pone.0314274.s001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pone.0314274.s002",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pone.0314274.s003",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pone.0314274.s004",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pone.0314274.s005",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pone.0314274.s006",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pone.0314274.s007",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pone.0314274.s008",
+            "asserted-by": "subject"
+          }
+        ]
+      },
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                12,
+                12
+              ]
+            ],
+            "date-time": "2024-12-12T00:00:00Z",
+            "timestamp": 1733961600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            12,
+            12
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC11637234",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "79d05381f1155fcc0c89aa1a267f2a18af277c85b2df6879c40eeeaddde5d911",
+          "characters": 57
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40324552%2C43047302%2C43047141%2C19083576%2C37286390%2C39694630%2C41995773%2C41006087%2C32282525%2C40139673%2C23633325%2C15778231%2C18947338%2C39793406%2C32427792%2C11835115%2C17567299%2C38323220%2C39666696%2C33970913%2C30737957%2C26720437%2C39102255%2C32202633%2C23980148%2C24205353%2C23134891%2C35168196%2C31749301%2C36582056%2C24947106%2C27342433%2C32371428%2C16817682%2C30224365%2C37448202%2C42374462%2C40965861%2C31509674%2C39145520%2C39209303%2C29030199%2C25255817%2C34559686%2C22863639%2C23237514%2C24731892%2C19793585%2C19291041%2C37432180%2C23949208%2C26362110%2C36547800%2C30618025%2C38820425%2C34796595%2C39516426%2C28560300%2C33411130%2C22148016%2C24612027%2C7956336%2C40489856%2C29351646%2C41771244%2C34595502%2C33993065%2C39780504%2C26892694%2C33471362%2C31642725%2C38037580%2C38340172%2C20354434%2C29049351%2C19692299%2C34511096%2C22425198%2C35041662%2C33914901%2C29648647%2C28854715%2C27125230%2C37719091%2C27192672%2C30337460%2C34928300%2C32217980%2C41691192%2C42707116%2C28724518%2C31477075%2C42483283%2C38148108%2C38191239%2C38864285%2C12576255%2C36418566%2C24983687%2C34936023&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:40.953871+00:00",
+      "sha256": "355706fb14998ecc1eabe585ee6e0807b50169f2bbb720bb97c75b2045247f3f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1371%2Fjournal.pone.0314274",
+      "retrieved_at": "2026-11-28T22:15:48.436863+00:00",
+      "sha256": "5ab14929464a58f8f979face52a6a52844da9c69ba9e55d44e51a101ce8b3ea1"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11637234/fullTextXML",
+      "retrieved_at": "2026-11-28T22:15:55.408316+00:00",
+      "sha256": "c9f2cd11d0787f9139d5d0cec094a28a31cdcffb517991bd173b9b84e3a6be43"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

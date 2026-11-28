@@ -1,0 +1,305 @@
+{
+  "key": "pmid:42270650",
+  "record_ids": [
+    "I1-B04-012"
+  ],
+  "retrieved_at": "2026-11-28T21:24:03.239188+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "42270650",
+      "title": "Effects of cooking with liquefied petroleum gas versus biomass on hemoglobin concentrations in pregnant women: a pre-specified exploratory analysis of the HAPIN trial.",
+      "ids": {
+        "pubmed": "42270650",
+        "pmc": "PMC13402313",
+        "doi": "10.1038/s41467-026-74114-9",
+        "pii": "10.1038/s41467-026-74114-9"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "grants": [
+        {
+          "id": "UM1 HL134590",
+          "agency": "NHLBI NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "1UM1HL134590",
+          "agency": "U.S. Department of Health &amp; Human Services | National Institutes of Health (NIH)",
+          "country": ""
+        },
+        {
+          "id": "OPP1131279",
+          "agency": "Bill and Melinda Gates Foundation (Bill &amp; Melinda Gates Foundation)",
+          "country": ""
+        }
+      ],
+      "coi_statement": "Competing interests: The authors declare no competing interests.",
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT02944682"
+      ],
+      "affiliations": [
+        "Hubert Department of Global Health, Rollins School of Public Health, Emory University, Atlanta, GA, USA. sheela.sinharoy@emory.edu.",
+        "Division of Environmental Health Sciences, University of California at Berkeley, Berkeley, California, USA.",
+        "Division of Environmental Health Sciences, University of California at Berkeley, Berkeley, California, USA.",
+        "Population Health and Immunity Division, The Walter and Eliza Hall Institute (WEHI), Melbourne, Australia.",
+        "School of Nursing, University of California San Francisco, San Francisco, CA, USA.",
+        "Center for Health Studies, Universidad del Valle de Guatemala, Guatemala City, Guatemala.",
+        "Hubert Department of Global Health, Rollins School of Public Health, Emory University, Atlanta, GA, USA.",
+        "Public Health, Policy & Systems, University of Liverpool, Liverpool, United Kingdom.",
+        "Department of Environmental and Radiological Health Sciences, Colorado State University, Fort Collins, CO, USA.",
+        "Gangarosa Department of Environmental Health, Rollins School of Public Health, Emory University, Atlanta, GA, USA.",
+        "Department of Environmental Health Engineering, Sri Ramachandra Institute of Higher Education and Research, Chennai, Tamil Nadu, India.",
+        "Gangarosa Department of Environmental Health, Rollins School of Public Health, Emory University, Atlanta, GA, USA.",
+        "Department of Biostatistics and Bioinformatics, Rollins School of Public Health, Emory University, Atlanta, GA, USA.",
+        "Washington University School of Medicine, Washington University in St Louis, St Louis, MO, USA.",
+        "Department of Global Health and Population, Harvard T.H. Chan School of Public Health, Boston, MA, USA.",
+        "Gangarosa Department of Environmental Health, Rollins School of Public Health, Emory University, Atlanta, GA, USA.",
+        "Division of Pulmonary and Critical Care, School of Medicine, Johns Hopkins University, Baltimore, MD, USA.",
+        "Department of Environmental and Radiological Health Sciences, Colorado State University, Fort Collins, CO, USA.",
+        "Gangarosa Department of Environmental Health, Rollins School of Public Health, Emory University, Atlanta, GA, USA."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1038/s41467-026-74114-9",
+      "title": [
+        "Effects of cooking with liquefied petroleum gas versus biomass on hemoglobin concentrations in pregnant women: a pre-specified exploratory analysis of the HAPIN trial"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100000002",
+          "name": "U.S. Department of Health & Human Services | National Institutes of Health",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "1UM1HL134590"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "1UM1HL134590"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000002",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000002",
+          "name": "U.S. Department of Health & Human Services | National Institutes of Health",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "1UM1HL134590"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "1UM1HL134590"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000002",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000002",
+          "name": "U.S. Department of Health & Human Services | National Institutes of Health",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "1UM1HL134590"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "1UM1HL134590"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000002",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000865",
+          "name": "Bill and Melinda Gates Foundation",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "OPP1131279"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "OPP1131279"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000865",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000865",
+          "name": "Bill and Melinda Gates Foundation",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "OPP1131279"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "OPP1131279"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000865",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000865",
+          "name": "Bill and Melinda Gates Foundation",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "OPP1131279"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "OPP1131279"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000865",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                10
+              ]
+            ],
+            "date-time": "2026-06-10T00:00:00Z",
+            "timestamp": 1781049600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                7,
+                27
+              ]
+            ],
+            "date-time": "2026-07-27T00:00:00Z",
+            "timestamp": 1785110400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 47,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            10
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC13402313",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "e8f3c17bd63509065577226c88602c6b6c7f03a8feae5125ff6e927463e8f0a5",
+          "characters": 195
+        },
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "0ca888ccc691748ab476cd76b9d1504a3f85cdc0ed252ca46740873b68bdf284",
+          "characters": 176
+        },
+        {
+          "tag": "sec",
+          "id": "Sec15",
+          "heading": "Role of the funding source",
+          "text_sha256": "2c3be6f4ba297d7ad04560fc06b9c91dbd18e25da375c81aa104e059ba11b1bc",
+          "characters": 219
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42435808%2C29210520%2C28698916%2C30753625%2C25646337%2C34543432%2C28237085%2C28029926%2C33506965%2C37696621%2C39196551%2C30181143%2C30418579%2C24111502%2C41771441%2C21353220%2C30513445%2C30771607%2C12600867%2C19939985%2C34151973%2C9605804%2C32651998%2C28115667%2C31618430%2C41488590%2C19696205%2C32692805%2C38417549%2C28615372%2C41831611%2C33668050%2C36925072%2C30161206%2C28623904%2C33693757%2C27918586%2C20120792%2C27281806%2C20715595%2C27604770%2C21807696%2C34543890%2C26262896%2C36074245%2C25926416%2C26303808%2C41725074%2C42941376%2C34768563%2C41073992%2C33006501%2C29117764%2C22398174%2C43020746%2C40197635%2C41813052%2C41540240%2C28044049%2C29030386%2C32203234%2C30111722%2C28242860%2C30101329%2C28576897%2C39821586%2C42276953%2C29855271%2C42103157%2C39899612%2C26348751%2C41092685%2C40454163%2C29258549%2C41010522%2C42054043%2C42452940%2C42428974%2C35005038%2C39607079%2C41585845%2C17391562%2C34218184%2C36007302%2C29751442%2C37121346%2C34225757%2C42431301%2C36530934%2C38169488%2C37413928%2C38614630%2C42241937%2C42270650%2C37164515%2C37660633%2C41474812%2C39729872%2C42396264%2C35627403&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:36.823776+00:00",
+      "sha256": "e23351678bce8fee870ffdb023f97961c7f14507a014174071a7c538c6d283c8"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1038%2Fs41467-026-74114-9",
+      "retrieved_at": "2026-11-28T21:24:03.897508+00:00",
+      "sha256": "32c8547bfac96f312e9f27f7478e33788e62ed74761a41a26b4adce4ef82af25"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13402313/fullTextXML",
+      "retrieved_at": "2026-11-28T21:24:08.926037+00:00",
+      "sha256": "77c350f8fad01fff3a4e9e517e0fef593451846d78ca13e02a5e44725c4c12aa"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

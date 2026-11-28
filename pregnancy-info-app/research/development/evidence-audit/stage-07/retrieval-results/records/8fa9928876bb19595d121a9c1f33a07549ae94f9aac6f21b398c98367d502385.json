@@ -1,0 +1,193 @@
+{
+  "key": "pmid:40847529",
+  "record_ids": [
+    "DR001"
+  ],
+  "retrieved_at": "2026-11-28T21:49:10.059632+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "40847529",
+      "title": "Preconception lifestyle interventions for women-a systematic review and meta-analysis of intervention characteristics and behaviour change techniques.",
+      "ids": {
+        "pubmed": "40847529",
+        "pmc": "PMC12766448",
+        "doi": "10.1093/humupd/dmaf021",
+        "pii": "8240099"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "grants": [
+        {
+          "id": "",
+          "agency": "Centre of Research Excellence Health in Preconception &amp; Pregnancy",
+          "country": ""
+        },
+        {
+          "id": "2009767",
+          "agency": "NHMRC",
+          "country": ""
+        },
+        {
+          "id": "GNT1176437",
+          "agency": "NHMRC",
+          "country": ""
+        }
+      ],
+      "coi_statement": "B.W.M. reports consultancy for Merck KGaA, Organon, and Norgine, travel support from Merck KGaA and holding stock from ObsEva. All other authors declare no conflict of interest.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Monash Centre for Health Research and Implementation, Monash University, Clayton, Australia.",
+        "Clinical and Health Sciences and Alliance for Research in Exercise, Nutrition and Activity (ARENA), University of South Australia, Adelaide, Australia.",
+        "School of Health, University of the Sunshine Coast, Sippy Downs, Australia.",
+        "Department of Nutrition, Dietetics & Food, Monash University, Notting Hill, Australia.",
+        "Monash Centre for Health Research and Implementation, Monash University, Clayton, Australia.",
+        "Monash Centre for Health Research and Implementation, Monash University, Clayton, Australia.",
+        "Monash Centre for Health Research and Implementation, Monash University, Clayton, Australia.",
+        "Monash Centre for Health Research and Implementation, Monash University, Clayton, Australia.",
+        "Monash Health, Clayton, Australia.",
+        "Monash Centre for Health Research and Implementation, Monash University, Clayton, Australia.",
+        "Monash Centre for Health Research and Implementation, Monash University, Clayton, Australia.",
+        "Department of Obstetrics and Gynaecology, Monash University, Clayton, Australia.",
+        "Robinson Research Institute, University of Adelaide, Adelaide, Australia.",
+        "Monash Centre for Health Research and Implementation, Monash University, Clayton, Australia.",
+        "NHMRC Clinical Trials Centre, University of Sydney, Sydney, Australia.",
+        "Monash Centre for Health Research and Implementation, Monash University, Clayton, Australia."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1093/humupd/dmaf021",
+      "title": [
+        "Preconception lifestyle interventions for women—a systematic review and meta-analysis of intervention characteristics and behaviour change techniques"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "name": "Centre of Research Excellence Health in Preconception & Pregnancy"
+        },
+        {
+          "DOI": "10.13039/501100000925",
+          "name": "NHMRC",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "2009767"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2009767"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000925",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000925",
+          "name": "NHMRC",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "GNT1176437"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "GNT1176437"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000925",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                8,
+                23
+              ]
+            ],
+            "date-time": "2025-08-23T00:00:00Z",
+            "timestamp": 1755907200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 1,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            8,
+            22
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC12766448",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "sec52",
+          "heading": "Funding",
+          "text_sha256": "fdbcaf79931d628f33fd73441776f89fc4488b6e61874e2e28fe547b5288fd5a",
+          "characters": 323
+        },
+        {
+          "tag": "sec",
+          "id": "sec53",
+          "heading": "Conflict of interest",
+          "text_sha256": "fdfda0f1d51de4bbfd5005234dc8f7ae33a73d114d1a303c644310bc813d4af9",
+          "characters": 197
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=19782445%2C24535321%2C24330413%2C26980526%2C15170766%2C21742280%2C17992658%2C37978929%2C24269772%2C30876425%2C17293070%2C33782702%2C34249557%2C33794888%2C37452524%2C37419451%2C32559607%2C27769265%2C40902861%2C41984478%2C40610191%2C39721768%2C42417057%2C42430734%2C40847529%2C41567325%2C40249390%2C31572213%2C21487130%2C41373320%2C38008749%2C38472049%2C41255263%2C30146709%2C42769172%2C41255349%2C39436396%2C23022745%2C15499956%2C32659162%2C42684922%2C30293400%2C39500542%2C39375006%2C34850238%2C32119763%2C9241285%2C8987323%2C25527661%2C39408296%2C39471303%2C37093575%2C40426315%2C24100511%2C39694629%2C41017756%2C40909193%2C36331580%2C41401824%2C36934160%2C30614013%2C38886011%2C40959760%2C35202976%2C16305268%2C40575499%2C41558839%2C39356541%2C42431130%2C29947134%2C29217669%2C31910279%2C41995887%2C20113691%2C27802480%2C38432526%2C36852780%2C41099785%2C34099398%2C40460216%2C24698713%2C17020911%2C23178060%2C34645600%2C36792145%2C28107288%2C28281303%2C19881391%2C26956579%2C40640001%2C41249012%2C35590259%2C23759503%2C12671117%2C16856040%2C3517799%2C22966034%2C23633323%2C18715434%2C22594386&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:39.611056+00:00",
+      "sha256": "b91bd08387bb914c37f39adbc09b2b11961922ebc8d3603bfe06515e84b103ba"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1093%2Fhumupd%2Fdmaf021",
+      "retrieved_at": "2026-11-28T21:49:10.662189+00:00",
+      "sha256": "bb13a3cce118e88e7af205dfd3a85b30bd4b56d7692c1d4d8728c6f8e9c57456"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12766448/fullTextXML",
+      "retrieved_at": "2026-11-28T21:49:35.254999+00:00",
+      "sha256": "1f4a7fd01558d5084e3e409809e15b8706076ad6857a98ce65176028903ac33e"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

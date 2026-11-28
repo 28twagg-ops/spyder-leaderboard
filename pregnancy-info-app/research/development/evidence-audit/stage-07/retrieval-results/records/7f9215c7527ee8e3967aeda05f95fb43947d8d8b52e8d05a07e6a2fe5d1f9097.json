@@ -1,0 +1,128 @@
+{
+  "key": "pmid:32581815",
+  "record_ids": [
+    "TH2-063"
+  ],
+  "retrieved_at": "2026-11-28T21:43:36.074717+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "32581815",
+      "title": "Herbal Medicine Use During Pregnancy: A Review of the Literature With a Special Focus on Sub-Saharan Africa.",
+      "ids": {
+        "pubmed": "32581815",
+        "pmc": "PMC7296102",
+        "doi": "10.3389/fphar.2020.00866"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "grants": [],
+      "coi_statement": null,
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Centre for International Health, University of Bergen, Bergen, Norway.",
+        "Medical Affairs, Partner 4 Health, Paris, France.",
+        "Department of Global Public Health and Primary Care, University of Bergen, Bergen, Norway.",
+        "Centre for Pharmacy, University of Bergen, Bergen, Norway."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.3389/fphar.2020.00866",
+      "title": [
+        "Herbal Medicine Use During Pregnancy: A Review of the Literature With a Special Focus on Sub-Saharan Africa"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/501100005036",
+          "name": "Universitetet i Bergen",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100005036",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                6,
+                9
+              ]
+            ],
+            "date-time": "2020-06-09T00:00:00Z",
+            "timestamp": 1591660800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            6,
+            9
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC7296102",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "s8",
+          "heading": "Funding",
+          "text_sha256": "1c6d2b758cecc0d7466c428f1dbb730224ab575d74665d932c30dcdc656d4941",
+          "characters": 97
+        },
+        {
+          "tag": "sec",
+          "id": "s9",
+          "heading": "Conflict of Interest",
+          "text_sha256": "e982263418c866d906646c3a37123ddc06fd2cbb0906307d8b6f4e39287231b0",
+          "characters": 236
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30636636%2C32725809%2C35815097%2C42027115%2C32412417%2C39352942%2C42808599%2C33782086%2C36866469%2C41578268%2C42491974%2C26241428%2C38636537%2C42269702%2C41736089%2C34551744%2C43052803%2C41732926%2C25660465%2C31810217%2C40269899%2C38886787%2C36959588%2C16901666%2C29624949%2C36521900%2C19367345%2C21705765%2C37082394%2C12424164%2C19919700%2C40750871%2C29661239%2C24742223%2C19248648%2C41034748%2C19135261%2C37903136%2C38379023%2C16977638%2C27018256%2C39153470%2C20047722%2C36054950%2C37659150%2C36797354%2C21569234%2C34192598%2C25449451%2C19737413%2C33450288%2C16419446%2C34429308%2C21040536%2C36332962%2C37645589%2C12342712%2C42270156%2C33119079%2C27456151%2C25116652%2C26167656%2C36927859%2C41593435%2C26182983%2C34261513%2C42158244%2C30998436%2C9313183%2C41439093%2C42958690%2C43069103%2C32581815%2C41519415%2C39515097%2C31734622%2C12186200%2C17985826%2C36409192%2C12113324%2C26551528%2C15781099%2C18310201%2C38423547%2C33791313%2C32726727%2C23132403%2C31060983%2C36189713%2C35038990%2C34949629%2C29524774%2C9037932%2C36069564%2C32524605%2C8844924%2C29973241%2C39293822%2C36813231%2C22706624&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:38.313946+00:00",
+      "sha256": "89db8e74dfd375efd9331cc460eeb2572f8456f8f3c9baab488973362a0b932f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.3389%2Ffphar.2020.00866",
+      "retrieved_at": "2026-11-28T21:43:36.677397+00:00",
+      "sha256": "4011803a9d58dcbc347c027f572264c0d397bc510048837786c0faf4c951dfdb"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7296102/fullTextXML",
+      "retrieved_at": "2026-11-28T21:43:38.333055+00:00",
+      "sha256": "0922bf89d93ab63d46fad097e05cb55b42109e1d9de8ac80e4ab95403a71a993"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

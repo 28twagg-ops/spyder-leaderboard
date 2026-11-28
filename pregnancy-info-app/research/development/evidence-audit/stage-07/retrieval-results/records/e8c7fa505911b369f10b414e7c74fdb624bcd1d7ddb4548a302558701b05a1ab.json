@@ -1,0 +1,190 @@
+{
+  "key": "pmid:33993065",
+  "record_ids": [
+    "S037"
+  ],
+  "retrieved_at": "2026-11-28T22:22:10.385936+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "33993065",
+      "title": "The efficacy of abdominal binders in reducing postoperative pain and distress after cesarean delivery: A meta-analysis of randomized controlled trials.",
+      "ids": {
+        "pubmed": "33993065",
+        "doi": "10.1016/j.ejogrb.2021.05.014",
+        "pii": "S0301-2115(21)00229-3"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "grants": [],
+      "coi_statement": "Declaration of Competing Interest The authors report no declarations of interest.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of Maternal and Child Health and Urological Sciences, Sapienza University of Rome, Policlinico Umberto I, Rome, Italy.",
+        "Department of Maternal and Child Health and Urological Sciences, Sapienza University of Rome, Policlinico Umberto I, Rome, Italy. Electronic address: g.caruso@uniroma1.it.",
+        "Department of Maternal and Child Health and Urological Sciences, Sapienza University of Rome, Policlinico Umberto I, Rome, Italy.",
+        "Department of Neuroscience, Reproductive Sciences and Dentistry, School of Medicine, University of Naples Federico II, Naples, Italy.",
+        "Department of Maternal and Child Health and Urological Sciences, Sapienza University of Rome, Policlinico Umberto I, Rome, Italy.",
+        "Department of Maternal and Child Health and Urological Sciences, Sapienza University of Rome, Policlinico Umberto I, Rome, Italy.",
+        "Department of Maternal and Child Health and Urological Sciences, Sapienza University of Rome, Policlinico Umberto I, Rome, Italy.",
+        "Department of Maternal and Child Health and Urological Sciences, Sapienza University of Rome, Policlinico Umberto I, Rome, Italy.",
+        "Department of Maternal and Child Health and Urological Sciences, Sapienza University of Rome, Policlinico Umberto I, Rome, Italy.",
+        "Department of Maternal and Child Health and Urological Sciences, Sapienza University of Rome, Policlinico Umberto I, Rome, Italy."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1016/j.ejogrb.2021.05.014",
+      "title": [
+        "The efficacy of abdominal binders in reducing postoperative pain and distress after cesarean delivery: A meta-analysis of randomized controlled trials"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2021-07-01T00:00:00Z",
+            "timestamp": 1625097600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2021-07-01T00:00:00Z",
+            "timestamp": 1625097600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2021-07-01T00:00:00Z",
+            "timestamp": 1625097600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-017"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2021-07-01T00:00:00Z",
+            "timestamp": 1625097600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2021-07-01T00:00:00Z",
+            "timestamp": 1625097600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-012"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2021-07-01T00:00:00Z",
+            "timestamp": 1625097600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2021-07-01T00:00:00Z",
+            "timestamp": 1625097600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-004"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            7
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40324552%2C43047302%2C43047141%2C19083576%2C37286390%2C39694630%2C41995773%2C41006087%2C32282525%2C40139673%2C23633325%2C15778231%2C18947338%2C39793406%2C32427792%2C11835115%2C17567299%2C38323220%2C39666696%2C33970913%2C30737957%2C26720437%2C39102255%2C32202633%2C23980148%2C24205353%2C23134891%2C35168196%2C31749301%2C36582056%2C24947106%2C27342433%2C32371428%2C16817682%2C30224365%2C37448202%2C42374462%2C40965861%2C31509674%2C39145520%2C39209303%2C29030199%2C25255817%2C34559686%2C22863639%2C23237514%2C24731892%2C19793585%2C19291041%2C37432180%2C23949208%2C26362110%2C36547800%2C30618025%2C38820425%2C34796595%2C39516426%2C28560300%2C33411130%2C22148016%2C24612027%2C7956336%2C40489856%2C29351646%2C41771244%2C34595502%2C33993065%2C39780504%2C26892694%2C33471362%2C31642725%2C38037580%2C38340172%2C20354434%2C29049351%2C19692299%2C34511096%2C22425198%2C35041662%2C33914901%2C29648647%2C28854715%2C27125230%2C37719091%2C27192672%2C30337460%2C34928300%2C32217980%2C41691192%2C42707116%2C28724518%2C31477075%2C42483283%2C38148108%2C38191239%2C38864285%2C12576255%2C36418566%2C24983687%2C34936023&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:40.953871+00:00",
+      "sha256": "355706fb14998ecc1eabe585ee6e0807b50169f2bbb720bb97c75b2045247f3f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1016%2Fj.ejogrb.2021.05.014",
+      "retrieved_at": "2026-11-28T22:22:11.047314+00:00",
+      "sha256": "29929c3b27abbbafdf080fa54d3ec36afa114f34fbc810afc8502d3876d9a1a1"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

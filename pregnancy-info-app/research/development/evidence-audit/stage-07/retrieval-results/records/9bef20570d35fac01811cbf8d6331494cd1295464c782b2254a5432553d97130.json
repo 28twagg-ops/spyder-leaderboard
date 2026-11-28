@@ -1,0 +1,158 @@
+{
+  "key": "doi:10.1007/s13555-022-00780-4",
+  "record_ids": [
+    "H020"
+  ],
+  "retrieved_at": "2026-11-28T21:57:16.600459+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "35906506",
+      "pmcid": "PMC9464276",
+      "doi": "10.1007/s13555-022-00780-4",
+      "title": "Update on Melasma-Part II: Treatment.",
+      "authorString": "Cassiano DP, Espósito ACC, da Silva CN, Lima PB, Dias JAF, Hassun K, Miot LDB, Miot HA, Bagatin E.",
+      "pubYear": "2022",
+      "isOpenAccess": "Y",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": null,
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7190-8241"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9283-2354"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2596-9294"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3006-5628"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1143-9521"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2615-0456"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4659-2155"
+          }
+        ]
+      },
+      "commentCorrectionList": null
+    },
+    "crossref": {
+      "DOI": "10.1007/s13555-022-00780-4",
+      "title": [
+        "Update on Melasma—Part II: Treatment"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                7,
+                29
+              ]
+            ],
+            "date-time": "2022-07-29T00:00:00Z",
+            "timestamp": 1659052800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                7,
+                29
+              ]
+            ],
+            "date-time": "2022-07-29T00:00:00Z",
+            "timestamp": 1659052800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc/4.0"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            7,
+            29
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC9464276",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "FPar01",
+          "heading": "Funding",
+          "text_sha256": "9d198745e288f47b180d26babbe064af13f94a344c43ad006e8cdba9cd2a7600",
+          "characters": 92
+        },
+        {
+          "tag": "sec",
+          "id": "FPar02",
+          "heading": "Disclosures",
+          "text_sha256": "d3bbb949252d87a1cb36f533f9ae99e0b1fd4b8e9c89087e90577b16f715e8f1",
+          "characters": 205
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1007%2Fs13555-022-00780-4%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T21:57:17.944617+00:00",
+      "sha256": "3825a4bceb7c27e7f52319f8161a016b8e2950a8a75929e0db10dcefbd2e9476"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1007%2Fs13555-022-00780-4",
+      "retrieved_at": "2026-11-28T21:57:18.615155+00:00",
+      "sha256": "70350a7b3691514cb29e3f8e657c840bb0f477471328dec8e9077fa921a050d5"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9464276/fullTextXML",
+      "retrieved_at": "2026-11-28T21:57:26.019780+00:00",
+      "sha256": "a68d8c52cedd84867476bc66c7f9084349a05a1a59beed429d7d27fda8b3a625"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

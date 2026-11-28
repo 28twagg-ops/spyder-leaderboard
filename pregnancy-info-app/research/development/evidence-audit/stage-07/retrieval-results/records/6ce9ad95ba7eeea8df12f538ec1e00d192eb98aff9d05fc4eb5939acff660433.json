@@ -1,0 +1,121 @@
+{
+  "key": "pmid:33794888",
+  "record_ids": [
+    "TH2-111"
+  ],
+  "retrieved_at": "2026-11-28T21:47:47.650730+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "33794888",
+      "title": "The use of complementary and alternative medicine during pregnancy: a cross-sectional study from Palestine.",
+      "ids": {
+        "pubmed": "33794888",
+        "pmc": "PMC8017862",
+        "doi": "10.1186/s12906-021-03280-8",
+        "pii": "10.1186/s12906-021-03280-8"
+      },
+      "publication_types": [
+        "Journal Article"
+      ],
+      "grants": [],
+      "coi_statement": "The authors declare that they have no competing interests.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of Medicine, College of Medicine and Health Sciences, An-Najah National University, Nablus, 44839, Palestine.",
+        "Department of Medicine, College of Medicine and Health Sciences, An-Najah National University, Nablus, 44839, Palestine.",
+        "Department of Medicine, College of Medicine and Health Sciences, An-Najah National University, Nablus, 44839, Palestine.",
+        "Poison Control and Drug Information Center (PCDIC), College of Medicine and Health Sciences, An-Najah National University, Nablus, 44839, Palestine.",
+        "Department of Clinical and Community Pharmacy, College of Medicine and Health Sciences, An-Najah National University, Nablus, 44839, Palestine.",
+        "Clinical Research Centre, An-Najah National University Hospital, Nablus, 44839, Palestine.",
+        "Department of Clinical and Community Pharmacy, College of Medicine and Health Sciences, An-Najah National University, Nablus, 44839, Palestine. samahjabi@yahoo.com."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1186/s12906-021-03280-8",
+      "title": [
+        "The use of complementary and alternative medicine during pregnancy: a cross-sectional study from Palestine"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2021-04-01T00:00:00Z",
+            "timestamp": 1617235200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2021-04-01T00:00:00Z",
+            "timestamp": 1617235200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            4,
+            1
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC8017862",
+      "disclosure_section_candidates": [],
+      "license_candidates": [
+        {
+          "license-type": "OpenAccess"
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=19782445%2C24535321%2C24330413%2C26980526%2C15170766%2C21742280%2C17992658%2C37978929%2C24269772%2C30876425%2C17293070%2C33782702%2C34249557%2C33794888%2C37452524%2C37419451%2C32559607%2C27769265%2C40902861%2C41984478%2C40610191%2C39721768%2C42417057%2C42430734%2C40847529%2C41567325%2C40249390%2C31572213%2C21487130%2C41373320%2C38008749%2C38472049%2C41255263%2C30146709%2C42769172%2C41255349%2C39436396%2C23022745%2C15499956%2C32659162%2C42684922%2C30293400%2C39500542%2C39375006%2C34850238%2C32119763%2C9241285%2C8987323%2C25527661%2C39408296%2C39471303%2C37093575%2C40426315%2C24100511%2C39694629%2C41017756%2C40909193%2C36331580%2C41401824%2C36934160%2C30614013%2C38886011%2C40959760%2C35202976%2C16305268%2C40575499%2C41558839%2C39356541%2C42431130%2C29947134%2C29217669%2C31910279%2C41995887%2C20113691%2C27802480%2C38432526%2C36852780%2C41099785%2C34099398%2C40460216%2C24698713%2C17020911%2C23178060%2C34645600%2C36792145%2C28107288%2C28281303%2C19881391%2C26956579%2C40640001%2C41249012%2C35590259%2C23759503%2C12671117%2C16856040%2C3517799%2C22966034%2C23633323%2C18715434%2C22594386&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:39.611056+00:00",
+      "sha256": "b91bd08387bb914c37f39adbc09b2b11961922ebc8d3603bfe06515e84b103ba"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1186%2Fs12906-021-03280-8",
+      "retrieved_at": "2026-11-28T21:47:48.310529+00:00",
+      "sha256": "e9c805c1f86a8515ec7a2282f482675c5dbe008d7e03caf254fc5a8589ed4adf"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8017862/fullTextXML",
+      "retrieved_at": "2026-11-28T21:48:01.984145+00:00",
+      "sha256": "24e934cb8b341921aec61bf877069fb6490ba6dee441e3221b204d50c293d6d6"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

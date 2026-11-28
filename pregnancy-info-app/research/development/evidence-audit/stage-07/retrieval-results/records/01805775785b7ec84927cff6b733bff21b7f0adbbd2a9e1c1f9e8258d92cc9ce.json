@@ -1,0 +1,121 @@
+{
+  "key": "pmid:21529757",
+  "record_ids": [
+    "CS5-050"
+  ],
+  "retrieved_at": "2026-11-28T20:24:34.420984+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "21529757",
+      "title": "Supplementation with vitamins C and E during pregnancy for the prevention of preeclampsia and other adverse maternal and perinatal outcomes: a systematic review and metaanalysis.",
+      "ids": {
+        "pubmed": "21529757",
+        "mid": "NIHMS292616",
+        "pmc": "PMC3380625",
+        "doi": "10.1016/j.ajog.2011.02.020",
+        "pii": "S0002-9378(11)00183-9"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Research Support, N.I.H., Intramural",
+        "Systematic Review"
+      ],
+      "grants": [
+        {
+          "id": "Z99 HD999999",
+          "agency": "Intramural NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "ZIA HD002400",
+          "agency": "Intramural NIH HHS",
+          "country": "United States"
+        }
+      ],
+      "coi_statement": null,
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Perinatology Research Branch, Eunice Kennedy Shriver National Institute of Child Health and Human Development, National Institutes of Health, Department of Health and Human Services, Bethesda, MD, USA."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1016/j.ajog.2011.02.020",
+      "title": [
+        "Supplementation with vitamins C and E during pregnancy for the prevention of preeclampsia and other adverse maternal and perinatal outcomes: a systematic review and metaanalysis"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2011-06-01T00:00:00Z",
+            "timestamp": 1306886400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2011-06-01T00:00:00Z",
+            "timestamp": 1306886400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2011,
+            6
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30005170%2C34383914%2C27225316%2C30696573%2C37080296%2C26165398%2C26921136%2C29945711%2C38471724%2C37490086%2C32023372%2C30528218%2C40665107%2C38236281%2C36936217%2C26813209%2C41204244%2C28276151%2C40334982%2C29260226%2C40535465%2C27444208%2C20091317%2C24690625%2C28940481%2C32102827%2C30269876%2C33315632%2C33294117%2C26840133%2C40792481%2C36440058%2C29439395%2C28657417%2C42371637%2C42773841%2C11165579%2C38592388%2C19054529%2C42660286%2C41207796%2C16616557%2C12481955%2C40898607%2C11843784%2C29355951%2C42500177%2C38298660%2C39214380%2C21529757%2C16521674%2C20207239%2C40509803%2C14995919%2C26365330%2C8008533%2C23158465%2C33874955%2C33990364%2C21121927%2C36717966%2C11159288%2C34555257%2C19691620%2C22365343%2C26044853%2C34617008%2C28158597%2C37119443%2C24947281%2C31856928%2C19808634%2C27631535%2C12396997%2C33227646%2C26165396%2C34578873%2C42494300%2C23083673%2C29415330%2C24522442%2C41494781%2C27935767%2C37844331%2C43012372%2C35871956%2C18458209%2C34962672%2C28324081%2C1677062%2C38197817%2C38447676%2C30659070%2C34308309%2C42848825%2C24642205%2C29800212%2C33040570%2C29279326%2C27809380&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:29.290717+00:00",
+      "sha256": "4d070c0ddf74ed3878091d7e5282f313c49d0dfdf5c87573b8414252d8d272cc"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1016%2Fj.ajog.2011.02.020",
+      "retrieved_at": "2026-11-28T20:24:35.081790+00:00",
+      "sha256": "537d0c72987d87b0f2f7449a9aa84574715b9458dce781e04fe6af41a1a2d8d9"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3380625/fullTextXML",
+      "retrieved_at": "2026-11-28T20:25:18.032048+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

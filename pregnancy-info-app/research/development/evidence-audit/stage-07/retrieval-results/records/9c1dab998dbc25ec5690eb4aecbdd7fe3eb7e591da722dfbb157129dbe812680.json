@@ -1,0 +1,125 @@
+{
+  "key": "doi:10.1002/14651858.mr000033.pub3",
+  "record_ids": [
+    "P1-01"
+  ],
+  "retrieved_at": "2026-11-28T22:03:29.677138+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "28207928",
+      "pmcid": "PMC8132492",
+      "doi": "10.1002/14651858.mr000033.pub3",
+      "title": "Industry sponsorship and research outcome.",
+      "authorString": "Lundh A, Lexchin J, Mintzes B, Schroll JB, Bero L.",
+      "pubYear": "2017",
+      "isOpenAccess": "N",
+      "pubTypeList": {
+        "pubType": [
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review",
+          "systematic-review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": null,
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1776-0562"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4982-8680"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1893-6651"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "23235689",
+            "reference": "Cochrane Database Syst Rev. 2012 Dec 12;12:MR000033. doi: 10.1002/14651858.MR000033.pub2.",
+            "type": "Update of",
+            "orderIn": 1
+          },
+          {
+            "source": "MED",
+            "id": "28634896",
+            "reference": "Clin Orthop Relat Res. 2017 Sep;475(9):2159-2164. doi: 10.1007/s11999-017-5421-7.",
+            "type": "Comment in",
+            "orderIn": 2
+          }
+        ]
+      }
+    },
+    "crossref": {
+      "DOI": "10.1002/14651858.mr000033.pub3",
+      "title": [
+        "Industry sponsorship and research outcome"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": [
+        {
+          "DOI": "10.1002/14651858.mr000033.pub2",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2017,
+                2,
+                16
+              ]
+            ],
+            "date-time": "2017-02-16T00:00:00Z",
+            "timestamp": 1487203200000
+          }
+        }
+      ],
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            2,
+            16
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2F14651858.mr000033.pub3%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:03:30.873951+00:00",
+      "sha256": "02b15336f1b37da8e1fcfbb8a757fd4eefa0da0d44097115fc3d1c679d83ee77"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1002%2F14651858.mr000033.pub3",
+      "retrieved_at": "2026-11-28T22:03:31.507518+00:00",
+      "sha256": "8ea5d7df1de283696e9def15c486374a82c0f1a33c43a10072116fece81986ae"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8132492/fullTextXML",
+      "retrieved_at": "2026-11-28T22:04:18.758536+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

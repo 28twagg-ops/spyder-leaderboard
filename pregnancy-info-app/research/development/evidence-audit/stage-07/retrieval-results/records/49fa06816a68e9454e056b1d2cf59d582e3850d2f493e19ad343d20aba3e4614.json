@@ -1,0 +1,121 @@
+{
+  "key": "pmid:39607079",
+  "record_ids": [
+    "I1-B03-035"
+  ],
+  "retrieved_at": "2026-11-28T21:21:44.485551+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "39607079",
+      "title": "Comparison of universal screening for gestational diabetes mellitus between one-step and two-step method among Thai pregnant women: A randomized control trial.",
+      "ids": {
+        "pubmed": "39607079",
+        "pmc": "PMC11970304",
+        "doi": "10.1111/jdi.14370"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Comparative Study"
+      ],
+      "grants": [
+        {
+          "id": "CMU-2567",
+          "agency": "Chiang Mai University Research Fund",
+          "country": ""
+        }
+      ],
+      "coi_statement": "The authors declare no conflicts of interest. Approval of the research protocol: The study was approved by Research Ethics Committee, Faculty of Medicine, Chiang Mai University (Research ID: OBG‐OBG‐2566‐0062/ Research ID: 0062). Informed consent: All participants were counseled and enrolled with written informed consent. Approval date of registry and the registration no. of the study/trial: Thai Clinical Trials Registry (www.clinicaltrials.in.th): TCTR20240805007; Approval date: 7 July 2023. Animal studies: N/A.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of Obstetrics and Gynecology, Faculty of Medicine, Chiang Mai University, Chiang Mai, Thailand.",
+        "Department of Obstetrics and Gynecology, Faculty of Medicine, Chiang Mai University, Chiang Mai, Thailand.",
+        "Department of Obstetrics and Gynecology, Faculty of Medicine, Chiang Mai University, Chiang Mai, Thailand."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1111/jdi.14370",
+      "title": [
+        "Comparison of universal screening for gestational diabetes mellitus between one‐step and two‐step method among Thai pregnant women: A randomized control trial"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                11,
+                28
+              ]
+            ],
+            "date-time": "2024-11-28T00:00:00Z",
+            "timestamp": 1732752000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            11,
+            28
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC11970304",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "cc23981da68637944bcee90a0cd480a01ff2a8a99b0c83d1307ea2456ae487c7",
+          "characters": 43
+        },
+        {
+          "tag": "sec",
+          "id": "jdi14370-sec-0010",
+          "heading": "DISCLOSURE",
+          "text_sha256": "b0bda8aeac73c9d0f9013bca3a47beea42d05cb060171ead1142e73b106d6438",
+          "characters": 524
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42435808%2C29210520%2C28698916%2C30753625%2C25646337%2C34543432%2C28237085%2C28029926%2C33506965%2C37696621%2C39196551%2C30181143%2C30418579%2C24111502%2C41771441%2C21353220%2C30513445%2C30771607%2C12600867%2C19939985%2C34151973%2C9605804%2C32651998%2C28115667%2C31618430%2C41488590%2C19696205%2C32692805%2C38417549%2C28615372%2C41831611%2C33668050%2C36925072%2C30161206%2C28623904%2C33693757%2C27918586%2C20120792%2C27281806%2C20715595%2C27604770%2C21807696%2C34543890%2C26262896%2C36074245%2C25926416%2C26303808%2C41725074%2C42941376%2C34768563%2C41073992%2C33006501%2C29117764%2C22398174%2C43020746%2C40197635%2C41813052%2C41540240%2C28044049%2C29030386%2C32203234%2C30111722%2C28242860%2C30101329%2C28576897%2C39821586%2C42276953%2C29855271%2C42103157%2C39899612%2C26348751%2C41092685%2C40454163%2C29258549%2C41010522%2C42054043%2C42452940%2C42428974%2C35005038%2C39607079%2C41585845%2C17391562%2C34218184%2C36007302%2C29751442%2C37121346%2C34225757%2C42431301%2C36530934%2C38169488%2C37413928%2C38614630%2C42241937%2C42270650%2C37164515%2C37660633%2C41474812%2C39729872%2C42396264%2C35627403&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:36.823776+00:00",
+      "sha256": "e23351678bce8fee870ffdb023f97961c7f14507a014174071a7c538c6d283c8"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1111%2Fjdi.14370",
+      "retrieved_at": "2026-11-28T21:21:45.073423+00:00",
+      "sha256": "cbefe4739cc3e7dc111a3f5ddb1a1ac5fa1f801bdb00807167634ed1e62714b4"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11970304/fullTextXML",
+      "retrieved_at": "2026-11-28T21:21:59.850479+00:00",
+      "sha256": "938299aa52fd19c4b85f95431fb1611089da038a26440a4b8f8d39f7e37709f1"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

@@ -1,0 +1,120 @@
+{
+  "key": "pmid:42494870",
+  "record_ids": [
+    "P7-22"
+  ],
+  "retrieved_at": "2026-11-28T23:10:10.350109+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "42494870",
+      "title": "Timing and dose of acupuncture as adjuncts to assisted reproduction: a meta-analysis and model-based network meta-analysis.",
+      "ids": {
+        "pubmed": "42494870",
+        "pmc": "PMC13391303",
+        "doi": "10.3389/fendo.2026.1880225"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Network Meta-Analysis",
+        "Systematic Review"
+      ],
+      "grants": [],
+      "coi_statement": "The author(s) declared that this work was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Shandong University of Traditional Chinese Medicine, Jinan, China.",
+        "Shandong University of Traditional Chinese Medicine, Jinan, China.",
+        "Shandong University of Traditional Chinese Medicine, Jinan, China.",
+        "Shandong University of Traditional Chinese Medicine, Jinan, China.",
+        "Shandong University of Traditional Chinese Medicine, Jinan, China.",
+        "Department of Acupuncture, Shandong University of Traditional Chinese Medicine Affiliated Hospital, Jinan, China.",
+        "Shandong University of Traditional Chinese Medicine, Jinan, China.",
+        "Department of Acupuncture, Shandong University of Traditional Chinese Medicine Affiliated Hospital, Jinan, China."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.3389/fendo.2026.1880225",
+      "title": [
+        "Timing and dose of acupuncture as adjuncts to assisted reproduction: a meta-analysis and model-based network meta-analysis"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                7,
+                9
+              ]
+            ],
+            "date-time": "2026-07-09T00:00:00Z",
+            "timestamp": 1783555200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            9
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC13391303",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "funding-statement1",
+          "heading": "Funding Statement",
+          "text_sha256": "6bf353e4437e8e4f238b111ced940064cad416c35f9f2c84c44c0dd9615e9615",
+          "characters": 319
+        },
+        {
+          "tag": "sec",
+          "id": "s9",
+          "heading": "Conflict of interest",
+          "text_sha256": "fe35d4d312b69c0d2097c2b2ea418b11fb6fac41f1d35ff464d053da701ce088",
+          "characters": 192
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16002379%2C21507776%2C16451864%2C25861095%2C26694022%2C33778349%2C40847085%2C36706898%2C42034152%2C35816333%2C40132438%2C38331533%2C21450549%2C23443238%2C26947464%2C16256977%2C33395930%2C37128027%2C39692326%2C41761215%2C35730943%2C30213473%2C36214599%2C38169489%2C39500369%2C41480069%2C41686766%2C23411620%2C41875434%2C30927411%2C41386450%2C42494870%2C40724308%2C40500396%2C41740971%2C38452322%2C43060992%2C25444531%2C41007111%2C39211929%2C38091329%2C34186487%2C37327780%2C37074174%2C42666712%2C42026527&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:43.294412+00:00",
+      "sha256": "8005be893f8bb91ce9a104804376b9b68072139e94085a6afebdc724f72e2c4f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.3389%2Ffendo.2026.1880225",
+      "retrieved_at": "2026-11-28T23:10:11.001850+00:00",
+      "sha256": "00d490216f7e61d4e65178d3e796e713d548784d3155a7f57d672a0e93a91b6d"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13391303/fullTextXML",
+      "retrieved_at": "2026-11-28T23:10:29.026830+00:00",
+      "sha256": "f54a18f6f310dba8dd6adef903df88be26f27d60c77066b18278dedf2d01aa59"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

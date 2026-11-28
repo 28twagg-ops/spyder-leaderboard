@@ -1,0 +1,114 @@
+{
+  "key": "doi:10.1002/14651858.cd008070.pub4",
+  "record_ids": [
+    "S081"
+  ],
+  "retrieved_at": "2026-11-28T22:30:32.965144+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "30411804",
+      "pmcid": "PMC6517130",
+      "doi": "10.1002/14651858.cd008070.pub4",
+      "title": "Maternal position in the second stage of labour for women with epidural anaesthesia.",
+      "authorString": "Walker KF, Kibuka M, Thornton JG, Jones NW.",
+      "pubYear": "2018",
+      "isOpenAccess": "N",
+      "pubTypeList": {
+        "pubType": [
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review",
+          "systematic-review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": null,
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5794-7324"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0793-0967"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "28231607",
+            "reference": "Cochrane Database Syst Rev. 2017 Feb 24;2:CD008070. doi: 10.1002/14651858.CD008070.pub3",
+            "type": "Update of",
+            "orderIn": 1
+          }
+        ]
+      }
+    },
+    "crossref": {
+      "DOI": "10.1002/14651858.cd008070.pub4",
+      "title": [
+        "Maternal position in the second stage of labour for women with epidural anaesthesia"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": [
+        {
+          "DOI": "10.1002/14651858.cd008070.pub3",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2018,
+                11,
+                9
+              ]
+            ],
+            "date-time": "2018-11-09T00:00:00Z",
+            "timestamp": 1541721600000
+          }
+        }
+      ],
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            11,
+            9
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2F14651858.cd008070.pub4%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:30:35.396873+00:00",
+      "sha256": "ca42cdb52a49bb6bc3399b2f4602c3232c2eebb4ae8c2f7bb86f98fd8e81fe12"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1002%2F14651858.cd008070.pub4",
+      "retrieved_at": "2026-11-28T22:30:35.992949+00:00",
+      "sha256": "aef0499c616ad4030aed6e84411d70c10bca06ee710b337c5637ffc3d2f9ac88"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6517130/fullTextXML",
+      "retrieved_at": "2026-11-28T22:31:23.211853+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

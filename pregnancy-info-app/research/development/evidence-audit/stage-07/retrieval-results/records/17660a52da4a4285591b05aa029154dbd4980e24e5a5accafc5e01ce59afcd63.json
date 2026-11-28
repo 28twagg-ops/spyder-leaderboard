@@ -1,0 +1,204 @@
+{
+  "key": "pmid:41447986",
+  "record_ids": [
+    "I1-B01-062"
+  ],
+  "retrieved_at": "2026-11-28T20:59:50.142939+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "41447986",
+      "title": "In utero and early childhood exposure to per- and polyfluoroalkyl substances and use of antibiotics in children from the Odense Child Cohort: A Danish cohort study.",
+      "ids": {
+        "pubmed": "41447986",
+        "doi": "10.1016/j.ijheh.2025.114734",
+        "pii": "S1438-4639(25)00216-0"
+      },
+      "publication_types": [
+        "Journal Article"
+      ],
+      "grants": [],
+      "coi_statement": "Declaration of competing interest The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Clinical Pharmacology, Pharmacy and Environmental Medicine, Department of Public Health, University of Southern Denmark, 5230, Odense M, Denmark. Electronic address: nrausgaard@health.sdu.dk.",
+        "Clinical Pharmacology, Pharmacy and Environmental Medicine, Department of Public Health, University of Southern Denmark, 5230, Odense M, Denmark; Hans Christian Andersen Children's Hospital, Odense University Hospital, 5000, Odense C, Denmark.",
+        "Clinical Pharmacology, Pharmacy and Environmental Medicine, Department of Public Health, University of Southern Denmark, 5230, Odense M, Denmark.",
+        "Clinical Pharmacology, Pharmacy and Environmental Medicine, Department of Public Health, University of Southern Denmark, 5230, Odense M, Denmark.",
+        "Clinical Pharmacology, Pharmacy and Environmental Medicine, Department of Public Health, University of Southern Denmark, 5230, Odense M, Denmark.",
+        "Clinical Pharmacology, Pharmacy and Environmental Medicine, Department of Public Health, University of Southern Denmark, 5230, Odense M, Denmark.",
+        "Clinical Pharmacology, Pharmacy and Environmental Medicine, Department of Public Health, University of Southern Denmark, 5230, Odense M, Denmark.",
+        "Clinical Pharmacology, Pharmacy and Environmental Medicine, Department of Public Health, University of Southern Denmark, 5230, Odense M, Denmark; Hans Christian Andersen Children's Hospital, Odense University Hospital, 5000, Odense C, Denmark; Research Unit OPEN, Department of Clinical Research, Odense University Hospital/University of Southern Denmark, 5000, Odense C, Denmark.",
+        "Clinical Pharmacology, Pharmacy and Environmental Medicine, Department of Public Health, University of Southern Denmark, 5230, Odense M, Denmark."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1016/j.ijheh.2025.114734",
+      "title": [
+        "In utero and early childhood exposure to per- and polyfluoroalkyl substances and use of antibiotics in children from the Odense Child Cohort: A Danish cohort study"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/501100024075",
+          "name": "Region Syddanmark",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100024075",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000781",
+          "name": "European Research Council",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "101141686"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "101141686"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000781",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100004836",
+          "name": "Independent Research Fund Denmark",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "2034-00081B"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2034-00081B"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100004836",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100004196",
+          "name": "Odense Universitetshospital",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100004196",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100011958",
+          "name": "Danmarks Frie Forskningsfond",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100011958",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2026-03-01T00:00:00Z",
+            "timestamp": 1772323200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2026-03-01T00:00:00Z",
+            "timestamp": 1772323200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                12,
+                16
+              ]
+            ],
+            "date-time": "2025-12-16T00:00:00Z",
+            "timestamp": 1765843200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            3
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36334724%2C27647715%2C28692728%2C27464222%2C38157500%2C25705822%2C38804779%2C37018474%2C11242425%2C35919277%2C29803269%2C29950456%2C29880769%2C34806474%2C42661515%2C28092795%2C31569012%2C30913204%2C25626053%2C38837198%2C43039027%2C38164031%2C42564875%2C12055537%2C24201679%2C37368465%2C39499517%2C42957052%2C42349909%2C18326610%2C22665104%2C22152147%2C28779492%2C31006806%2C26607935%2C37031691%2C42421698%2C42945948%2C40651277%2C42379486%2C41532604%2C41903730%2C37187309%2C30475967%2C32966683%2C42335027%2C22897396%2C33123091%2C32160632%2C29049303%2C31335871%2C33202607%2C39064649%2C32414066%2C31141972%2C9800927%2C16188778%2C10217083%2C41916664%2C25869369%2C39582246%2C41632478%2C25266222%2C35965610%2C34403137%2C39021147%2C32087121%2C43039015%2C39536734%2C31394530%2C25823187%2C39162627%2C24598885%2C27356547%2C30003521%2C28402324%2C41850742%2C43022896%2C23587190%2C30089075%2C32773651%2C33226277%2C43008915%2C41955175%2C41447986%2C28063899%2C42002200%2C21752462%2C24950759%2C39854391%2C25784955%2C29474479%2C27473676%2C27405396%2C25340337%2C23435303%2C27438294%2C25833980%2C28275100%2C33704494&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:30.714250+00:00",
+      "sha256": "d5b1843b29eb03faa25887df9a4c79b4c96557ae3e151a240fbfab0c0f922a38"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1016%2Fj.ijheh.2025.114734",
+      "retrieved_at": "2026-11-28T20:59:50.967515+00:00",
+      "sha256": "abc2e9926ca055731e8ac44abd5caface3e60f99534e716eafda5579c95b75de"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

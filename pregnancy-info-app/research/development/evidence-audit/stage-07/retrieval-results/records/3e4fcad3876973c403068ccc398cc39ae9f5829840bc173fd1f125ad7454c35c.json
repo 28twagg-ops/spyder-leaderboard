@@ -1,0 +1,178 @@
+{
+  "key": "doi:10.1186/s13063-026-09513-w",
+  "record_ids": [
+    "DR004"
+  ],
+  "retrieved_at": "2026-11-28T21:50:06.054287+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "41845444",
+      "pmcid": "PMC13112917",
+      "doi": "10.1186/s13063-026-09513-w",
+      "title": "Calcium supplementation for prevention of pre-eclampsia in high-risk women: study protocol for a randomised triple-blind placebo-controlled trial (CaPE).",
+      "authorString": "Meher S, Maher A, Brocklehurst P, Chappell L, Ewer A, Green M, Hannan FM, Hinshaw K, Hughes M, Jackson L, Moore P, Morris K, Plachcinski R, Sanders J, Middleton L.",
+      "pubYear": "2026",
+      "isOpenAccess": "Y",
+      "pubTypeList": {
+        "pubType": [
+          "Clinical Trial Protocol",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Health Technology Assessment international",
+            "grantId": "NIHR127325",
+            "orderIn": 0
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8492-0020"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3825-4781"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9738-2935"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9866-7932"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1247-429X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4621-1922"
+          }
+        ]
+      },
+      "commentCorrectionList": null
+    },
+    "crossref": {
+      "DOI": "10.1186/s13063-026-09513-w",
+      "title": [
+        "Calcium supplementation for prevention of pre-eclampsia in high-risk women: study protocol for a randomised triple-blind placebo-controlled trial (CaPE)"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/501100017034",
+          "name": "Health Technology Assessment international",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "NIHR127325"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "NIHR127325"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100017034",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                18
+              ]
+            ],
+            "date-time": "2026-03-18T00:00:00Z",
+            "timestamp": 1773792000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                4,
+                27
+              ]
+            ],
+            "date-time": "2026-04-27T00:00:00Z",
+            "timestamp": 1777248000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 40,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            18
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC13112917",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "1c37fb36961d84596d82b4eb1c43dfc5b53e9a13da804694a1f86113766a7577",
+          "characters": 91
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2Fs13063-026-09513-w%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T21:50:07.307626+00:00",
+      "sha256": "ff0d63d80433dac66965990949a85374c7ad305066a011096889075e587f1f06"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1186%2Fs13063-026-09513-w",
+      "retrieved_at": "2026-11-28T21:50:07.898631+00:00",
+      "sha256": "cbc17ce582a383c7c3757daedf1eadc761090cf789b91efcd199c6a4b4c2b88d"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13112917/fullTextXML",
+      "retrieved_at": "2026-11-28T21:50:35.235212+00:00",
+      "sha256": "75435f82a71c772baeae33e6133c2bf2d08544e0601abc45ac106814514db046"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

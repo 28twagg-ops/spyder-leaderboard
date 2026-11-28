@@ -1,0 +1,199 @@
+{
+  "key": "pmid:30636636",
+  "record_ids": [
+    "I1-B04-019"
+  ],
+  "retrieved_at": "2026-11-28T21:26:58.277345+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "30636636",
+      "title": "Effects of a lifestyle intervention during pregnancy to prevent excessive gestational weight gain in routine care - the cluster-randomised GeliS trial.",
+      "ids": {
+        "pubmed": "30636636",
+        "pmc": "PMC6330753",
+        "doi": "10.1186/s12916-018-1235-z",
+        "pii": "10.1186/s12916-018-1235-z"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [],
+      "coi_statement": "ETHICS APPROVAL AND CONSENT TO PARTICIPATE: The study protocol was approved by the ethics committee of the Technical University of Munich (project number 5653/13). Participants provided written informed consent prior to study participation. CONSENT FOR PUBLICATION: Not applicable. COMPETING INTERESTS: The authors declare that they have no competing interests. PUBLISHER’S NOTE: Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT01958307"
+      ],
+      "affiliations": [
+        "Else Kröner-Fresenius-Centre for Nutritional Medicine, Klinikum rechts der Isar, Technical University of Munich, Georg-Brauchle-Ring 62, 80992, Munich, Germany.",
+        "Else Kröner-Fresenius-Centre for Nutritional Medicine, Klinikum rechts der Isar, Technical University of Munich, Georg-Brauchle-Ring 62, 80992, Munich, Germany.",
+        "Else Kröner-Fresenius-Centre for Nutritional Medicine, Klinikum rechts der Isar, Technical University of Munich, Georg-Brauchle-Ring 62, 80992, Munich, Germany.",
+        "Competence Centre for Nutrition (KErn), Am Gereuth 4, 85354, Freising, Germany.",
+        "Else Kröner-Fresenius-Centre for Nutritional Medicine, Klinikum rechts der Isar, Technical University of Munich, Georg-Brauchle-Ring 62, 80992, Munich, Germany.",
+        "Else Kröner-Fresenius-Centre for Nutritional Medicine, Klinikum rechts der Isar, Technical University of Munich, Georg-Brauchle-Ring 62, 80992, Munich, Germany.",
+        "Institute of Medical Informatics, Statistics and Epidemiology, Klinikum rechts der Isar, Technical University of Munich, Ismaninger Straße 22, 81675, Munich, Germany.",
+        "Competence Centre for Nutrition (KErn), Am Gereuth 4, 85354, Freising, Germany.",
+        "Competence Centre for Nutrition (KErn), Am Gereuth 4, 85354, Freising, Germany.",
+        "Institute of Medical Informatics, Statistics and Epidemiology, Klinikum rechts der Isar, Technical University of Munich, Ismaninger Straße 22, 81675, Munich, Germany.",
+        "Else Kröner-Fresenius-Centre for Nutritional Medicine, Klinikum rechts der Isar, Technical University of Munich, Georg-Brauchle-Ring 62, 80992, Munich, Germany. hans.hauner@tum.de."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1186/s12916-018-1235-z",
+      "title": [
+        "Effects of a lifestyle intervention during pregnancy to prevent excessive gestational weight gain in routine care – the cluster-randomised GeliS trial"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "name": "Else Kröner-Fresenius Centre for Nutritional Medicine at the Technical University of Munich"
+        },
+        {
+          "name": "Competence Centre for Nutrition (KErn) in Bavaria"
+        },
+        {
+          "DOI": "10.13039/501100010269",
+          "name": "Bavarian State Ministry of Food, Agriculture and Forestry",
+          "doi-asserted-by": "crossref",
+          "id": [
+            {
+              "id": "10.13039/501100010269",
+              "id-type": "DOI",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "name": "Bavarian State Ministry of Health and Care"
+        },
+        {
+          "name": "AOK Bayern"
+        },
+        {
+          "name": "DEDIPAC consortium by the Joint Programming Initiative (JPI) “A Healthy Diet for a Healthy Life”"
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                1,
+                14
+              ]
+            ],
+            "date-time": "2019-01-14T00:00:00Z",
+            "timestamp": 1547424000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            1,
+            14
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC6330753",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "cd165709e115223719ddb6bbfe12d694cf67ba9ecff4eec2c1a612765b1b7f27",
+          "characters": 91
+        },
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "3d15d698572fe2d971cf3e937d0ea092f93976dc0206c6643b985da872e125f3",
+          "characters": 49
+        },
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "0f7d00d60face47fd97d9e7a1fb2bf5afcdc8a52db01e88caaf14411e050adeb",
+          "characters": 57
+        },
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "2a2badcd759ae3eb0819e50d2ee33d1690de46c0738737a02d338c3ecb8534d7",
+          "characters": 85
+        },
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "fb9c39933027fac7c7bed2b0b8ec218be5bfb5facd1f642109393b1dd3172fa6",
+          "characters": 10
+        },
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "172f94abb13d19f40c86fd8013aefa099185c857f170c2bc97a6c6109538840a",
+          "characters": 96
+        },
+        {
+          "tag": "sec",
+          "id": "FPar1",
+          "heading": "Funding",
+          "text_sha256": "3efda6abcb223fa78d7f974304ac7785d1e210620674e966f0f6d655fa83a7c1",
+          "characters": 619
+        },
+        {
+          "tag": "sec",
+          "id": "FPar5",
+          "heading": "Competing interests",
+          "text_sha256": "4fc578c51b0796c054db49930f168dacf7c72566a6e2842f192a946bc393ae95",
+          "characters": 77
+        }
+      ],
+      "license_candidates": [
+        {
+          "license-type": "OpenAccess"
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30636636%2C32725809%2C35815097%2C42027115%2C32412417%2C39352942%2C42808599%2C33782086%2C36866469%2C41578268%2C42491974%2C26241428%2C38636537%2C42269702%2C41736089%2C34551744%2C43052803%2C41732926%2C25660465%2C31810217%2C40269899%2C38886787%2C36959588%2C16901666%2C29624949%2C36521900%2C19367345%2C21705765%2C37082394%2C12424164%2C19919700%2C40750871%2C29661239%2C24742223%2C19248648%2C41034748%2C19135261%2C37903136%2C38379023%2C16977638%2C27018256%2C39153470%2C20047722%2C36054950%2C37659150%2C36797354%2C21569234%2C34192598%2C25449451%2C19737413%2C33450288%2C16419446%2C34429308%2C21040536%2C36332962%2C37645589%2C12342712%2C42270156%2C33119079%2C27456151%2C25116652%2C26167656%2C36927859%2C41593435%2C26182983%2C34261513%2C42158244%2C30998436%2C9313183%2C41439093%2C42958690%2C43069103%2C32581815%2C41519415%2C39515097%2C31734622%2C12186200%2C17985826%2C36409192%2C12113324%2C26551528%2C15781099%2C18310201%2C38423547%2C33791313%2C32726727%2C23132403%2C31060983%2C36189713%2C35038990%2C34949629%2C29524774%2C9037932%2C36069564%2C32524605%2C8844924%2C29973241%2C39293822%2C36813231%2C22706624&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:38.313946+00:00",
+      "sha256": "89db8e74dfd375efd9331cc460eeb2572f8456f8f3c9baab488973362a0b932f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1186%2Fs12916-018-1235-z",
+      "retrieved_at": "2026-11-28T21:26:59.052057+00:00",
+      "sha256": "0903ed08035612fa1796f708415a2c843ac3d2d9b5a6cbc0f5fca202effb2fe0"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6330753/fullTextXML",
+      "retrieved_at": "2026-11-28T21:27:20.352590+00:00",
+      "sha256": "4970f4a71b2de48e8a2a2e35203425d59e9d67eca6ae1c1cc720c66dd640da4c"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

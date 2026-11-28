@@ -1,0 +1,155 @@
+{
+  "key": "doi:10.1007/s10995-025-04160-0",
+  "record_ids": [
+    "P1-09",
+    "P2-19"
+  ],
+  "retrieved_at": "2026-11-28T22:04:42.863957+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "40911121",
+      "pmcid": "PMC12484086",
+      "doi": "10.1007/s10995-025-04160-0",
+      "title": "Assisted Infant Toilet Training and Bladder and Bowel Health: A Global Integrative Review.",
+      "authorString": "Hindmarsh C, Davis D, Atchan M.",
+      "pubYear": "2025",
+      "isOpenAccess": "Y",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "University of Canberra",
+            "orderIn": 0
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7194-9999"
+          }
+        ]
+      },
+      "commentCorrectionList": null
+    },
+    "crossref": {
+      "DOI": "10.1007/s10995-025-04160-0",
+      "title": [
+        "Assisted Infant Toilet Training and Bladder and Bowel Health: A Global Integrative Review"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/501100001802",
+          "name": "University of Canberra",
+          "doi-asserted-by": "crossref",
+          "id": [
+            {
+              "id": "10.13039/501100001802",
+              "id-type": "DOI",
+              "asserted-by": "crossref"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                5
+              ]
+            ],
+            "date-time": "2025-09-05T00:00:00Z",
+            "timestamp": 1757030400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                5
+              ]
+            ],
+            "date-time": "2025-09-05T00:00:00Z",
+            "timestamp": 1757030400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            9,
+            5
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC12484086",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "notes2",
+          "heading": "Funding",
+          "text_sha256": "37687b0b5c7cee3e20a9142507938006431eee5e22dd947a2260de9aa4e0aec8",
+          "characters": 84
+        },
+        {
+          "tag": "sec",
+          "id": "FPar2",
+          "heading": "Conflict of interest",
+          "text_sha256": "8d49890b8b87eddb4e62dea2c18cbf49ea0492534b372807e04b24d7d8a7c0fb",
+          "characters": 79
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1007%2Fs10995-025-04160-0%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:04:44.660118+00:00",
+      "sha256": "806343a346c59058b478bb646b7bd51525547788838f0a3d98eb49ba70793266"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1007%2Fs10995-025-04160-0",
+      "retrieved_at": "2026-11-28T22:04:45.250744+00:00",
+      "sha256": "ad2f22b40b7f1c06260943cb0e21c0add8260021dfbcbddf64bd629fd5f1d580"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12484086/fullTextXML",
+      "retrieved_at": "2026-11-28T22:04:47.686883+00:00",
+      "sha256": "61bd191c21a36a08248df6d2485a74ec07a60d300d54b5451163ea5f74ca5e42"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

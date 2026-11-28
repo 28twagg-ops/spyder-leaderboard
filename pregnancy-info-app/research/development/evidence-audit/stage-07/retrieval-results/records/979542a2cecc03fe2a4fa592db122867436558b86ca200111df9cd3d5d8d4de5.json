@@ -1,0 +1,150 @@
+{
+  "key": "pmid:39211929",
+  "record_ids": [
+    "P7-48"
+  ],
+  "retrieved_at": "2026-11-28T23:11:04.836480+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "39211929",
+      "title": "Pediatric massage therapy in infants and children under 5 years: An umbrella review of systematic reviews.",
+      "ids": {
+        "pubmed": "39211929",
+        "pmc": "PMC11357743",
+        "doi": "10.1016/j.heliyon.2024.e35993",
+        "pii": "S2405-8440(24)12024-5"
+      },
+      "publication_types": [
+        "Journal Article"
+      ],
+      "grants": [],
+      "coi_statement": "The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "School of Nursing, Hong Kong Polytechnic University, Hong Kong SAR, China.",
+        "School of Nursing, Hong Kong Polytechnic University, Hong Kong SAR, China.",
+        "School of Nursing, Hong Kong Polytechnic University, Hong Kong SAR, China.",
+        "School of Nursing, The University of Hong Kong, Hong Kong SAR, China.",
+        "School of Nursing, Capital Medical University, China.",
+        "Master of Art of Religious Studies, The Chinese University of Hong Kong, Hong Kong SAR, China.",
+        "School of Chinese Medicine, Hong Kong Baptist University, Hong Kong SAR, China.",
+        "School of Nursing, Hong Kong Polytechnic University, Hong Kong SAR, China."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1016/j.heliyon.2024.e35993",
+      "title": [
+        "Pediatric massage therapy in infants and children under 5 years: An umbrella review of systematic reviews"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                8,
+                1
+              ]
+            ],
+            "date-time": "2024-08-01T00:00:00Z",
+            "timestamp": 1722470400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                8,
+                1
+              ]
+            ],
+            "date-time": "2024-08-01T00:00:00Z",
+            "timestamp": 1722470400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                8,
+                7
+              ]
+            ],
+            "date-time": "2024-08-07T00:00:00Z",
+            "timestamp": 1722988800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 6,
+          "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            8
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC11357743",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "sec6",
+          "heading": "Funding",
+          "text_sha256": "a769179c4c1d8a4f5e163fbf4530a7df0dd48feb638fe728bec58083208e4191",
+          "characters": 12
+        },
+        {
+          "tag": "sec",
+          "id": null,
+          "heading": "Declaration of competing interest",
+          "text_sha256": "0d74783f9b792582cc9b5a29a75403f210ff4b61e4e3b67f7ec2fb97584c0c7e",
+          "characters": 203
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16002379%2C21507776%2C16451864%2C25861095%2C26694022%2C33778349%2C40847085%2C36706898%2C42034152%2C35816333%2C40132438%2C38331533%2C21450549%2C23443238%2C26947464%2C16256977%2C33395930%2C37128027%2C39692326%2C41761215%2C35730943%2C30213473%2C36214599%2C38169489%2C39500369%2C41480069%2C41686766%2C23411620%2C41875434%2C30927411%2C41386450%2C42494870%2C40724308%2C40500396%2C41740971%2C38452322%2C43060992%2C25444531%2C41007111%2C39211929%2C38091329%2C34186487%2C37327780%2C37074174%2C42666712%2C42026527&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:43.294412+00:00",
+      "sha256": "8005be893f8bb91ce9a104804376b9b68072139e94085a6afebdc724f72e2c4f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1016%2Fj.heliyon.2024.e35993",
+      "retrieved_at": "2026-11-28T23:11:05.491216+00:00",
+      "sha256": "865fead54d0f097fc6afc56613c5583ce8ed66a7ab2c398f0016267df0bf43e9"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11357743/fullTextXML",
+      "retrieved_at": "2026-11-28T23:11:09.938204+00:00",
+      "sha256": "4e8fa18228d07ab86b22e76da99f0f4e0caff74c50b624d846ebb9a840571ff0"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

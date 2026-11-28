@@ -1,0 +1,83 @@
+{
+  "key": "doi:10.1186/s12884-026-09984-4",
+  "record_ids": [
+    "DR019"
+  ],
+  "retrieved_at": "2026-11-28T21:53:51.523493+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": null,
+    "crossref": {
+      "DOI": "10.1186/s12884-026-09984-4",
+      "title": [
+        "Pregnancy, birth outcomes, and postpartum injury in elite to world-class runners: a mixed methods study"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                9,
+                18
+              ]
+            ],
+            "date-time": "2026-09-18T00:00:00Z",
+            "timestamp": 1789689600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                9,
+                18
+              ]
+            ],
+            "date-time": "2026-09-18T00:00:00Z",
+            "timestamp": 1789689600000
+          },
+          "content-version": "am",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            18
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2Fs12884-026-09984-4%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T21:54:04.368266+00:00",
+      "sha256": "a5f7c8f5763da119960f58ee867e5ba9f8d243f65dbeb40e209df9986fda3502",
+      "error": "no unique exact match"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1186%2Fs12884-026-09984-4",
+      "retrieved_at": "2026-11-28T21:54:04.966310+00:00",
+      "sha256": "d2b398cbcbb6b25902baae01d6056775f26746cc5619e56674a1ed386cf8d8da"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

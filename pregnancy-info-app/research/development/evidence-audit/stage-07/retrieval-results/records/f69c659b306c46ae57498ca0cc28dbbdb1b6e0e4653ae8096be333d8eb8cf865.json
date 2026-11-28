@@ -1,0 +1,122 @@
+{
+  "key": "pmid:40212279",
+  "record_ids": [
+    "S104"
+  ],
+  "retrieved_at": "2026-11-28T22:33:24.945030+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "40212279",
+      "title": "Photoprotection in pregnancy: addressing safety concerns and optimizing skin health.",
+      "ids": {
+        "pubmed": "40212279",
+        "pmc": "PMC11984416",
+        "doi": "10.3389/fmed.2025.1563369"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "grants": [],
+      "coi_statement": "HL, SS, GL, YG, JK, and TP have received honoraria from ISDIN. JP-C is consultant for ISDIN. CT, AB, and MF are employed by ISDIN who financed the publication expenses. The author(s) declared that they were an editorial board member of Frontiers, at the time of submission. This had no impact on the peer review process and the final decision.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Division of Photobiology and Photomedicine, Department of Dermatology, Henry Ford Health, Detroit, MI, United States.",
+        "Department of Dermatology, Dermik Multidisciplinary Dermatological Clinic, Barcelona, Spain.",
+        "Medcin Skin Research Center and Biochemistry Department, Chemistry Institute of São Paulo University, São Paulo, Brazil.",
+        "Photodermatology and Vitiligo Treatment Unit, Israelite Hospital, Rome, Italy.",
+        "Innovation and Development, ISDIN, Barcelona, Spain.",
+        "Innovation and Development, ISDIN, Barcelona, Spain.",
+        "Innovation and Development, ISDIN, Barcelona, Spain.",
+        "Department of Dermatology, Miguel Servet University Hospital, IIS Aragón, Zaragoza, Spain.",
+        "IUF - Leibniz-Institut für umweltmedizinische Forschung, Düsseldorf, Germany.",
+        "Department of Dermatology, Centre Hospitalier Universitaire de Nice, Université Côte d'Azur, Nice, France.",
+        "Centre Méditerranéen de Médecine Moléculaire, INSERM U1065, Université Côte d'Azur, Nice, France."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.3389/fmed.2025.1563369",
+      "title": [
+        "Photoprotection in pregnancy: addressing safety concerns and optimizing skin health"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                3,
+                27
+              ]
+            ],
+            "date-time": "2025-03-27T00:00:00Z",
+            "timestamp": 1743033600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            3,
+            27
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC11984416",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "funding-statement1",
+          "heading": "Funding Statement",
+          "text_sha256": "ba4b9b7f66f316cbfadfed8b8dc24cdffe8cb8ae7ddc06cdd6d2cfc27ea73363",
+          "characters": 338
+        },
+        {
+          "tag": "sec",
+          "id": "S7",
+          "heading": "Conflict of interest",
+          "text_sha256": "87c0c151ae1fc059376edfdb04104ff13037f89d0c340b68a35588a669b96715",
+          "characters": 363
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35253295%2C39549917%2C11375230%2C29046273%2C1307234%2C25523279%2C11275030%2C15051552%2C25414888%2C39343171%2C31937153%2C40212279%2C26215715%2C41365815%2C22174426%2C23682615%2C43048788%2C38779373%2C35983466%2C27386466%2C30095630%2C42181655%2C34564840%2C30601234%2C28188151%2C42429937%2C40852404%2C26477632%2C35399341%2C41612579%2C26018758%2C42603043%2C23117270%2C29396468%2C42008245%2C12655910%2C19147637%2C15994688%2C17079762%2C41421601%2C19935025%2C23631579%2C18519992%2C19701034%2C36876161%2C42634996%2C28492048%2C35965909%2C9820259%2C24901279%2C26836801%2C38897685%2C29683911%2C42219800%2C39242994%2C41237450%2C40011016%2C29673874%2C41856159%2C38387036%2C23633020%2C37266593%2C35426735%2C25895506%2C27066123%2C34383792%2C35136878%2C8289849%2C32466864%2C16122896%2C38862966%2C41550351%2C26162104%2C25133362%2C23808916%2C39587534%2C37675058%2C24646819%2C30878323%2C32034969%2C37068907%2C41083953%2C36934466%2C40018828%2C25443629%2C27884128%2C41224804%2C41988841%2C34038632%2C35726558%2C27221288%2C38754454%2C40603555%2C31367035%2C33214530%2C40706055%2C32087126%2C40699587%2C37019542%2C40252729&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:42.184031+00:00",
+      "sha256": "411a7eb7594b8e4672b994cac56dc67c1c6fe73a68eb653518e03dd556a89466"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.3389%2Ffmed.2025.1563369",
+      "retrieved_at": "2026-11-28T22:33:25.735033+00:00",
+      "sha256": "1c03df1563e55b2b5196020d382fb78edc21700db90f6c9286ae27e8f3203329"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11984416/fullTextXML",
+      "retrieved_at": "2026-11-28T22:33:39.203465+00:00",
+      "sha256": "7cf8d5e9846466f84cccd1440a04cf94821d1640b9a79366dd44979c3d83af75"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

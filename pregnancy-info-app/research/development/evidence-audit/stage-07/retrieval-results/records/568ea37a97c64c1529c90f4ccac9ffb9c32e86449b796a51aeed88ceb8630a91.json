@@ -1,0 +1,110 @@
+{
+  "key": "doi:10.1002/14651858.cd003928.pub4",
+  "record_ids": [
+    "S167"
+  ],
+  "retrieved_at": "2026-11-28T22:42:30.873636+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "37158339",
+      "pmcid": "PMC10167788",
+      "doi": "10.1002/14651858.cd003928.pub4",
+      "title": "Cephalic version by moxibustion for breech presentation.",
+      "authorString": "Coyle ME, Smith C, Peat B.",
+      "pubYear": "2023",
+      "isOpenAccess": "N",
+      "pubTypeList": {
+        "pubType": [
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "systematic-review",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": null,
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9640-6854"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "22592693",
+            "reference": "Cochrane Database Syst Rev. 2012 May 16;(5):CD003928. doi: 10.1002/14651858.CD003928.pub3",
+            "type": "Update of",
+            "orderIn": 1
+          }
+        ]
+      }
+    },
+    "crossref": {
+      "DOI": "10.1002/14651858.cd003928.pub4",
+      "title": [
+        "Cephalic version by moxibustion for breech presentation"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": [
+        {
+          "DOI": "10.1002/14651858.cd003928.pub3",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2023,
+                5,
+                9
+              ]
+            ],
+            "date-time": "2023-05-09T00:00:00Z",
+            "timestamp": 1683590400000
+          }
+        }
+      ],
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            5,
+            9
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2F14651858.cd003928.pub4%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:42:47.626822+00:00",
+      "sha256": "d870586c081527677cbfc0dfd51e54c691d381cccf686594a42e2f2ec4188779"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1002%2F14651858.cd003928.pub4",
+      "retrieved_at": "2026-11-28T22:42:48.394147+00:00",
+      "sha256": "0f7ff8a85db92185c59cd4234842cf90a48be36e07db4fe9a86dbb8abaedd2ff"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10167788/fullTextXML",
+      "retrieved_at": "2026-11-28T22:43:35.137248+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

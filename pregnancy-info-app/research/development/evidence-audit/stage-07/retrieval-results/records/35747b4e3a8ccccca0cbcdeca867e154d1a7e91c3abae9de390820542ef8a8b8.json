@@ -1,0 +1,122 @@
+{
+  "key": "pmid:36332962",
+  "record_ids": [
+    "TH2-045"
+  ],
+  "retrieved_at": "2026-11-28T21:41:44.596818+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "36332962",
+      "title": "Prevalence of harmful traditional practices during pregnancy and associated factors in Southwest Ethiopia: a community-based cross-sectional study.",
+      "ids": {
+        "pubmed": "36332962",
+        "pmc": "PMC9639088",
+        "doi": "10.1136/bmjopen-2022-063328",
+        "pii": "bmjopen-2022-063328"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [],
+      "coi_statement": "Competing interests: None declared.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Public Health, Mizan-Tepi University, Mizzan, Ethiopia.",
+        "Public Health, Mizan-Tepi University, Mizzan, Ethiopia.",
+        "Public Health, Mizan-Tepi University, Mizzan, Ethiopia.",
+        "Public Health, Woldia University, Woldia, Ethiopia yemisrachbelete@gmail.com."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1136/bmjopen-2022-063328",
+      "title": [
+        "Prevalence of harmful traditional practices during pregnancy and associated factors in Southwest Ethiopia: a community-based cross-sectional study"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "name": "Mizan-Tepi University",
+          "award": [
+            "N/A"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "N/A"
+              ]
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                11,
+                4
+              ]
+            ],
+            "date-time": "2022-11-04T00:00:00Z",
+            "timestamp": 1667520000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 3,
+          "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            11
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC9639088",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "608383eda5190b38d6c82d8238a217d47293f45931b63961b5e941e33ca6fff2",
+          "characters": 25
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30636636%2C32725809%2C35815097%2C42027115%2C32412417%2C39352942%2C42808599%2C33782086%2C36866469%2C41578268%2C42491974%2C26241428%2C38636537%2C42269702%2C41736089%2C34551744%2C43052803%2C41732926%2C25660465%2C31810217%2C40269899%2C38886787%2C36959588%2C16901666%2C29624949%2C36521900%2C19367345%2C21705765%2C37082394%2C12424164%2C19919700%2C40750871%2C29661239%2C24742223%2C19248648%2C41034748%2C19135261%2C37903136%2C38379023%2C16977638%2C27018256%2C39153470%2C20047722%2C36054950%2C37659150%2C36797354%2C21569234%2C34192598%2C25449451%2C19737413%2C33450288%2C16419446%2C34429308%2C21040536%2C36332962%2C37645589%2C12342712%2C42270156%2C33119079%2C27456151%2C25116652%2C26167656%2C36927859%2C41593435%2C26182983%2C34261513%2C42158244%2C30998436%2C9313183%2C41439093%2C42958690%2C43069103%2C32581815%2C41519415%2C39515097%2C31734622%2C12186200%2C17985826%2C36409192%2C12113324%2C26551528%2C15781099%2C18310201%2C38423547%2C33791313%2C32726727%2C23132403%2C31060983%2C36189713%2C35038990%2C34949629%2C29524774%2C9037932%2C36069564%2C32524605%2C8844924%2C29973241%2C39293822%2C36813231%2C22706624&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:38.313946+00:00",
+      "sha256": "89db8e74dfd375efd9331cc460eeb2572f8456f8f3c9baab488973362a0b932f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1136%2Fbmjopen-2022-063328",
+      "retrieved_at": "2026-11-28T21:41:45.202516+00:00",
+      "sha256": "b550b3f1ead972996f29b712fd2ea7c63aaed7c88a1a4526a71671bfb547429e"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9639088/fullTextXML",
+      "retrieved_at": "2026-11-28T21:41:47.271139+00:00",
+      "sha256": "8b3bf715815a9c1e1377f084b8a57148b36563a16e8190953152de20fb290048"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

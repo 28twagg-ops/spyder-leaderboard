@@ -1,0 +1,156 @@
+{
+  "key": "pmid:34511096",
+  "record_ids": [
+    "S048"
+  ],
+  "retrieved_at": "2026-11-28T22:23:31.005072+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "34511096",
+      "title": "A systematic review and meta-analysis of risks and benefits with breast reduction in the public healthcare system: priorities for further research.",
+      "ids": {
+        "pubmed": "34511096",
+        "pmc": "PMC8436537",
+        "doi": "10.1186/s12893-021-01336-7",
+        "pii": "10.1186/s12893-021-01336-7"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Systematic Review"
+      ],
+      "grants": [],
+      "coi_statement": "The authors declare that they have no competing interests.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of Clinical Sciences, Sahlgrenska Academy, University of Gothenburg, Gröna Stråket 8, SE-413 45, Gothenburg, Sweden.",
+        "Department of Plastic and Reconstructive Surgery, Region Västra Götaland, Sahlgrenska University Hospital, Gröna Stråket 8, SE-413 45, Gothenburg, Sweden.",
+        "Region Västra Götaland, Research and Development Primary Health Care, Kungsgatan 12, SE-411 19, Gothenburg, Sweden.",
+        "Health Technology Assessment Centre, Region Västra Götaland, Sahlgrenska University Hospital, Röda Stråket 8, 413 45, Gothenburg, Sweden.",
+        "Department of Health and Rehabilitation, Institute of Neuroscience and Physiology, The Sahlgrenska Academy, University of Gothenburg, Gothenburg, Sweden.",
+        "Health Technology Assessment Centre, Region Västra Götaland, Sahlgrenska University Hospital, Röda Stråket 8, 413 45, Gothenburg, Sweden.",
+        "Region Västra Götaland, Sahlgrenska University Hospital, Medical Library, Vita Stråket 12, SE-413 45, Gothenburg, Sweden.",
+        "Department of Plastic and Reconstructive Surgery, Region Västra Götaland, Sahlgrenska University Hospital, Gröna Stråket 8, SE-413 45, Gothenburg, Sweden.",
+        "Department of Clinical Sciences, Sahlgrenska Academy, University of Gothenburg, Gröna Stråket 8, SE-413 45, Gothenburg, Sweden.",
+        "Department of Plastic and Reconstructive Surgery, Region Västra Götaland, Sahlgrenska University Hospital, Gröna Stråket 8, SE-413 45, Gothenburg, Sweden.",
+        "Health Technology Assessment Centre, Region Västra Götaland, Sahlgrenska University Hospital, Röda Stråket 8, 413 45, Gothenburg, Sweden.",
+        "Health Technology Assessment Centre, Region Västra Götaland, Sahlgrenska University Hospital, Röda Stråket 8, 413 45, Gothenburg, Sweden.",
+        "Region Västra Götaland, Sahlgrenska University Hospital, Medical Library, Vita Stråket 12, SE-413 45, Gothenburg, Sweden.",
+        "Health Technology Assessment Centre, Region Västra Götaland, Sahlgrenska University Hospital, Röda Stråket 8, 413 45, Gothenburg, Sweden.",
+        "School of Public Health and Community Medicine, Institute of Medicine, University of Gothenburg, Gothenburg, Sweden.",
+        "Health Technology Assessment Centre, Region Västra Götaland, Sahlgrenska University Hospital, Röda Stråket 8, 413 45, Gothenburg, Sweden.",
+        "Health Metrics, The Sahlgrenska Academy, University of Gothenburg, Gothenburg, Sweden.",
+        "Department of Clinical Sciences, Sahlgrenska Academy, University of Gothenburg, Gröna Stråket 8, SE-413 45, Gothenburg, Sweden.",
+        "Department of Surgery, Region Västra Götaland, Sahlgrenska University Hospital, Blå Stråket, 413 46, Gothenburg, Sweden.",
+        "Department of Clinical Sciences, Sahlgrenska Academy, University of Gothenburg, Gröna Stråket 8, SE-413 45, Gothenburg, Sweden. emma.hansson.2@gu.se.",
+        "Department of Plastic and Reconstructive Surgery, Region Västra Götaland, Sahlgrenska University Hospital, Gröna Stråket 8, SE-413 45, Gothenburg, Sweden. emma.hansson.2@gu.se."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1186/s12893-021-01336-7",
+      "title": [
+        "A systematic review and meta-analysis of risks and benefits with breast reduction in the public healthcare system: priorities for further research"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/501100005760",
+          "name": "University of Gothenburg",
+          "doi-asserted-by": "crossref",
+          "id": [
+            {
+              "id": "10.13039/501100005760",
+              "id-type": "DOI",
+              "asserted-by": "crossref"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                9,
+                11
+              ]
+            ],
+            "date-time": "2021-09-11T00:00:00Z",
+            "timestamp": 1631318400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                9,
+                11
+              ]
+            ],
+            "date-time": "2021-09-11T00:00:00Z",
+            "timestamp": 1631318400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            9,
+            11
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC8436537",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "3c24de880a208dfe3a96a5e94e3ce6601fa8b2ab17210c4ce1b4dcd9beb4c15d",
+          "characters": 81
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40324552%2C43047302%2C43047141%2C19083576%2C37286390%2C39694630%2C41995773%2C41006087%2C32282525%2C40139673%2C23633325%2C15778231%2C18947338%2C39793406%2C32427792%2C11835115%2C17567299%2C38323220%2C39666696%2C33970913%2C30737957%2C26720437%2C39102255%2C32202633%2C23980148%2C24205353%2C23134891%2C35168196%2C31749301%2C36582056%2C24947106%2C27342433%2C32371428%2C16817682%2C30224365%2C37448202%2C42374462%2C40965861%2C31509674%2C39145520%2C39209303%2C29030199%2C25255817%2C34559686%2C22863639%2C23237514%2C24731892%2C19793585%2C19291041%2C37432180%2C23949208%2C26362110%2C36547800%2C30618025%2C38820425%2C34796595%2C39516426%2C28560300%2C33411130%2C22148016%2C24612027%2C7956336%2C40489856%2C29351646%2C41771244%2C34595502%2C33993065%2C39780504%2C26892694%2C33471362%2C31642725%2C38037580%2C38340172%2C20354434%2C29049351%2C19692299%2C34511096%2C22425198%2C35041662%2C33914901%2C29648647%2C28854715%2C27125230%2C37719091%2C27192672%2C30337460%2C34928300%2C32217980%2C41691192%2C42707116%2C28724518%2C31477075%2C42483283%2C38148108%2C38191239%2C38864285%2C12576255%2C36418566%2C24983687%2C34936023&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:40.953871+00:00",
+      "sha256": "355706fb14998ecc1eabe585ee6e0807b50169f2bbb720bb97c75b2045247f3f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1186%2Fs12893-021-01336-7",
+      "retrieved_at": "2026-11-28T22:23:31.607380+00:00",
+      "sha256": "93206ecbc9b550d58ea57402ea402e15927e40a710bdf82a65165f0e932c24b2"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8436537/fullTextXML",
+      "retrieved_at": "2026-11-28T22:23:44.132179+00:00",
+      "sha256": "0a41a32de2b435006ec2463818182c18999f381ab66585bca77976f0d40c1079"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

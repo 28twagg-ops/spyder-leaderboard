@@ -1,0 +1,125 @@
+{
+  "key": "doi:10.1186/s12906-021-03230-4",
+  "record_ids": [
+    "H015"
+  ],
+  "retrieved_at": "2026-11-28T21:56:53.288826+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "33563275",
+      "pmcid": "PMC7871383",
+      "doi": "10.1186/s12906-021-03230-4",
+      "title": "Biophysical effects, safety and efficacy of raspberry leaf use in pregnancy: a systematic integrative review.",
+      "authorString": "Bowman R, Taylor J, Muggleton S, Davis D.",
+      "pubYear": "2021",
+      "isOpenAccess": "Y",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Systematic Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": null,
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-0591-0316"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2041-1064"
+          }
+        ]
+      },
+      "commentCorrectionList": null
+    },
+    "crossref": {
+      "DOI": "10.1186/s12906-021-03230-4",
+      "title": [
+        "Biophysical effects, safety and efficacy of raspberry leaf use in pregnancy: a systematic integrative review"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                2,
+                9
+              ]
+            ],
+            "date-time": "2021-02-09T00:00:00Z",
+            "timestamp": 1612828800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                2,
+                9
+              ]
+            ],
+            "date-time": "2021-02-09T00:00:00Z",
+            "timestamp": 1612828800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            2,
+            9
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC7871383",
+      "disclosure_section_candidates": [],
+      "license_candidates": [
+        {
+          "license-type": "OpenAccess"
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2Fs12906-021-03230-4%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T21:56:55.572743+00:00",
+      "sha256": "d62cf102246f3c520efebe530cf1028bbb7b7de2b86f84cdd1e5dceb2d4ada73"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1186%2Fs12906-021-03230-4",
+      "retrieved_at": "2026-11-28T21:56:56.343559+00:00",
+      "sha256": "1b83e80ef37c17ab1d37eb937e8457b8189ff22f6cfcf457a478d82ecead15b6"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7871383/fullTextXML",
+      "retrieved_at": "2026-11-28T21:57:15.156164+00:00",
+      "sha256": "ac20c04b4cfadce5aa68058baa1fa2b023c025066a6365fed64c72434d23872b"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

@@ -1,0 +1,186 @@
+{
+  "key": "pmid:41732926",
+  "record_ids": [
+    "I1-B05-007"
+  ],
+  "retrieved_at": "2026-11-28T21:31:00.790418+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "41732926",
+      "title": "Safety and effectiveness of routine postpartum bathing in a bathtub: A prospective study in Japan.",
+      "ids": {
+        "pubmed": "41732926",
+        "pmc": "PMC13377373",
+        "doi": "10.1002/ijgo.70893"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "grants": [
+        {
+          "id": "20K18181",
+          "agency": "Japan Society for the Promotion of Science",
+          "country": ""
+        },
+        {
+          "id": "23K08880",
+          "agency": "Japan Society for the Promotion of Science",
+          "country": ""
+        },
+        {
+          "id": "2019B-5",
+          "agency": "National Center for Child Health and Development from the Grant of National Center for Child Health and Development",
+          "country": ""
+        },
+        {
+          "id": "2024B-19",
+          "agency": "National Center for Child Health and Development from the Grant of National Center for Child Health and Development",
+          "country": ""
+        },
+        {
+          "id": "JH2024-Y-09",
+          "agency": "Japan Health Research Promotion Bureau Research Fund for Young Investigators",
+          "country": ""
+        }
+      ],
+      "coi_statement": "All the authors declare that they have no conflicts of interest associated with the publication of this research.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Center for Maternal-Fetal, Neonatal and Reproductive Medicine, National Center for Child Health and Development, Tokyo, Japan.",
+        "Department of Perinatal and Women's Medicine, Institute of Science Tokyo, Tokyo, Japan.",
+        "Center for Maternal-Fetal, Neonatal and Reproductive Medicine, National Center for Child Health and Development, Tokyo, Japan.",
+        "Department of Social Medicine, National Research Institute for Child Health and Development, Tokyo, Japan.",
+        "Center for Maternal-Fetal, Neonatal and Reproductive Medicine, National Center for Child Health and Development, Tokyo, Japan.",
+        "Department of Obstetrics and Gynecology, National Center for Global Health and Medicine, Tokyo, Japan.",
+        "Department of Obstetrics and Gynecology, National Center for Global Health and Medicine, Tokyo, Japan.",
+        "Department of Perinatal and Women's Medicine, Institute of Science Tokyo, Tokyo, Japan.",
+        "Center for Maternal-Fetal, Neonatal and Reproductive Medicine, National Center for Child Health and Development, Tokyo, Japan."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1002/ijgo.70893",
+      "title": [
+        "Safety and effectiveness of routine postpartum bathing in a bathtub: A prospective study in Japan"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/501100001691",
+          "name": "Japan Society for the Promotion of Science",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "20K18181"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "20K18181"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100001691",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100001691",
+          "name": "Japan Society for the Promotion of Science",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "23K08880"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "23K08880"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100001691",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                2,
+                24
+              ]
+            ],
+            "date-time": "2026-02-24T00:00:00Z",
+            "timestamp": 1771891200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                2,
+                24
+              ]
+            ],
+            "date-time": "2026-02-24T00:00:00Z",
+            "timestamp": 1771891200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            24
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30636636%2C32725809%2C35815097%2C42027115%2C32412417%2C39352942%2C42808599%2C33782086%2C36866469%2C41578268%2C42491974%2C26241428%2C38636537%2C42269702%2C41736089%2C34551744%2C43052803%2C41732926%2C25660465%2C31810217%2C40269899%2C38886787%2C36959588%2C16901666%2C29624949%2C36521900%2C19367345%2C21705765%2C37082394%2C12424164%2C19919700%2C40750871%2C29661239%2C24742223%2C19248648%2C41034748%2C19135261%2C37903136%2C38379023%2C16977638%2C27018256%2C39153470%2C20047722%2C36054950%2C37659150%2C36797354%2C21569234%2C34192598%2C25449451%2C19737413%2C33450288%2C16419446%2C34429308%2C21040536%2C36332962%2C37645589%2C12342712%2C42270156%2C33119079%2C27456151%2C25116652%2C26167656%2C36927859%2C41593435%2C26182983%2C34261513%2C42158244%2C30998436%2C9313183%2C41439093%2C42958690%2C43069103%2C32581815%2C41519415%2C39515097%2C31734622%2C12186200%2C17985826%2C36409192%2C12113324%2C26551528%2C15781099%2C18310201%2C38423547%2C33791313%2C32726727%2C23132403%2C31060983%2C36189713%2C35038990%2C34949629%2C29524774%2C9037932%2C36069564%2C32524605%2C8844924%2C29973241%2C39293822%2C36813231%2C22706624&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:38.313946+00:00",
+      "sha256": "89db8e74dfd375efd9331cc460eeb2572f8456f8f3c9baab488973362a0b932f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1002%2Fijgo.70893",
+      "retrieved_at": "2026-11-28T21:31:01.405408+00:00",
+      "sha256": "d5cbcb7c1f85ceb64031e9ea702c562fe150881b5c77709984a3a0637fd855f6"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13377373/fullTextXML",
+      "retrieved_at": "2026-11-28T21:31:59.100931+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

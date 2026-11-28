@@ -1,0 +1,137 @@
+{
+  "key": "pmid:30927411",
+  "record_ids": [
+    "P6-46"
+  ],
+  "retrieved_at": "2026-11-28T23:09:18.317770+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "30927411",
+      "title": "Congenital anomalies in the offspring of occupationally exposed mothers: a systematic review and meta-analysis of studies using expert assessment for occupational exposures.",
+      "ids": {
+        "pubmed": "30927411",
+        "pmc": "PMC6505450",
+        "doi": "10.1093/humrep/dez033",
+        "pii": "5423917"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Research Support, Non-U.S. Gov't",
+        "Systematic Review"
+      ],
+      "grants": [],
+      "coi_statement": null,
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of Epidemiology, University of Groningen, University Medical Center Groningen, Groningen, The Netherlands.",
+        "Department of Genetics, University of Groningen, University Medical Center Groningen, Groningen, The Netherlands.",
+        "Department of Obstetrics and Gynaecology, University of Groningen, University Medical Center Groningen, Groningen, The Netherlands.",
+        "Department of Genetics, University of Groningen, University Medical Center Groningen, Groningen, The Netherlands.",
+        "Department of Epidemiology, University of Groningen, University Medical Center Groningen, Groningen, The Netherlands.",
+        "Division of Environmental Epidemiology, Institute for Risk Assessment Science, Utrecht University, Utrecht, The Netherlands.",
+        "Department of Epidemiology, University of Groningen, University Medical Center Groningen, Groningen, The Netherlands.",
+        "Groningen Research Institute for Asthma and COPD (GRIAC), University of Groningen, University Medical Center Groningen, Groningen, The Netherlands.",
+        "Department of Genetics, University of Groningen, University Medical Center Groningen, Groningen, The Netherlands."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1093/humrep/dez033",
+      "title": [
+        "Congenital anomalies in the offspring of occupationally exposed mothers: a systematic review and meta-analysis of studies using expert assessment for occupational exposures"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "name": "Graduate School of Medical Sciences"
+        },
+        {
+          "name": "Dutch Ministry of Health, Welfare and Sports"
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                3,
+                30
+              ]
+            ],
+            "date-time": "2019-03-30T00:00:00Z",
+            "timestamp": 1553904000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            3,
+            30
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC6505450",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "dez033s9",
+          "heading": "STUDY FUNDING/COMPETING INTEREST(S)",
+          "text_sha256": "2e512757f9f347b6f02952ac9bf0a5eee6cd940e658d688bf702b7e88f203bcd",
+          "characters": 268
+        },
+        {
+          "tag": "sec",
+          "id": "dez033s34",
+          "heading": "Funding",
+          "text_sha256": "5fa86f3a17371f02df4457ab9ecbf8dc6a773433a69bd884fb05070022caa2d1",
+          "characters": 306
+        },
+        {
+          "tag": "sec",
+          "id": "dez033s35",
+          "heading": "Conflict of interest",
+          "text_sha256": "c7bfae90a27957989edd879670f931b6fbe77b4b13118681881926f8636d675c",
+          "characters": 63
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16002379%2C21507776%2C16451864%2C25861095%2C26694022%2C33778349%2C40847085%2C36706898%2C42034152%2C35816333%2C40132438%2C38331533%2C21450549%2C23443238%2C26947464%2C16256977%2C33395930%2C37128027%2C39692326%2C41761215%2C35730943%2C30213473%2C36214599%2C38169489%2C39500369%2C41480069%2C41686766%2C23411620%2C41875434%2C30927411%2C41386450%2C42494870%2C40724308%2C40500396%2C41740971%2C38452322%2C43060992%2C25444531%2C41007111%2C39211929%2C38091329%2C34186487%2C37327780%2C37074174%2C42666712%2C42026527&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:43.294412+00:00",
+      "sha256": "8005be893f8bb91ce9a104804376b9b68072139e94085a6afebdc724f72e2c4f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1093%2Fhumrep%2Fdez033",
+      "retrieved_at": "2026-11-28T23:09:19.142794+00:00",
+      "sha256": "1cfe622313381d5568e1d8e1cc5d5d9b5326988b771c9059ce18971be0fb74de"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6505450/fullTextXML",
+      "retrieved_at": "2026-11-28T23:09:33.947336+00:00",
+      "sha256": "533bf0a4027a6c38363ef2646ac857e0a508c77578b55f4efb7d6c6bec98cb2e"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

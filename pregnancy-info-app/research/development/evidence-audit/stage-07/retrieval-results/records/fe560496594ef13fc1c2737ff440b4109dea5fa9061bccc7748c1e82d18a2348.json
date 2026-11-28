@@ -1,0 +1,124 @@
+{
+  "key": "pmid:42219800",
+  "record_ids": [
+    "S180"
+  ],
+  "retrieved_at": "2026-11-28T22:47:26.070917+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "42219800",
+      "title": "American Thyroid Association 2026 Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum.",
+      "ids": {
+        "pubmed": "42219800",
+        "doi": "10.1177/10507256261445624"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ],
+      "grants": [],
+      "coi_statement": null,
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Division of Vascular Medicine and Pharmacology, Department of Internal Medicine, Erasmus University Medical Center, Rotterdam, The Netherlands.",
+        "Academic Center for Thyroid Diseases, Erasmus University Medical Center, Rotterdam, The Netherlands.",
+        "Division of Endocrinology, Diabetes, and Metabolism, Department of Medicine, David Geffen School of Medicine, University of California Los Angeles, Los Angeles, California, USA.",
+        "Division of Endocrinology, Diabetes, and Metabolism, Department of Medicine, Veterans Affairs Greater Los Angeles Healthcare System, Los Angeles, California, USA.",
+        "Division of Endocrinology, Diabetes, and Hypertension, Department of Medicine, Brigham and Women's Hospital, Harvard Medical School, Boston, Massachusetts, USA.",
+        "Department of Kidney and Endocrine Disease, Copenhagen University Hospital (Rigshospitalet), Copenhagen, Denmark.",
+        "Department of Gynecology and Obstetrics, Copenhagen University Hospital (Hvidovre Hospital), Copenhagen, Denmark.",
+        "Department of Applied Health, School of Health Sciences, College of Medicine and Health, University of Birmingham, Birmingham, UK.",
+        "Division of Endocrinology, Department of Medicine, Dr. César Milstein Hospital, Buenos Aires, Argentina.",
+        "Pacific Northwest Evidence-based Practice Center, Department of Medical Informatics and Clinical Epidemiology, Oregon Health and Science University School of Medicine, Portland, Oregon, USA.",
+        "Department of Metabolism and Systems Science, College of Medicine and Health, University of Birmingham, Birmingham, UK.",
+        "National Institute for Health and Care Research (NIHR) Birmingham Biomedical Research Centre, Birmingham Women's and Children's NHS Foundation Trust, Birmingham, UK.",
+        "Division of Endocrinology, Department of Medicine, Stanford University School of Medicine, Stanford, California, USA.",
+        "Division of Reproductive Endocrinology and Infertility, Department of Obstetrics and Gynecology, Women and Infants Hospital and Warren Alpert Medical School of Brown University, Providence, Rhode Island, USA.",
+        "Department of Endocrinology, Guangdong Provincial People's Hospital (Guangdong Academy of Medical Sciences), Southern Medical University, Guangzhou, Guangdong, China.",
+        "Department of Obstetrics and Gynecology, Cedars-Sinai Medical Center, Los Angeles, California, USA.",
+        "Danish Thyroid Patient Association, Høje Taastrup, Denmark.",
+        "Thyroid Federation International, Bath, Ontario, Canada.",
+        "Section of Endocrinology, Diabetes, Nutrition, and Weight Management, Department of Medicine, Boston University Chobanian and Avedisian School of Medicine, Boston, Massachusetts, USA.",
+        "Division of Endocrinology and Metabolism, Department of Internal Medicine, University of Arkansas for Medical Sciences, Little Rock, Arkansas, USA.",
+        "Endocrine Section, Medicine Service, Central Arkansas Veterans Healthcare System, Little Rock, Arkansas, USA.",
+        "Division of Pediatric Otolaryngology, Department of Otolaryngology-Head & Neck Surgery, Stanford University School of Medicine, Palo Alto, California, USA.",
+        "Children's Thyroid Center, Stanford Medicine Children's Health, Palo Alto, California, USA.",
+        "Division of Endocrine Surgery, Department of Surgery, Johns Hopkins University School of Medicine, Baltimore, Maryland, USA.",
+        "Division of Endocrinology, Diabetes, and Metabolism, Department of Medicine and Obstetrics and Gynecology, University of Southern California Keck School of Medicine, Los Angeles, California, USA.",
+        "Section of Endocrinology, Diabetes, Nutrition, and Weight Management, Department of Medicine, Boston University Chobanian and Avedisian School of Medicine, Boston, Massachusetts, USA.",
+        "Department of Endocrinology and Metabolism, Key Laboratory of Diagnosis and Treatment of Thyroid Diseases, First Hospital of China Medical University, Shenyang, China."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1177/10507256261445624",
+      "title": [
+        "American Thyroid Association 2026 Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100002608",
+          "name": "American Thyroid Association",
+          "doi-asserted-by": "crossref",
+          "id": [
+            {
+              "id": "10.13039/100002608",
+              "id-type": "DOI",
+              "asserted-by": "crossref"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                5,
+                1
+              ]
+            ],
+            "date-time": "2026-05-01T00:00:00Z",
+            "timestamp": 1777593600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35253295%2C39549917%2C11375230%2C29046273%2C1307234%2C25523279%2C11275030%2C15051552%2C25414888%2C39343171%2C31937153%2C40212279%2C26215715%2C41365815%2C22174426%2C23682615%2C43048788%2C38779373%2C35983466%2C27386466%2C30095630%2C42181655%2C34564840%2C30601234%2C28188151%2C42429937%2C40852404%2C26477632%2C35399341%2C41612579%2C26018758%2C42603043%2C23117270%2C29396468%2C42008245%2C12655910%2C19147637%2C15994688%2C17079762%2C41421601%2C19935025%2C23631579%2C18519992%2C19701034%2C36876161%2C42634996%2C28492048%2C35965909%2C9820259%2C24901279%2C26836801%2C38897685%2C29683911%2C42219800%2C39242994%2C41237450%2C40011016%2C29673874%2C41856159%2C38387036%2C23633020%2C37266593%2C35426735%2C25895506%2C27066123%2C34383792%2C35136878%2C8289849%2C32466864%2C16122896%2C38862966%2C41550351%2C26162104%2C25133362%2C23808916%2C39587534%2C37675058%2C24646819%2C30878323%2C32034969%2C37068907%2C41083953%2C36934466%2C40018828%2C25443629%2C27884128%2C41224804%2C41988841%2C34038632%2C35726558%2C27221288%2C38754454%2C40603555%2C31367035%2C33214530%2C40706055%2C32087126%2C40699587%2C37019542%2C40252729&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:42.184031+00:00",
+      "sha256": "411a7eb7594b8e4672b994cac56dc67c1c6fe73a68eb653518e03dd556a89466"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1177%2F10507256261445624",
+      "retrieved_at": "2026-11-28T22:47:26.679242+00:00",
+      "sha256": "9f2fc901a7dab85efec87d9d53bd3cda2e66c8dfcb7f9efb190ad00ac011f27f"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

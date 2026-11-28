@@ -1,0 +1,82 @@
+{
+  "key": "doi:10.1111/j.1469-8749.1996.tb15074.x",
+  "record_ids": [
+    "P2-13"
+  ],
+  "retrieved_at": "2026-11-28T22:09:36.672062+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "8973296",
+      "pmcid": null,
+      "doi": "10.1111/j.1469-8749.1996.tb15074.x",
+      "title": "Does a profound change in toilet-training affect development of bowel and bladder control?",
+      "authorString": "Largo RH, Molinari L, von Siebenthal K, Wolfensberger U.",
+      "pubYear": "1996",
+      "isOpenAccess": "N",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "Journal Article"
+        ]
+      },
+      "grantsList": null,
+      "authorIdList": null,
+      "commentCorrectionList": null
+    },
+    "crossref": {
+      "DOI": "10.1111/j.1469-8749.1996.tb15074.x",
+      "title": [
+        "DOES A PROFOUND CHANGE IN TOILET‐TRAINING AFFECT DEVELOPMENT OF BOWEL AND BLADDER CONTROL?"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2008,
+                11,
+                12
+              ]
+            ],
+            "date-time": "2008-11-12T00:00:00Z",
+            "timestamp": 1226448000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 4364,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1996,
+            12
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1111%2Fj.1469-8749.1996.tb15074.x%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:09:40.365988+00:00",
+      "sha256": "4a1013f164d429b8c2058d292ac8be9b45ed710bdeb4df05a194c8ebce1c6b05"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1111%2Fj.1469-8749.1996.tb15074.x",
+      "retrieved_at": "2026-11-28T22:09:40.989154+00:00",
+      "sha256": "bd169177d63938d867ac6135f27f37d84e8b4e9f1b2cb7ed1f857cc4c409e5f0"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

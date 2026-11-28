@@ -1,0 +1,117 @@
+{
+  "key": "pmid:35136878",
+  "record_ids": [
+    "S219"
+  ],
+  "retrieved_at": "2026-11-28T22:55:31.249589+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "35136878",
+      "title": "Increased Chance of Live Birth Following Use of Connected Ovulation Test System: Outcome Results from a Randomized Controlled Trial.",
+      "ids": {
+        "pubmed": "35136878",
+        "pmc": "PMC8812496",
+        "doi": "10.1089/whr.2021.0102",
+        "pii": "10.1089/whr.2021.0102"
+      },
+      "publication_types": [
+        "Journal Article"
+      ],
+      "grants": [],
+      "coi_statement": "The study was funded by SPD Development Company Limited (Bedford, UK), a wholly owned subsidiary of SPD Swiss Precision Diagnostics (Geneva, Switzerland). S.J., S.B., B.G., and L.M. are employees of SPD Development Company.",
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT03424590"
+      ],
+      "affiliations": [
+        "SPD Clinical Research Department, SPD Development Company Limited, Bedford, United Kingdom.",
+        "SPD Clinical Research Department, SPD Development Company Limited, Bedford, United Kingdom.",
+        "SPD Clinical Research Department, SPD Development Company Limited, Bedford, United Kingdom.",
+        "SPD Clinical Research Department, SPD Development Company Limited, Bedford, United Kingdom."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1089/whr.2021.0102",
+      "title": [
+        "Increased Chance of Live Birth Following Use of Connected Ovulation Test System: Outcome Results from a Randomized Controlled Trial"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2022-01-01T00:00:00Z",
+            "timestamp": 1640995200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.liebertpub.com/nv/resources-tools/text-and-data-mining-policy/121/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC8812496",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "s013",
+          "heading": "Author Disclosure Statement",
+          "text_sha256": "a539b11369be9e3deaf1b23a77a427a6cb4d03492a90b1236f96824b6202e6d6",
+          "characters": 250
+        },
+        {
+          "tag": "sec",
+          "id": "s014",
+          "heading": "Funding Information",
+          "text_sha256": "79e90cce6c171ad2415731dd226c3607fd41e71114088455471f74e96cdb92ef",
+          "characters": 178
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35253295%2C39549917%2C11375230%2C29046273%2C1307234%2C25523279%2C11275030%2C15051552%2C25414888%2C39343171%2C31937153%2C40212279%2C26215715%2C41365815%2C22174426%2C23682615%2C43048788%2C38779373%2C35983466%2C27386466%2C30095630%2C42181655%2C34564840%2C30601234%2C28188151%2C42429937%2C40852404%2C26477632%2C35399341%2C41612579%2C26018758%2C42603043%2C23117270%2C29396468%2C42008245%2C12655910%2C19147637%2C15994688%2C17079762%2C41421601%2C19935025%2C23631579%2C18519992%2C19701034%2C36876161%2C42634996%2C28492048%2C35965909%2C9820259%2C24901279%2C26836801%2C38897685%2C29683911%2C42219800%2C39242994%2C41237450%2C40011016%2C29673874%2C41856159%2C38387036%2C23633020%2C37266593%2C35426735%2C25895506%2C27066123%2C34383792%2C35136878%2C8289849%2C32466864%2C16122896%2C38862966%2C41550351%2C26162104%2C25133362%2C23808916%2C39587534%2C37675058%2C24646819%2C30878323%2C32034969%2C37068907%2C41083953%2C36934466%2C40018828%2C25443629%2C27884128%2C41224804%2C41988841%2C34038632%2C35726558%2C27221288%2C38754454%2C40603555%2C31367035%2C33214530%2C40706055%2C32087126%2C40699587%2C37019542%2C40252729&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:42.184031+00:00",
+      "sha256": "411a7eb7594b8e4672b994cac56dc67c1c6fe73a68eb653518e03dd556a89466"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1089%2Fwhr.2021.0102",
+      "retrieved_at": "2026-11-28T22:55:31.876001+00:00",
+      "sha256": "acca82b3a745f0a8dcdea315377f357f2a9110295bb14da59ff6e3dfcd85904a"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8812496/fullTextXML",
+      "retrieved_at": "2026-11-28T22:55:51.855142+00:00",
+      "sha256": "32e73f563074672eb5a79d7d02e1e6cc08e2fcd6d5a7310101a9dd80a0b02054"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

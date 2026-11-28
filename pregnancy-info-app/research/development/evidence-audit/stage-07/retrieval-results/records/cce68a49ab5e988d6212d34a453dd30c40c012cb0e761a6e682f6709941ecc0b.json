@@ -1,0 +1,198 @@
+{
+  "key": "pmid:37490086",
+  "record_ids": [
+    "CS5-010"
+  ],
+  "retrieved_at": "2026-11-28T20:15:33.867462+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "37490086",
+      "title": "Cervical Pessary for Prevention of Preterm Birth in Individuals With a Short Cervix: The TOPS Randomized Clinical Trial.",
+      "ids": {
+        "pubmed": "37490086",
+        "pmc": "PMC10369212",
+        "doi": "10.1001/jama.2023.10812",
+        "pii": "2807569"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "grants": [
+        {
+          "id": "U10 HD040500",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "UG1 HD027869",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "UG1 HD087230",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "R01 DK034208",
+          "agency": "NIDDK NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "U10 HD027915",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "U10 HD040512",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "U01 HD036801",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "U10 HD034208",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "UG1 HD027915",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "UG1 HD087192",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "UG1 HD040544",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "UG1 HD034208",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "UG1 HD040512",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "U10 HD040545",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "U10 HD040560",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "UG1 HD040500",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "L30 MH087192",
+          "agency": "NIMH NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "U24 HD036801",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "U10 HD040485",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        }
+      ],
+      "coi_statement": "Conflict of Interest Disclosures: Dr Clifton reported receipt of grants from the National Institutes of Health (NIH). Ms Clark reported receipt of grants from the University of North Carolina at Chapel Hill. Dr Frey reported receipt of grants from Samsung Medison. Dr Chauhan reported receipt of grants from McGovern Medical School. Dr Manuck reported receipt of grants from the NIH, UNC Health Foundation, and State of North Carolina PFAS Collaboratory and being Director of the Libby and Lucy Overman Fund to Support Prematurity. Dr Simhan reported receipt of grants from Organon. Dr Esplin reported holding stock in Sera Prognostics. No other disclosures were reported.",
+      "integrity_links": [
+        {
+          "type": "CommentIn",
+          "pmid": "37490098",
+          "source": "JAMA. 2023 Jul 25;330(4):323-325. doi: 10.1001/jama.2023.7244."
+        }
+      ],
+      "registry_candidates": [
+        "NCT02901626"
+      ],
+      "affiliations": [
+        "Department of Obstetrics and Gynecology, Columbia University, New York, New York.",
+        "George Washington University Biostatistics Center, Washington, DC.",
+        "University of Alabama at Birmingham, Birmingham.",
+        "University of Texas Medical Branch at Galveston, Galveston.",
+        "George Washington University Biostatistics Center, Washington, DC.",
+        "Eunice Kennedy Shriver National Institute of Child Health and Human Development, Bethesda, Maryland.",
+        "Department of Obstetrics and Gynecology, Columbia University, New York, New York.",
+        "University of North Carolina at Chapel Hill, Chapel Hill.",
+        "Northwestern University, Chicago, Illinois.",
+        "The Ohio State University, Columbus.",
+        "University of Texas Health Science at Houston-Children's Memorial Hermann Hospital, Houston.",
+        "Hospital of the University of Pennsylvania, Philadelphia.",
+        "University of North Carolina at Chapel Hill, Chapel Hill.",
+        "MetroHealth Medical Center, Case Western Reserve University, Cleveland, Ohio.",
+        "Brown University, Providence, Rhode Island.",
+        "The University of Pittsburgh, Pittsburgh, Pennsylvania.",
+        "University of Utah Health Sciences Center, Salt Lake City.",
+        "University of Texas at Austin, Austin."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1001/jama.2023.10812",
+      "title": [
+        "Cervical Pessary for Prevention of Preterm Birth in Individuals With a Short Cervix"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            7,
+            25
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30005170%2C34383914%2C27225316%2C30696573%2C37080296%2C26165398%2C26921136%2C29945711%2C38471724%2C37490086%2C32023372%2C30528218%2C40665107%2C38236281%2C36936217%2C26813209%2C41204244%2C28276151%2C40334982%2C29260226%2C40535465%2C27444208%2C20091317%2C24690625%2C28940481%2C32102827%2C30269876%2C33315632%2C33294117%2C26840133%2C40792481%2C36440058%2C29439395%2C28657417%2C42371637%2C42773841%2C11165579%2C38592388%2C19054529%2C42660286%2C41207796%2C16616557%2C12481955%2C40898607%2C11843784%2C29355951%2C42500177%2C38298660%2C39214380%2C21529757%2C16521674%2C20207239%2C40509803%2C14995919%2C26365330%2C8008533%2C23158465%2C33874955%2C33990364%2C21121927%2C36717966%2C11159288%2C34555257%2C19691620%2C22365343%2C26044853%2C34617008%2C28158597%2C37119443%2C24947281%2C31856928%2C19808634%2C27631535%2C12396997%2C33227646%2C26165396%2C34578873%2C42494300%2C23083673%2C29415330%2C24522442%2C41494781%2C27935767%2C37844331%2C43012372%2C35871956%2C18458209%2C34962672%2C28324081%2C1677062%2C38197817%2C38447676%2C30659070%2C34308309%2C42848825%2C24642205%2C29800212%2C33040570%2C29279326%2C27809380&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:29.290717+00:00",
+      "sha256": "4d070c0ddf74ed3878091d7e5282f313c49d0dfdf5c87573b8414252d8d272cc"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1001%2Fjama.2023.10812",
+      "retrieved_at": "2026-11-28T20:15:34.602178+00:00",
+      "sha256": "1dd4ff01fc6905425cd4ea1cabc01f3a742e59745a1a9e32ad3ea22ad397825f"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10369212/fullTextXML",
+      "retrieved_at": "2026-11-28T20:16:23.224994+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

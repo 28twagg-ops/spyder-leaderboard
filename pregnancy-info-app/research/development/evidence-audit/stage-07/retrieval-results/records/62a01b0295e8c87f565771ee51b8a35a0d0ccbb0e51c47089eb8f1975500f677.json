@@ -1,0 +1,143 @@
+{
+  "key": "doi:10.1111/1471-0528.17739",
+  "record_ids": [
+    "P7-04"
+  ],
+  "retrieved_at": "2026-11-28T20:37:36.227142+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "38311315",
+      "pmcid": null,
+      "doi": "10.1111/1471-0528.17739",
+      "title": "The Management of Nausea and Vomiting in Pregnancy and Hyperemesis Gravidarum (Green-top Guideline No. 69).",
+      "authorString": "Nelson-Piercy C, Dean C, Shehmar M, Gadsby R, O'Hara M, Hodson K, Nana M, Royal College of Obstetricians and Gynaecologists.",
+      "pubYear": "2024",
+      "isOpenAccess": "N",
+      "pubTypeList": {
+        "pubType": [
+          "Practice Guideline",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "National Institute for Health Research (NIHR)",
+            "grantId": "NIHR302606",
+            "orderIn": 0
+          }
+        ]
+      },
+      "authorIdList": null,
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "40536112",
+            "reference": "BJOG. 2025 Sep;132(10):1541. doi: 10.1111/1471-0528.18258.",
+            "type": "Erratum in",
+            "orderIn": 1
+          },
+          {
+            "source": "MED",
+            "id": "42381193",
+            "reference": "BJOG. 2026 Jun 30. doi: 10.1111/1471-0528.70298.",
+            "type": "Erratum in",
+            "orderIn": 2
+          }
+        ]
+      }
+    },
+    "crossref": {
+      "DOI": "10.1111/1471-0528.17739",
+      "title": [
+        "The Management of Nausea and Vomiting in Pregnancy and Hyperemesis Gravidarum (Green‐top Guideline No. 69)"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": [
+        {
+          "DOI": "10.1111/1471-0528.18258",
+          "type": "correction",
+          "label": "Correction",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2025,
+                6,
+                19
+              ]
+            ],
+            "date-time": "2025-06-19T00:00:00Z",
+            "timestamp": 1750291200000
+          }
+        },
+        {
+          "DOI": "10.1111/1471-0528.70298",
+          "type": "correction",
+          "label": "Correction",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                30
+              ]
+            ],
+            "date-time": "2026-06-30T00:00:00Z",
+            "timestamp": 1782777600000
+          }
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                2,
+                4
+              ]
+            ],
+            "date-time": "2024-02-04T00:00:00Z",
+            "timestamp": 1707004800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            2,
+            4
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1111%2F1471-0528.17739%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T20:37:47.353929+00:00",
+      "sha256": "e0ea1ee1c7d91c72b907f04585a2583012cbbe8af0b96695ea38846ff888e1fe"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1111%2F1471-0528.17739",
+      "retrieved_at": "2026-11-28T20:37:47.969960+00:00",
+      "sha256": "01f8e8a11436b5bf87f35687163add4fce175becb9bf47df68b0889ea28ff335"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

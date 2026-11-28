@@ -1,0 +1,257 @@
+{
+  "key": "pmid:37128027",
+  "record_ids": [
+    "P6-33"
+  ],
+  "retrieved_at": "2026-11-28T23:06:51.902041+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "37128027",
+      "title": "Microplastic release from the degradation of polypropylene feeding bottles during infant formula preparation.",
+      "ids": {
+        "pubmed": "37128027",
+        "doi": "10.1038/s43016-020-00171-y",
+        "pii": "10.1038/s43016-020-00171-y"
+      },
+      "publication_types": [
+        "Journal Article"
+      ],
+      "grants": [
+        {
+          "id": "201506210089",
+          "agency": "China Scholarship Council (CSC)",
+          "country": ""
+        },
+        {
+          "id": "201608300005",
+          "agency": "China Scholarship Council (CSC)",
+          "country": ""
+        },
+        {
+          "id": "12/RC/2278",
+          "agency": "Science Foundation Ireland (SFI)",
+          "country": ""
+        },
+        {
+          "id": "16/IA/4462",
+          "agency": "Science Foundation Ireland (SFI)",
+          "country": ""
+        },
+        {
+          "id": "CF20180870",
+          "agency": "Enterprise Ireland",
+          "country": ""
+        }
+      ],
+      "coi_statement": null,
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "AMBER Research Centre and Centre for Research on Adaptive Nanostructures and Nanodevices (CRANN), Trinity College Dublin, Dublin, Ireland.",
+        "Department of Civil, Structural and Environmental Engineering, Trinity College Dublin, Dublin, Ireland.",
+        "Department of Civil, Structural and Environmental Engineering, Trinity College Dublin, Dublin, Ireland.",
+        "AMBER Research Centre and Centre for Research on Adaptive Nanostructures and Nanodevices (CRANN), Trinity College Dublin, Dublin, Ireland.",
+        "Department of Civil, Structural and Environmental Engineering, Trinity College Dublin, Dublin, Ireland.",
+        "Department of Civil, Structural and Environmental Engineering, Trinity College Dublin, Dublin, Ireland. liwen.xiao@tcd.ie.",
+        "TrinityHaus, Trinity College Dublin, Dublin, Ireland. liwen.xiao@tcd.ie.",
+        "AMBER Research Centre and Centre for Research on Adaptive Nanostructures and Nanodevices (CRANN), Trinity College Dublin, Dublin, Ireland.",
+        "School of Chemistry, Trinity College Dublin, Dublin, Ireland.",
+        "BiOrbic Bioeconomy SFI Research Centre, University College Dublin, Dublin, Ireland.",
+        "AMBER Research Centre and Centre for Research on Adaptive Nanostructures and Nanodevices (CRANN), Trinity College Dublin, Dublin, Ireland. jboland@tcd.ie.",
+        "School of Chemistry, Trinity College Dublin, Dublin, Ireland. jboland@tcd.ie.",
+        "AMBER Research Centre and Centre for Research on Adaptive Nanostructures and Nanodevices (CRANN), Trinity College Dublin, Dublin, Ireland. jjwang@tcd.ie."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1038/s43016-020-00171-y",
+      "title": [
+        "Microplastic release from the degradation of polypropylene feeding bottles during infant formula preparation"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/501100004543",
+          "name": "China Scholarship Council",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "201506210089"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "201506210089"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100004543",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100004543",
+          "name": "China Scholarship Council",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "201608300005"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "201608300005"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100004543",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100001602",
+          "name": "Science Foundation Ireland",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "12/RC/2278"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "12/RC/2278"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100001602",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100001602",
+          "name": "Science Foundation Ireland",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "16/IA/4462"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "16/IA/4462"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100001602",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100001588",
+          "name": "Enterprise Ireland",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "CF20180870"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "CF20180870"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100001588",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {
+        "has-review": [
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.738854913.793579550",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                10,
+                19
+              ]
+            ],
+            "date-time": "2020-10-19T00:00:00Z",
+            "timestamp": 1603065600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                10,
+                19
+              ]
+            ],
+            "date-time": "2020-10-19T00:00:00Z",
+            "timestamp": 1603065600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            10,
+            19
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16002379%2C21507776%2C16451864%2C25861095%2C26694022%2C33778349%2C40847085%2C36706898%2C42034152%2C35816333%2C40132438%2C38331533%2C21450549%2C23443238%2C26947464%2C16256977%2C33395930%2C37128027%2C39692326%2C41761215%2C35730943%2C30213473%2C36214599%2C38169489%2C39500369%2C41480069%2C41686766%2C23411620%2C41875434%2C30927411%2C41386450%2C42494870%2C40724308%2C40500396%2C41740971%2C38452322%2C43060992%2C25444531%2C41007111%2C39211929%2C38091329%2C34186487%2C37327780%2C37074174%2C42666712%2C42026527&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:43.294412+00:00",
+      "sha256": "8005be893f8bb91ce9a104804376b9b68072139e94085a6afebdc724f72e2c4f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1038%2Fs43016-020-00171-y",
+      "retrieved_at": "2026-11-28T23:06:52.569882+00:00",
+      "sha256": "c966c95ac72087126c67d525198d1bf16ee863375279023ac6fb020daa07171a"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

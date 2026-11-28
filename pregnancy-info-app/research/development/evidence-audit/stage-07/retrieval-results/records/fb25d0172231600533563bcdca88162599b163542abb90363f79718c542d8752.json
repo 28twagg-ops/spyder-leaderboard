@@ -1,0 +1,219 @@
+{
+  "key": "doi:10.1371/journal.pmed.1002554",
+  "record_ids": [
+    "P2-02"
+  ],
+  "retrieved_at": "2026-11-28T20:33:40.095084+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "29677187",
+      "pmcid": "PMC5909901",
+      "doi": "10.1371/journal.pmed.1002554",
+      "title": "Breastfeeding during infancy and neurocognitive function in adolescence: 16-year follow-up of the PROBIT cluster-randomized trial.",
+      "authorString": "Yang S, Martin RM, Oken E, Hameza M, Doniger G, Amit S, Patel R, Thompson J, Rifas-Shiman SL, Vilchuck K, Bogdanovich N, Kramer MS.",
+      "pubYear": "2018",
+      "isOpenAccess": "Y",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "R01HD050758",
+            "orderIn": 0
+          },
+          {
+            "agency": "Canadian Institutes of Health Research",
+            "grantId": "MOP-53155",
+            "orderIn": 0
+          },
+          {
+            "agency": "Medical Research Council",
+            "grantId": "MC-UU_12013/1-9",
+            "orderIn": 0
+          },
+          {
+            "agency": "Medical Research Council",
+            "acronym": "MRC_",
+            "grantId": "MC_UU_12013/1-9",
+            "orderIn": 0
+          },
+          {
+            "agency": "CIHR",
+            "grantId": "MOP-53155",
+            "orderIn": 0
+          },
+          {
+            "agency": "NICHD NIH HHS",
+            "acronym": "HD",
+            "grantId": "R01 HD050758",
+            "orderIn": 0
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1189-6821"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7992-7719"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9136-9529"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2513-3339"
+          }
+        ]
+      },
+      "commentCorrectionList": null
+    },
+    "crossref": {
+      "DOI": "10.1371/journal.pmed.1002554",
+      "title": [
+        "Breastfeeding during infancy and neurocognitive function in adolescence: 16-year follow-up of the PROBIT cluster-randomized trial"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/501100000024",
+          "name": "Canadian Institutes of Health Research",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "MOP-53155"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "MOP-53155"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000024",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000002",
+          "name": "National Institutes of Health",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "R01HD050758"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "R01HD050758"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000002",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "name": "United Kingdom Medical Research Council",
+          "award": [
+            "MC-UU_12013/1-9"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "MC-UU_12013/1-9"
+              ]
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                4,
+                20
+              ]
+            ],
+            "date-time": "2018-04-20T00:00:00Z",
+            "timestamp": 1524182400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            4,
+            20
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC5909901",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "funding-statement1",
+          "heading": "Funding Statement",
+          "text_sha256": "96958b9fb7ca3672c7243c98bfbda6ec36cb39a57356b48e65f6be5ab9097cb1",
+          "characters": 515
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1371%2Fjournal.pmed.1002554%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T20:33:44.513838+00:00",
+      "sha256": "d74b0638b54275f59495f2a7e0edc9650ae125613b925385b59a98a3efc4711e"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1371%2Fjournal.pmed.1002554",
+      "retrieved_at": "2026-11-28T20:33:45.179044+00:00",
+      "sha256": "84f02227a5f7871a8675f8b700cff9d48da97691bfc63232fd1aead252b09b6e"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5909901/fullTextXML",
+      "retrieved_at": "2026-11-28T20:33:58.609546+00:00",
+      "sha256": "09b12641140c36877274e72fe0d3e12d35cf8b07baf49fcf28a84210c7a5f83e"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

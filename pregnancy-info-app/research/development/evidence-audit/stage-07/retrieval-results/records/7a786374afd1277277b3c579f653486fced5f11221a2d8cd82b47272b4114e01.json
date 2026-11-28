@@ -1,0 +1,371 @@
+{
+  "key": "pmid:41578268",
+  "record_ids": [
+    "I1-B04-028"
+  ],
+  "retrieved_at": "2026-11-28T21:29:22.826462+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "41578268",
+      "title": "Preconception dietary patterns and time-to-conception in the high-income multi-country NiPPeR study.",
+      "ids": {
+        "pubmed": "41578268",
+        "pmc": "PMC12910744",
+        "doi": "10.1186/s12937-026-01283-0",
+        "pii": "10.1186/s12937-026-01283-0"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study"
+      ],
+      "grants": [
+        {
+          "id": "MOH-001537-01",
+          "agency": "National Medical Research Council",
+          "country": ""
+        },
+        {
+          "id": "NMRC/TCR/012-NUHS/2014",
+          "agency": "National Medical Research Council",
+          "country": ""
+        },
+        {
+          "id": "NF-SI-0515-10042; 17/63/154; IS-BRC-1215-20004",
+          "agency": "National Institute for Health and Care Research",
+          "country": ""
+        },
+        {
+          "id": "Erasmus+ Programme ImpENSA 598488-EPP-1-2018-1-DE-EPPKA2-CBHE-JP",
+          "agency": "European Union",
+          "country": ""
+        },
+        {
+          "id": "H22P0M0008; H17/01/a0/005",
+          "agency": "Agency for Science, Technology and Research",
+          "country": ""
+        },
+        {
+          "id": "MC_UU_12011/4",
+          "agency": "Medical Research Council",
+          "country": "United Kingdom"
+        },
+        {
+          "id": "RG/15/17/3174",
+          "agency": "British Heart Foundation",
+          "country": "United Kingdom"
+        }
+      ],
+      "coi_statement": "Declarations. Ethics approval and consent to participate: All procedures in NiPPeR were approved by Research Ethics Committees at each study site [Southampton, UK: Health Research Authority, National Research Ethics Service Committee, South Central Research Ethics Committee (15/SC/0142); Singapore: National Healthcare Group Domain Specific Review Board (2015/00205); Auckland, NZ: Health and Disability Ethics Committee (15/NTA/21)], and conducted according to the Declaration of Helsinki for Medical Research. Informed written consent was obtained from all NiPPeR participants at recruitment. Consent for publication: Not applicable. Competing interests: SYC, WSC and KMG are part of an academic consortium that report grants from Société Des Produits Nestlé S.A. during the conduct of the study and are co-inventors on patent filings by Nestlé S.A. relating to the NiPPeR intervention or its components. SYC has received reimbursement and honoraria into her research funds from Nestlé Nutrition Institute and EGOI (Experts Group on Inositols) for speaking at conferences. KMG has received reimbursement for speaking at conferences sponsored by companies selling nutritional products. All other authors declare no competing interests.",
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT02509988"
+      ],
+      "affiliations": [
+        "Institute for Human Development and Potential, Agency for Science, Technology and Research, Singapore, 117609, Singapore. junshilai@gmail.com.",
+        "Saw Swee Hock School of Public Health, National University of Singapore and National University Health System, Singapore, 117549, Singapore.",
+        "MRC Lifecourse Epidemiology Centre, University of Southampton, Southampton, SO17 1BJ, UK.",
+        "NIHR Southampton Biomedical Research Centre, University of Southampton and University Hospital Southampton National Health Service Foundation Trust, Southampton, SO17 1BJ, UK.",
+        "Department of Paediatrics, Yong Loo Lin School of Medicine, National University of Singapore and National University Health System, Singapore, 119228, Singapore.",
+        "MRC Lifecourse Epidemiology Centre, University of Southampton, Southampton, SO17 1BJ, UK.",
+        "NIHR Southampton Biomedical Research Centre, University of Southampton and University Hospital Southampton National Health Service Foundation Trust, Southampton, SO17 1BJ, UK.",
+        "Liggins Institute and A Better Start - National Science Challenge, The University of Auckland, Auckland, 1023, New Zealand.",
+        "Human Development and Health, Faculty of Medicine, University of Southampton, Southampton, SO16 6YD, UK.",
+        "College of Health, Massey University, Palmerston North, 4442, New Zealand.",
+        "Institute for Human Development and Potential, Agency for Science, Technology and Research, Singapore, 117609, Singapore.",
+        "MRC Lifecourse Epidemiology Centre, University of Southampton, Southampton, SO17 1BJ, UK.",
+        "MRC Lifecourse Epidemiology Centre, University of Southampton, Southampton, SO17 1BJ, UK.",
+        "Department of Reproductive Medicine, KK Women's and Children's Hospital, Singapore, 229899, Singapore.",
+        "Obstetrics and Gynaecology Academic Clinical Program, Duke-NUS Medical School, Singapore, 169857, Singapore.",
+        "Liggins Institute and A Better Start - National Science Challenge, The University of Auckland, Auckland, 1023, New Zealand.",
+        "Saw Swee Hock School of Public Health, National University of Singapore and National University Health System, Singapore, 117549, Singapore.",
+        "MRC Lifecourse Epidemiology Centre, University of Southampton, Southampton, SO17 1BJ, UK.",
+        "NIHR Southampton Biomedical Research Centre, University of Southampton and University Hospital Southampton National Health Service Foundation Trust, Southampton, SO17 1BJ, UK.",
+        "Human Development and Health, Faculty of Medicine, University of Southampton, Southampton, SO16 6YD, UK.",
+        "Institute for Human Development and Potential, Agency for Science, Technology and Research, Singapore, 117609, Singapore.",
+        "Department of Obstetrics & Gynaecology, Yong Loo Lin School of Medicine, National University of Singapore and National University Health System, Singapore, 119228, Singapore."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1186/s12937-026-01283-0",
+      "title": [
+        "Preconception dietary patterns and time-to-conception in the high-income multi-country NiPPeR study"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/501100001349",
+          "name": "National Medical Research Council",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "MOH-001537-01"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "MOH-001537-01"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100001349",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100001349",
+          "name": "National Medical Research Council",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "NMRC/TCR/012-NUHS/2014"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "NMRC/TCR/012-NUHS/2014"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100001349",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "name": "Gravida New Zealand Government Centre of Research Excellence"
+        },
+        {
+          "DOI": "10.13039/501100000265",
+          "name": "Medical Research Council",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "MC_UU_12011/4"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "MC_UU_12011/4"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000265",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100009250",
+          "name": "National Institute for Social Care and Health Research",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100009250",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000272",
+          "name": "National Institute for Health and Care Research",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "NF-SI-0515-10042; 17/63/154; IS-BRC-1215-20004"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "NF-SI-0515-10042; 17/63/154; IS-BRC-1215-20004"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000272",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000274",
+          "name": "British Heart Foundation",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "RG/15/17/3174"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "RG/15/17/3174"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000274",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000780",
+          "name": "European Union",
+          "doi-asserted-by": "crossref",
+          "award": [
+            "Erasmus+ Programme ImpENSA 598488-EPP-1-2018-1-DE-EPPKA2-CBHE-JP"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "Erasmus+ Programme ImpENSA 598488-EPP-1-2018-1-DE-EPPKA2-CBHE-JP"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000780",
+              "id-type": "DOI",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100001352",
+          "name": "National University of Singapore",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100001352",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100001348",
+          "name": "Agency for Science, Technology and Research",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "H22P0M0008; H17/01/a0/005"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "H22P0M0008; H17/01/a0/005"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100001348",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                1,
+                23
+              ]
+            ],
+            "date-time": "2026-01-23T00:00:00Z",
+            "timestamp": 1769126400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                2,
+                16
+              ]
+            ],
+            "date-time": "2026-02-16T00:00:00Z",
+            "timestamp": 1771200000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 24,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            23
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC12910744",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "notes2",
+          "heading": "Funding",
+          "text_sha256": "362a0e954947967a391c18e629a1d329082fbcb156e06a45fbb66b68034bee61",
+          "characters": 2024
+        },
+        {
+          "tag": "sec",
+          "id": "FPar3",
+          "heading": "Competing interests",
+          "text_sha256": "5f8e8ece307a4e0d54b0cc54c6ac3f11d221ad9d84f59ccf1ac1dfb49ce15eac",
+          "characters": 598
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30636636%2C32725809%2C35815097%2C42027115%2C32412417%2C39352942%2C42808599%2C33782086%2C36866469%2C41578268%2C42491974%2C26241428%2C38636537%2C42269702%2C41736089%2C34551744%2C43052803%2C41732926%2C25660465%2C31810217%2C40269899%2C38886787%2C36959588%2C16901666%2C29624949%2C36521900%2C19367345%2C21705765%2C37082394%2C12424164%2C19919700%2C40750871%2C29661239%2C24742223%2C19248648%2C41034748%2C19135261%2C37903136%2C38379023%2C16977638%2C27018256%2C39153470%2C20047722%2C36054950%2C37659150%2C36797354%2C21569234%2C34192598%2C25449451%2C19737413%2C33450288%2C16419446%2C34429308%2C21040536%2C36332962%2C37645589%2C12342712%2C42270156%2C33119079%2C27456151%2C25116652%2C26167656%2C36927859%2C41593435%2C26182983%2C34261513%2C42158244%2C30998436%2C9313183%2C41439093%2C42958690%2C43069103%2C32581815%2C41519415%2C39515097%2C31734622%2C12186200%2C17985826%2C36409192%2C12113324%2C26551528%2C15781099%2C18310201%2C38423547%2C33791313%2C32726727%2C23132403%2C31060983%2C36189713%2C35038990%2C34949629%2C29524774%2C9037932%2C36069564%2C32524605%2C8844924%2C29973241%2C39293822%2C36813231%2C22706624&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:38.313946+00:00",
+      "sha256": "89db8e74dfd375efd9331cc460eeb2572f8456f8f3c9baab488973362a0b932f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1186%2Fs12937-026-01283-0",
+      "retrieved_at": "2026-11-28T21:29:23.430051+00:00",
+      "sha256": "6e2e6cf0ebf7a3f574574e7abf17134c9510911171eb091546dc85511c36dee6"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12910744/fullTextXML",
+      "retrieved_at": "2026-11-28T21:29:31.720972+00:00",
+      "sha256": "7e60a1104e3707142b394e523f5127d4e4b9645917f9c013122b111457e968f9"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

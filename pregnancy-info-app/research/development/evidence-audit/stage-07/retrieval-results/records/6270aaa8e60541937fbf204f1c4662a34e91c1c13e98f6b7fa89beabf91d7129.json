@@ -1,0 +1,146 @@
+{
+  "key": "pmid:34261513",
+  "record_ids": [
+    "TH2-056"
+  ],
+  "retrieved_at": "2026-11-28T21:42:44.661312+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "34261513",
+      "title": "Culture and community perceptions on diet for maternal and child health: a qualitative study in rural northern Ghana.",
+      "ids": {
+        "pubmed": "34261513",
+        "pmc": "PMC8281629",
+        "doi": "10.1186/s40795-021-00439-x",
+        "pii": "10.1186/s40795-021-00439-x"
+      },
+      "publication_types": [
+        "Journal Article"
+      ],
+      "grants": [
+        {
+          "id": "MC_UU_12011/4",
+          "agency": "Medical Research Council",
+          "country": "United Kingdom"
+        }
+      ],
+      "coi_statement": "The authors declare that there are no competing interests.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Institute of Health Research, University of Health and Allied Sciences, Ho, Volta Region, Ghana. madalaba@yahoo.com.",
+        "Navrongo Health Research Centre, Research and Development Division, Ghana Health Service, Navrongo, Ghana.",
+        "Julius Global Health, Julius Centre for Health Sciences and Primary Care, University Medical Centre Utrecht, Utrecht University, Utrecht, the Netherlands.",
+        "Navrongo Health Research Centre, Research and Development Division, Ghana Health Service, Navrongo, Ghana.",
+        "Navrongo Health Research Centre, Research and Development Division, Ghana Health Service, Navrongo, Ghana.",
+        "Global Health Research Institute, School of Human Development and Health, Faculty of Medicine, University of Southampton, Southampton, UK.",
+        "MRC Life Course Epidemiology Unit, University of Southampton, Southampton, UK.",
+        "NIHR Southampton Biomedical Research Centre, University Hospitals Southampton NHS Foundation Trust, Southampton, UK.",
+        "School of Public Health, Faculty of Health Sciences, University of the Witwatersrand, Johannesburg, South Africa.",
+        "School of Health Sciences, Faculty of Life and Environmental Sciences, University of Southampton, Southampton, UK.",
+        "MRC Life Course Epidemiology Unit, University of Southampton, Southampton, UK.",
+        "School of Public Health, Faculty of Health Sciences, University of the Witwatersrand, Johannesburg, South Africa.",
+        "Navrongo Health Research Centre, Research and Development Division, Ghana Health Service, Navrongo, Ghana."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1186/s40795-021-00439-x",
+      "title": [
+        "Culture and community perceptions on diet for maternal and child health: a qualitative study in rural northern Ghana"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                7,
+                15
+              ]
+            ],
+            "date-time": "2021-07-15T00:00:00Z",
+            "timestamp": 1626307200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                7,
+                15
+              ]
+            ],
+            "date-time": "2021-07-15T00:00:00Z",
+            "timestamp": 1626307200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            7,
+            15
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC8281629",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "notes2",
+          "heading": "Funding",
+          "text_sha256": "cbb60151807482be45105501d6eef3937e9ad9c4fdbcbf0351b71987b504e095",
+          "characters": 592
+        },
+        {
+          "tag": "sec",
+          "id": "FPar3",
+          "heading": "Competing interests",
+          "text_sha256": "d86a543d761eaa889fdf80429ba09bf9bf49f3b3091cd25e76a93bfd04172f40",
+          "characters": 77
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30636636%2C32725809%2C35815097%2C42027115%2C32412417%2C39352942%2C42808599%2C33782086%2C36866469%2C41578268%2C42491974%2C26241428%2C38636537%2C42269702%2C41736089%2C34551744%2C43052803%2C41732926%2C25660465%2C31810217%2C40269899%2C38886787%2C36959588%2C16901666%2C29624949%2C36521900%2C19367345%2C21705765%2C37082394%2C12424164%2C19919700%2C40750871%2C29661239%2C24742223%2C19248648%2C41034748%2C19135261%2C37903136%2C38379023%2C16977638%2C27018256%2C39153470%2C20047722%2C36054950%2C37659150%2C36797354%2C21569234%2C34192598%2C25449451%2C19737413%2C33450288%2C16419446%2C34429308%2C21040536%2C36332962%2C37645589%2C12342712%2C42270156%2C33119079%2C27456151%2C25116652%2C26167656%2C36927859%2C41593435%2C26182983%2C34261513%2C42158244%2C30998436%2C9313183%2C41439093%2C42958690%2C43069103%2C32581815%2C41519415%2C39515097%2C31734622%2C12186200%2C17985826%2C36409192%2C12113324%2C26551528%2C15781099%2C18310201%2C38423547%2C33791313%2C32726727%2C23132403%2C31060983%2C36189713%2C35038990%2C34949629%2C29524774%2C9037932%2C36069564%2C32524605%2C8844924%2C29973241%2C39293822%2C36813231%2C22706624&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:38.313946+00:00",
+      "sha256": "89db8e74dfd375efd9331cc460eeb2572f8456f8f3c9baab488973362a0b932f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1186%2Fs40795-021-00439-x",
+      "retrieved_at": "2026-11-28T21:42:45.260734+00:00",
+      "sha256": "22e97f7608fdf48842d233f69ddb8174ac0cbf8afc10827a9dce195a098bd281"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8281629/fullTextXML",
+      "retrieved_at": "2026-11-28T21:42:46.763949+00:00",
+      "sha256": "fb94de552be39688c048081039ed9f97f35068d4e91d873910a84b1db6bfb180"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

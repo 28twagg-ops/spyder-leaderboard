@@ -1,0 +1,83 @@
+{
+  "key": "doi:10.1002/jvc2.70234",
+  "record_ids": [
+    "RP001"
+  ],
+  "retrieved_at": "2026-11-28T20:45:41.946066+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": null,
+    "crossref": {
+      "DOI": "10.1002/jvc2.70234",
+      "title": [
+        "Dual Topical Therapy. The Future of Stretch Marks?"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                11,
+                19
+              ]
+            ],
+            "date-time": "2025-11-19T00:00:00Z",
+            "timestamp": 1763510400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                11,
+                19
+              ]
+            ],
+            "date-time": "2025-11-19T00:00:00Z",
+            "timestamp": 1763510400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            19
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2Fjvc2.70234%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T20:45:43.405283+00:00",
+      "sha256": "9bf6b0b29d86db370d7d12d66f22bbde8f053a1c3ca963ca82d4e2a6003c3102",
+      "error": "no unique exact match"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1002%2Fjvc2.70234",
+      "retrieved_at": "2026-11-28T20:45:44.023701+00:00",
+      "sha256": "d2e8ab859d71909f8f2d778a54c984a36bebac41813483ea74290cad65330807"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

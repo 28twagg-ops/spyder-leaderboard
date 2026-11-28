@@ -1,0 +1,177 @@
+{
+  "key": "pmid:36936217",
+  "record_ids": [
+    "CS5-015"
+  ],
+  "retrieved_at": "2026-11-28T20:17:13.417315+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "36936217",
+      "title": "Progesterone, cerclage, pessary, or acetylsalicylic acid for prevention of preterm birth in singleton and multifetal pregnancies - A systematic review and meta-analyses.",
+      "ids": {
+        "pubmed": "36936217",
+        "pmc": "PMC10015499",
+        "doi": "10.3389/fmed.2023.1111315"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "grants": [],
+      "coi_statement": "LB board member and responsible for the biobank in the IMPACT study where PlGF reagents have been donated by Roche, Perkin Elmer, and Thermo Fischer. Course leader for the course in Preeclampsia in Sweden with sponsorship by Thermo Fischer and Roche. Obtained reimbursement for lecture by iLab Medical and reimbursement as expert opinion from Homburg and Partner. Board member in intervention trials where the trial drug is donated by Merck. Associate member in FIGO for the working group of maternal longterm health. Chair of the Swedish Preeclampsia Working Group. Board member in CoLab. Author of the chapter about preeclampsia in “Obstetrik” and about pulmonary hypertension in “Internetmedicin.” Research grants from the Swedish Research Council, STINT, Märta Lundqvist stiftelse, Swedish Society of Medicine, Gothenburg Society of Medicine, SSMF, Jane and Dan Olssons Stiftelse, Swedish Brain fund, Jeanssons stiftelse and Wallenberg Center for Molecular and Translational Medicine. BJ Research grants from Swedish Research Council, Norwegian Research Council, March of Dimes, Burroughs Wellcome Fund and the US National Institute of Health. During the last years performed clinical diagnostic trials on NIPT with Ariosa (completed), Natera (ongoing), Vanadis (completed), and Hologic (ongoing) with expenditures reimbursed per patient. Also performed clinical probiotic studies with the probiotic product provided by FukoPharma (ongoing, no funding) and BioGaia (ongoing; also provided a research grant for the specific study). Previously (2018–2020) a collaborator in IMPACT study where Roche, Perkin Elmer and Thermo Fisher provided reagents to PLGF analyses. No lectures, presentations, travel or personal reimbursement has been financed by any company. Division Director of Maternal and Neonatal Health of the International Federation of Gynecology and Obstetrics (FIGO), Board member of the European Association of Perinatal Medicine and chair the EAPM special interest group of preterm delivery. Steering group member of Genomic Medicine Sweden and is in charge of the Genomic Medicine Sweden complex diseases group. Swedish representative in Nordic Society of Precision Medicine. U-BW, BJ, and PK declare being co-investigators in the OPPTIMUM trial, an included trial in this review. The remaining authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+      "integrity_links": [
+        {
+          "type": "CommentIn",
+          "pmid": "37400184",
+          "source": "J Obstet Gynaecol Can. 2023 Jul;45(7):479-481. doi: 10.1016/j.jogc.2023.04.018."
+        },
+        {
+          "type": "ErratumIn",
+          "pmid": "40027900",
+          "source": "Front Med (Lausanne). 2025 Feb 14;12:1561413. doi: 10.3389/fmed.2025.1561413."
+        }
+      ],
+      "registry_candidates": [],
+      "affiliations": [
+        "Region Västra Götaland, Sahlgrenska University Hospital, Department of Obstetrics and Gynecology, Gothenburg, Sweden.",
+        "Department of Obstetrics and Gynecology, Institute of Clinical Sciences, Sahlgrenska Academy, University of Gothenburg, Gothenburg, Sweden.",
+        "Region Västra Götaland, Sahlgrenska University Hospital, Department of Obstetrics and Gynecology, Gothenburg, Sweden.",
+        "Department of Obstetrics and Gynecology, Institute of Clinical Sciences, Sahlgrenska Academy, University of Gothenburg, Gothenburg, Sweden.",
+        "Department of Obstetrics and Gynecology, Stellenbosch University, Cape Town, South Africa.",
+        "Department of Women's and Children's Health, Uppsala University, Uppsala, Sweden.",
+        "Department of Obstetrics and Gynecology, Institute of Clinical Sciences, Sahlgrenska Academy, University of Gothenburg, Gothenburg, Sweden.",
+        "Region Västra Götaland, Södra Älvsborg Hospital, Department of Obstetrics and Gynecology, Borås, Sweden.",
+        "Region Västra Götaland, Sahlgrenska University Hospital, Department of Obstetrics and Gynecology, Gothenburg, Sweden.",
+        "Region Västra Götaland, Sahlgrenska University Hospital, Department of Obstetrics and Gynecology, Gothenburg, Sweden.",
+        "Region Västra Götaland, HTA-centrum, Gothenburg, Sweden.",
+        "Region Västra Götaland, Skaraborg Hospital, Medical Library, Skövde, Sweden.",
+        "Region Västra Götaland, Sahlgrenska University Hospital, Medical Library, Gothenburg, Sweden.",
+        "School of Public Health and Community Medicine, Institute of Medicine, University of Gothenburg, Gothenburg, Sweden.",
+        "Region Västra Götaland, HTA-centrum, Gothenburg, Sweden.",
+        "Department of Pharmaceutical Outcomes & Policy, College of Pharmacy, University of Florida, Gainesville, FL, United States.",
+        "Region Västra Götaland, Sahlgrenska University Hospital, Department of Obstetrics and Gynecology, Gothenburg, Sweden.",
+        "Department of Obstetrics and Gynecology, Institute of Clinical Sciences, Sahlgrenska Academy, University of Gothenburg, Gothenburg, Sweden.",
+        "Region Västra Götaland, HTA-centrum, Gothenburg, Sweden.",
+        "Region Västra Götaland, Sahlgrenska University Hospital, Department of Obstetrics and Gynecology, Gothenburg, Sweden.",
+        "Department of Obstetrics and Gynecology, Institute of Clinical Sciences, Sahlgrenska Academy, University of Gothenburg, Gothenburg, Sweden.",
+        "Department of Genetics and Bioinformatics, Division of Health Data and Digitalization, Institute of Public Health, Oslo, Norway."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.3389/fmed.2023.1111315",
+      "title": [
+        "Progesterone, cerclage, pessary, or acetylsalicylic acid for prevention of preterm birth in singleton and multifetal pregnancies – A systematic review and meta-analyses"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {
+        "corrigendum": [
+          {
+            "id-type": "doi",
+            "id": "10.3389/fmed.2025.1561413",
+            "asserted-by": "object"
+          }
+        ],
+        "has-part": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmed.2023.1111315.s001",
+            "asserted-by": "subject"
+          }
+        ]
+      },
+      "update-to": null,
+      "updated-by": [
+        {
+          "DOI": "10.3389/fmed.2025.1561413",
+          "type": "corrigendum",
+          "label": "Corrigendum",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2025,
+                2,
+                14
+              ]
+            ],
+            "date-time": "2025-02-14T00:00:00Z",
+            "timestamp": 1739491200000
+          }
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                2,
+                28
+              ]
+            ],
+            "date-time": "2023-02-28T00:00:00Z",
+            "timestamp": 1677542400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            2,
+            28
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC10015499",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "sec98",
+          "heading": "Funding",
+          "text_sha256": "cdc64f17508de0193c02e7188268009169c9dfb0ef7c5e5407c111c9e0611fe7",
+          "characters": 714
+        },
+        {
+          "tag": "sec",
+          "id": "conf1",
+          "heading": "Conflict of interest",
+          "text_sha256": "45daa2d7ab0f087f1c711c123a2b08dad19b0eef9c707c36bd34e12cfc8b16b9",
+          "characters": 2500
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30005170%2C34383914%2C27225316%2C30696573%2C37080296%2C26165398%2C26921136%2C29945711%2C38471724%2C37490086%2C32023372%2C30528218%2C40665107%2C38236281%2C36936217%2C26813209%2C41204244%2C28276151%2C40334982%2C29260226%2C40535465%2C27444208%2C20091317%2C24690625%2C28940481%2C32102827%2C30269876%2C33315632%2C33294117%2C26840133%2C40792481%2C36440058%2C29439395%2C28657417%2C42371637%2C42773841%2C11165579%2C38592388%2C19054529%2C42660286%2C41207796%2C16616557%2C12481955%2C40898607%2C11843784%2C29355951%2C42500177%2C38298660%2C39214380%2C21529757%2C16521674%2C20207239%2C40509803%2C14995919%2C26365330%2C8008533%2C23158465%2C33874955%2C33990364%2C21121927%2C36717966%2C11159288%2C34555257%2C19691620%2C22365343%2C26044853%2C34617008%2C28158597%2C37119443%2C24947281%2C31856928%2C19808634%2C27631535%2C12396997%2C33227646%2C26165396%2C34578873%2C42494300%2C23083673%2C29415330%2C24522442%2C41494781%2C27935767%2C37844331%2C43012372%2C35871956%2C18458209%2C34962672%2C28324081%2C1677062%2C38197817%2C38447676%2C30659070%2C34308309%2C42848825%2C24642205%2C29800212%2C33040570%2C29279326%2C27809380&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:29.290717+00:00",
+      "sha256": "4d070c0ddf74ed3878091d7e5282f313c49d0dfdf5c87573b8414252d8d272cc"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.3389%2Ffmed.2023.1111315",
+      "retrieved_at": "2026-11-28T20:17:14.205714+00:00",
+      "sha256": "8e9fe07bdd6d424f74193452fad4142a243217924a23ac5421c78cafe7b997c5"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10015499/fullTextXML",
+      "retrieved_at": "2026-11-28T20:17:36.877684+00:00",
+      "sha256": "8feb1065ba35e8e417d0431a55d1a27ce21e4bb11f044f3473bc6a178e8857c5"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

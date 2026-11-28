@@ -1,0 +1,68 @@
+{
+  "key": "doi:10.1080/15502783.2025.2533652",
+  "record_ids": [
+    "P5-23",
+    "S190"
+  ],
+  "retrieved_at": "2026-11-28T22:20:02.145317+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": null,
+    "crossref": {
+      "DOI": "10.1080/15502783.2025.2533652",
+      "title": [
+        "Open label, dose escalation trial of creatine monohydrate in pregnancy"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                7,
+                20
+              ]
+            ],
+            "date-time": "2025-07-20T00:00:00Z",
+            "timestamp": 1752969600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            20
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1080%2F15502783.2025.2533652%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:20:03.079386+00:00",
+      "sha256": "b4392df6ed537969ac207d0ef88d4c52dff65457761cb0d715858b34dcf70a22",
+      "error": "no unique exact match"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1080%2F15502783.2025.2533652",
+      "retrieved_at": "2026-11-28T22:20:03.667085+00:00",
+      "sha256": "c07779cb9575d1a94821fa565641cbedc491a2ac79a6543be575dd72a10a9284"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

@@ -1,0 +1,145 @@
+{
+  "key": "pmid:38298660",
+  "record_ids": [
+    "CS5-048"
+  ],
+  "retrieved_at": "2026-11-28T20:24:17.989734+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "38298660",
+      "title": "The efficacy and safety of acupuncture and moxibustion for the management of nausea and vomiting in pregnant women: A systematic review and meta-analysis.",
+      "ids": {
+        "pubmed": "38298660",
+        "pmc": "PMC10828706",
+        "doi": "10.1016/j.heliyon.2024.e24439",
+        "pii": "S2405-8440(24)00470-5"
+      },
+      "publication_types": [
+        "Journal Article"
+      ],
+      "grants": [],
+      "coi_statement": "The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of Traditional Chinese Medicine, Xiang He Community Healthcare Center, Chengdu, Sichuan, China.",
+        "Science and Education Department, Chengdu Eighth People's Hospital (Geriatric Hospital of Chengdu Medical College), Sichuan, China.",
+        "Department of Cardiology, West China Hospital, Sichuan University, China."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1016/j.heliyon.2024.e24439",
+      "title": [
+        "The efficacy and safety of acupuncture and moxibustion for the management of nausea and vomiting in pregnant women: A systematic review and meta-analysis"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2024-01-01T00:00:00Z",
+            "timestamp": 1704067200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2024-01-01T00:00:00Z",
+            "timestamp": 1704067200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                9
+              ]
+            ],
+            "date-time": "2024-01-09T00:00:00Z",
+            "timestamp": 1704758400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 8,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            1
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC10828706",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "sec6",
+          "heading": "Funding",
+          "text_sha256": "dbb8f0f89b93102f61b362d3aa1ca73c5dd785ca0768bfd20674d05df100a303",
+          "characters": 22
+        },
+        {
+          "tag": "sec",
+          "id": "sec24",
+          "heading": "Declaration of competing interest",
+          "text_sha256": "0d74783f9b792582cc9b5a29a75403f210ff4b61e4e3b67f7ec2fb97584c0c7e",
+          "characters": 203
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30005170%2C34383914%2C27225316%2C30696573%2C37080296%2C26165398%2C26921136%2C29945711%2C38471724%2C37490086%2C32023372%2C30528218%2C40665107%2C38236281%2C36936217%2C26813209%2C41204244%2C28276151%2C40334982%2C29260226%2C40535465%2C27444208%2C20091317%2C24690625%2C28940481%2C32102827%2C30269876%2C33315632%2C33294117%2C26840133%2C40792481%2C36440058%2C29439395%2C28657417%2C42371637%2C42773841%2C11165579%2C38592388%2C19054529%2C42660286%2C41207796%2C16616557%2C12481955%2C40898607%2C11843784%2C29355951%2C42500177%2C38298660%2C39214380%2C21529757%2C16521674%2C20207239%2C40509803%2C14995919%2C26365330%2C8008533%2C23158465%2C33874955%2C33990364%2C21121927%2C36717966%2C11159288%2C34555257%2C19691620%2C22365343%2C26044853%2C34617008%2C28158597%2C37119443%2C24947281%2C31856928%2C19808634%2C27631535%2C12396997%2C33227646%2C26165396%2C34578873%2C42494300%2C23083673%2C29415330%2C24522442%2C41494781%2C27935767%2C37844331%2C43012372%2C35871956%2C18458209%2C34962672%2C28324081%2C1677062%2C38197817%2C38447676%2C30659070%2C34308309%2C42848825%2C24642205%2C29800212%2C33040570%2C29279326%2C27809380&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:29.290717+00:00",
+      "sha256": "4d070c0ddf74ed3878091d7e5282f313c49d0dfdf5c87573b8414252d8d272cc"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1016%2Fj.heliyon.2024.e24439",
+      "retrieved_at": "2026-11-28T20:24:18.580669+00:00",
+      "sha256": "4d148d64e11f41743194b31eea32f6a80fd44f7677bc90eb0adc1f7fcebee5ae"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10828706/fullTextXML",
+      "retrieved_at": "2026-11-28T20:24:33.620793+00:00",
+      "sha256": "5cab8e62568d2909717e3153aed8bc9fe22ffc5d3bd921f6ba078631a790c4e6"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

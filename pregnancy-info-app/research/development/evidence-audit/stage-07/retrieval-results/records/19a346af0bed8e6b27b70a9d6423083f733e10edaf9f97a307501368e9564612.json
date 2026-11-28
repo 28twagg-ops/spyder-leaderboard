@@ -1,0 +1,106 @@
+{
+  "key": "pmid:24742223",
+  "record_ids": [
+    "TH2-024"
+  ],
+  "retrieved_at": "2026-11-28T21:37:58.606096+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "24742223",
+      "title": "Umbilical cord care in Ethiopia and implications for behavioral change: a qualitative study.",
+      "ids": {
+        "pubmed": "24742223",
+        "pmc": "PMC4021177",
+        "doi": "10.1186/1472-698X-14-12",
+        "pii": "1472-698X-14-12"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [],
+      "coi_statement": null,
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Consultancy for Social Development, Addis Ababa, Ethiopia. yaredamare@yahoo.com."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1186/1472-698x-14-12",
+      "title": [
+        "Umbilical cord care in Ethiopia and implications for behavioral change: a qualitative study"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2014,
+                4,
+                18
+              ]
+            ],
+            "date-time": "2014-04-18T00:00:00Z",
+            "timestamp": 1397779200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2014,
+            4,
+            18
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC4021177",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "sec20",
+          "heading": "Competing interests",
+          "text_sha256": "088c56c69d5ef6aa876fb03028ea317ae9fa8f60ab36477c00b21967412f16e9",
+          "characters": 74
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30636636%2C32725809%2C35815097%2C42027115%2C32412417%2C39352942%2C42808599%2C33782086%2C36866469%2C41578268%2C42491974%2C26241428%2C38636537%2C42269702%2C41736089%2C34551744%2C43052803%2C41732926%2C25660465%2C31810217%2C40269899%2C38886787%2C36959588%2C16901666%2C29624949%2C36521900%2C19367345%2C21705765%2C37082394%2C12424164%2C19919700%2C40750871%2C29661239%2C24742223%2C19248648%2C41034748%2C19135261%2C37903136%2C38379023%2C16977638%2C27018256%2C39153470%2C20047722%2C36054950%2C37659150%2C36797354%2C21569234%2C34192598%2C25449451%2C19737413%2C33450288%2C16419446%2C34429308%2C21040536%2C36332962%2C37645589%2C12342712%2C42270156%2C33119079%2C27456151%2C25116652%2C26167656%2C36927859%2C41593435%2C26182983%2C34261513%2C42158244%2C30998436%2C9313183%2C41439093%2C42958690%2C43069103%2C32581815%2C41519415%2C39515097%2C31734622%2C12186200%2C17985826%2C36409192%2C12113324%2C26551528%2C15781099%2C18310201%2C38423547%2C33791313%2C32726727%2C23132403%2C31060983%2C36189713%2C35038990%2C34949629%2C29524774%2C9037932%2C36069564%2C32524605%2C8844924%2C29973241%2C39293822%2C36813231%2C22706624&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:38.313946+00:00",
+      "sha256": "89db8e74dfd375efd9331cc460eeb2572f8456f8f3c9baab488973362a0b932f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1186%2F1472-698X-14-12",
+      "retrieved_at": "2026-11-28T21:37:59.219302+00:00",
+      "sha256": "cd32d17623b9ea34f11f287c386fc30b38597c780d2884ed93f4147f8c40db63"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4021177/fullTextXML",
+      "retrieved_at": "2026-11-28T21:38:05.512832+00:00",
+      "sha256": "5c0d62e451ab598e36586aec95033819dac88184c0e888ee3100f2e621e4d445"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

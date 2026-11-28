@@ -1,0 +1,125 @@
+{
+  "key": "doi:10.1002/14651858.cd007471.pub4",
+  "record_ids": [
+    "S069"
+  ],
+  "retrieved_at": "2026-11-28T22:27:33.508767+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "32378735",
+      "pmcid": "PMC7203602",
+      "doi": "10.1002/14651858.cd007471.pub4",
+      "title": "Pelvic floor muscle training for preventing and treating urinary and faecal incontinence in antenatal and postnatal women.",
+      "authorString": "Woodley SJ, Lawrenson P, Boyle R, Cody JD, Mørkved S, Kernohan A, Hay-Smith EJC.",
+      "pubYear": "2020",
+      "isOpenAccess": "N",
+      "pubTypeList": {
+        "pubType": [
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review",
+          "systematic-review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": null,
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5514-3186"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6479-6840"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9009-2812"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "29271473",
+            "reference": "Cochrane Database Syst Rev. 2017 Dec 22;12:CD007471. doi: 10.1002/14651858.CD007471.pub3",
+            "type": "Update of",
+            "orderIn": 1
+          },
+          {
+            "source": "MED",
+            "id": "34523891",
+            "reference": "Am Fam Physician. 2021 Sep 1;104(3):234-235.",
+            "type": "Comment in",
+            "orderIn": 2
+          }
+        ]
+      }
+    },
+    "crossref": {
+      "DOI": "10.1002/14651858.cd007471.pub4",
+      "title": [
+        "Pelvic floor muscle training for preventing and treating urinary and faecal incontinence in antenatal and postnatal women"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": [
+        {
+          "DOI": "10.1002/14651858.cd007471.pub3",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2020,
+                5,
+                7
+              ]
+            ],
+            "date-time": "2020-05-07T00:00:00Z",
+            "timestamp": 1588809600000
+          }
+        }
+      ],
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            5,
+            7
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2F14651858.cd007471.pub4%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:27:34.443688+00:00",
+      "sha256": "7f43fa7efb21faf7f70a0b11c7d64256655f2eb6013c2a2a24762e863f4a785d"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1002%2F14651858.cd007471.pub4",
+      "retrieved_at": "2026-11-28T22:27:35.134217+00:00",
+      "sha256": "a0485264c8ba74a5ddca5e51d28340749be264ab74dd7c35bcc0ae8c5022718e"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7203602/fullTextXML",
+      "retrieved_at": "2026-11-28T22:28:19.266971+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

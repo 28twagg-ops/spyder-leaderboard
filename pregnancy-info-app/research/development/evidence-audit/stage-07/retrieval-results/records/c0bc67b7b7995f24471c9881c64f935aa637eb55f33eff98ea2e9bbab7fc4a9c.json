@@ -1,0 +1,111 @@
+{
+  "key": "pmid:30337460",
+  "record_ids": [
+    "S057"
+  ],
+  "retrieved_at": "2026-11-28T22:25:50.057970+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "30337460",
+      "title": "2019 Canadian guideline for physical activity throughout pregnancy.",
+      "ids": {
+        "pubmed": "30337460",
+        "doi": "10.1136/bjsports-2018-100056",
+        "pii": "52/21/1339"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "grants": [],
+      "coi_statement": "Competing interests: None declared.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "R Samuel McLaughlin Foundation-Exercise and Pregnancy Laboratory, School of Kinesiology, Faculty of Health Sciences, Department of Anatomy and Cell Biology, Schulich School of Medicine & Dentistry, Children's Health Research Institute, The University of Western Ontario, London, Ontario, Canada.",
+        "Program for Pregnancy and Postpartum Health, Faculty of Kinesiology, Sport and Recreation, Women and Children's Health Research Institute, Alberta Diabetes Institute, University of Alberta, Edmonton, Alberta, Canada.",
+        "Department of Human Kinetics, Universite du Quebec a Trois-Rivieres, Trois-Rivieres, Quebec, Canada.",
+        "Department of Obstetrics and Gynecology, Queen's University, Kingston, Ontario, Canada.",
+        "Independent Researcher, Ottawa, Ontario, Canada.",
+        "Healthy Active Living and Obesity Research Group, Children's Hospital of Eastern Ontario Research Institute, Ottawa, Ontario, Canada.",
+        "Independent Researcher, Ottawa, Ontario, Canada.",
+        "Clinical Research Unit, Children's Hospital of Eastern Ontario Research Institute, Ottawa, Ontario, Canada.",
+        "School of Human Kinetics, Faculty of Health Sciences, University of Ottawa, Ottawa, Ontario, Canada.",
+        "Canadian Society for Exercise Physiology, Ottawa, Ontario, Canada.",
+        "Facultad de Ciencias de la Actividad Física y del Deporte-INEF, Universidad Politécnica de Madrid, Madrid, Spain.",
+        "College of Kinesiology, University of Saskatchewan, Saskatoon, Canada.",
+        "Department of Family and Community Medicine, Sunnybrook Health Sciences Centre, Toronto, Ontario, Canada.",
+        "Department of Family and Community Medicine, University of Toronto, Granovsky Gluskin Family Medicine Centre, Sinai Health System, Sinai Health System, Toronto, Ontario, Canada.",
+        "Canadian Association of Midwives, Toronto, Canada.",
+        "R Samuel McLaughlin Foundation-Exercise and Pregnancy Laboratory, School of Kinesiology, Faculty of Health Sciences, Department of Anatomy and Cell Biology, Schulich School of Medicine & Dentistry, Children's Health Research Institute, The University of Western Ontario, London, Ontario, Canada.",
+        "John W Scott Health Sciences Library, University of Alberta, Edmonton, Alberta, Canada.",
+        "Middlesex-London Health Unit, London, Ontario, Canada.",
+        "School of Health and Human Services, Camosun College, Victoria, Canada."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1136/bjsports-2018-100056",
+      "title": [
+        "2019 Canadian guideline for physical activity throughout pregnancy"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100004411",
+          "name": "Heart and Stroke Foundation of Canada",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100004411",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000024",
+          "name": "Canadian Institutes of Health Research",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100000024",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            10,
+            18
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40324552%2C43047302%2C43047141%2C19083576%2C37286390%2C39694630%2C41995773%2C41006087%2C32282525%2C40139673%2C23633325%2C15778231%2C18947338%2C39793406%2C32427792%2C11835115%2C17567299%2C38323220%2C39666696%2C33970913%2C30737957%2C26720437%2C39102255%2C32202633%2C23980148%2C24205353%2C23134891%2C35168196%2C31749301%2C36582056%2C24947106%2C27342433%2C32371428%2C16817682%2C30224365%2C37448202%2C42374462%2C40965861%2C31509674%2C39145520%2C39209303%2C29030199%2C25255817%2C34559686%2C22863639%2C23237514%2C24731892%2C19793585%2C19291041%2C37432180%2C23949208%2C26362110%2C36547800%2C30618025%2C38820425%2C34796595%2C39516426%2C28560300%2C33411130%2C22148016%2C24612027%2C7956336%2C40489856%2C29351646%2C41771244%2C34595502%2C33993065%2C39780504%2C26892694%2C33471362%2C31642725%2C38037580%2C38340172%2C20354434%2C29049351%2C19692299%2C34511096%2C22425198%2C35041662%2C33914901%2C29648647%2C28854715%2C27125230%2C37719091%2C27192672%2C30337460%2C34928300%2C32217980%2C41691192%2C42707116%2C28724518%2C31477075%2C42483283%2C38148108%2C38191239%2C38864285%2C12576255%2C36418566%2C24983687%2C34936023&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:40.953871+00:00",
+      "sha256": "355706fb14998ecc1eabe585ee6e0807b50169f2bbb720bb97c75b2045247f3f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1136%2Fbjsports-2018-100056",
+      "retrieved_at": "2026-11-28T22:25:50.650104+00:00",
+      "sha256": "af8302fa562bd61979d2027e4374eddabbff8b6e9e31c3ac0ba485f7b81aff27"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

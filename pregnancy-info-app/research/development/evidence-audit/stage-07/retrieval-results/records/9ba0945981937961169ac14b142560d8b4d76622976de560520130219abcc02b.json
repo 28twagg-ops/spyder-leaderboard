@@ -1,0 +1,104 @@
+{
+  "key": "doi:10.1002/14651858.cd016148",
+  "record_ids": [
+    "S074"
+  ],
+  "retrieved_at": "2026-11-28T22:28:26.727025+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "39465967",
+      "pmcid": "PMC11514540",
+      "doi": "10.1002/14651858.cd016148",
+      "title": "Perineal techniques during the second stage of labour for reducing perineal trauma and postpartum complications.",
+      "authorString": "Dwan K, Fox T, Lutje V, Lavender T, Mills TA.",
+      "pubYear": "2024",
+      "isOpenAccess": "Y",
+      "pubTypeList": {
+        "pubType": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "systematic-review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": null,
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6918-1215"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2183-7999"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3627-1016"
+          }
+        ]
+      },
+      "commentCorrectionList": null
+    },
+    "crossref": {
+      "DOI": "10.1002/14651858.cd016148",
+      "title": [
+        "Perineal techniques during the second stage of labour for reducing perineal trauma and postpartum complications"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            10,
+            28
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC11514540",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "CD016148-sec-0011",
+          "heading": "Funding",
+          "text_sha256": "99716b8c4abcf3993a4ae6c2e9db44f0fd99074100e31d67326981530be7a9d8",
+          "characters": 321
+        }
+      ],
+      "license_candidates": [
+        {},
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2F14651858.cd016148%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:28:37.258721+00:00",
+      "sha256": "93a2d2d82818607914d51394291ed14f6e95670a1ddcb132a5ce27c1ed939e7d"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1002%2F14651858.cd016148",
+      "retrieved_at": "2026-11-28T22:28:37.871889+00:00",
+      "sha256": "238dc67ba9dd4ecbe620ef5ce3c0d40b5764cee3b99b2ba8a63e523273312c4e"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11514540/fullTextXML",
+      "retrieved_at": "2026-11-28T22:29:06.491188+00:00",
+      "sha256": "76d97f84340dfb6984ed55cdec9c7dd30798d45585b4cc5d789efa40e88b92bf"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

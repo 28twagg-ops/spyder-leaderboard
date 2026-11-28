@@ -1,0 +1,191 @@
+{
+  "key": "pmid:42848825",
+  "record_ids": [
+    "P5-16"
+  ],
+  "retrieved_at": "2026-11-28T20:36:21.989010+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "42848825",
+      "title": "Genotype-informed docosahexaenoic acid dosing based on the FADS Indel to reduce preterm and prolonged gestation: A secondary analysis of the ADORE randomized trial.",
+      "ids": {
+        "pubmed": "42848825",
+        "pmc": "PMC13660990",
+        "doi": "10.1371/journal.pmed.1005274",
+        "pii": "PMEDICINE-D-26-00537"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study"
+      ],
+      "grants": [
+        {
+          "id": "R01 HD083292",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        }
+      ],
+      "coi_statement": "The authors have declared that no competing interests exist.",
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT02626299"
+      ],
+      "affiliations": [
+        "Dell Pediatric Research Institute, Dell Medical School and Department of Nutritional Sciences, The University of Texas at Austin, Austin, Texas, United States of America.",
+        "Dell Pediatric Research Institute, Dell Medical School and Department of Nutritional Sciences, The University of Texas at Austin, Austin, Texas, United States of America.",
+        "University of Kansas Medical Center, Kansas City, Kansas, United States of America.",
+        "University of Kansas Medical Center, Kansas City, Kansas, United States of America.",
+        "University of Kentucky, Lexington, Kentucky, United States of America.",
+        "Dell Pediatric Research Institute, Dell Medical School and Department of Nutritional Sciences, The University of Texas at Austin, Austin, Texas, United States of America."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1371/journal.pmed.1005274",
+      "title": [
+        "Genotype-informed docosahexaenoic acid dosing based on the FADS Indel to reduce preterm and prolonged gestation: A secondary analysis of the ADORE randomized trial"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100000071",
+          "name": "National Institute of Child Health and Human Development",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "R01HD083292"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "R01HD083292"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000071",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": [
+        {
+          "DOI": "10.1371/journal.pmed.1005274",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                13
+              ]
+            ],
+            "date-time": "2026-10-13T00:00:00Z",
+            "timestamp": 1791849600000
+          }
+        }
+      ],
+      "updated-by": [
+        {
+          "DOI": "10.1371/journal.pmed.1005274",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                13
+              ]
+            ],
+            "date-time": "2026-10-13T00:00:00Z",
+            "timestamp": 1791849600000
+          }
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                8
+              ]
+            ],
+            "date-time": "2026-10-08T00:00:00Z",
+            "timestamp": 1791417600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            8
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC13660990",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "sec014",
+          "heading": "Use of AI disclosure",
+          "text_sha256": "97a6360f227a24d25dd6c7e99efdf2970e519db1cf13a5fb90fa42495579390e",
+          "characters": 500
+        },
+        {
+          "tag": "sec",
+          "id": "funding-statement1",
+          "heading": "Funding Statement",
+          "text_sha256": "0abeadec0afb8fb46cf0e1528510b13117135e0caf3cdf79d16705e60439560d",
+          "characters": 190
+        }
+      ],
+      "license_candidates": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30005170%2C34383914%2C27225316%2C30696573%2C37080296%2C26165398%2C26921136%2C29945711%2C38471724%2C37490086%2C32023372%2C30528218%2C40665107%2C38236281%2C36936217%2C26813209%2C41204244%2C28276151%2C40334982%2C29260226%2C40535465%2C27444208%2C20091317%2C24690625%2C28940481%2C32102827%2C30269876%2C33315632%2C33294117%2C26840133%2C40792481%2C36440058%2C29439395%2C28657417%2C42371637%2C42773841%2C11165579%2C38592388%2C19054529%2C42660286%2C41207796%2C16616557%2C12481955%2C40898607%2C11843784%2C29355951%2C42500177%2C38298660%2C39214380%2C21529757%2C16521674%2C20207239%2C40509803%2C14995919%2C26365330%2C8008533%2C23158465%2C33874955%2C33990364%2C21121927%2C36717966%2C11159288%2C34555257%2C19691620%2C22365343%2C26044853%2C34617008%2C28158597%2C37119443%2C24947281%2C31856928%2C19808634%2C27631535%2C12396997%2C33227646%2C26165396%2C34578873%2C42494300%2C23083673%2C29415330%2C24522442%2C41494781%2C27935767%2C37844331%2C43012372%2C35871956%2C18458209%2C34962672%2C28324081%2C1677062%2C38197817%2C38447676%2C30659070%2C34308309%2C42848825%2C24642205%2C29800212%2C33040570%2C29279326%2C27809380&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:29.290717+00:00",
+      "sha256": "4d070c0ddf74ed3878091d7e5282f313c49d0dfdf5c87573b8414252d8d272cc"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1371%2Fjournal.pmed.1005274",
+      "retrieved_at": "2026-11-28T20:36:22.834498+00:00",
+      "sha256": "5fecc2616201595f951cf66fede7163dfbd473347a035344f943635d8593ff2f"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13660990/fullTextXML",
+      "retrieved_at": "2026-11-28T20:36:32.432669+00:00",
+      "sha256": "42d080723fb9ea6b0fc5ff7a6ba3e50b4f0f48b68f014b0bd7b2ff5e778793eb"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

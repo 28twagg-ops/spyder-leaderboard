@@ -1,0 +1,130 @@
+{
+  "key": "doi:10.1002/14651858.cd009951.pub3",
+  "record_ids": [
+    "P5-11",
+    "S094"
+  ],
+  "retrieved_at": "2026-11-28T20:35:23.934709+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "33870484",
+      "pmcid": "PMC8094741",
+      "doi": "10.1002/14651858.cd009951.pub3",
+      "title": "Probiotics for preventing gestational diabetes.",
+      "authorString": "Davidson SJ, Barrett HL, Price SA, Callaway LK, Dekker Nitert M.",
+      "pubYear": "2021",
+      "isOpenAccess": "N",
+      "pubTypeList": {
+        "pubType": [
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review",
+          "systematic-review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": null,
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7141-2086"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7722-3171"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-0137-9935"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1909-8920"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "24574258",
+            "reference": "Cochrane Database Syst Rev. 2014 Feb 27;(2):CD009951. doi: 10.1002/14651858.CD009951.pub2",
+            "type": "Update of",
+            "orderIn": 1
+          },
+          {
+            "source": "MED",
+            "id": "34526233",
+            "reference": "Explore (NY). 2021 Nov-Dec;17(6):590-591. doi: 10.1016/j.explore.2021.08.005",
+            "type": "Comment in",
+            "orderIn": 2
+          }
+        ]
+      }
+    },
+    "crossref": {
+      "DOI": "10.1002/14651858.cd009951.pub3",
+      "title": [
+        "Probiotics for preventing gestational diabetes"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": [
+        {
+          "DOI": "10.1002/14651858.cd009951.pub2",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2021,
+                4,
+                19
+              ]
+            ],
+            "date-time": "2021-04-19T00:00:00Z",
+            "timestamp": 1618790400000
+          }
+        }
+      ],
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            4,
+            19
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2F14651858.cd009951.pub3%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T20:35:26.922212+00:00",
+      "sha256": "1ee4fe0b014f7db9185c9597eaa7200beb3b049cdc687abd8d0d0d0aba38649b"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1002%2F14651858.cd009951.pub3",
+      "retrieved_at": "2026-11-28T20:35:27.521475+00:00",
+      "sha256": "b3919c8d9dee9ef7c9892e1b07e98328ce79065453637912f4c7ac0ceb5b8e98"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8094741/fullTextXML",
+      "retrieved_at": "2026-11-28T20:36:06.860054+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

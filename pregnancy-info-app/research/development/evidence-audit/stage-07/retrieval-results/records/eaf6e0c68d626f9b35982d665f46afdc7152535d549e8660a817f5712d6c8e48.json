@@ -1,0 +1,117 @@
+{
+  "key": "pmid:34403137",
+  "record_ids": [
+    "I1-B01-042"
+  ],
+  "retrieved_at": "2026-11-28T20:53:30.285532+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "34403137",
+      "title": "Cognitive, psychosocial, and behaviour gains at age 31 years from the Jamaica early childhood stimulation trial.",
+      "ids": {
+        "pubmed": "34403137",
+        "mid": "NIHMS1727265",
+        "pmc": "PMC8850528",
+        "doi": "10.1111/jcpp.13499"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [
+        {
+          "id": "R37 HD065072",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "7180412",
+          "agency": "The World Bank Strategic Impact Evaluation Fund",
+          "country": ""
+        }
+      ],
+      "coi_statement": null,
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Caribbean Institute for Health Research, The University of the West Indies, Kingston, Jamaica.",
+        "Caribbean Institute for Health Research, The University of the West Indies, Kingston, Jamaica.",
+        "Caribbean Institute for Health Research, The University of the West Indies, Kingston, Jamaica.",
+        "Department of Economics, The University of California at Los Angeles, Los Angeles, CA, USA.",
+        "Centre for for the Economics of Human Development, University of Chicago, Chicago, IL, USA.",
+        "American Bar Foundation, Chicago, IL, USA.",
+        "Institute of Child Health, University College London, London, UK."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1111/jcpp.13499",
+      "title": [
+        "Cognitive, psychosocial, and behaviour gains at age 31 years from the Jamaica early childhood stimulation trial"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                8,
+                17
+              ]
+            ],
+            "date-time": "2021-08-17T00:00:00Z",
+            "timestamp": 1629158400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            8,
+            17
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC8850528",
+      "disclosure_section_candidates": [],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36334724%2C27647715%2C28692728%2C27464222%2C38157500%2C25705822%2C38804779%2C37018474%2C11242425%2C35919277%2C29803269%2C29950456%2C29880769%2C34806474%2C42661515%2C28092795%2C31569012%2C30913204%2C25626053%2C38837198%2C43039027%2C38164031%2C42564875%2C12055537%2C24201679%2C37368465%2C39499517%2C42957052%2C42349909%2C18326610%2C22665104%2C22152147%2C28779492%2C31006806%2C26607935%2C37031691%2C42421698%2C42945948%2C40651277%2C42379486%2C41532604%2C41903730%2C37187309%2C30475967%2C32966683%2C42335027%2C22897396%2C33123091%2C32160632%2C29049303%2C31335871%2C33202607%2C39064649%2C32414066%2C31141972%2C9800927%2C16188778%2C10217083%2C41916664%2C25869369%2C39582246%2C41632478%2C25266222%2C35965610%2C34403137%2C39021147%2C32087121%2C43039015%2C39536734%2C31394530%2C25823187%2C39162627%2C24598885%2C27356547%2C30003521%2C28402324%2C41850742%2C43022896%2C23587190%2C30089075%2C32773651%2C33226277%2C43008915%2C41955175%2C41447986%2C28063899%2C42002200%2C21752462%2C24950759%2C39854391%2C25784955%2C29474479%2C27473676%2C27405396%2C25340337%2C23435303%2C27438294%2C25833980%2C28275100%2C33704494&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:30.714250+00:00",
+      "sha256": "d5b1843b29eb03faa25887df9a4c79b4c96557ae3e151a240fbfab0c0f922a38"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1111%2Fjcpp.13499",
+      "retrieved_at": "2026-11-28T20:53:31.044741+00:00",
+      "sha256": "24dbdc6787c893cfec7fff3d4aa1a5e52d72b44802cc440ced7c8adbabb262a4"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8850528/fullTextXML",
+      "retrieved_at": "2026-11-28T20:53:47.368602+00:00",
+      "sha256": "c97b406116bc2ce6b3dafb3c7aa1d3a410ff22dd281f7ea0ee8af4a11537a2c2"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

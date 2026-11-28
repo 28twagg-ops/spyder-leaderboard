@@ -1,0 +1,127 @@
+{
+  "key": "pmid:29351646",
+  "record_ids": [
+    "S033"
+  ],
+  "retrieved_at": "2026-11-28T22:21:13.058986+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "29351646",
+      "title": "Effect of a Postpartum Training Program on the Prevalence of Diastasis Recti Abdominis in Postpartum Primiparous Women: A Randomized Controlled Trial.",
+      "ids": {
+        "pubmed": "29351646",
+        "pmc": "PMC5963302",
+        "doi": "10.1093/ptj/pzy008",
+        "pii": "4813620"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [],
+      "coi_statement": null,
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT01069484"
+      ],
+      "affiliations": [
+        "Department of Sports Medicine, Norwegian School of Sports Sciences, PO Box 4014, Ullevål Stadion 0806, Oslo, Norway. She was a Master candidate at the time this manuscript was accepted.",
+        "Department of Sports Medicine, Norwegian School of Sports Sciences, and Department of Obstetrics and Gynaecology, Akershus University Hospital, Lørenskog, Norway.",
+        "Department of Sports Medicine, Norwegian School of Sports Sciences.",
+        "Department of Obstetrics and Gynaecology, Akershus University Hospital, and Faculty of Medicine, University of Oslo, Oslo, Norway.",
+        "Department of Sports Medicine, Norwegian School of Sports Sciences, and Department of Obstetrics and Gynaecology, Akershus University Hospital."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1093/ptj/pzy008",
+      "title": [
+        "Effect of a Postpartum Training Program on the Prevalence of Diastasis Recti Abdominis in Postpartum Primiparous Women: A Randomized Controlled Trial"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                1,
+                17
+              ]
+            ],
+            "date-time": "2018-01-17T00:00:00Z",
+            "timestamp": 1516147200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            1,
+            17
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC5963302",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "sec2-9",
+          "heading": "Role of the Funding Source",
+          "text_sha256": "be9b10275cf100a645f6d5aff717cb4d039860161bdd6b0aa3516637a255a629",
+          "characters": 129
+        },
+        {
+          "tag": "sec",
+          "id": "sec8",
+          "heading": "Funding",
+          "text_sha256": "1ac8c92ae8acde7d649efe1d6a7273d9f8513582c00a3b2406d6df9aa5e27d19",
+          "characters": 70
+        },
+        {
+          "tag": "sec",
+          "id": "sec10",
+          "heading": "Disclosures",
+          "text_sha256": "2c9122f9837c3310b05bbca8158137f57c17b8ff158ad7baa0e966d1ee282708",
+          "characters": 138
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40324552%2C43047302%2C43047141%2C19083576%2C37286390%2C39694630%2C41995773%2C41006087%2C32282525%2C40139673%2C23633325%2C15778231%2C18947338%2C39793406%2C32427792%2C11835115%2C17567299%2C38323220%2C39666696%2C33970913%2C30737957%2C26720437%2C39102255%2C32202633%2C23980148%2C24205353%2C23134891%2C35168196%2C31749301%2C36582056%2C24947106%2C27342433%2C32371428%2C16817682%2C30224365%2C37448202%2C42374462%2C40965861%2C31509674%2C39145520%2C39209303%2C29030199%2C25255817%2C34559686%2C22863639%2C23237514%2C24731892%2C19793585%2C19291041%2C37432180%2C23949208%2C26362110%2C36547800%2C30618025%2C38820425%2C34796595%2C39516426%2C28560300%2C33411130%2C22148016%2C24612027%2C7956336%2C40489856%2C29351646%2C41771244%2C34595502%2C33993065%2C39780504%2C26892694%2C33471362%2C31642725%2C38037580%2C38340172%2C20354434%2C29049351%2C19692299%2C34511096%2C22425198%2C35041662%2C33914901%2C29648647%2C28854715%2C27125230%2C37719091%2C27192672%2C30337460%2C34928300%2C32217980%2C41691192%2C42707116%2C28724518%2C31477075%2C42483283%2C38148108%2C38191239%2C38864285%2C12576255%2C36418566%2C24983687%2C34936023&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:40.953871+00:00",
+      "sha256": "355706fb14998ecc1eabe585ee6e0807b50169f2bbb720bb97c75b2045247f3f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1093%2Fptj%2Fpzy008",
+      "retrieved_at": "2026-11-28T22:21:13.647888+00:00",
+      "sha256": "363518d7065b141bdfefbb78cf234687ac70f7f41349e9ae6f1b08c74473ee6f"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5963302/fullTextXML",
+      "retrieved_at": "2026-11-28T22:21:22.570748+00:00",
+      "sha256": "e620680f6ee50a58366e88d13292054f13a4260408aef4f24e71586f3bed973c"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

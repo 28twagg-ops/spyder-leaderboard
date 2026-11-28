@@ -1,0 +1,100 @@
+{
+  "key": "pmid:41439093",
+  "record_ids": [
+    "TH2-060"
+  ],
+  "retrieved_at": "2026-11-28T21:43:08.128820+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "41439093",
+      "title": "Cultural and Traditional Dietary Practices Among African Pregnant Women: A Scoping Review.",
+      "ids": {
+        "pubmed": "41439093",
+        "pmc": "PMC12721349",
+        "doi": "10.7759/cureus.97508"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "grants": [],
+      "coi_statement": "Conflicts of interest: In compliance with the ICMJE uniform disclosure form, all authors declare the following: Payment/services info: The APC was fully funded by the “Special Account for Research Grants” of the University of West Attica, Athens, Greece. Financial relationships: All authors have declared that they have no financial relationships at present or within the previous three years with any organizations that might have an interest in the submitted work. Other relationships: All authors have declared that there are no other relationships or activities that could appear to have influenced the submitted work.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of Neonatology, General Hospital of Athens \"Alexandra\", Athens, GRC.",
+        "Department of Midwifery, International Hellenic University, Thessaloniki, GRC.",
+        "Department of Midwifery, University of West Attica, Athens, GRC.",
+        "Department of Neonatology, General Hospital of Athens \"Alexandra\", Athens, GRC.",
+        "Department of Neonatology, General Hospital of Athens \"Alexandra\", Athens, GRC.",
+        "Department of Midwifery, University of West Attica, Athens, GRC."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.7759/cureus.97508",
+      "title": [
+        "Cultural and Traditional Dietary Practices Among African Pregnant Women: A Scoping Review"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            22
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC12721349",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "funding-statement1",
+          "heading": "Funding Statement",
+          "text_sha256": "4f72099b2bb82653c7cf363bdbbd49e87d53127868f09a8387e1505c058220a5",
+          "characters": 136
+        },
+        {
+          "tag": "sec",
+          "id": "fn-group1",
+          "heading": "Disclosures",
+          "text_sha256": "b047162bd6d697716a58d9a0c11008dddc2270bd00e544a672a4a77fb671190e",
+          "characters": 631
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30636636%2C32725809%2C35815097%2C42027115%2C32412417%2C39352942%2C42808599%2C33782086%2C36866469%2C41578268%2C42491974%2C26241428%2C38636537%2C42269702%2C41736089%2C34551744%2C43052803%2C41732926%2C25660465%2C31810217%2C40269899%2C38886787%2C36959588%2C16901666%2C29624949%2C36521900%2C19367345%2C21705765%2C37082394%2C12424164%2C19919700%2C40750871%2C29661239%2C24742223%2C19248648%2C41034748%2C19135261%2C37903136%2C38379023%2C16977638%2C27018256%2C39153470%2C20047722%2C36054950%2C37659150%2C36797354%2C21569234%2C34192598%2C25449451%2C19737413%2C33450288%2C16419446%2C34429308%2C21040536%2C36332962%2C37645589%2C12342712%2C42270156%2C33119079%2C27456151%2C25116652%2C26167656%2C36927859%2C41593435%2C26182983%2C34261513%2C42158244%2C30998436%2C9313183%2C41439093%2C42958690%2C43069103%2C32581815%2C41519415%2C39515097%2C31734622%2C12186200%2C17985826%2C36409192%2C12113324%2C26551528%2C15781099%2C18310201%2C38423547%2C33791313%2C32726727%2C23132403%2C31060983%2C36189713%2C35038990%2C34949629%2C29524774%2C9037932%2C36069564%2C32524605%2C8844924%2C29973241%2C39293822%2C36813231%2C22706624&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:38.313946+00:00",
+      "sha256": "89db8e74dfd375efd9331cc460eeb2572f8456f8f3c9baab488973362a0b932f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.7759%2Fcureus.97508",
+      "retrieved_at": "2026-11-28T21:43:08.913318+00:00",
+      "sha256": "59524c0a10a9d988bc2a960a8604a69e1a007ce4dbf5cbf7c4828555fac7bd5a"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12721349/fullTextXML",
+      "retrieved_at": "2026-11-28T21:43:24.927239+00:00",
+      "sha256": "f8ad67aaefc22d05eb4f53fa27925b29a67b737818cc1db00f61c88548355f44"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

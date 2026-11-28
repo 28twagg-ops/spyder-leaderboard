@@ -1,0 +1,154 @@
+{
+  "key": "pmid:29661239",
+  "record_ids": [
+    "TH2-023"
+  ],
+  "retrieved_at": "2026-11-28T21:37:33.452716+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "29661239",
+      "title": "Neonatal care practices in sub-Saharan Africa: a systematic review of quantitative and qualitative data.",
+      "ids": {
+        "pubmed": "29661239",
+        "pmc": "PMC5902879",
+        "doi": "10.1186/s41043-018-0141-5",
+        "pii": "10.1186/s41043-018-0141-5"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Systematic Review"
+      ],
+      "grants": [],
+      "coi_statement": "COMPETING INTERESTS: The authors declare that they have no competing interests. PUBLISHER’S NOTE: Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Concern Worldwide (UK), 13/14 Calico House, Clove Hitch Quay, London, SW11 3TN, UK.",
+        "RESULTS UK, 31-33 Bondway, London, SW8 1SJ, UK.",
+        "Institute for Global Health, University College London, 30 Guilford St., London, WC1N 1EH, UK. zhill.ich@gmail.com."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1186/s41043-018-0141-5",
+      "title": [
+        "Neonatal care practices in sub-Saharan Africa: a systematic review of quantitative and qualitative data"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100000865",
+          "name": "Bill and Melinda Gates Foundation",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100000865",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                4,
+                16
+              ]
+            ],
+            "date-time": "2018-04-16T00:00:00Z",
+            "timestamp": 1523836800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                4,
+                16
+              ]
+            ],
+            "date-time": "2018-04-16T00:00:00Z",
+            "timestamp": 1523836800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            4,
+            16
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC5902879",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "5105d476b3ce9b03910189744b488a762f27a6b343485abb20b077fa02c1b720",
+          "characters": 69
+        },
+        {
+          "tag": "sec",
+          "id": "FPar1",
+          "heading": "Funding",
+          "text_sha256": "ac00842de969b7a104a6918bac93b822cb2814f411002f9f6ba6ac204e62af55",
+          "characters": 151
+        },
+        {
+          "tag": "sec",
+          "id": "FPar2",
+          "heading": "Competing interests",
+          "text_sha256": "4fc578c51b0796c054db49930f168dacf7c72566a6e2842f192a946bc393ae95",
+          "characters": 77
+        }
+      ],
+      "license_candidates": [
+        {
+          "license-type": "OpenAccess"
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30636636%2C32725809%2C35815097%2C42027115%2C32412417%2C39352942%2C42808599%2C33782086%2C36866469%2C41578268%2C42491974%2C26241428%2C38636537%2C42269702%2C41736089%2C34551744%2C43052803%2C41732926%2C25660465%2C31810217%2C40269899%2C38886787%2C36959588%2C16901666%2C29624949%2C36521900%2C19367345%2C21705765%2C37082394%2C12424164%2C19919700%2C40750871%2C29661239%2C24742223%2C19248648%2C41034748%2C19135261%2C37903136%2C38379023%2C16977638%2C27018256%2C39153470%2C20047722%2C36054950%2C37659150%2C36797354%2C21569234%2C34192598%2C25449451%2C19737413%2C33450288%2C16419446%2C34429308%2C21040536%2C36332962%2C37645589%2C12342712%2C42270156%2C33119079%2C27456151%2C25116652%2C26167656%2C36927859%2C41593435%2C26182983%2C34261513%2C42158244%2C30998436%2C9313183%2C41439093%2C42958690%2C43069103%2C32581815%2C41519415%2C39515097%2C31734622%2C12186200%2C17985826%2C36409192%2C12113324%2C26551528%2C15781099%2C18310201%2C38423547%2C33791313%2C32726727%2C23132403%2C31060983%2C36189713%2C35038990%2C34949629%2C29524774%2C9037932%2C36069564%2C32524605%2C8844924%2C29973241%2C39293822%2C36813231%2C22706624&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:38.313946+00:00",
+      "sha256": "89db8e74dfd375efd9331cc460eeb2572f8456f8f3c9baab488973362a0b932f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1186%2Fs41043-018-0141-5",
+      "retrieved_at": "2026-11-28T21:37:34.045666+00:00",
+      "sha256": "bcbf96d6eace9f74d5a3b08a1df886c2d4bd9cdd124dd0dd4ae13c6ce4765443"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5902879/fullTextXML",
+      "retrieved_at": "2026-11-28T21:37:58.602065+00:00",
+      "sha256": "233a6d772dcbbb81177a847a260a77ba2b61458d693a304032548bfe077b5afc"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

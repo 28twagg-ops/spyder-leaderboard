@@ -1,0 +1,110 @@
+{
+  "key": "pmid:42483283",
+  "record_ids": [
+    "S065"
+  ],
+  "retrieved_at": "2026-11-28T22:26:56.908264+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "42483283",
+      "title": "Standards and Norms: Expert Consensus on Exercise for Pregnant and Postpartum Women (2026 Revision).",
+      "ids": {
+        "pubmed": "42483283",
+        "pmc": "PMC13387768",
+        "doi": "10.1097/FM9.0000000000000359",
+        "pii": "MFM-26-070"
+      },
+      "publication_types": [
+        "Journal Article"
+      ],
+      "grants": [],
+      "coi_statement": "None.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": []
+    },
+    "crossref": {
+      "DOI": "10.1097/fm9.0000000000000359",
+      "title": [
+        "Standards and Norms: Expert Consensus on Exercise for Pregnant and Postpartum Women (2026 Revision)"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                5,
+                26
+              ]
+            ],
+            "date-time": "2026-05-26T00:00:00Z",
+            "timestamp": 1779753600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            26
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC13387768",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "sec8",
+          "heading": "Funding",
+          "text_sha256": "abf5e459ebb2c12ac8086da21ee412dc03c9075679a4278fd057d97ddce874b5",
+          "characters": 106
+        },
+        {
+          "tag": "sec",
+          "id": "sec9",
+          "heading": "Conflicts of Interest",
+          "text_sha256": "73873f883f240ed56b53af1d35d110d3f8d4861c6ee7fb19ff292246cf9ef39e",
+          "characters": 26
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40324552%2C43047302%2C43047141%2C19083576%2C37286390%2C39694630%2C41995773%2C41006087%2C32282525%2C40139673%2C23633325%2C15778231%2C18947338%2C39793406%2C32427792%2C11835115%2C17567299%2C38323220%2C39666696%2C33970913%2C30737957%2C26720437%2C39102255%2C32202633%2C23980148%2C24205353%2C23134891%2C35168196%2C31749301%2C36582056%2C24947106%2C27342433%2C32371428%2C16817682%2C30224365%2C37448202%2C42374462%2C40965861%2C31509674%2C39145520%2C39209303%2C29030199%2C25255817%2C34559686%2C22863639%2C23237514%2C24731892%2C19793585%2C19291041%2C37432180%2C23949208%2C26362110%2C36547800%2C30618025%2C38820425%2C34796595%2C39516426%2C28560300%2C33411130%2C22148016%2C24612027%2C7956336%2C40489856%2C29351646%2C41771244%2C34595502%2C33993065%2C39780504%2C26892694%2C33471362%2C31642725%2C38037580%2C38340172%2C20354434%2C29049351%2C19692299%2C34511096%2C22425198%2C35041662%2C33914901%2C29648647%2C28854715%2C27125230%2C37719091%2C27192672%2C30337460%2C34928300%2C32217980%2C41691192%2C42707116%2C28724518%2C31477075%2C42483283%2C38148108%2C38191239%2C38864285%2C12576255%2C36418566%2C24983687%2C34936023&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:40.953871+00:00",
+      "sha256": "355706fb14998ecc1eabe585ee6e0807b50169f2bbb720bb97c75b2045247f3f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1097%2FFM9.0000000000000359",
+      "retrieved_at": "2026-11-28T22:26:57.697322+00:00",
+      "sha256": "eaae6025ed2314929ed384564ce7283d5a438a7e6ffd99a104901db67fa9c766"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13387768/fullTextXML",
+      "retrieved_at": "2026-11-28T22:26:59.570547+00:00",
+      "sha256": "ea86ecb4366cb8d397547de7f9cab9f19b17b18f151a6627838dbd5f4dd69c25"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

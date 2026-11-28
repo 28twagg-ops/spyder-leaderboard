@@ -1,0 +1,163 @@
+{
+  "key": "pmid:41761215",
+  "record_ids": [
+    "P6-35"
+  ],
+  "retrieved_at": "2026-11-28T23:06:59.246733+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "41761215",
+      "title": "Health impacts of micro- and nanoplastics in humans: systematic review of in vivo evidence.",
+      "ids": {
+        "pubmed": "41761215",
+        "pmc": "PMC13049771",
+        "doi": "10.1186/s12940-026-01282-y",
+        "pii": "10.1186/s12940-026-01282-y"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "grants": [
+        {
+          "id": "15/FY2025/P1/17-A45",
+          "agency": "SingHealth",
+          "country": ""
+        }
+      ],
+      "coi_statement": "Declarations. Ethics approval and consent to participate: Not applicable. The manuscript does not involve the use of any animal of human data or tissue. Consent for publication: Not applicable. The manuscript does not contain data from any individual persons. Competing interests: The authors declare no competing interests.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Lee Kong Chian School of Medicine, Nanyang Technological University, Singapore, Singapore.",
+        "Duke-NUS Medical School, Singapore, Singapore.",
+        "Lee Kong Chian School of Medicine, Nanyang Technological University, Singapore, Singapore.",
+        "Lee Kong Chian School of Medicine, Nanyang Technological University, Singapore, Singapore.",
+        "Duke-NUS Medical School, Singapore, Singapore. andrew.ho@duke-nus.edu.sg.",
+        "Department of Emergency Medicine, Singapore General Hospital, Singapore, Singapore. andrew.ho@duke-nus.edu.sg."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1186/s12940-026-01282-y",
+      "title": [
+        "Health impacts of micro- and nanoplastics in humans: systematic review of in vivo evidence"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100019579",
+          "name": "SingHealth",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "15/FY2025/P1/17-A45"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "15/FY2025/P1/17-A45"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100019579",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                2,
+                27
+              ]
+            ],
+            "date-time": "2026-02-27T00:00:00Z",
+            "timestamp": 1772150400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                4,
+                3
+              ]
+            ],
+            "date-time": "2026-04-03T00:00:00Z",
+            "timestamp": 1775174400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 35,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            27
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC13049771",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "notes2",
+          "heading": "Funding",
+          "text_sha256": "8148f49243d327d33f9b988fb547af178b87065bf7a7044485649cc03ba533c6",
+          "characters": 364
+        },
+        {
+          "tag": "sec",
+          "id": "FPar10",
+          "heading": "Competing interests",
+          "text_sha256": "7bfe28de05be8da548226aebbc70953f72ff8d8e98e8c1b97020f5e127f5027a",
+          "characters": 62
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16002379%2C21507776%2C16451864%2C25861095%2C26694022%2C33778349%2C40847085%2C36706898%2C42034152%2C35816333%2C40132438%2C38331533%2C21450549%2C23443238%2C26947464%2C16256977%2C33395930%2C37128027%2C39692326%2C41761215%2C35730943%2C30213473%2C36214599%2C38169489%2C39500369%2C41480069%2C41686766%2C23411620%2C41875434%2C30927411%2C41386450%2C42494870%2C40724308%2C40500396%2C41740971%2C38452322%2C43060992%2C25444531%2C41007111%2C39211929%2C38091329%2C34186487%2C37327780%2C37074174%2C42666712%2C42026527&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:43.294412+00:00",
+      "sha256": "8005be893f8bb91ce9a104804376b9b68072139e94085a6afebdc724f72e2c4f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1186%2Fs12940-026-01282-y",
+      "retrieved_at": "2026-11-28T23:06:59.905113+00:00",
+      "sha256": "7300f5f217a1c103d1399ea2f57f3422e0bb855c7963ac21f7f20fba00e35193"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13049771/fullTextXML",
+      "retrieved_at": "2026-11-28T23:07:09.306888+00:00",
+      "sha256": "3208807fe2367cc2de006b3e0dcf0f16e5a923745b040d91167d32296645622d"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

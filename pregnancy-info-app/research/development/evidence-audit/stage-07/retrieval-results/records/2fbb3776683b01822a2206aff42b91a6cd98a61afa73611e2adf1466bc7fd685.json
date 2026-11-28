@@ -1,0 +1,102 @@
+{
+  "key": "pmid:39196551",
+  "record_ids": [
+    "I1-B01-088"
+  ],
+  "retrieved_at": "2026-11-28T21:05:05.278321+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "39196551",
+      "title": "Prenatal Fish Oil Supplementation, Maternal COX1 Genotype, and Childhood Atopic Dermatitis: A Secondary Analysis of a Randomized Clinical Trial.",
+      "ids": {
+        "pubmed": "39196551",
+        "pmc": "PMC11359109",
+        "doi": "10.1001/jamadermatol.2024.2849",
+        "pii": "2823065"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "grants": [],
+      "coi_statement": "Conflict of Interest Disclosures: Dr Schoos reported receiving personal fees for serving on the advisory board from ALK and personal fees for being a speaker from ThermoFisher Scientific outside the submitted work. Dr Kolmert reported receiving personal fees for consultation from Gesynta Pharma AB during the conduct of the study. Dr Lasky-Su reported receiving grants from TruDiagnostic, personal fees for being a scientific advisor from Precion and TruDiagnostic, and personal fees from Ahara and Cambrian outside the submitted work. Dr Wheelock reported receiving grants from the Swedish Heart Lung Foundation and the Swedish Research Council. No other disclosures were reported.",
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT00798226"
+      ],
+      "affiliations": [
+        "Copenhagen Prospective Studies on Asthma in Childhood, Herlev and Gentofte Hospital, University of Copenhagen, Copenhagen, Denmark.",
+        "Copenhagen Prospective Studies on Asthma in Childhood, Herlev and Gentofte Hospital, University of Copenhagen, Copenhagen, Denmark.",
+        "Copenhagen Prospective Studies on Asthma in Childhood, Herlev and Gentofte Hospital, University of Copenhagen, Copenhagen, Denmark.",
+        "Copenhagen Prospective Studies on Asthma in Childhood, Herlev and Gentofte Hospital, University of Copenhagen, Copenhagen, Denmark.",
+        "Copenhagen Prospective Studies on Asthma in Childhood, Herlev and Gentofte Hospital, University of Copenhagen, Copenhagen, Denmark.",
+        "Copenhagen Prospective Studies on Asthma in Childhood, Herlev and Gentofte Hospital, University of Copenhagen, Copenhagen, Denmark.",
+        "Food Microbiology, Gut Health, and Fermentation, Department of Food Science, University of Copenhagen, Frederiksberg C, Denmark.",
+        "Copenhagen Prospective Studies on Asthma in Childhood, Herlev and Gentofte Hospital, University of Copenhagen, Copenhagen, Denmark.",
+        "Department of Clinical Medicine, Faculty of Health and Medical Sciences, University of Copenhagen, Copenhagen, Denmark.",
+        "Department of Pediatrics, Slagelse Hospital, Slagelse, Denmark.",
+        "Copenhagen Prospective Studies on Asthma in Childhood, Herlev and Gentofte Hospital, University of Copenhagen, Copenhagen, Denmark.",
+        "Copenhagen Prospective Studies on Asthma in Childhood, Herlev and Gentofte Hospital, University of Copenhagen, Copenhagen, Denmark.",
+        "Centre for Applied Bioanthropology, Institute for Anthropological Research, Zagreb, Croatia.",
+        "Faculty of Electrical Engineering, Computer Science and Information Technology Osijek, Josip Juraj Strossmayer University of Osijek, Osijek, Croatia.",
+        "Copenhagen Prospective Studies on Asthma in Childhood, Herlev and Gentofte Hospital, University of Copenhagen, Copenhagen, Denmark.",
+        "Food Microbiology, Gut Health, and Fermentation, Department of Food Science, University of Copenhagen, Frederiksberg C, Denmark.",
+        "Unit of Integrative Metabolomics, Institute of Environmental Medicine, Karolinska Institute, Stockholm, Sweden.",
+        "Unit of Integrative Metabolomics, Institute of Environmental Medicine, Karolinska Institute, Stockholm, Sweden.",
+        "Channing Division of Network Medicine, Department of Medicine, Brigham and Women's Hospital and Harvard Medical School, Boston, Massachusetts.",
+        "Copenhagen Prospective Studies on Asthma in Childhood, Herlev and Gentofte Hospital, University of Copenhagen, Copenhagen, Denmark.",
+        "Food Microbiology, Gut Health, and Fermentation, Department of Food Science, University of Copenhagen, Frederiksberg C, Denmark.",
+        "Department of Pediatrics, Slagelse Hospital, Slagelse, Denmark.",
+        "Copenhagen Prospective Studies on Asthma in Childhood, Herlev and Gentofte Hospital, University of Copenhagen, Copenhagen, Denmark.",
+        "Department of Clinical Medicine, Faculty of Health and Medical Sciences, University of Copenhagen, Copenhagen, Denmark.",
+        "Copenhagen Prospective Studies on Asthma in Childhood, Herlev and Gentofte Hospital, University of Copenhagen, Copenhagen, Denmark.",
+        "Department of Clinical Medicine, Faculty of Health and Medical Sciences, University of Copenhagen, Copenhagen, Denmark."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1001/jamadermatol.2024.2849",
+      "title": [
+        "Prenatal Fish Oil Supplementation, Maternal COX1 Genotype, and Childhood Atopic Dermatitis"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            10,
+            1
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42435808%2C29210520%2C28698916%2C30753625%2C25646337%2C34543432%2C28237085%2C28029926%2C33506965%2C37696621%2C39196551%2C30181143%2C30418579%2C24111502%2C41771441%2C21353220%2C30513445%2C30771607%2C12600867%2C19939985%2C34151973%2C9605804%2C32651998%2C28115667%2C31618430%2C41488590%2C19696205%2C32692805%2C38417549%2C28615372%2C41831611%2C33668050%2C36925072%2C30161206%2C28623904%2C33693757%2C27918586%2C20120792%2C27281806%2C20715595%2C27604770%2C21807696%2C34543890%2C26262896%2C36074245%2C25926416%2C26303808%2C41725074%2C42941376%2C34768563%2C41073992%2C33006501%2C29117764%2C22398174%2C43020746%2C40197635%2C41813052%2C41540240%2C28044049%2C29030386%2C32203234%2C30111722%2C28242860%2C30101329%2C28576897%2C39821586%2C42276953%2C29855271%2C42103157%2C39899612%2C26348751%2C41092685%2C40454163%2C29258549%2C41010522%2C42054043%2C42452940%2C42428974%2C35005038%2C39607079%2C41585845%2C17391562%2C34218184%2C36007302%2C29751442%2C37121346%2C34225757%2C42431301%2C36530934%2C38169488%2C37413928%2C38614630%2C42241937%2C42270650%2C37164515%2C37660633%2C41474812%2C39729872%2C42396264%2C35627403&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:36.823776+00:00",
+      "sha256": "e23351678bce8fee870ffdb023f97961c7f14507a014174071a7c538c6d283c8"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1001%2Fjamadermatol.2024.2849",
+      "retrieved_at": "2026-11-28T21:05:05.938643+00:00",
+      "sha256": "ddfcd069a933e8e2557f3542d9b38a9fa8608f23e8f1f1bfc1c472337c760c85"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11359109/fullTextXML",
+      "retrieved_at": "2026-11-28T21:06:14.171297+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

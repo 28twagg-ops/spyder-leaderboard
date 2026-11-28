@@ -1,0 +1,75 @@
+{
+  "key": "doi:10.1002/14651858.cd005123.pub3",
+  "record_ids": [
+    "S170"
+  ],
+  "retrieved_at": "2026-11-28T22:45:39.988537+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": null,
+    "crossref": {
+      "DOI": "10.1002/14651858.cd005123.pub3",
+      "title": [
+        "Antenatal perineal massage for reducing perineal trauma"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {
+        "has-review": [
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.718016044.793479986",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "update-to": [
+        {
+          "DOI": "10.1002/14651858.cd005123.pub2",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2013,
+                4,
+                30
+              ]
+            ],
+            "date-time": "2013-04-30T00:00:00Z",
+            "timestamp": 1367280000000
+          }
+        }
+      ],
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2013,
+            4,
+            30
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2F14651858.cd005123.pub3%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:47:24.066443+00:00",
+      "error": "no unique exact match"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1002%2F14651858.cd005123.pub3",
+      "retrieved_at": "2026-11-28T22:47:24.667877+00:00",
+      "sha256": "2ee30c77a568e9c3b3fbc55d310fb2ae6537c9e5118d542c6f3a35a011eeb520"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

@@ -1,0 +1,203 @@
+{
+  "key": "pmid:40454163",
+  "record_ids": [
+    "I1-B03-028"
+  ],
+  "retrieved_at": "2026-11-28T21:20:14.294808+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "40454163",
+      "title": "Social Desirability Bias in a Randomized Controlled Trial That Included Breastfeeding Promotion in Western Kenya.",
+      "ids": {
+        "pubmed": "40454163",
+        "pmc": "PMC12125686",
+        "doi": "10.1016/j.cdnut.2024.103779",
+        "pii": "S2475-2991(24)01713-X"
+      },
+      "publication_types": [
+        "Journal Article"
+      ],
+      "grants": [],
+      "coi_statement": null,
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT01704105"
+      ],
+      "affiliations": [
+        "Institute for Global Nutrition, University of California Davis, Davis, CA, United States.",
+        "Institute for Global Nutrition, University of California Davis, Davis, CA, United States.",
+        "Institute for Global Nutrition, University of California Davis, Davis, CA, United States.",
+        "Hubert Department of Global Health, Emory University, Atlanta, GA, United States.",
+        "Francis I. Proctor Foundation, University of California San Francisco, San Francisco, CA, United States.",
+        "Department of Civil and Environmental Engineering, UC Berkeley and Chan Zuckerberg Biohub-SF, San Francisco, CA, United States.",
+        "Institute for Global Nutrition, University of California Davis, Davis, CA, United States.",
+        "Department of Government Relations and Policy, One Acre Fund, Kenya.",
+        "Department of Microbiology and Environmental Toxicology, University of California Santa Cruz, Santa Cruz, CA, United States.",
+        "Mathematica, Princeton, NJ, United States.",
+        "Division of Epidemiology and Biostatistics, University of California, Berkeley, Berkeley, CA, United States.",
+        "Institute for Global Nutrition, University of California Davis, Davis, CA, United States."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1016/j.cdnut.2024.103779",
+      "title": [
+        "Social Desirability Bias in a Randomized Controlled Trial That Included Breastfeeding Promotion in Western Kenya"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100000200",
+          "name": "United States Agency for International Development",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100000200",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100006978",
+          "name": "University of California Berkeley",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100006978",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000865",
+          "name": "Bill &amp; Melinda Gates Foundation",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "OPPGD759"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "OPPGD759"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000865",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2025-02-01T00:00:00Z",
+            "timestamp": 1738368000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2025-02-01T00:00:00Z",
+            "timestamp": 1738368000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                5,
+                16
+              ]
+            ],
+            "date-time": "2024-05-16T00:00:00Z",
+            "timestamp": 1715817600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            2
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC12125686",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "sec7",
+          "heading": "Conflicts of interest",
+          "text_sha256": "1415584d020319478327fb49a872891e107bbaecaf08562050925b24ba3e6134",
+          "characters": 65
+        },
+        {
+          "tag": "sec",
+          "id": "sec8",
+          "heading": "Funding",
+          "text_sha256": "9042e1e8f278a7ca3ddcd31cc57355ad12fb1c753507f00dabcbb9410e4912b8",
+          "characters": 212
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42435808%2C29210520%2C28698916%2C30753625%2C25646337%2C34543432%2C28237085%2C28029926%2C33506965%2C37696621%2C39196551%2C30181143%2C30418579%2C24111502%2C41771441%2C21353220%2C30513445%2C30771607%2C12600867%2C19939985%2C34151973%2C9605804%2C32651998%2C28115667%2C31618430%2C41488590%2C19696205%2C32692805%2C38417549%2C28615372%2C41831611%2C33668050%2C36925072%2C30161206%2C28623904%2C33693757%2C27918586%2C20120792%2C27281806%2C20715595%2C27604770%2C21807696%2C34543890%2C26262896%2C36074245%2C25926416%2C26303808%2C41725074%2C42941376%2C34768563%2C41073992%2C33006501%2C29117764%2C22398174%2C43020746%2C40197635%2C41813052%2C41540240%2C28044049%2C29030386%2C32203234%2C30111722%2C28242860%2C30101329%2C28576897%2C39821586%2C42276953%2C29855271%2C42103157%2C39899612%2C26348751%2C41092685%2C40454163%2C29258549%2C41010522%2C42054043%2C42452940%2C42428974%2C35005038%2C39607079%2C41585845%2C17391562%2C34218184%2C36007302%2C29751442%2C37121346%2C34225757%2C42431301%2C36530934%2C38169488%2C37413928%2C38614630%2C42241937%2C42270650%2C37164515%2C37660633%2C41474812%2C39729872%2C42396264%2C35627403&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:36.823776+00:00",
+      "sha256": "e23351678bce8fee870ffdb023f97961c7f14507a014174071a7c538c6d283c8"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1016%2Fj.cdnut.2024.103779",
+      "retrieved_at": "2026-11-28T21:20:14.897019+00:00",
+      "sha256": "90b9966c5829f0a47f9145a68ca741baaf122dadb28c33b9ac75e927e674a478"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12125686/fullTextXML",
+      "retrieved_at": "2026-11-28T21:20:29.543520+00:00",
+      "sha256": "d566d0ff680c086a888c961e0743e06f5c2e9f75a88ff25405a6608f00bdd35b"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

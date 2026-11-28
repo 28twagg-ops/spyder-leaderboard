@@ -1,0 +1,225 @@
+{
+  "key": "pmid:25705822",
+  "record_ids": [
+    "PED-LEAP"
+  ],
+  "retrieved_at": "2026-11-28T20:40:08.777401+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "25705822",
+      "title": "Randomized trial of peanut consumption in infants at risk for peanut allergy.",
+      "ids": {
+        "pubmed": "25705822",
+        "mid": "NIHMS677144",
+        "pmc": "PMC4416404",
+        "doi": "10.1056/NEJMoa1414850"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [
+        {
+          "id": "G0902018",
+          "agency": "Medical Research Council",
+          "country": "United Kingdom"
+        },
+        {
+          "id": "G1000758",
+          "agency": "Medical Research Council",
+          "country": "United Kingdom"
+        },
+        {
+          "id": "MR/M008517/1",
+          "agency": "Medical Research Council",
+          "country": "United Kingdom"
+        },
+        {
+          "id": "",
+          "agency": "Department of Health",
+          "country": "United Kingdom"
+        },
+        {
+          "id": "UM1AI109565",
+          "agency": "NIAID NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "Z99 AI999999",
+          "agency": "Intramural NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "HHSN272200800029C",
+          "agency": "NIAID NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "UM1 AI109565",
+          "agency": "NIAID NIH HHS",
+          "country": "United States"
+        }
+      ],
+      "coi_statement": "No other potential conflict of interest relevant to this article was reported. Disclosure forms provided by the authors are available with the full text of this article at NEJM.org.",
+      "integrity_links": [
+        {
+          "type": "CommentIn",
+          "pmid": "25705823",
+          "source": "N Engl J Med. 2015 Feb 26;372(9):875-7. doi: 10.1056/NEJMe1500186."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "25713021",
+          "source": "BMJ. 2015 Feb 23;350:h1001. doi: 10.1136/bmj.h1001."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "25809347",
+          "source": "Arch Dis Child. 2015 May;100(5):448-9. doi: 10.1136/archdischild-2015-308540."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "26017828",
+          "source": "N Engl J Med. 2015 May 28;372(22):2165. doi: 10.1056/NEJMc1504021."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "26017829",
+          "source": "N Engl J Med. 2015 May 28;372(22):2163. doi: 10.1056/NEJMc1504021."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "26017830",
+          "source": "N Engl J Med. 2015 May 28;372(22):2163-4. doi: 10.1056/NEJMc1504021."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "26017831",
+          "source": "N Engl J Med. 2015 May 28;372(22):2164. doi: 10.1056/NEJMc1504021."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "26017832",
+          "source": "N Engl J Med. 2015 May 28;372(22):2164-5. doi: 10.1056/NEJMc1504021."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "26117645",
+          "source": "J Pediatr. 2015 Jul;167(1):209. doi: 10.1016/j.jpeds.2015.04.087."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "26253342",
+          "source": "J Allergy Clin Immunol. 2015 Sep;136(3):822. doi: 10.1016/j.jaci.2015.07.002."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "26253343",
+          "source": "J Allergy Clin Immunol. 2015 Sep;136(3):822-3. doi: 10.1016/j.jaci.2015.07.011."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "26385490",
+          "source": "Evid Based Med. 2015 Dec;20(6):204. doi: 10.1136/ebmed-2015-110201."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "26586038",
+          "source": "J Allergy Clin Immunol. 2016 Jan;137(1):334-335. doi: 10.1016/j.jaci.2015.09.038."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "26589587",
+          "source": "J Allergy Clin Immunol. 2016 Jan;137(1):335-336. doi: 10.1016/j.jaci.2015.09.040."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "26775304",
+          "source": "Aust Fam Physician. 2015 Sep;44(9):618."
+        },
+        {
+          "type": "ErratumIn",
+          "pmid": "27464222",
+          "source": "N Engl J Med. 2016 Jul 28;375(4):398. doi: 10.1056/NEJMx150044."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "38804785",
+          "source": "NEJM Evid. 2024 Jun;3(6):EVIDe2400115. doi: 10.1056/EVIDe2400115."
+        }
+      ],
+      "registry_candidates": [
+        "NCT00329784"
+      ],
+      "affiliations": [
+        "From the Department of Pediatric Allergy, Division of Asthma, Allergy and Lung Biology, King's College London and Guy's and St. Thomas' National Health Service Foundation Trust, London (G.D.T., S.R., A.F.S., H.A.B., M.B., M.F., V.T., G.L.), and the University of Southampton and National Institute for Health Research Respiratory Biomedical Research Unit, Southampton and David Hide Centre, Newport, Isle of Wight (G.R.) - both in the United Kingdom; the Division of Hematology-Oncology, Department of Medicine (P.H.S.), and the Immune Tolerance Network (D.P.), University of California, San Francisco, San Francisco; Rho Federal Systems Division, Chapel Hill, NC (H.T.B., M.L.S.); and the National Institute of Allergy and Infectious Diseases, Bethesda, MD (M.G.L., M.P.)."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1056/nejmoa1414850",
+      "title": [
+        "Randomized Trial of Peanut Consumption in Infants at Risk for Peanut Allergy"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {
+        "has-review": [
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.725364109.793504470",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.725364109.793512289",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.725364109.793551867",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2015,
+            2,
+            26
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36334724%2C27647715%2C28692728%2C27464222%2C38157500%2C25705822%2C38804779%2C37018474%2C11242425%2C35919277%2C29803269%2C29950456%2C29880769%2C34806474%2C42661515%2C28092795%2C31569012%2C30913204%2C25626053%2C38837198%2C43039027%2C38164031%2C42564875%2C12055537%2C24201679%2C37368465%2C39499517%2C42957052%2C42349909%2C18326610%2C22665104%2C22152147%2C28779492%2C31006806%2C26607935%2C37031691%2C42421698%2C42945948%2C40651277%2C42379486%2C41532604%2C41903730%2C37187309%2C30475967%2C32966683%2C42335027%2C22897396%2C33123091%2C32160632%2C29049303%2C31335871%2C33202607%2C39064649%2C32414066%2C31141972%2C9800927%2C16188778%2C10217083%2C41916664%2C25869369%2C39582246%2C41632478%2C25266222%2C35965610%2C34403137%2C39021147%2C32087121%2C43039015%2C39536734%2C31394530%2C25823187%2C39162627%2C24598885%2C27356547%2C30003521%2C28402324%2C41850742%2C43022896%2C23587190%2C30089075%2C32773651%2C33226277%2C43008915%2C41955175%2C41447986%2C28063899%2C42002200%2C21752462%2C24950759%2C39854391%2C25784955%2C29474479%2C27473676%2C27405396%2C25340337%2C23435303%2C27438294%2C25833980%2C28275100%2C33704494&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:30.714250+00:00",
+      "sha256": "d5b1843b29eb03faa25887df9a4c79b4c96557ae3e151a240fbfab0c0f922a38"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1056%2FNEJMoa1414850",
+      "retrieved_at": "2026-11-28T20:40:09.378836+00:00",
+      "sha256": "913375edbd84881e9853243d1a86e33e16a1b48df28b813a774d6bd5a18cb42f"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4416404/fullTextXML",
+      "retrieved_at": "2026-11-28T20:40:50.266118+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

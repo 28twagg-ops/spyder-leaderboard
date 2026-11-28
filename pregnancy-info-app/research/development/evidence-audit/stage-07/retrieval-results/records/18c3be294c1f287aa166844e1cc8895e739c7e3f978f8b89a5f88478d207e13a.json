@@ -1,0 +1,247 @@
+{
+  "key": "pmid:29648647",
+  "record_ids": [
+    "S052"
+  ],
+  "retrieved_at": "2026-11-28T22:25:09.698313+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "29648647",
+      "title": "A prospective study of physical activity and fecundability in women with a history of pregnancy loss.",
+      "ids": {
+        "pubmed": "29648647",
+        "pmc": "PMC6012250",
+        "doi": "10.1093/humrep/dey086",
+        "pii": "4965834"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, N.I.H., Intramural"
+      ],
+      "grants": [],
+      "coi_statement": null,
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT00467363"
+      ],
+      "affiliations": [
+        "Department of Biostatistics & Epidemiology, University of Massachusetts Amherst, 715 N Pleasant Street, Amherst, MA, USA.",
+        "Department of Biostatistics & Epidemiology, University of Massachusetts Amherst, 715 N Pleasant Street, Amherst, MA, USA.",
+        "Epidemiology Branch, Division of Intramural Population Health Research, Eunice Kennedy Shriver National Institute of Child Health and Human Development, 6710B Rockledge Dr. MSC 7004, Bethesda, MD, USA.",
+        "Department of Biostatistics & Epidemiology, University of Massachusetts Amherst, 715 N Pleasant Street, Amherst, MA, USA.",
+        "Epidemiology Branch, Division of Intramural Population Health Research, Eunice Kennedy Shriver National Institute of Child Health and Human Development, 6710B Rockledge Dr. MSC 7004, Bethesda, MD, USA.",
+        "Department of Family and Preventive Medicine, University of Utah Health, 375 Chipeta Way Ste. A, Salt Lake City, UT, USA.",
+        "Department of Obstetrics and Gynecology, University of Utah Health, 30 North 1900 East, Salt Lake City, UT, USA.",
+        "Epidemiology Branch, Division of Intramural Population Health Research, Eunice Kennedy Shriver National Institute of Child Health and Human Development, 6710B Rockledge Dr. MSC 7004, Bethesda, MD, USA.",
+        "Epidemiology Branch, Division of Intramural Population Health Research, Eunice Kennedy Shriver National Institute of Child Health and Human Development, 6710B Rockledge Dr. MSC 7004, Bethesda, MD, USA.",
+        "Epidemiology Branch, Division of Intramural Population Health Research, Eunice Kennedy Shriver National Institute of Child Health and Human Development, 6710B Rockledge Dr. MSC 7004, Bethesda, MD, USA.",
+        "Epidemiology Branch, Division of Intramural Population Health Research, Eunice Kennedy Shriver National Institute of Child Health and Human Development, 6710B Rockledge Dr. MSC 7004, Bethesda, MD, USA.",
+        "Epidemiology Branch, Division of Intramural Population Health Research, Eunice Kennedy Shriver National Institute of Child Health and Human Development, 6710B Rockledge Dr. MSC 7004, Bethesda, MD, USA.",
+        "Epidemiology Branch, Division of Intramural Population Health Research, Eunice Kennedy Shriver National Institute of Child Health and Human Development, 6710B Rockledge Dr. MSC 7004, Bethesda, MD, USA.",
+        "Epidemiology Branch, Division of Intramural Population Health Research, Eunice Kennedy Shriver National Institute of Child Health and Human Development, 6710B Rockledge Dr. MSC 7004, Bethesda, MD, USA."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1093/humrep/dey086",
+      "title": [
+        "A prospective study of physical activity and fecundability in women with a history of pregnancy loss"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100000071",
+          "name": "National Institute of Child Health and Human Development",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "HHSN267200603423"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "HHSN267200603423"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000071",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000071",
+          "name": "National Institute of Child Health and Human Development",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "HHSN267200603424"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "HHSN267200603424"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000071",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000071",
+          "name": "National Institute of Child Health and Human Development",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "HHSN267200603426"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "HHSN267200603426"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000071",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000002",
+          "name": "National Institutes of Health",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "HHSN267200603423"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "HHSN267200603423"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000002",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000002",
+          "name": "National Institutes of Health",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "HHSN267200603424"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "HHSN267200603424"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000002",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000002",
+          "name": "National Institutes of Health",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "HHSN267200603426"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "HHSN267200603426"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000002",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000862",
+          "name": "Doris Duke Charitable Foundation",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "#2014194"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "#2014194"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000862",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            4,
+            10
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40324552%2C43047302%2C43047141%2C19083576%2C37286390%2C39694630%2C41995773%2C41006087%2C32282525%2C40139673%2C23633325%2C15778231%2C18947338%2C39793406%2C32427792%2C11835115%2C17567299%2C38323220%2C39666696%2C33970913%2C30737957%2C26720437%2C39102255%2C32202633%2C23980148%2C24205353%2C23134891%2C35168196%2C31749301%2C36582056%2C24947106%2C27342433%2C32371428%2C16817682%2C30224365%2C37448202%2C42374462%2C40965861%2C31509674%2C39145520%2C39209303%2C29030199%2C25255817%2C34559686%2C22863639%2C23237514%2C24731892%2C19793585%2C19291041%2C37432180%2C23949208%2C26362110%2C36547800%2C30618025%2C38820425%2C34796595%2C39516426%2C28560300%2C33411130%2C22148016%2C24612027%2C7956336%2C40489856%2C29351646%2C41771244%2C34595502%2C33993065%2C39780504%2C26892694%2C33471362%2C31642725%2C38037580%2C38340172%2C20354434%2C29049351%2C19692299%2C34511096%2C22425198%2C35041662%2C33914901%2C29648647%2C28854715%2C27125230%2C37719091%2C27192672%2C30337460%2C34928300%2C32217980%2C41691192%2C42707116%2C28724518%2C31477075%2C42483283%2C38148108%2C38191239%2C38864285%2C12576255%2C36418566%2C24983687%2C34936023&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:40.953871+00:00",
+      "sha256": "355706fb14998ecc1eabe585ee6e0807b50169f2bbb720bb97c75b2045247f3f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1093%2Fhumrep%2Fdey086",
+      "retrieved_at": "2026-11-28T22:25:10.465643+00:00",
+      "sha256": "07d2e14bcececef9165b420da58b2b6d56fc7fcd133f8e9797c2c5e0f4fe5389"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6012250/fullTextXML",
+      "retrieved_at": "2026-11-28T22:25:45.116605+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

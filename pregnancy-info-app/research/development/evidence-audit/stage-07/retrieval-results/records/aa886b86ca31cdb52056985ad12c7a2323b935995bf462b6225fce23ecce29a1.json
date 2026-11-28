@@ -1,0 +1,108 @@
+{
+  "key": "pmid:28115667",
+  "record_ids": [
+    "I1-B02-009"
+  ],
+  "retrieved_at": "2026-11-28T21:09:11.427687+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "28115667",
+      "title": "Vitamin A and Zinc Supplementation Among Pregnant Women to Prevent Placental Malaria: A Randomized, Double-Blind, Placebo-Controlled Trial in Tanzania.",
+      "ids": {
+        "pubmed": "28115667",
+        "pmc": "PMC5392628",
+        "doi": "10.4269/ajtmh.16-0599"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "grants": [
+        {
+          "id": "K24 HD058795",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "R01 HD057941",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        }
+      ],
+      "coi_statement": null,
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of Global Health and Population, Harvard TH Chan School of Public Health, Boston, Massachusetts.",
+        "Department of Internal Medicine, Muhimbili University of Health and Allied Sciences, Dar es Salaam, Tanzania.",
+        "Division of Gastroenterology, Hepatology and Nutrition, Boston Children's Hospital, Harvard Medical School, Boston, Massachusetts.",
+        "Department of Global Health and Population, Harvard TH Chan School of Public Health, Boston, Massachusetts.",
+        "Department of Global Health and Population, Harvard TH Chan School of Public Health, Boston, Massachusetts.",
+        "Department of Global Health and Population, Harvard TH Chan School of Public Health, Boston, Massachusetts.",
+        "Department of Microbiology and Immunology, Muhimbili University of Health and Allied Sciences, Dar es Salaam, Tanzania.",
+        "Department of Nutrition, Harvard TH Chan School of Public Health, Boston, Massachusetts.",
+        "Division of Gastroenterology, Hepatology and Nutrition, Boston Children's Hospital, Harvard Medical School, Boston, Massachusetts.",
+        "Department of Global Health and Population, Harvard TH Chan School of Public Health, Boston, Massachusetts.",
+        "Department of Parasitology/Medical Entomology, School of Public Health and Social Sciences, Muhimbili University of Health and Allied Sciences, Dar es Salaam, Tanzania.",
+        "Department of Epidemiology, Harvard TH Chan School of Public Health, Boston, Massachusetts.",
+        "Department of Global Health and Population, Harvard TH Chan School of Public Health, Boston, Massachusetts.",
+        "Department of Nutrition, Harvard TH Chan School of Public Health, Boston, Massachusetts.",
+        "Department of Biostatistics, Harvard TH Chan School of Public Health, Boston, Massachusetts.",
+        "Department of Pathology, Massachusetts General Hospital, Boston, Massachusetts.",
+        "Department of Global Health, Boston University School of Public Health, Boston, Massachusetts.",
+        "Center for Global Health and Development, Boston University School of Public Health, Boston, Massachusetts.",
+        "Tropical Disease Unit, Division of Infectious Diseases, Department of Medicine, University of Toronto, Toronto, Canada.",
+        "Sandra A. Rotman Laboratories, Sandra Rotman Centre for Global Health, University Health Network-Toronto General Hospital, University of Toronto, Toronto, Canada.",
+        "Depatment of Medicine, University of Toronto, Toronto, Canada.",
+        "Department of Global Health and Population, Harvard TH Chan School of Public Health, Boston, Massachusetts.",
+        "Department of Epidemiology, Harvard TH Chan School of Public Health, Boston, Massachusetts.",
+        "Department of Nutrition, Harvard TH Chan School of Public Health, Boston, Massachusetts."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.4269/ajtmh.16-0599",
+      "title": [
+        "Vitamin A and Zinc Supplementation Among Pregnant Women to Prevent Placental Malaria: A Randomized, Double-Blind, Placebo-Controlled Trial in Tanzania"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42435808%2C29210520%2C28698916%2C30753625%2C25646337%2C34543432%2C28237085%2C28029926%2C33506965%2C37696621%2C39196551%2C30181143%2C30418579%2C24111502%2C41771441%2C21353220%2C30513445%2C30771607%2C12600867%2C19939985%2C34151973%2C9605804%2C32651998%2C28115667%2C31618430%2C41488590%2C19696205%2C32692805%2C38417549%2C28615372%2C41831611%2C33668050%2C36925072%2C30161206%2C28623904%2C33693757%2C27918586%2C20120792%2C27281806%2C20715595%2C27604770%2C21807696%2C34543890%2C26262896%2C36074245%2C25926416%2C26303808%2C41725074%2C42941376%2C34768563%2C41073992%2C33006501%2C29117764%2C22398174%2C43020746%2C40197635%2C41813052%2C41540240%2C28044049%2C29030386%2C32203234%2C30111722%2C28242860%2C30101329%2C28576897%2C39821586%2C42276953%2C29855271%2C42103157%2C39899612%2C26348751%2C41092685%2C40454163%2C29258549%2C41010522%2C42054043%2C42452940%2C42428974%2C35005038%2C39607079%2C41585845%2C17391562%2C34218184%2C36007302%2C29751442%2C37121346%2C34225757%2C42431301%2C36530934%2C38169488%2C37413928%2C38614630%2C42241937%2C42270650%2C37164515%2C37660633%2C41474812%2C39729872%2C42396264%2C35627403&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:36.823776+00:00",
+      "sha256": "e23351678bce8fee870ffdb023f97961c7f14507a014174071a7c538c6d283c8"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.4269%2Fajtmh.16-0599",
+      "retrieved_at": "2026-11-28T21:09:12.247965+00:00",
+      "sha256": "b502b0dbde7815f8467855106ccabb1ab0d678cceb98d631b7ae3460b256e90b"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5392628/fullTextXML",
+      "retrieved_at": "2026-11-28T21:09:53.992730+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

@@ -1,0 +1,93 @@
+{
+  "key": "doi:10.1002/14651858.cd012970.pub2",
+  "record_ids": [
+    "S096"
+  ],
+  "retrieved_at": "2026-11-28T20:41:46.691750+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "32575163",
+      "pmcid": "PMC7386668",
+      "doi": "10.1002/14651858.cd012970.pub2",
+      "title": "Probiotic treatment for women with gestational diabetes to improve maternal and infant health and well-being.",
+      "authorString": "Okesene-Gafa KA, Moore AE, Jordan V, McCowan L, Crowther CA.",
+      "pubYear": "2020",
+      "isOpenAccess": "N",
+      "pubTypeList": {
+        "pubType": [
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review",
+          "systematic-review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": null,
+      "authorIdList": null,
+      "commentCorrectionList": null
+    },
+    "crossref": {
+      "DOI": "10.1002/14651858.cd012970.pub2",
+      "title": [
+        "Probiotic treatment for women with gestational diabetes to improve maternal and infant health and well-being"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": [
+        {
+          "DOI": "10.1002/14651858.cd012970",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2020,
+                6,
+                24
+              ]
+            ],
+            "date-time": "2020-06-24T00:00:00Z",
+            "timestamp": 1592956800000
+          }
+        }
+      ],
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            6,
+            24
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2F14651858.cd012970.pub2%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T20:41:47.955201+00:00",
+      "sha256": "bad8fdc65e4c607234e57f5da3594354d721cf5bca10f72ff2176c479faa52d3"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1002%2F14651858.cd012970.pub2",
+      "retrieved_at": "2026-11-28T20:41:48.682442+00:00",
+      "sha256": "77621d6990694d0e2d50bf3e9e965bfb1fd360d6c16619be71b1cc23b75c889b"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7386668/fullTextXML",
+      "retrieved_at": "2026-11-28T20:42:52.021597+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

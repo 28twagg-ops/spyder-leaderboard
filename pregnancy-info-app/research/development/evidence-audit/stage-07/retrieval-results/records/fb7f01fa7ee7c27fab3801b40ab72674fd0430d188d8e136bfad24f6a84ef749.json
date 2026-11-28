@@ -1,0 +1,118 @@
+{
+  "key": "doi:10.1177/0268355519846740",
+  "record_ids": [
+    "DR031"
+  ],
+  "retrieved_at": "2026-11-28T21:55:03.180013+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "31042105",
+      "pmcid": null,
+      "doi": "10.1177/0268355519846740",
+      "title": "Graduated compression stockings effects on chronic venous disease signs and symptoms during pregnancy.",
+      "authorString": "Saliba Júnior OA, Rollo HA, Saliba O, Sobreira ML.",
+      "pubYear": "2020",
+      "isOpenAccess": "N",
+      "pubTypeList": {
+        "pubType": [
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "São Paulo State University",
+            "orderIn": 0
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1175-7928"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1439-4197"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2271-5878"
+          }
+        ]
+      },
+      "commentCorrectionList": null
+    },
+    "crossref": {
+      "DOI": "10.1177/0268355519846740",
+      "title": [
+        "Graduated compression stockings effects on chronic venous disease signs and symptoms during pregnancy"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/501100009568",
+          "name": "São Paulo State University",
+          "doi-asserted-by": "crossref",
+          "id": [
+            {
+              "id": "10.13039/501100009568",
+              "id-type": "DOI",
+              "asserted-by": "crossref"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                5,
+                1
+              ]
+            ],
+            "date-time": "2019-05-01T00:00:00Z",
+            "timestamp": 1556668800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            5,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1177%2F0268355519846740%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T21:55:08.394651+00:00",
+      "sha256": "3e4bda8089b9cd38708e55a3ab7042fc3ebc813a5966c24f2b4a9cdac95db03d"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1177%2F0268355519846740",
+      "retrieved_at": "2026-11-28T21:55:08.979164+00:00",
+      "sha256": "1d45e63968982060e08b6c4c38f84564a4efed8bb659003b8acfa5241852f751"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

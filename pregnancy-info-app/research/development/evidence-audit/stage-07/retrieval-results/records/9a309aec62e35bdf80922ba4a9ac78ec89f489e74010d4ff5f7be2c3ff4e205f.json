@@ -1,0 +1,134 @@
+{
+  "key": "pmid:21507776",
+  "record_ids": [
+    "P6-07"
+  ],
+  "retrieved_at": "2026-11-28T23:03:01.559823+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "21507776",
+      "title": "Prenatal exposure to organophosphate pesticides and IQ in 7-year-old children.",
+      "ids": {
+        "pubmed": "21507776",
+        "pmc": "PMC3237357",
+        "doi": "10.1289/ehp.1003185"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ],
+      "grants": [
+        {
+          "id": "P01 ES009605",
+          "agency": "NIEHS NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "R01 ES015572",
+          "agency": "NIEHS NIH HHS",
+          "country": "United States"
+        }
+      ],
+      "coi_statement": "The contents of this article are solely the responsibility of the authors and do not necessarily represent the official views of the NIEHS, NIOSH, National Institutes of Health, or U.S. EPA. B.E. has consulted in a case of pesticide exposure. The other authors declare they have no actual or potential competing financial interests.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "University of California-Berkeley, Center for Environmental Research and Children's Health, School of Public Health, Berkeley, California 94704, USA."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1289/ehp.1003185",
+      "title": [
+        "Prenatal Exposure to Organophosphate Pesticides and IQ in 7-Year-Old Children"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                12,
+                29
+              ]
+            ],
+            "date-time": "2017-12-29T00:00:00Z",
+            "timestamp": 1514505600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 2444,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2011,
+            4,
+            21
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC3237357",
+      "disclosure_section_candidates": [
+        {
+          "tag": "fn",
+          "id": null,
+          "heading": "",
+          "text_sha256": "e82eb32ba362b3939dde4c350ad37fea8bc4b09212937dba3607bc600fd803f5",
+          "characters": 369
+        },
+        {
+          "tag": "fn",
+          "id": null,
+          "heading": "",
+          "text_sha256": "3bfcafcf04c9189bed2f8b0e2e03ef33dbfebb2cbc709c01a29c18ee4a2dead0",
+          "characters": 190
+        },
+        {
+          "tag": "fn",
+          "id": null,
+          "heading": "",
+          "text_sha256": "9eb47992df60f9b726ba95e832c91a224bc6820aa791e619158e743a80b952c6",
+          "characters": 141
+        }
+      ],
+      "license_candidates": [
+        {
+          "{http://www.w3.org/1999/xlink}href": "http://creativecommons.org/publicdomain/mark/1.0/",
+          "license-type": "public-domain"
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16002379%2C21507776%2C16451864%2C25861095%2C26694022%2C33778349%2C40847085%2C36706898%2C42034152%2C35816333%2C40132438%2C38331533%2C21450549%2C23443238%2C26947464%2C16256977%2C33395930%2C37128027%2C39692326%2C41761215%2C35730943%2C30213473%2C36214599%2C38169489%2C39500369%2C41480069%2C41686766%2C23411620%2C41875434%2C30927411%2C41386450%2C42494870%2C40724308%2C40500396%2C41740971%2C38452322%2C43060992%2C25444531%2C41007111%2C39211929%2C38091329%2C34186487%2C37327780%2C37074174%2C42666712%2C42026527&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:43.294412+00:00",
+      "sha256": "8005be893f8bb91ce9a104804376b9b68072139e94085a6afebdc724f72e2c4f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1289%2Fehp.1003185",
+      "retrieved_at": "2026-11-28T23:03:02.175170+00:00",
+      "sha256": "caf1bad166e5a99e644c744ba2b579fe746a9a3f469d2a3e1b689f6a00ce48c6"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3237357/fullTextXML",
+      "retrieved_at": "2026-11-28T23:03:12.272246+00:00",
+      "sha256": "c450516bd546e6712cb54431a13c948ea4280a10cdce11dadcd9b6df02f43852"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

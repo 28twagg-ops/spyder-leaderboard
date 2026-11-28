@@ -1,0 +1,173 @@
+{
+  "key": "pmid:32023372",
+  "record_ids": [
+    "CS5-011"
+  ],
+  "retrieved_at": "2026-11-28T20:16:23.225517+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "32023372",
+      "title": "Six-Year Follow-up of a Trial of Antenatal Vitamin D for Asthma Reduction.",
+      "ids": {
+        "pubmed": "32023372",
+        "mid": "NIHMS1565135",
+        "pmc": "PMC7444088",
+        "doi": "10.1056/NEJMoa1906137"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "grants": [
+        {
+          "id": "R01 HL091528",
+          "agency": "NHLBI NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "R01 HL091075",
+          "agency": "NHLBI NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "5R01HL091528-10",
+          "agency": "NHLBI NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "P30 ES001247",
+          "agency": "NIEHS NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "K01 HL146977",
+          "agency": "NHLBI NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "UH3 OD023268",
+          "agency": "NIH HHS",
+          "country": "United States"
+        }
+      ],
+      "coi_statement": null,
+      "integrity_links": [
+        {
+          "type": "CommentIn",
+          "pmid": "32023379",
+          "source": "N Engl J Med. 2020 Feb 6;382(6):574-575. doi: 10.1056/NEJMe1915082."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "32912927",
+          "source": "Arch Dis Child Educ Pract Ed. 2022 Jun;107(3):231. doi: 10.1136/archdischild-2020-319327."
+        }
+      ],
+      "registry_candidates": [
+        "NCT00920621"
+      ],
+      "affiliations": [
+        "From the Division of Pulmonary Medicine, Department of Pediatrics, Golisano Children's Hospital at Strong, University of Rochester Medical Center, Rochester, NY (A.A.L.); the Channing Division of Network Medicine, Department of Medicine, Brigham and Women's Hospital (V.J.C., N.L., B.J.S., H.M., S.T.W.), Harvard Medical School (V.J.C., H.M., S.T.W.), the Pulmonary Center, Department of Medicine, Boston University School of Medicine (G.T.O.), and the Department of Pediatrics, Boston Medical Center (M. Sandel) - all in Boston; the Division of Allergy, Immunology, and Pulmonary Medicine, Department of Pediatrics, St. Louis Children's Hospital, Washington University School of Medicine, St. Louis (A.B., L.B.B.); Kaiser Permanente Southern California, San Diego (R.S.Z., M. Schatz); and the Department of Pediatrics, Medical University of South Carolina, Charleston (B.W.H.).",
+        "From the Division of Pulmonary Medicine, Department of Pediatrics, Golisano Children's Hospital at Strong, University of Rochester Medical Center, Rochester, NY (A.A.L.); the Channing Division of Network Medicine, Department of Medicine, Brigham and Women's Hospital (V.J.C., N.L., B.J.S., H.M., S.T.W.), Harvard Medical School (V.J.C., H.M., S.T.W.), the Pulmonary Center, Department of Medicine, Boston University School of Medicine (G.T.O.), and the Department of Pediatrics, Boston Medical Center (M. Sandel) - all in Boston; the Division of Allergy, Immunology, and Pulmonary Medicine, Department of Pediatrics, St. Louis Children's Hospital, Washington University School of Medicine, St. Louis (A.B., L.B.B.); Kaiser Permanente Southern California, San Diego (R.S.Z., M. Schatz); and the Department of Pediatrics, Medical University of South Carolina, Charleston (B.W.H.).",
+        "From the Division of Pulmonary Medicine, Department of Pediatrics, Golisano Children's Hospital at Strong, University of Rochester Medical Center, Rochester, NY (A.A.L.); the Channing Division of Network Medicine, Department of Medicine, Brigham and Women's Hospital (V.J.C., N.L., B.J.S., H.M., S.T.W.), Harvard Medical School (V.J.C., H.M., S.T.W.), the Pulmonary Center, Department of Medicine, Boston University School of Medicine (G.T.O.), and the Department of Pediatrics, Boston Medical Center (M. Sandel) - all in Boston; the Division of Allergy, Immunology, and Pulmonary Medicine, Department of Pediatrics, St. Louis Children's Hospital, Washington University School of Medicine, St. Louis (A.B., L.B.B.); Kaiser Permanente Southern California, San Diego (R.S.Z., M. Schatz); and the Department of Pediatrics, Medical University of South Carolina, Charleston (B.W.H.).",
+        "From the Division of Pulmonary Medicine, Department of Pediatrics, Golisano Children's Hospital at Strong, University of Rochester Medical Center, Rochester, NY (A.A.L.); the Channing Division of Network Medicine, Department of Medicine, Brigham and Women's Hospital (V.J.C., N.L., B.J.S., H.M., S.T.W.), Harvard Medical School (V.J.C., H.M., S.T.W.), the Pulmonary Center, Department of Medicine, Boston University School of Medicine (G.T.O.), and the Department of Pediatrics, Boston Medical Center (M. Sandel) - all in Boston; the Division of Allergy, Immunology, and Pulmonary Medicine, Department of Pediatrics, St. Louis Children's Hospital, Washington University School of Medicine, St. Louis (A.B., L.B.B.); Kaiser Permanente Southern California, San Diego (R.S.Z., M. Schatz); and the Department of Pediatrics, Medical University of South Carolina, Charleston (B.W.H.).",
+        "From the Division of Pulmonary Medicine, Department of Pediatrics, Golisano Children's Hospital at Strong, University of Rochester Medical Center, Rochester, NY (A.A.L.); the Channing Division of Network Medicine, Department of Medicine, Brigham and Women's Hospital (V.J.C., N.L., B.J.S., H.M., S.T.W.), Harvard Medical School (V.J.C., H.M., S.T.W.), the Pulmonary Center, Department of Medicine, Boston University School of Medicine (G.T.O.), and the Department of Pediatrics, Boston Medical Center (M. Sandel) - all in Boston; the Division of Allergy, Immunology, and Pulmonary Medicine, Department of Pediatrics, St. Louis Children's Hospital, Washington University School of Medicine, St. Louis (A.B., L.B.B.); Kaiser Permanente Southern California, San Diego (R.S.Z., M. Schatz); and the Department of Pediatrics, Medical University of South Carolina, Charleston (B.W.H.).",
+        "From the Division of Pulmonary Medicine, Department of Pediatrics, Golisano Children's Hospital at Strong, University of Rochester Medical Center, Rochester, NY (A.A.L.); the Channing Division of Network Medicine, Department of Medicine, Brigham and Women's Hospital (V.J.C., N.L., B.J.S., H.M., S.T.W.), Harvard Medical School (V.J.C., H.M., S.T.W.), the Pulmonary Center, Department of Medicine, Boston University School of Medicine (G.T.O.), and the Department of Pediatrics, Boston Medical Center (M. Sandel) - all in Boston; the Division of Allergy, Immunology, and Pulmonary Medicine, Department of Pediatrics, St. Louis Children's Hospital, Washington University School of Medicine, St. Louis (A.B., L.B.B.); Kaiser Permanente Southern California, San Diego (R.S.Z., M. Schatz); and the Department of Pediatrics, Medical University of South Carolina, Charleston (B.W.H.).",
+        "From the Division of Pulmonary Medicine, Department of Pediatrics, Golisano Children's Hospital at Strong, University of Rochester Medical Center, Rochester, NY (A.A.L.); the Channing Division of Network Medicine, Department of Medicine, Brigham and Women's Hospital (V.J.C., N.L., B.J.S., H.M., S.T.W.), Harvard Medical School (V.J.C., H.M., S.T.W.), the Pulmonary Center, Department of Medicine, Boston University School of Medicine (G.T.O.), and the Department of Pediatrics, Boston Medical Center (M. Sandel) - all in Boston; the Division of Allergy, Immunology, and Pulmonary Medicine, Department of Pediatrics, St. Louis Children's Hospital, Washington University School of Medicine, St. Louis (A.B., L.B.B.); Kaiser Permanente Southern California, San Diego (R.S.Z., M. Schatz); and the Department of Pediatrics, Medical University of South Carolina, Charleston (B.W.H.).",
+        "From the Division of Pulmonary Medicine, Department of Pediatrics, Golisano Children's Hospital at Strong, University of Rochester Medical Center, Rochester, NY (A.A.L.); the Channing Division of Network Medicine, Department of Medicine, Brigham and Women's Hospital (V.J.C., N.L., B.J.S., H.M., S.T.W.), Harvard Medical School (V.J.C., H.M., S.T.W.), the Pulmonary Center, Department of Medicine, Boston University School of Medicine (G.T.O.), and the Department of Pediatrics, Boston Medical Center (M. Sandel) - all in Boston; the Division of Allergy, Immunology, and Pulmonary Medicine, Department of Pediatrics, St. Louis Children's Hospital, Washington University School of Medicine, St. Louis (A.B., L.B.B.); Kaiser Permanente Southern California, San Diego (R.S.Z., M. Schatz); and the Department of Pediatrics, Medical University of South Carolina, Charleston (B.W.H.).",
+        "From the Division of Pulmonary Medicine, Department of Pediatrics, Golisano Children's Hospital at Strong, University of Rochester Medical Center, Rochester, NY (A.A.L.); the Channing Division of Network Medicine, Department of Medicine, Brigham and Women's Hospital (V.J.C., N.L., B.J.S., H.M., S.T.W.), Harvard Medical School (V.J.C., H.M., S.T.W.), the Pulmonary Center, Department of Medicine, Boston University School of Medicine (G.T.O.), and the Department of Pediatrics, Boston Medical Center (M. Sandel) - all in Boston; the Division of Allergy, Immunology, and Pulmonary Medicine, Department of Pediatrics, St. Louis Children's Hospital, Washington University School of Medicine, St. Louis (A.B., L.B.B.); Kaiser Permanente Southern California, San Diego (R.S.Z., M. Schatz); and the Department of Pediatrics, Medical University of South Carolina, Charleston (B.W.H.).",
+        "From the Division of Pulmonary Medicine, Department of Pediatrics, Golisano Children's Hospital at Strong, University of Rochester Medical Center, Rochester, NY (A.A.L.); the Channing Division of Network Medicine, Department of Medicine, Brigham and Women's Hospital (V.J.C., N.L., B.J.S., H.M., S.T.W.), Harvard Medical School (V.J.C., H.M., S.T.W.), the Pulmonary Center, Department of Medicine, Boston University School of Medicine (G.T.O.), and the Department of Pediatrics, Boston Medical Center (M. Sandel) - all in Boston; the Division of Allergy, Immunology, and Pulmonary Medicine, Department of Pediatrics, St. Louis Children's Hospital, Washington University School of Medicine, St. Louis (A.B., L.B.B.); Kaiser Permanente Southern California, San Diego (R.S.Z., M. Schatz); and the Department of Pediatrics, Medical University of South Carolina, Charleston (B.W.H.).",
+        "From the Division of Pulmonary Medicine, Department of Pediatrics, Golisano Children's Hospital at Strong, University of Rochester Medical Center, Rochester, NY (A.A.L.); the Channing Division of Network Medicine, Department of Medicine, Brigham and Women's Hospital (V.J.C., N.L., B.J.S., H.M., S.T.W.), Harvard Medical School (V.J.C., H.M., S.T.W.), the Pulmonary Center, Department of Medicine, Boston University School of Medicine (G.T.O.), and the Department of Pediatrics, Boston Medical Center (M. Sandel) - all in Boston; the Division of Allergy, Immunology, and Pulmonary Medicine, Department of Pediatrics, St. Louis Children's Hospital, Washington University School of Medicine, St. Louis (A.B., L.B.B.); Kaiser Permanente Southern California, San Diego (R.S.Z., M. Schatz); and the Department of Pediatrics, Medical University of South Carolina, Charleston (B.W.H.).",
+        "From the Division of Pulmonary Medicine, Department of Pediatrics, Golisano Children's Hospital at Strong, University of Rochester Medical Center, Rochester, NY (A.A.L.); the Channing Division of Network Medicine, Department of Medicine, Brigham and Women's Hospital (V.J.C., N.L., B.J.S., H.M., S.T.W.), Harvard Medical School (V.J.C., H.M., S.T.W.), the Pulmonary Center, Department of Medicine, Boston University School of Medicine (G.T.O.), and the Department of Pediatrics, Boston Medical Center (M. Sandel) - all in Boston; the Division of Allergy, Immunology, and Pulmonary Medicine, Department of Pediatrics, St. Louis Children's Hospital, Washington University School of Medicine, St. Louis (A.B., L.B.B.); Kaiser Permanente Southern California, San Diego (R.S.Z., M. Schatz); and the Department of Pediatrics, Medical University of South Carolina, Charleston (B.W.H.).",
+        "From the Division of Pulmonary Medicine, Department of Pediatrics, Golisano Children's Hospital at Strong, University of Rochester Medical Center, Rochester, NY (A.A.L.); the Channing Division of Network Medicine, Department of Medicine, Brigham and Women's Hospital (V.J.C., N.L., B.J.S., H.M., S.T.W.), Harvard Medical School (V.J.C., H.M., S.T.W.), the Pulmonary Center, Department of Medicine, Boston University School of Medicine (G.T.O.), and the Department of Pediatrics, Boston Medical Center (M. Sandel) - all in Boston; the Division of Allergy, Immunology, and Pulmonary Medicine, Department of Pediatrics, St. Louis Children's Hospital, Washington University School of Medicine, St. Louis (A.B., L.B.B.); Kaiser Permanente Southern California, San Diego (R.S.Z., M. Schatz); and the Department of Pediatrics, Medical University of South Carolina, Charleston (B.W.H.)."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1056/nejmoa1906137",
+      "title": [
+        "Six-Year Follow-up of a Trial of Antenatal Vitamin D for Asthma Reduction"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100000050",
+          "name": "NIH-NHLBI National Heart, Lung, and Blood Institute",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "5R01HL091528-10"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "5R01HL091528-10"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000050",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                2,
+                6
+              ]
+            ],
+            "date-time": "2020-02-06T00:00:00Z",
+            "timestamp": 1580947200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://www.nejmgroup.org/legal/terms-of-use.htm"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            2,
+            6
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30005170%2C34383914%2C27225316%2C30696573%2C37080296%2C26165398%2C26921136%2C29945711%2C38471724%2C37490086%2C32023372%2C30528218%2C40665107%2C38236281%2C36936217%2C26813209%2C41204244%2C28276151%2C40334982%2C29260226%2C40535465%2C27444208%2C20091317%2C24690625%2C28940481%2C32102827%2C30269876%2C33315632%2C33294117%2C26840133%2C40792481%2C36440058%2C29439395%2C28657417%2C42371637%2C42773841%2C11165579%2C38592388%2C19054529%2C42660286%2C41207796%2C16616557%2C12481955%2C40898607%2C11843784%2C29355951%2C42500177%2C38298660%2C39214380%2C21529757%2C16521674%2C20207239%2C40509803%2C14995919%2C26365330%2C8008533%2C23158465%2C33874955%2C33990364%2C21121927%2C36717966%2C11159288%2C34555257%2C19691620%2C22365343%2C26044853%2C34617008%2C28158597%2C37119443%2C24947281%2C31856928%2C19808634%2C27631535%2C12396997%2C33227646%2C26165396%2C34578873%2C42494300%2C23083673%2C29415330%2C24522442%2C41494781%2C27935767%2C37844331%2C43012372%2C35871956%2C18458209%2C34962672%2C28324081%2C1677062%2C38197817%2C38447676%2C30659070%2C34308309%2C42848825%2C24642205%2C29800212%2C33040570%2C29279326%2C27809380&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:29.290717+00:00",
+      "sha256": "4d070c0ddf74ed3878091d7e5282f313c49d0dfdf5c87573b8414252d8d272cc"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1056%2FNEJMoa1906137",
+      "retrieved_at": "2026-11-28T20:16:24.030169+00:00",
+      "sha256": "5caa3f3c767ba54fba0d57474da4deb529eb6a041f776193857865759e965603"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7444088/fullTextXML",
+      "retrieved_at": "2026-11-28T20:17:11.382903+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

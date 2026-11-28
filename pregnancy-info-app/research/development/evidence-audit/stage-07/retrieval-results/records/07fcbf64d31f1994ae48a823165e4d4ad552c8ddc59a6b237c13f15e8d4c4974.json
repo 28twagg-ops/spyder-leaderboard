@@ -1,0 +1,107 @@
+{
+  "key": "pmid:40699587",
+  "record_ids": [
+    "PED-CASCADE"
+  ],
+  "retrieved_at": "2026-11-28T23:00:50.607838+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "40699587",
+      "title": "Emollients to Prevent Pediatric Eczema: A Randomized Clinical Trial.",
+      "ids": {
+        "pubmed": "40699587",
+        "mid": "NIHMS2086228",
+        "pmc": "PMC12287936",
+        "doi": "10.1001/jamadermatol.2025.2357",
+        "pii": "2836819"
+      },
+      "publication_types": [
+        "Journal Article"
+      ],
+      "grants": [
+        {
+          "id": "R01 AR071057",
+          "agency": "NIAMS NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "UL1 TR002369",
+          "agency": "NCATS NIH HHS",
+          "country": "United States"
+        }
+      ],
+      "coi_statement": "Hywel Williams was chief investigator of the BEEP trial – a Government-funded trial of 1394 infants at high risk of developing eczema”",
+      "integrity_links": [
+        {
+          "type": "ErratumIn",
+          "pmid": "41604198",
+          "source": "JAMA Dermatol. 2026 Mar 1;162(3):323. doi: 10.1001/jamadermatol.2025.6203."
+        }
+      ],
+      "registry_candidates": [
+        "NCT03409367"
+      ],
+      "affiliations": [
+        "Department of Dermatology, Oregon Health & Science University, Portland.",
+        "Division of Informatics, Clinical Epidemiology and Translational Data Science, Oregon Health & Science University, Portland.",
+        "School of Public Health, Portland State University/Oregon Health & Science University, Portland.",
+        "Oregon Rural Practice Based Research Network, Oregon Health & Science University, Portland.",
+        "Department of Family Medicine, University of Colorado School of Medicine, Boulder.",
+        "Wisconsin Research and Education Network, Department of Family Medicine and Community Health, University of Wisconsin-Madison.",
+        "Division of General Internal Medicine, Department of Medicine, Duke University School of Medicine, Durham, North Carolina.",
+        "School of Public Health, Portland State University/Oregon Health & Science University, Portland.",
+        "Oregon Rural Practice Based Research Network, Oregon Health & Science University, Portland.",
+        "Division of Informatics, Clinical Epidemiology and Translational Data Science, Oregon Health & Science University, Portland.",
+        "Oregon Rural Practice Based Research Network, Oregon Health & Science University, Portland.",
+        "Department of Pediatrics, Oregon Health & Science University, Portland.",
+        "Division of Informatics, Clinical Epidemiology and Translational Data Science, Oregon Health & Science University, Portland.",
+        "Centre of Evidence-Based Dermatology, Lifespan and Population Health, School of Medicine, University of Nottingham, Nottingham, England."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1001/jamadermatol.2025.2357",
+      "title": [
+        "Emollients to Prevent Pediatric Eczema"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            9,
+            1
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35253295%2C39549917%2C11375230%2C29046273%2C1307234%2C25523279%2C11275030%2C15051552%2C25414888%2C39343171%2C31937153%2C40212279%2C26215715%2C41365815%2C22174426%2C23682615%2C43048788%2C38779373%2C35983466%2C27386466%2C30095630%2C42181655%2C34564840%2C30601234%2C28188151%2C42429937%2C40852404%2C26477632%2C35399341%2C41612579%2C26018758%2C42603043%2C23117270%2C29396468%2C42008245%2C12655910%2C19147637%2C15994688%2C17079762%2C41421601%2C19935025%2C23631579%2C18519992%2C19701034%2C36876161%2C42634996%2C28492048%2C35965909%2C9820259%2C24901279%2C26836801%2C38897685%2C29683911%2C42219800%2C39242994%2C41237450%2C40011016%2C29673874%2C41856159%2C38387036%2C23633020%2C37266593%2C35426735%2C25895506%2C27066123%2C34383792%2C35136878%2C8289849%2C32466864%2C16122896%2C38862966%2C41550351%2C26162104%2C25133362%2C23808916%2C39587534%2C37675058%2C24646819%2C30878323%2C32034969%2C37068907%2C41083953%2C36934466%2C40018828%2C25443629%2C27884128%2C41224804%2C41988841%2C34038632%2C35726558%2C27221288%2C38754454%2C40603555%2C31367035%2C33214530%2C40706055%2C32087126%2C40699587%2C37019542%2C40252729&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:42.184031+00:00",
+      "sha256": "411a7eb7594b8e4672b994cac56dc67c1c6fe73a68eb653518e03dd556a89466"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1001%2Fjamadermatol.2025.2357",
+      "retrieved_at": "2026-11-28T23:00:51.199411+00:00",
+      "sha256": "07e256f1358696740e302bb1dd0a5acbc5862d4e33ac5183fcd5084c1fb78113"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12287936/fullTextXML",
+      "retrieved_at": "2026-11-28T23:01:32.842379+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

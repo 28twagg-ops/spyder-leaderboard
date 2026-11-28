@@ -1,0 +1,223 @@
+{
+  "key": "pmid:38197817",
+  "record_ids": [
+    "P5-09",
+    "GE005"
+  ],
+  "retrieved_at": "2026-11-28T20:35:08.977296+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "38197817",
+      "title": "Two Randomized Trials of Low-Dose Calcium Supplementation in Pregnancy.",
+      "ids": {
+        "pubmed": "38197817",
+        "mid": "NIHMS1960298",
+        "pmc": "PMC10921922",
+        "doi": "10.1056/NEJMoa2307212"
+      },
+      "publication_types": [
+        "Equivalence Trial",
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [
+        {
+          "id": "P30 DK040561",
+          "agency": "NIDDK NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "201910MFE-430812-197459",
+          "agency": "CIHR",
+          "country": "Canada"
+        },
+        {
+          "id": "OPP1172660",
+          "agency": "Bill and Melinda Gates Foundation",
+          "country": ""
+        }
+      ],
+      "coi_statement": null,
+      "integrity_links": [
+        {
+          "type": "CommentIn",
+          "pmid": "38657256",
+          "source": "N Engl J Med. 2024 Apr 25;390(16):1535-1536. doi: 10.1056/NEJMc2401630."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "38657257",
+          "source": "N Engl J Med. 2024 Apr 25;390(16):1536. doi: 10.1056/NEJMc2401630."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "38657258",
+          "source": "N Engl J Med. 2024 Apr 25;390(16):1536-1537. doi: 10.1056/NEJMc2401630."
+        }
+      ],
+      "registry_candidates": [
+        "NCT03350516",
+        "CTRI/2018/02/012119"
+      ],
+      "affiliations": [
+        "From St. John's Research Institute (P.D., R.F.), St. John's Medical College (T.T., J.M.R., A.V.K.), and Bruhat Bengaluru Mahanagara Palike (N.B., R.S.) - all in Bangalore, India; the Africa Academy for Public Health (A.M., S.M.K., M.M.S.), Muhimbili University of Health and Allied Sciences (M.B., A.B.P.), Dar es Salaam Regional Medical Office of Health (N.O.S.), and Ifakara Health Institute (H.M.M.) - all in Dar es Salaam, Tanzania; the Harvard T.H. Chan School of Public Health (C.R.S., M.W., N.P., C.P.D., W.W.F.), Harvard Medical School (M.W., C.P.D.), and Boston Children's Hospital (C.P.D.) - all in Boston; Columbia University Medical Center, New York (B.J.W.); and the University of South Carolina, Columbia (N.P.).",
+        "From St. John's Research Institute (P.D., R.F.), St. John's Medical College (T.T., J.M.R., A.V.K.), and Bruhat Bengaluru Mahanagara Palike (N.B., R.S.) - all in Bangalore, India; the Africa Academy for Public Health (A.M., S.M.K., M.M.S.), Muhimbili University of Health and Allied Sciences (M.B., A.B.P.), Dar es Salaam Regional Medical Office of Health (N.O.S.), and Ifakara Health Institute (H.M.M.) - all in Dar es Salaam, Tanzania; the Harvard T.H. Chan School of Public Health (C.R.S., M.W., N.P., C.P.D., W.W.F.), Harvard Medical School (M.W., C.P.D.), and Boston Children's Hospital (C.P.D.) - all in Boston; Columbia University Medical Center, New York (B.J.W.); and the University of South Carolina, Columbia (N.P.).",
+        "From St. John's Research Institute (P.D., R.F.), St. John's Medical College (T.T., J.M.R., A.V.K.), and Bruhat Bengaluru Mahanagara Palike (N.B., R.S.) - all in Bangalore, India; the Africa Academy for Public Health (A.M., S.M.K., M.M.S.), Muhimbili University of Health and Allied Sciences (M.B., A.B.P.), Dar es Salaam Regional Medical Office of Health (N.O.S.), and Ifakara Health Institute (H.M.M.) - all in Dar es Salaam, Tanzania; the Harvard T.H. Chan School of Public Health (C.R.S., M.W., N.P., C.P.D., W.W.F.), Harvard Medical School (M.W., C.P.D.), and Boston Children's Hospital (C.P.D.) - all in Boston; Columbia University Medical Center, New York (B.J.W.); and the University of South Carolina, Columbia (N.P.).",
+        "From St. John's Research Institute (P.D., R.F.), St. John's Medical College (T.T., J.M.R., A.V.K.), and Bruhat Bengaluru Mahanagara Palike (N.B., R.S.) - all in Bangalore, India; the Africa Academy for Public Health (A.M., S.M.K., M.M.S.), Muhimbili University of Health and Allied Sciences (M.B., A.B.P.), Dar es Salaam Regional Medical Office of Health (N.O.S.), and Ifakara Health Institute (H.M.M.) - all in Dar es Salaam, Tanzania; the Harvard T.H. Chan School of Public Health (C.R.S., M.W., N.P., C.P.D., W.W.F.), Harvard Medical School (M.W., C.P.D.), and Boston Children's Hospital (C.P.D.) - all in Boston; Columbia University Medical Center, New York (B.J.W.); and the University of South Carolina, Columbia (N.P.).",
+        "From St. John's Research Institute (P.D., R.F.), St. John's Medical College (T.T., J.M.R., A.V.K.), and Bruhat Bengaluru Mahanagara Palike (N.B., R.S.) - all in Bangalore, India; the Africa Academy for Public Health (A.M., S.M.K., M.M.S.), Muhimbili University of Health and Allied Sciences (M.B., A.B.P.), Dar es Salaam Regional Medical Office of Health (N.O.S.), and Ifakara Health Institute (H.M.M.) - all in Dar es Salaam, Tanzania; the Harvard T.H. Chan School of Public Health (C.R.S., M.W., N.P., C.P.D., W.W.F.), Harvard Medical School (M.W., C.P.D.), and Boston Children's Hospital (C.P.D.) - all in Boston; Columbia University Medical Center, New York (B.J.W.); and the University of South Carolina, Columbia (N.P.).",
+        "From St. John's Research Institute (P.D., R.F.), St. John's Medical College (T.T., J.M.R., A.V.K.), and Bruhat Bengaluru Mahanagara Palike (N.B., R.S.) - all in Bangalore, India; the Africa Academy for Public Health (A.M., S.M.K., M.M.S.), Muhimbili University of Health and Allied Sciences (M.B., A.B.P.), Dar es Salaam Regional Medical Office of Health (N.O.S.), and Ifakara Health Institute (H.M.M.) - all in Dar es Salaam, Tanzania; the Harvard T.H. Chan School of Public Health (C.R.S., M.W., N.P., C.P.D., W.W.F.), Harvard Medical School (M.W., C.P.D.), and Boston Children's Hospital (C.P.D.) - all in Boston; Columbia University Medical Center, New York (B.J.W.); and the University of South Carolina, Columbia (N.P.).",
+        "From St. John's Research Institute (P.D., R.F.), St. John's Medical College (T.T., J.M.R., A.V.K.), and Bruhat Bengaluru Mahanagara Palike (N.B., R.S.) - all in Bangalore, India; the Africa Academy for Public Health (A.M., S.M.K., M.M.S.), Muhimbili University of Health and Allied Sciences (M.B., A.B.P.), Dar es Salaam Regional Medical Office of Health (N.O.S.), and Ifakara Health Institute (H.M.M.) - all in Dar es Salaam, Tanzania; the Harvard T.H. Chan School of Public Health (C.R.S., M.W., N.P., C.P.D., W.W.F.), Harvard Medical School (M.W., C.P.D.), and Boston Children's Hospital (C.P.D.) - all in Boston; Columbia University Medical Center, New York (B.J.W.); and the University of South Carolina, Columbia (N.P.).",
+        "From St. John's Research Institute (P.D., R.F.), St. John's Medical College (T.T., J.M.R., A.V.K.), and Bruhat Bengaluru Mahanagara Palike (N.B., R.S.) - all in Bangalore, India; the Africa Academy for Public Health (A.M., S.M.K., M.M.S.), Muhimbili University of Health and Allied Sciences (M.B., A.B.P.), Dar es Salaam Regional Medical Office of Health (N.O.S.), and Ifakara Health Institute (H.M.M.) - all in Dar es Salaam, Tanzania; the Harvard T.H. Chan School of Public Health (C.R.S., M.W., N.P., C.P.D., W.W.F.), Harvard Medical School (M.W., C.P.D.), and Boston Children's Hospital (C.P.D.) - all in Boston; Columbia University Medical Center, New York (B.J.W.); and the University of South Carolina, Columbia (N.P.).",
+        "From St. John's Research Institute (P.D., R.F.), St. John's Medical College (T.T., J.M.R., A.V.K.), and Bruhat Bengaluru Mahanagara Palike (N.B., R.S.) - all in Bangalore, India; the Africa Academy for Public Health (A.M., S.M.K., M.M.S.), Muhimbili University of Health and Allied Sciences (M.B., A.B.P.), Dar es Salaam Regional Medical Office of Health (N.O.S.), and Ifakara Health Institute (H.M.M.) - all in Dar es Salaam, Tanzania; the Harvard T.H. Chan School of Public Health (C.R.S., M.W., N.P., C.P.D., W.W.F.), Harvard Medical School (M.W., C.P.D.), and Boston Children's Hospital (C.P.D.) - all in Boston; Columbia University Medical Center, New York (B.J.W.); and the University of South Carolina, Columbia (N.P.).",
+        "From St. John's Research Institute (P.D., R.F.), St. John's Medical College (T.T., J.M.R., A.V.K.), and Bruhat Bengaluru Mahanagara Palike (N.B., R.S.) - all in Bangalore, India; the Africa Academy for Public Health (A.M., S.M.K., M.M.S.), Muhimbili University of Health and Allied Sciences (M.B., A.B.P.), Dar es Salaam Regional Medical Office of Health (N.O.S.), and Ifakara Health Institute (H.M.M.) - all in Dar es Salaam, Tanzania; the Harvard T.H. Chan School of Public Health (C.R.S., M.W., N.P., C.P.D., W.W.F.), Harvard Medical School (M.W., C.P.D.), and Boston Children's Hospital (C.P.D.) - all in Boston; Columbia University Medical Center, New York (B.J.W.); and the University of South Carolina, Columbia (N.P.).",
+        "From St. John's Research Institute (P.D., R.F.), St. John's Medical College (T.T., J.M.R., A.V.K.), and Bruhat Bengaluru Mahanagara Palike (N.B., R.S.) - all in Bangalore, India; the Africa Academy for Public Health (A.M., S.M.K., M.M.S.), Muhimbili University of Health and Allied Sciences (M.B., A.B.P.), Dar es Salaam Regional Medical Office of Health (N.O.S.), and Ifakara Health Institute (H.M.M.) - all in Dar es Salaam, Tanzania; the Harvard T.H. Chan School of Public Health (C.R.S., M.W., N.P., C.P.D., W.W.F.), Harvard Medical School (M.W., C.P.D.), and Boston Children's Hospital (C.P.D.) - all in Boston; Columbia University Medical Center, New York (B.J.W.); and the University of South Carolina, Columbia (N.P.).",
+        "From St. John's Research Institute (P.D., R.F.), St. John's Medical College (T.T., J.M.R., A.V.K.), and Bruhat Bengaluru Mahanagara Palike (N.B., R.S.) - all in Bangalore, India; the Africa Academy for Public Health (A.M., S.M.K., M.M.S.), Muhimbili University of Health and Allied Sciences (M.B., A.B.P.), Dar es Salaam Regional Medical Office of Health (N.O.S.), and Ifakara Health Institute (H.M.M.) - all in Dar es Salaam, Tanzania; the Harvard T.H. Chan School of Public Health (C.R.S., M.W., N.P., C.P.D., W.W.F.), Harvard Medical School (M.W., C.P.D.), and Boston Children's Hospital (C.P.D.) - all in Boston; Columbia University Medical Center, New York (B.J.W.); and the University of South Carolina, Columbia (N.P.).",
+        "From St. John's Research Institute (P.D., R.F.), St. John's Medical College (T.T., J.M.R., A.V.K.), and Bruhat Bengaluru Mahanagara Palike (N.B., R.S.) - all in Bangalore, India; the Africa Academy for Public Health (A.M., S.M.K., M.M.S.), Muhimbili University of Health and Allied Sciences (M.B., A.B.P.), Dar es Salaam Regional Medical Office of Health (N.O.S.), and Ifakara Health Institute (H.M.M.) - all in Dar es Salaam, Tanzania; the Harvard T.H. Chan School of Public Health (C.R.S., M.W., N.P., C.P.D., W.W.F.), Harvard Medical School (M.W., C.P.D.), and Boston Children's Hospital (C.P.D.) - all in Boston; Columbia University Medical Center, New York (B.J.W.); and the University of South Carolina, Columbia (N.P.).",
+        "From St. John's Research Institute (P.D., R.F.), St. John's Medical College (T.T., J.M.R., A.V.K.), and Bruhat Bengaluru Mahanagara Palike (N.B., R.S.) - all in Bangalore, India; the Africa Academy for Public Health (A.M., S.M.K., M.M.S.), Muhimbili University of Health and Allied Sciences (M.B., A.B.P.), Dar es Salaam Regional Medical Office of Health (N.O.S.), and Ifakara Health Institute (H.M.M.) - all in Dar es Salaam, Tanzania; the Harvard T.H. Chan School of Public Health (C.R.S., M.W., N.P., C.P.D., W.W.F.), Harvard Medical School (M.W., C.P.D.), and Boston Children's Hospital (C.P.D.) - all in Boston; Columbia University Medical Center, New York (B.J.W.); and the University of South Carolina, Columbia (N.P.).",
+        "From St. John's Research Institute (P.D., R.F.), St. John's Medical College (T.T., J.M.R., A.V.K.), and Bruhat Bengaluru Mahanagara Palike (N.B., R.S.) - all in Bangalore, India; the Africa Academy for Public Health (A.M., S.M.K., M.M.S.), Muhimbili University of Health and Allied Sciences (M.B., A.B.P.), Dar es Salaam Regional Medical Office of Health (N.O.S.), and Ifakara Health Institute (H.M.M.) - all in Dar es Salaam, Tanzania; the Harvard T.H. Chan School of Public Health (C.R.S., M.W., N.P., C.P.D., W.W.F.), Harvard Medical School (M.W., C.P.D.), and Boston Children's Hospital (C.P.D.) - all in Boston; Columbia University Medical Center, New York (B.J.W.); and the University of South Carolina, Columbia (N.P.).",
+        "From St. John's Research Institute (P.D., R.F.), St. John's Medical College (T.T., J.M.R., A.V.K.), and Bruhat Bengaluru Mahanagara Palike (N.B., R.S.) - all in Bangalore, India; the Africa Academy for Public Health (A.M., S.M.K., M.M.S.), Muhimbili University of Health and Allied Sciences (M.B., A.B.P.), Dar es Salaam Regional Medical Office of Health (N.O.S.), and Ifakara Health Institute (H.M.M.) - all in Dar es Salaam, Tanzania; the Harvard T.H. Chan School of Public Health (C.R.S., M.W., N.P., C.P.D., W.W.F.), Harvard Medical School (M.W., C.P.D.), and Boston Children's Hospital (C.P.D.) - all in Boston; Columbia University Medical Center, New York (B.J.W.); and the University of South Carolina, Columbia (N.P.).",
+        "From St. John's Research Institute (P.D., R.F.), St. John's Medical College (T.T., J.M.R., A.V.K.), and Bruhat Bengaluru Mahanagara Palike (N.B., R.S.) - all in Bangalore, India; the Africa Academy for Public Health (A.M., S.M.K., M.M.S.), Muhimbili University of Health and Allied Sciences (M.B., A.B.P.), Dar es Salaam Regional Medical Office of Health (N.O.S.), and Ifakara Health Institute (H.M.M.) - all in Dar es Salaam, Tanzania; the Harvard T.H. Chan School of Public Health (C.R.S., M.W., N.P., C.P.D., W.W.F.), Harvard Medical School (M.W., C.P.D.), and Boston Children's Hospital (C.P.D.) - all in Boston; Columbia University Medical Center, New York (B.J.W.); and the University of South Carolina, Columbia (N.P.).",
+        "From St. John's Research Institute (P.D., R.F.), St. John's Medical College (T.T., J.M.R., A.V.K.), and Bruhat Bengaluru Mahanagara Palike (N.B., R.S.) - all in Bangalore, India; the Africa Academy for Public Health (A.M., S.M.K., M.M.S.), Muhimbili University of Health and Allied Sciences (M.B., A.B.P.), Dar es Salaam Regional Medical Office of Health (N.O.S.), and Ifakara Health Institute (H.M.M.) - all in Dar es Salaam, Tanzania; the Harvard T.H. Chan School of Public Health (C.R.S., M.W., N.P., C.P.D., W.W.F.), Harvard Medical School (M.W., C.P.D.), and Boston Children's Hospital (C.P.D.) - all in Boston; Columbia University Medical Center, New York (B.J.W.); and the University of South Carolina, Columbia (N.P.).",
+        "From St. John's Research Institute (P.D., R.F.), St. John's Medical College (T.T., J.M.R., A.V.K.), and Bruhat Bengaluru Mahanagara Palike (N.B., R.S.) - all in Bangalore, India; the Africa Academy for Public Health (A.M., S.M.K., M.M.S.), Muhimbili University of Health and Allied Sciences (M.B., A.B.P.), Dar es Salaam Regional Medical Office of Health (N.O.S.), and Ifakara Health Institute (H.M.M.) - all in Dar es Salaam, Tanzania; the Harvard T.H. Chan School of Public Health (C.R.S., M.W., N.P., C.P.D., W.W.F.), Harvard Medical School (M.W., C.P.D.), and Boston Children's Hospital (C.P.D.) - all in Boston; Columbia University Medical Center, New York (B.J.W.); and the University of South Carolina, Columbia (N.P.).",
+        "From St. John's Research Institute (P.D., R.F.), St. John's Medical College (T.T., J.M.R., A.V.K.), and Bruhat Bengaluru Mahanagara Palike (N.B., R.S.) - all in Bangalore, India; the Africa Academy for Public Health (A.M., S.M.K., M.M.S.), Muhimbili University of Health and Allied Sciences (M.B., A.B.P.), Dar es Salaam Regional Medical Office of Health (N.O.S.), and Ifakara Health Institute (H.M.M.) - all in Dar es Salaam, Tanzania; the Harvard T.H. Chan School of Public Health (C.R.S., M.W., N.P., C.P.D., W.W.F.), Harvard Medical School (M.W., C.P.D.), and Boston Children's Hospital (C.P.D.) - all in Boston; Columbia University Medical Center, New York (B.J.W.); and the University of South Carolina, Columbia (N.P.)."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1056/nejmoa2307212",
+      "title": [
+        "Two Randomized Trials of Low-Dose Calcium Supplementation in Pregnancy"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100000062",
+          "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "P30 DK040561"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "P30 DK040561"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000062",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000865",
+          "name": "Bill and Melinda Gates Foundation",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "OPP1172660"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "OPP1172660"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000865",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000024",
+          "name": "Canadian Institutes of Health Research",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "201910MFE-430812-197459"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "201910MFE-430812-197459"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000024",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                11
+              ]
+            ],
+            "date-time": "2024-01-11T00:00:00Z",
+            "timestamp": 1704931200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://www.nejmgroup.org/legal/terms-of-use.htm"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            11
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC10921922",
+      "disclosure_section_candidates": [],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30005170%2C34383914%2C27225316%2C30696573%2C37080296%2C26165398%2C26921136%2C29945711%2C38471724%2C37490086%2C32023372%2C30528218%2C40665107%2C38236281%2C36936217%2C26813209%2C41204244%2C28276151%2C40334982%2C29260226%2C40535465%2C27444208%2C20091317%2C24690625%2C28940481%2C32102827%2C30269876%2C33315632%2C33294117%2C26840133%2C40792481%2C36440058%2C29439395%2C28657417%2C42371637%2C42773841%2C11165579%2C38592388%2C19054529%2C42660286%2C41207796%2C16616557%2C12481955%2C40898607%2C11843784%2C29355951%2C42500177%2C38298660%2C39214380%2C21529757%2C16521674%2C20207239%2C40509803%2C14995919%2C26365330%2C8008533%2C23158465%2C33874955%2C33990364%2C21121927%2C36717966%2C11159288%2C34555257%2C19691620%2C22365343%2C26044853%2C34617008%2C28158597%2C37119443%2C24947281%2C31856928%2C19808634%2C27631535%2C12396997%2C33227646%2C26165396%2C34578873%2C42494300%2C23083673%2C29415330%2C24522442%2C41494781%2C27935767%2C37844331%2C43012372%2C35871956%2C18458209%2C34962672%2C28324081%2C1677062%2C38197817%2C38447676%2C30659070%2C34308309%2C42848825%2C24642205%2C29800212%2C33040570%2C29279326%2C27809380&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:29.290717+00:00",
+      "sha256": "4d070c0ddf74ed3878091d7e5282f313c49d0dfdf5c87573b8414252d8d272cc"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1056%2FNEJMoa2307212",
+      "retrieved_at": "2026-11-28T20:35:09.733063+00:00",
+      "sha256": "bf33e1001628b686432d0715cc4a2c45369fbaa06f81cfa847f4723b47a53179"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10921922/fullTextXML",
+      "retrieved_at": "2026-11-28T20:35:23.931532+00:00",
+      "sha256": "c746117dfe50933fbce66d7de56a582f56cba3e69ae40268dad95d2fa05df816"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

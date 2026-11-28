@@ -1,0 +1,169 @@
+{
+  "key": "pmid:30696573",
+  "record_ids": [
+    "CS5-004"
+  ],
+  "retrieved_at": "2026-11-28T20:13:49.653881+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "30696573",
+      "title": "Prepregnancy and early pregnancy calcium supplementation among women at high risk of pre-eclampsia: a multicentre, double-blind, randomised, placebo-controlled trial.",
+      "ids": {
+        "pubmed": "30696573",
+        "pmc": "PMC6346082",
+        "doi": "10.1016/S0140-6736(18)31818-X",
+        "pii": "S0140-6736(18)31818-X"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [
+        {
+          "id": "001",
+          "agency": "World Health Organization",
+          "country": "International"
+        }
+      ],
+      "coi_statement": null,
+      "integrity_links": [
+        {
+          "type": "CommentIn",
+          "pmid": "30696560",
+          "source": "Lancet. 2019 Jan 26;393(10169):298-300. doi: 10.1016/S0140-6736(18)32161-5."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "31423998",
+          "source": "Lancet. 2019 Aug 17;394(10198):e6. doi: 10.1016/S0140-6736(19)31265-6."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "31423999",
+          "source": "Lancet. 2019 Aug 17;394(10198):e7. doi: 10.1016/S0140-6736(19)31262-0."
+        }
+      ],
+      "registry_candidates": [],
+      "affiliations": [
+        "Effective Care Research Unit, Eastern Cape Department of Health, Universities of the Witwatersrand, Walter Sisulu, and Fort Hare, East London, South Africa.",
+        "HRP-UNDP-UNFPA-UNICEF-WHO-World Bank Special Programme of Research, Development and Research Training in Human Reproduction, Department of Reproductive Health and Research, WHO, Geneva, Switzerland.",
+        "Effective Care Research Unit, Eastern Cape Department of Health, Universities of the Witwatersrand, Walter Sisulu, and Fort Hare, East London, South Africa.",
+        "Department of Mother and Child Health Research, Institute for Clinical Effectiveness and Health Policy (IECS-CONICET), Buenos Aires, Argentina; Department of Human Biology, Faculty of Health Sciences, University of Cape Town, South Africa.",
+        "University of Zimbabwe, Harare, Zimbabwe.",
+        "Department of Obstetrics and Gynaecology, University of Cape Town, South Africa.",
+        "Department of Obstetrics and Gynaecology, Chris Hani Baragwanath Hospital, University of the Witwatersrand, Johannesburg, South Africa.",
+        "Department of Obstetrics and Gynaecology, Stellenbosch University and Tygerberg Hospital, Cape Town, South Africa.",
+        "Department of Mother and Child Health Research, Institute for Clinical Effectiveness and Health Policy (IECS-CONICET), Buenos Aires, Argentina.",
+        "HRP-UNDP-UNFPA-UNICEF-WHO-World Bank Special Programme of Research, Development and Research Training in Human Reproduction, Department of Reproductive Health and Research, WHO, Geneva, Switzerland.",
+        "Effective Care Research Unit, Eastern Cape Department of Health, Universities of the Witwatersrand, Walter Sisulu, and Fort Hare, East London, South Africa; HRP-UNDP-UNFPA-UNICEF-WHO-World Bank Special Programme of Research, Development and Research Training in Human Reproduction, Department of Reproductive Health and Research, WHO, Geneva, Switzerland. Electronic address: tess@lawrie.com.",
+        "Department of Mother and Child Health Research, Institute for Clinical Effectiveness and Health Policy (IECS-CONICET), Buenos Aires, Argentina.",
+        "Magee-Women's Research Institute, Department of Obstetrics and Gynecology, Epidemiology and Clinical and Translational Research, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Department of Women and Children's Health, School of Life Course Sciences, King's College London, London, UK.",
+        "Department of Mother and Child Health Research, Institute for Clinical Effectiveness and Health Policy (IECS-CONICET), Buenos Aires, Argentina."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1016/s0140-6736(18)31818-x",
+      "title": [
+        "Prepregnancy and early pregnancy calcium supplementation among women at high risk of pre-eclampsia: a multicentre, double-blind, randomised, placebo-controlled trial"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2019-01-01T00:00:00Z",
+            "timestamp": 1546300800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                1,
+                18
+              ]
+            ],
+            "date-time": "2019-01-18T00:00:00Z",
+            "timestamp": 1547769600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 17,
+          "URL": "http://creativecommons.org/licenses/by/3.0/igo/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            1
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC6346082",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": null,
+          "heading": "Funding",
+          "text_sha256": "9e946f1ead8a0cfcd14ea4442dbc2f231d3e0d35d9d737e63a44c820f4a6429c",
+          "characters": 382
+        },
+        {
+          "tag": "sec",
+          "id": "cesec90",
+          "heading": "Role of the funding source",
+          "text_sha256": "55d7c54f4d084046419342d2fd1e060cd3064ad351c7170194e4a5b91cae10fd",
+          "characters": 931
+        }
+      ],
+      "license_candidates": [
+        {
+          "license-type": "CC BY",
+          "{http://www.w3.org/1999/xlink}href": "http://creativecommons.org/licenses/by/3.0/"
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30005170%2C34383914%2C27225316%2C30696573%2C37080296%2C26165398%2C26921136%2C29945711%2C38471724%2C37490086%2C32023372%2C30528218%2C40665107%2C38236281%2C36936217%2C26813209%2C41204244%2C28276151%2C40334982%2C29260226%2C40535465%2C27444208%2C20091317%2C24690625%2C28940481%2C32102827%2C30269876%2C33315632%2C33294117%2C26840133%2C40792481%2C36440058%2C29439395%2C28657417%2C42371637%2C42773841%2C11165579%2C38592388%2C19054529%2C42660286%2C41207796%2C16616557%2C12481955%2C40898607%2C11843784%2C29355951%2C42500177%2C38298660%2C39214380%2C21529757%2C16521674%2C20207239%2C40509803%2C14995919%2C26365330%2C8008533%2C23158465%2C33874955%2C33990364%2C21121927%2C36717966%2C11159288%2C34555257%2C19691620%2C22365343%2C26044853%2C34617008%2C28158597%2C37119443%2C24947281%2C31856928%2C19808634%2C27631535%2C12396997%2C33227646%2C26165396%2C34578873%2C42494300%2C23083673%2C29415330%2C24522442%2C41494781%2C27935767%2C37844331%2C43012372%2C35871956%2C18458209%2C34962672%2C28324081%2C1677062%2C38197817%2C38447676%2C30659070%2C34308309%2C42848825%2C24642205%2C29800212%2C33040570%2C29279326%2C27809380&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:29.290717+00:00",
+      "sha256": "4d070c0ddf74ed3878091d7e5282f313c49d0dfdf5c87573b8414252d8d272cc"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1016%2FS0140-6736%2818%2931818-X",
+      "retrieved_at": "2026-11-28T20:13:50.253541+00:00",
+      "sha256": "ef412d6e97f160438b83ffce4b035488aac4b10c86324d3ce6475143f5294011"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6346082/fullTextXML",
+      "retrieved_at": "2026-11-28T20:14:12.751876+00:00",
+      "sha256": "8927da4cc75e7cb2b16ba8332890a971f7022c1a516a27dbbf3cb994b9d9094e"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

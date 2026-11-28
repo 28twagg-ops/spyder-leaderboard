@@ -1,0 +1,122 @@
+{
+  "key": "pmid:32773651",
+  "record_ids": [
+    "I1-B01-058"
+  ],
+  "retrieved_at": "2026-11-28T20:58:36.823181+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "32773651",
+      "title": "Effect of vitamin D supplementation during pregnancy on mid-to-late gestational blood pressure in a randomized controlled trial in Bangladesh.",
+      "ids": {
+        "pubmed": "32773651",
+        "pmc": "PMC7752208",
+        "doi": "10.1097/HJH.0000000000002609",
+        "pii": "00004872-202101000-00019"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [],
+      "coi_statement": "There are no conflicts of interest.",
+      "integrity_links": [
+        {
+          "type": "CommentIn",
+          "pmid": "34074976",
+          "source": "J Hypertens. 2021 Jul 1;39(7):1469-1470. doi: 10.1097/HJH.0000000000002840."
+        }
+      ],
+      "registry_candidates": [
+        "NCT01924013"
+      ],
+      "affiliations": [
+        "Department of Nutritional Sciences, The Pennsylvania State University, University Park, Pennsylvania, USA.",
+        "Centre for Global Child Health, Hospital for Sick Children.",
+        "Department of Pediatrics, University of Toronto.",
+        "Department of Obstetrics and Gynecology, Mt. Sinai Hospital, Toronto, Canada.",
+        "Nutrition and Clinical Services Division, icddr,b, Dhaka, Bangladesh.",
+        "Centre for Global Child Health, Hospital for Sick Children.",
+        "Department of Pediatrics, University of Toronto.",
+        "Department of Nutritional Sciences, The Pennsylvania State University, University Park, Pennsylvania, USA."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1097/hjh.0000000000002609",
+      "title": [
+        "Effect of vitamin D supplementation during pregnancy on mid-to-late gestational blood pressure in a randomized controlled trial in Bangladesh"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                8,
+                10
+              ]
+            ],
+            "date-time": "2020-08-10T00:00:00Z",
+            "timestamp": 1597017600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            8,
+            10
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC7752208",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "sec13",
+          "heading": "Conflicts of interest",
+          "text_sha256": "0006fc9a4487474b53a16e438b5657f4a916e74f37706eabbdab7a8513e3ca84",
+          "characters": 56
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36334724%2C27647715%2C28692728%2C27464222%2C38157500%2C25705822%2C38804779%2C37018474%2C11242425%2C35919277%2C29803269%2C29950456%2C29880769%2C34806474%2C42661515%2C28092795%2C31569012%2C30913204%2C25626053%2C38837198%2C43039027%2C38164031%2C42564875%2C12055537%2C24201679%2C37368465%2C39499517%2C42957052%2C42349909%2C18326610%2C22665104%2C22152147%2C28779492%2C31006806%2C26607935%2C37031691%2C42421698%2C42945948%2C40651277%2C42379486%2C41532604%2C41903730%2C37187309%2C30475967%2C32966683%2C42335027%2C22897396%2C33123091%2C32160632%2C29049303%2C31335871%2C33202607%2C39064649%2C32414066%2C31141972%2C9800927%2C16188778%2C10217083%2C41916664%2C25869369%2C39582246%2C41632478%2C25266222%2C35965610%2C34403137%2C39021147%2C32087121%2C43039015%2C39536734%2C31394530%2C25823187%2C39162627%2C24598885%2C27356547%2C30003521%2C28402324%2C41850742%2C43022896%2C23587190%2C30089075%2C32773651%2C33226277%2C43008915%2C41955175%2C41447986%2C28063899%2C42002200%2C21752462%2C24950759%2C39854391%2C25784955%2C29474479%2C27473676%2C27405396%2C25340337%2C23435303%2C27438294%2C25833980%2C28275100%2C33704494&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:30.714250+00:00",
+      "sha256": "d5b1843b29eb03faa25887df9a4c79b4c96557ae3e151a240fbfab0c0f922a38"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1097%2FHJH.0000000000002609",
+      "retrieved_at": "2026-11-28T20:58:37.413180+00:00",
+      "sha256": "7cafea51e8b11f84ac4dc5dab78709b24b6cd7325800bba8ffab4bd5af84f69a"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7752208/fullTextXML",
+      "retrieved_at": "2026-11-28T20:59:08.979178+00:00",
+      "sha256": "32d86b30a241d255cce517473aa373a889434502823a1ea2b61e5bb071f73c06"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

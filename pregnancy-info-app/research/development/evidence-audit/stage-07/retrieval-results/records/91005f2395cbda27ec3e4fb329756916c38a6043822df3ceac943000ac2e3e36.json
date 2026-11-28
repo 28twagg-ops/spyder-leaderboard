@@ -1,0 +1,163 @@
+{
+  "key": "pmid:42027115",
+  "record_ids": [
+    "I1-B04-022"
+  ],
+  "retrieved_at": "2026-11-28T21:27:41.699349+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "42027115",
+      "title": "Pelvic floor symptoms and quality of life 1 year postpartum in Swedish primiparous women-A follow-up of a randomized controlled trial.",
+      "ids": {
+        "pubmed": "42027115",
+        "pmc": "PMC13308974",
+        "doi": "10.1111/aogs.70216"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "grants": [
+        {
+          "id": "2018-01192",
+          "agency": "Swedish Research Council for Health, Working Life and Welfare number",
+          "country": ""
+        },
+        {
+          "id": "",
+          "agency": "Jan Hain's Foundation for Scientific Clinical Medical Research",
+          "country": ""
+        }
+      ],
+      "coi_statement": "The authors state explicitly that there are no conflicts of interest in connection with this article.",
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT03770962"
+      ],
+      "affiliations": [
+        "Department of Women's and Children's Health, Karolinska Institutet, Stockholm, Sweden.",
+        "Department of Women's Health and Health Professions, Karolinska University Hospital, Stockholm, Sweden.",
+        "Department of Health Sciences, Medical Faculty, Lund University, Lund, Sweden.",
+        "Department of Obstetrics and Gynecology, Skane University Hospital, Malmö, Sweden.",
+        "Department of Women's and Children's Health, Karolinska Institutet, Stockholm, Sweden.",
+        "Department of Women's Health and Health Professions, Karolinska University Hospital, Stockholm, Sweden.",
+        "Department of Clinical Science, Intervention and Technology (CLINTEC), Karolinska Institutet, Stockholm, Sweden.",
+        "Department of Women's Health and Health Professions, Karolinska University Hospital, Stockholm, Sweden.",
+        "Department of Clinical Science, Intervention and Technology (CLINTEC), Karolinska Institutet, Stockholm, Sweden.",
+        "University and Clinical Studies Sweden, Forum South, Skane University Hospital, Lund, Sweden.",
+        "Department of Health Sciences, Medical Faculty, Lund University, Lund, Sweden.",
+        "Centre for Clinical Research, Karlstad, Sweden.",
+        "Department of Health Science, Faculty of Health, Science, and Technology, Karlstad University, Karlstad, Sweden.",
+        "School of Nursing and Midwifery, Western Sydney University, Sydney, Australia.",
+        "Department of Health Sciences, Medical Faculty, Lund University, Lund, Sweden.",
+        "Department of Obstetrics and Gynecology, Skane University Hospital, Malmö, Sweden."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1111/aogs.70216",
+      "title": [
+        "Pelvic floor symptoms and quality of life 1 year postpartum in Swedish primiparous women—A follow‐up of a randomized controlled trial"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                4,
+                24
+              ]
+            ],
+            "date-time": "2026-04-24T00:00:00Z",
+            "timestamp": 1776988800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                4,
+                24
+              ]
+            ],
+            "date-time": "2026-04-24T00:00:00Z",
+            "timestamp": 1776988800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            24
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC13308974",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "8a7173c58a49f5ad7d37a72eb579275d8730b9f87d144fd93c64ed3d40776d9d",
+          "characters": 142
+        },
+        {
+          "tag": "sec",
+          "id": "aogs70216-sec-0017",
+          "heading": "FUNDING INFORMATION",
+          "text_sha256": "1205d000e297a254383227e9302e5adcc88be06c1b7ec1b94722e161fd773e94",
+          "characters": 256
+        },
+        {
+          "tag": "sec",
+          "id": "aogs70216-sec-0018",
+          "heading": "CONFLICT OF INTEREST STATEMENT",
+          "text_sha256": "f87568490f09b96553fdf15d125d467be0f0c56bddcdd2ca6d1e1ade1292888b",
+          "characters": 131
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30636636%2C32725809%2C35815097%2C42027115%2C32412417%2C39352942%2C42808599%2C33782086%2C36866469%2C41578268%2C42491974%2C26241428%2C38636537%2C42269702%2C41736089%2C34551744%2C43052803%2C41732926%2C25660465%2C31810217%2C40269899%2C38886787%2C36959588%2C16901666%2C29624949%2C36521900%2C19367345%2C21705765%2C37082394%2C12424164%2C19919700%2C40750871%2C29661239%2C24742223%2C19248648%2C41034748%2C19135261%2C37903136%2C38379023%2C16977638%2C27018256%2C39153470%2C20047722%2C36054950%2C37659150%2C36797354%2C21569234%2C34192598%2C25449451%2C19737413%2C33450288%2C16419446%2C34429308%2C21040536%2C36332962%2C37645589%2C12342712%2C42270156%2C33119079%2C27456151%2C25116652%2C26167656%2C36927859%2C41593435%2C26182983%2C34261513%2C42158244%2C30998436%2C9313183%2C41439093%2C42958690%2C43069103%2C32581815%2C41519415%2C39515097%2C31734622%2C12186200%2C17985826%2C36409192%2C12113324%2C26551528%2C15781099%2C18310201%2C38423547%2C33791313%2C32726727%2C23132403%2C31060983%2C36189713%2C35038990%2C34949629%2C29524774%2C9037932%2C36069564%2C32524605%2C8844924%2C29973241%2C39293822%2C36813231%2C22706624&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:38.313946+00:00",
+      "sha256": "89db8e74dfd375efd9331cc460eeb2572f8456f8f3c9baab488973362a0b932f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1111%2Faogs.70216",
+      "retrieved_at": "2026-11-28T21:27:42.410443+00:00",
+      "sha256": "790354a532ee053729ab91f72396a21656e58cba2877c5d969dceec43216b3fb"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13308974/fullTextXML",
+      "retrieved_at": "2026-11-28T21:27:49.566915+00:00",
+      "sha256": "bcb616068ce5551def6d7efd192dc5b49c93634941757cd49d28e653f227bc77"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

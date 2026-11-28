@@ -1,0 +1,129 @@
+{
+  "key": "pmid:24205353",
+  "record_ids": [
+    "P4-07"
+  ],
+  "retrieved_at": "2026-11-28T22:18:08.581605+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "24205353",
+      "title": "Prenatal music exposure induces long-term neural effects.",
+      "ids": {
+        "pubmed": "24205353",
+        "pmc": "PMC3813619",
+        "doi": "10.1371/journal.pone.0078946",
+        "pii": "PONE-D-13-20791"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [],
+      "coi_statement": "Competing Interests: The authors have declared that no competing interests exist.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Cognitive Brain Research Unit, Cognitive Science, Institute of Behavioral Sciences, University of Helsinki, Helsinki, Finland ; Finnish Center of Excellence in Interdisciplinary Music Research, Deparment of Music, University of Jyväskylä, Jyväskylä, Finland."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1371/journal.pone.0078946",
+      "title": [
+        "Prenatal Music Exposure Induces Long-Term Neural Effects"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {
+        "has-part": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pone.0078946.g001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pone.0078946.g002",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pone.0078946.t001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pone.0078946.t002",
+            "asserted-by": "subject"
+          }
+        ]
+      },
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2013,
+                10,
+                30
+              ]
+            ],
+            "date-time": "2013-10-30T00:00:00Z",
+            "timestamp": 1383091200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2013,
+            10,
+            30
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC3813619",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "funding-statement1",
+          "heading": "Funding Statement",
+          "text_sha256": "743d48515e22d9cf2ff045aba292a9e9da83b5838fc7ba7235a82df536109e68",
+          "characters": 520
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40324552%2C43047302%2C43047141%2C19083576%2C37286390%2C39694630%2C41995773%2C41006087%2C32282525%2C40139673%2C23633325%2C15778231%2C18947338%2C39793406%2C32427792%2C11835115%2C17567299%2C38323220%2C39666696%2C33970913%2C30737957%2C26720437%2C39102255%2C32202633%2C23980148%2C24205353%2C23134891%2C35168196%2C31749301%2C36582056%2C24947106%2C27342433%2C32371428%2C16817682%2C30224365%2C37448202%2C42374462%2C40965861%2C31509674%2C39145520%2C39209303%2C29030199%2C25255817%2C34559686%2C22863639%2C23237514%2C24731892%2C19793585%2C19291041%2C37432180%2C23949208%2C26362110%2C36547800%2C30618025%2C38820425%2C34796595%2C39516426%2C28560300%2C33411130%2C22148016%2C24612027%2C7956336%2C40489856%2C29351646%2C41771244%2C34595502%2C33993065%2C39780504%2C26892694%2C33471362%2C31642725%2C38037580%2C38340172%2C20354434%2C29049351%2C19692299%2C34511096%2C22425198%2C35041662%2C33914901%2C29648647%2C28854715%2C27125230%2C37719091%2C27192672%2C30337460%2C34928300%2C32217980%2C41691192%2C42707116%2C28724518%2C31477075%2C42483283%2C38148108%2C38191239%2C38864285%2C12576255%2C36418566%2C24983687%2C34936023&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:40.953871+00:00",
+      "sha256": "355706fb14998ecc1eabe585ee6e0807b50169f2bbb720bb97c75b2045247f3f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1371%2Fjournal.pone.0078946",
+      "retrieved_at": "2026-11-28T22:18:09.173905+00:00",
+      "sha256": "fcd56fdcb48acbabb80da58b69365e09ce9dd440207ee66c9fd5ee6c2c3ece85"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3813619/fullTextXML",
+      "retrieved_at": "2026-11-28T22:18:11.096122+00:00",
+      "sha256": "adde964b52a3691a2057e3510873ba6eeee15f095a707427765efc5ef9437d77"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

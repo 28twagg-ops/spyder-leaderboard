@@ -1,0 +1,129 @@
+{
+  "key": "pmid:25861095",
+  "record_ids": [
+    "P6-10"
+  ],
+  "retrieved_at": "2026-11-28T23:03:31.262812+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "25861095",
+      "title": "Effect of Organic Diet Intervention on Pesticide Exposures in Young Children Living in Low-Income Urban and Agricultural Communities.",
+      "ids": {
+        "pubmed": "25861095",
+        "pmc": "PMC4590750",
+        "doi": "10.1289/ehp.1408660"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ],
+      "grants": [
+        {
+          "id": "R24 HD041041",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        }
+      ],
+      "coi_statement": "The contents are solely the responsibility of the authors and do not necessarily represent the views of the U.S. EPA or the NIEHS/NIH. A.B. has served as a consultant on cases unrelated to the issues covered in this paper and has participated as a member of the Science Advisory Board for The Organic Center, a nonprofit organization that provides information for scientific research about organic food and farming. The other authors declare they have no actual or potential competing financial interests.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Center for Environmental Research and Children's Health (CERCH), School of Public Health, University of California, Berkeley, Berkeley, California, USA."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1289/ehp.1408660",
+      "title": [
+        "Effect of Organic Diet Intervention on Pesticide Exposures in Young Children Living in Low-Income Urban and Agricultural Communities"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                12,
+                29
+              ]
+            ],
+            "date-time": "2017-12-29T00:00:00Z",
+            "timestamp": 1514505600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 994,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2015,
+            4,
+            10
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC4590750",
+      "disclosure_section_candidates": [
+        {
+          "tag": "fn",
+          "id": null,
+          "heading": "",
+          "text_sha256": "4160a680d7316d93cc02b220343171f21d3e0e0b4020152f113a000111c47be7",
+          "characters": 240
+        },
+        {
+          "tag": "fn",
+          "id": null,
+          "heading": "",
+          "text_sha256": "025e16718a291e288d70cc4108fb4159373d202499ba5f67fd088c3c4daf1d0b",
+          "characters": 134
+        },
+        {
+          "tag": "fn",
+          "id": null,
+          "heading": "",
+          "text_sha256": "e2d13d990ec26f5036d553f7526f5e0d41f9ebff342b58f7f837ae4c203ef710",
+          "characters": 370
+        }
+      ],
+      "license_candidates": [
+        {
+          "{http://www.w3.org/1999/xlink}href": "http://creativecommons.org/publicdomain/mark/1.0/",
+          "license-type": "public-domain"
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16002379%2C21507776%2C16451864%2C25861095%2C26694022%2C33778349%2C40847085%2C36706898%2C42034152%2C35816333%2C40132438%2C38331533%2C21450549%2C23443238%2C26947464%2C16256977%2C33395930%2C37128027%2C39692326%2C41761215%2C35730943%2C30213473%2C36214599%2C38169489%2C39500369%2C41480069%2C41686766%2C23411620%2C41875434%2C30927411%2C41386450%2C42494870%2C40724308%2C40500396%2C41740971%2C38452322%2C43060992%2C25444531%2C41007111%2C39211929%2C38091329%2C34186487%2C37327780%2C37074174%2C42666712%2C42026527&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:43.294412+00:00",
+      "sha256": "8005be893f8bb91ce9a104804376b9b68072139e94085a6afebdc724f72e2c4f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1289%2Fehp.1408660",
+      "retrieved_at": "2026-11-28T23:03:31.915015+00:00",
+      "sha256": "6e4e2b2d7ee6235ad8d58291d3baa534373e9d055e6cf2f9a1425d32907a6cd3"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4590750/fullTextXML",
+      "retrieved_at": "2026-11-28T23:03:41.725483+00:00",
+      "sha256": "73583e53be4c50eca2af4d342f70e2c7cbabaa50474e61cd83084926be5ae374"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

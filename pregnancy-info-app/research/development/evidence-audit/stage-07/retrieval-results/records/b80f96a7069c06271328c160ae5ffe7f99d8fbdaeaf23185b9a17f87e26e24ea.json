@@ -1,0 +1,257 @@
+{
+  "key": "pmid:34308309",
+  "record_ids": [
+    "P5-15",
+    "R007"
+  ],
+  "retrieved_at": "2026-11-28T20:36:08.253585+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "34308309",
+      "title": "Higher dose docosahexaenoic acid supplementation during pregnancy and early preterm birth: A randomised, double-blind, adaptive-design superiority trial.",
+      "ids": {
+        "pubmed": "34308309",
+        "pmc": "PMC8257993",
+        "doi": "10.1016/j.eclinm.2021.100905",
+        "pii": "S2589-5370(21)00185-1"
+      },
+      "publication_types": [
+        "Journal Article"
+      ],
+      "grants": [
+        {
+          "id": "R01 HD083292",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        }
+      ],
+      "coi_statement": "None.",
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT02626299"
+      ],
+      "affiliations": [
+        "Department of Dietetics and Nutrition, University of Kansas Medical Center, Kansas City, KS, United States.",
+        "Department of Biostatistics & Data Science, University of Kansas Medical Center, Kansas City, KS, United States.",
+        "Department of Obstetrics and Gynecology, University of Cincinnati, Cincinnati, OH, United States.",
+        "Department of Dietetics and Nutrition, University of Kansas Medical Center, Kansas City, KS, United States.",
+        "Department of Obstetrics and Gynecology, University of Kansas Medical Center, Kansas City, KS, United States.",
+        "Department of Obstetrics and Gynecology, Ohio State University, Columbus, OH, United States.",
+        "Department of Obstetrics and Gynecology, University of Illinois, Chicago, Chicago, IL, United States.",
+        "Nationwide Children's Hospital, Columbus, OH, United States.",
+        "Department of Dietetics and Nutrition, University of Kansas Medical Center, Kansas City, KS, United States.",
+        "Department of Biostatistics & Data Science, University of Kansas Medical Center, Kansas City, KS, United States.",
+        "Department of Biostatistics & Data Science, University of Kansas Medical Center, Kansas City, KS, United States.",
+        "Department of Dietetics and Nutrition, University of Kansas Medical Center, Kansas City, KS, United States.",
+        "Department of Obstetrics and Gynecology, University of Cincinnati, Cincinnati, OH, United States."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1016/j.eclinm.2021.100905",
+      "title": [
+        "Higher dose docosahexaenoic acid supplementation during pregnancy and early preterm birth: A randomised, double-blind, adaptive-design superiority trial"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100009633",
+          "name": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "R01HD083292"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "R01HD083292"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100009633",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100022615",
+          "name": "DSM",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "15/991,735"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "15/991,735"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100022615",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100022615",
+          "name": "DSM",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "2646554"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2646554"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100022615",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100008102",
+          "name": "University of Cincinnati",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100008102",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2021-06-01T00:00:00Z",
+            "timestamp": 1622505600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2021-06-01T00:00:00Z",
+            "timestamp": 1622505600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                4,
+                30
+              ]
+            ],
+            "date-time": "2021-04-30T00:00:00Z",
+            "timestamp": 1619740800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            6
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC8257993",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "sec5",
+          "heading": "Funding",
+          "text_sha256": "3fab4197e83c89906f50750b20ef099f2f23295aa9ced6ea1a19140a50287f73",
+          "characters": 185
+        },
+        {
+          "tag": "sec",
+          "id": "sec0010",
+          "heading": "Role of the funding source",
+          "text_sha256": "5f731b597b31e86a671bb04cc9ef610312ddd8cd3eb478f7d316c63c9380e9d9",
+          "characters": 582
+        },
+        {
+          "tag": "sec",
+          "id": "sec21",
+          "heading": "Declaration of Competing Interest",
+          "text_sha256": "1f62b5bc934777b8c6ee701b296e00ed651cc8966f8f4e31441b28bf678e7602",
+          "characters": 38
+        },
+        {
+          "tag": "sec",
+          "id": "sec0015",
+          "heading": "Declaration of Competing Interest",
+          "text_sha256": "a7115ee3946b9ad86eab58d3f2a729b7cabab60771ea25ffb26267586fd1b5f7",
+          "characters": 956
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30005170%2C34383914%2C27225316%2C30696573%2C37080296%2C26165398%2C26921136%2C29945711%2C38471724%2C37490086%2C32023372%2C30528218%2C40665107%2C38236281%2C36936217%2C26813209%2C41204244%2C28276151%2C40334982%2C29260226%2C40535465%2C27444208%2C20091317%2C24690625%2C28940481%2C32102827%2C30269876%2C33315632%2C33294117%2C26840133%2C40792481%2C36440058%2C29439395%2C28657417%2C42371637%2C42773841%2C11165579%2C38592388%2C19054529%2C42660286%2C41207796%2C16616557%2C12481955%2C40898607%2C11843784%2C29355951%2C42500177%2C38298660%2C39214380%2C21529757%2C16521674%2C20207239%2C40509803%2C14995919%2C26365330%2C8008533%2C23158465%2C33874955%2C33990364%2C21121927%2C36717966%2C11159288%2C34555257%2C19691620%2C22365343%2C26044853%2C34617008%2C28158597%2C37119443%2C24947281%2C31856928%2C19808634%2C27631535%2C12396997%2C33227646%2C26165396%2C34578873%2C42494300%2C23083673%2C29415330%2C24522442%2C41494781%2C27935767%2C37844331%2C43012372%2C35871956%2C18458209%2C34962672%2C28324081%2C1677062%2C38197817%2C38447676%2C30659070%2C34308309%2C42848825%2C24642205%2C29800212%2C33040570%2C29279326%2C27809380&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:29.290717+00:00",
+      "sha256": "4d070c0ddf74ed3878091d7e5282f313c49d0dfdf5c87573b8414252d8d272cc"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1016%2Fj.eclinm.2021.100905",
+      "retrieved_at": "2026-11-28T20:36:08.852440+00:00",
+      "sha256": "1f28a31fa9273062d1502524405fcfaccd097a8be2f415f757d8619e5c3da4c9"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8257993/fullTextXML",
+      "retrieved_at": "2026-11-28T20:36:21.985738+00:00",
+      "sha256": "c83c23a7dcd8a0b0d9bb56a0d401c08de3828ddaa565ea3c8181c84183707209"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

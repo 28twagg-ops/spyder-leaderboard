@@ -1,0 +1,139 @@
+{
+  "key": "doi:10.1002/14651858.cd003402.pub3",
+  "record_ids": [
+    "S083"
+  ],
+  "retrieved_at": "2026-11-28T22:31:23.212411+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "30480773",
+      "pmcid": "PMC6516961",
+      "doi": "10.1002/14651858.cd003402.pub3",
+      "title": "Omega-3 fatty acid addition during pregnancy.",
+      "authorString": "Middleton P, Gomersall JC, Gould JF, Shepherd E, Olsen SF, Makrides M.",
+      "pubYear": "2018",
+      "isOpenAccess": "N",
+      "pubTypeList": {
+        "pubType": [
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review",
+          "systematic-review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Medical Research Council",
+            "orderIn": 0
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9148-7162"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3017-7096"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0005-2608-2061"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "16856006",
+            "reference": "Cochrane Database Syst Rev. 2006 Jul 19;(3):CD003402. doi: 10.1002/14651858.CD003402.pub2",
+            "type": "Update of",
+            "orderIn": 1
+          },
+          {
+            "source": "MED",
+            "id": "30679097",
+            "reference": "Explore (NY). 2019 Mar - Apr;15(2):168-169. doi: 10.1016/j.explore.2018.12.005",
+            "type": "Comment in",
+            "orderIn": 2
+          },
+          {
+            "source": "MED",
+            "id": "31292152",
+            "reference": "Evid Based Nurs. 2020 Apr;23(2):63. doi: 10.1136/ebnurs-2019-103064",
+            "type": "Comment in",
+            "orderIn": 3
+          }
+        ]
+      }
+    },
+    "crossref": {
+      "DOI": "10.1002/14651858.cd003402.pub3",
+      "title": [
+        "Omega-3 fatty acid addition during pregnancy"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": [
+        {
+          "DOI": "10.1002/14651858.cd003402.pub2",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2018,
+                11,
+                15
+              ]
+            ],
+            "date-time": "2018-11-15T00:00:00Z",
+            "timestamp": 1542240000000
+          }
+        }
+      ],
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            11,
+            15
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2F14651858.cd003402.pub3%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:31:24.398954+00:00",
+      "sha256": "31b19420a7ee372cef472bb364ec5149c6ee4cb1f7902901f5342d3c6af2c55d"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1002%2F14651858.cd003402.pub3",
+      "retrieved_at": "2026-11-28T22:31:25.029712+00:00",
+      "sha256": "aed9b696f88f7919ffb54c63f9d890362491cd2c4587d116cfa4533c534c099b"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6516961/fullTextXML",
+      "retrieved_at": "2026-11-28T22:32:17.120334+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

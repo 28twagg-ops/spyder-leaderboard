@@ -1,0 +1,51 @@
+{
+  "key": "doi:10.37275/ehi.v5i3.124",
+  "record_ids": [
+    "P3-04",
+    "RP004"
+  ],
+  "retrieved_at": "2026-11-28T22:12:12.699014+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": null,
+    "crossref": {
+      "DOI": "10.37275/ehi.v5i3.124",
+      "title": [
+        "The Effect of Topical Virgin Coconut Oil on Striae Gravidarum Prevention and Severity: A Randomized Controlled Trial"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            7,
+            22
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.37275%2Fehi.v5i3.124%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:12:15.664116+00:00",
+      "sha256": "975d9b1c336d480a2c491fbea1cbc1319ba48bc3cb39ecd5e436e28f3859f0a9",
+      "error": "no unique exact match"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.37275%2Fehi.v5i3.124",
+      "retrieved_at": "2026-11-28T22:12:16.262843+00:00",
+      "sha256": "ff8e514e012a02158ddcd1ac7e9b0f8c7801e3fcfabaf0dd5752e85956874b76"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

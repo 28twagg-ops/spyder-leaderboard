@@ -1,0 +1,179 @@
+{
+  "key": "pmid:31569012",
+  "record_ids": [
+    "DR024"
+  ],
+  "retrieved_at": "2026-11-28T20:44:20.387147+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "31569012",
+      "title": "Retracted: High-intensity interval training modulates male factor infertility through anti-inflammatory and antioxidative mechanisms in infertile men: A randomized controlled trial.",
+      "ids": {
+        "pubmed": "31569012",
+        "doi": "10.1016/j.cyto.2019.154861",
+        "pii": "S1043-4666(19)30290-X"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Retracted Publication"
+      ],
+      "grants": [],
+      "coi_statement": null,
+      "integrity_links": [
+        {
+          "type": "RetractionIn",
+          "pmid": "37277302",
+          "source": "Cytokine. 2023 Aug;168:156250. doi: 10.1016/j.cyto.2023.156250."
+        }
+      ],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of Sports Medicine, Justus-Liebig-University, Giessen, Germany. Electronic address: behzad.hajizadeh-maleki@sport.uni-giessen.de.",
+        "Department of Sports Injuries, Faculty of Physical Education and Sports Sciences, Allameh Tabataba'i University, Tehran, Iran."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1016/j.cyto.2019.154861",
+      "title": [
+        "RETRACTED: High-intensity interval training modulates male factor infertility through anti-inflammatory and antioxidative mechanisms in infertile men: A randomized controlled trial"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": [
+        {
+          "DOI": "10.1016/j.cyto.2019.154861",
+          "type": "retraction",
+          "label": "Retraction",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2020,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2020-01-01T00:00:00Z",
+            "timestamp": 1577836800000
+          }
+        }
+      ],
+      "updated-by": [
+        {
+          "DOI": "10.1016/j.cyto.2023.156250",
+          "type": "retraction",
+          "label": "Retraction",
+          "source": "retraction-watch",
+          "updated": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                3
+              ]
+            ],
+            "date-time": "2023-06-03T00:00:00Z",
+            "timestamp": 1685750400000
+          },
+          "record-id": "45090"
+        },
+        {
+          "DOI": "10.1016/j.cyto.2019.154861",
+          "type": "retraction",
+          "label": "Retraction",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2020,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2020-01-01T00:00:00Z",
+            "timestamp": 1577836800000
+          }
+        },
+        {
+          "DOI": "10.1016/j.cyto.2023.156250",
+          "type": "erratum",
+          "label": "Erratum",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2023,
+                8,
+                1
+              ]
+            ],
+            "date-time": "2023-08-01T00:00:00Z",
+            "timestamp": 1690848000000
+          }
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2020-01-01T00:00:00Z",
+            "timestamp": 1577836800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2020-01-01T00:00:00Z",
+            "timestamp": 1577836800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36334724%2C27647715%2C28692728%2C27464222%2C38157500%2C25705822%2C38804779%2C37018474%2C11242425%2C35919277%2C29803269%2C29950456%2C29880769%2C34806474%2C42661515%2C28092795%2C31569012%2C30913204%2C25626053%2C38837198%2C43039027%2C38164031%2C42564875%2C12055537%2C24201679%2C37368465%2C39499517%2C42957052%2C42349909%2C18326610%2C22665104%2C22152147%2C28779492%2C31006806%2C26607935%2C37031691%2C42421698%2C42945948%2C40651277%2C42379486%2C41532604%2C41903730%2C37187309%2C30475967%2C32966683%2C42335027%2C22897396%2C33123091%2C32160632%2C29049303%2C31335871%2C33202607%2C39064649%2C32414066%2C31141972%2C9800927%2C16188778%2C10217083%2C41916664%2C25869369%2C39582246%2C41632478%2C25266222%2C35965610%2C34403137%2C39021147%2C32087121%2C43039015%2C39536734%2C31394530%2C25823187%2C39162627%2C24598885%2C27356547%2C30003521%2C28402324%2C41850742%2C43022896%2C23587190%2C30089075%2C32773651%2C33226277%2C43008915%2C41955175%2C41447986%2C28063899%2C42002200%2C21752462%2C24950759%2C39854391%2C25784955%2C29474479%2C27473676%2C27405396%2C25340337%2C23435303%2C27438294%2C25833980%2C28275100%2C33704494&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:30.714250+00:00",
+      "sha256": "d5b1843b29eb03faa25887df9a4c79b4c96557ae3e151a240fbfab0c0f922a38"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1016%2Fj.cyto.2019.154861",
+      "retrieved_at": "2026-11-28T20:44:21.037867+00:00",
+      "sha256": "ba96955e949df6cb950fee9e6da374ed547f1ebbd6998ba1a56f5a4aaaf9e30c"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

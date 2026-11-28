@@ -1,0 +1,422 @@
+{
+  "key": "pmid:35041662",
+  "record_ids": [
+    "S050"
+  ],
+  "retrieved_at": "2026-11-28T22:24:14.858996+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "35041662",
+      "title": "Effects of preconception lifestyle intervention in infertile women with obesity: The FIT-PLESE randomized controlled trial.",
+      "ids": {
+        "pubmed": "35041662",
+        "pmc": "PMC8765626",
+        "doi": "10.1371/journal.pmed.1003883",
+        "pii": "PMEDICINE-D-21-02949"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [
+        {
+          "id": "U10 HD027049",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "U54 HD028934",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "U10 HD077844",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "U10 HD077680",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "R03 HD101893",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "UL1 TR001863",
+          "agency": "NCATS NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "U10 HD038992",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "R24 HD102061",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "U10 HD055925",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "U10 HD039005",
+          "agency": "NICHD NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "UL1 TR002014",
+          "agency": "NCATS NIH HHS",
+          "country": "United States"
+        }
+      ],
+      "coi_statement": "I have read the journal’s policy and the authors of this manuscript have the following competing interests: R.S.L reports consulting fees from InSupp, Ferring, Bayer, Abbvie and Fractyl and research sponsorship from Guerbet and the NIH (U10 HD38992). K.R.H. reports research support from Roche Diagnostics, Ferring and Ablacare and the NIH (U10HD077680). M.P.D reports institutional grants/contracts from Bayer, ObsEva, and AbbVie; serving as a member of the Board of Directors and a stockholder of Advanced Reproductive Care; and serving as a Consultant for Seikagaku, Actamax, AEGEA, Temple Therapeutics, and ARC Medical Devices as well as receiving funding from the NIH(U10 HD39005). A.Z.S. reports consulting fees from Seikagaku and Prima-Temp and research funding from the NIH. M.I.C. reports research funding from Ferring Pharmaceuticals and the NIH (U10HD077844). C.C. reports research funding from the NIH (U10 HD27049). R.A.W. reports Ablacare PCOS, Amgen Repatha in Pg and Partners Mass General Menopause Reviews, grants from NICHD. S.A.K. reports research grant from Merck. D.B.S. reports grants from National Institute of Diabetes, Digestive and Kidney Disease, National Institute of Dental and Craniofacial Research, Department of Defense and Commonwealth of Pennsylvania (PA CURE), consulting fees from Ethicon and NovoNordisk. N.S. reports consulting for Ansh Labs, and is a Scientific Advisor to Astellas and Menogenix, Inc. H.Z. reports research funding from the NIH (U10HD055925).",
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT02432209"
+      ],
+      "affiliations": [
+        "Department of Obstetrics and Gynecology, Penn State College of Medicine, Hershey, Pennsylvania, United States of America.",
+        "Department of Obstetrics and Gynecology, University of Oklahoma Health Sciences Center, Oklahoma City, Oklahoma, United States of America.",
+        "Department of Obstetrics and Gynecology, Augusta University, Augusta, Georgia, United States of America.",
+        "Department of Obstetrics and Gynecology, University of North Carolina, Chapel Hill, North Carolina, United States of America.",
+        "Department of Obstetrics and Gynecology, University of Pennsylvania, Philadelphia, Pennsylvania, United States of America.",
+        "Department of Obstetrics, Gynecology and Reproductive Sciences, University of California at San Francisco, San Francisco, California, United States of America.",
+        "Department of Obstetrics and Gynecology, University of Rochester, Rochester, New York, United States of America.",
+        "Department of Obstetrics and Gynecology, Atrium Health, Charlotte, North Carolina, United States of America.",
+        "Department of Obstetrics and Gynecology, University of Utah, Salt Lake City, Utah, United States of America.",
+        "Ligand Core Laboratory, University of Virginia Center for Research in Reproduction, Charlottesville, Virginia, United States of America.",
+        "Department of Obstetrics and Gynecology, University of Oklahoma Health Sciences Center, Oklahoma City, Oklahoma, United States of America.",
+        "Department of Obstetrics and Gynecology, University of Pennsylvania, Philadelphia, Pennsylvania, United States of America.",
+        "Department of Obstetrics and Gynecology, University of North Carolina, Chapel Hill, North Carolina, United States of America.",
+        "Department of Urology, SUNY Upstate University Hospital, Syracuse, New York, United States of America.",
+        "Department of Obstetrics and Gynecology and Center for Molecular Medicine and Genetics, Wayne State University, Detroit, Michigan, United States of America.",
+        "Department of Nutritional Sciences, Penn State College of Health and Human Development, Pennsylvania, United States of America.",
+        "Center for Obesity Research and Education, College of Public Health, Temple University, Philadelphia, Pennsylvania, United States of America.",
+        "Department of Obstetrics and Gynecology, University of Colorado School of Medicine, Aurora, Colorado, United States of America.",
+        "Fertility and Infertility Branch, NICHD, Rockville, Maryland, United States of America.",
+        "Department of Biostatistics, Yale University, New Haven, Connecticut, United States of America.",
+        "Department of Biostatistics, Yale University, New Haven, Connecticut, United States of America."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1371/journal.pmed.1003883",
+      "title": [
+        "Effects of preconception lifestyle intervention in infertile women with obesity: The FIT-PLESE randomized controlled trial"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100009633",
+          "name": "eunice kennedy shriver national institute of child health and human development",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "U10 HD38992"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "U10 HD38992"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100009633",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100009633",
+          "name": "eunice kennedy shriver national institute of child health and human development",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "U10HD077680"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "U10HD077680"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100009633",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100009633",
+          "name": "eunice kennedy shriver national institute of child health and human development",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "U10 HD39005"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "U10 HD39005"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100009633",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100009633",
+          "name": "eunice kennedy shriver national institute of child health and human development",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "U10HD077844"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "U10HD077844"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100009633",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100009633",
+          "name": "eunice kennedy shriver national institute of child health and human development",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "U10 HD27049"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "U10 HD27049"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100009633",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100009633",
+          "name": "eunice kennedy shriver national institute of child health and human development",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "U10HD055925"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "U10HD055925"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100009633",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {
+        "has-part": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1003883.g001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1003883.t001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1003883.t002",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1003883.t003",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1003883.t004",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1003883.s001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1003883.s002",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1003883.s003",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1003883.s004",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1003883.s005",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1003883.s006",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1003883.s007",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1003883.s008",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1003883.s009",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1003883.s010",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1003883.s011",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1003883.s012",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1003883.s013",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1003883.s014",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1003883.s015",
+            "asserted-by": "subject"
+          }
+        ]
+      },
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                1,
+                18
+              ]
+            ],
+            "date-time": "2022-01-18T00:00:00Z",
+            "timestamp": 1642464000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            1,
+            18
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC8765626",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "5be28215752899ae05e5a7078332c131f6b01fa06b34f09818c635e38a10e867",
+          "characters": 2190
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40324552%2C43047302%2C43047141%2C19083576%2C37286390%2C39694630%2C41995773%2C41006087%2C32282525%2C40139673%2C23633325%2C15778231%2C18947338%2C39793406%2C32427792%2C11835115%2C17567299%2C38323220%2C39666696%2C33970913%2C30737957%2C26720437%2C39102255%2C32202633%2C23980148%2C24205353%2C23134891%2C35168196%2C31749301%2C36582056%2C24947106%2C27342433%2C32371428%2C16817682%2C30224365%2C37448202%2C42374462%2C40965861%2C31509674%2C39145520%2C39209303%2C29030199%2C25255817%2C34559686%2C22863639%2C23237514%2C24731892%2C19793585%2C19291041%2C37432180%2C23949208%2C26362110%2C36547800%2C30618025%2C38820425%2C34796595%2C39516426%2C28560300%2C33411130%2C22148016%2C24612027%2C7956336%2C40489856%2C29351646%2C41771244%2C34595502%2C33993065%2C39780504%2C26892694%2C33471362%2C31642725%2C38037580%2C38340172%2C20354434%2C29049351%2C19692299%2C34511096%2C22425198%2C35041662%2C33914901%2C29648647%2C28854715%2C27125230%2C37719091%2C27192672%2C30337460%2C34928300%2C32217980%2C41691192%2C42707116%2C28724518%2C31477075%2C42483283%2C38148108%2C38191239%2C38864285%2C12576255%2C36418566%2C24983687%2C34936023&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:40.953871+00:00",
+      "sha256": "355706fb14998ecc1eabe585ee6e0807b50169f2bbb720bb97c75b2045247f3f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1371%2Fjournal.pmed.1003883",
+      "retrieved_at": "2026-11-28T22:24:15.516638+00:00",
+      "sha256": "e593cc73781a36fa921b21fc72e42713868c5a3573aa82f9420f155bd3cecf18"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8765626/fullTextXML",
+      "retrieved_at": "2026-11-28T22:24:16.844127+00:00",
+      "sha256": "1257c6e8bdbe7e5aa55baaba118621237aeff36459f6ced8315fd9e5e25febce"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

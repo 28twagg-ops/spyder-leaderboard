@@ -1,0 +1,121 @@
+{
+  "key": "pmid:29439395",
+  "record_ids": [
+    "CS5-033"
+  ],
+  "retrieved_at": "2026-11-28T20:21:51.218315+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "29439395",
+      "title": "Effectiveness and Safety of a Probiotic-Mixture for the Treatment of Infantile Colic: A Double-Blind, Randomized, Placebo-Controlled Clinical Trial with Fecal Real-Time PCR and NMR-Based Metabolomics Analysis.",
+      "ids": {
+        "pubmed": "29439395",
+        "pmc": "PMC5852771",
+        "doi": "10.3390/nu10020195",
+        "pii": "nu10020195"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "grants": [],
+      "coi_statement": "The authors have no conflicts of interest relevant to this article to disclose.",
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT01869426"
+      ],
+      "affiliations": [
+        "Neonatology and Neonatal Intensive Care Unit, Department of Biomedical Science and Human Oncology, Aldo Moro University of Bari, 70100 Bari, Italy. mariaelisabetta.baldassarre@uniba.it.",
+        "SIGENP (Italian Society of Pediatric Gastroenterology, Hepatology, and Nutrition), via Libero Temolo 4 (Torre UB), 20126 Milan, Italy. mariaelisabetta.baldassarre@uniba.it.",
+        "Neonatology and Neonatal Intensive Care Unit, Department of Biomedical Science and Human Oncology, Aldo Moro University of Bari, 70100 Bari, Italy. antonio.dimauro@uniba.it.",
+        "Section of Hygiene, Department of Biomedical Science and Human Oncology, Aldo Moro University of Bari, 70100 Bari, Italy. silvio.tafuri@uniba.it.",
+        "Neonatology and Neonatal Intensive Care Unit, Department of Biomedical Science and Human Oncology, Aldo Moro University of Bari, 70100 Bari, Italy. rizzo.vale@libero.it.",
+        "Section of Hygiene, Department of Biomedical Science and Human Oncology, Aldo Moro University of Bari, 70100 Bari, Italy. serenagallone@gmail.com.",
+        "Department of Public Health and Infectious Disease, \"Sapienza\" University of Rome, 00100 Rome, Italy. paola.mastromarino@uniroma1.it.",
+        "Department of Public Health and Infectious Disease, \"Sapienza\" University of Rome, 00100 Rome, Italy. daniela.capobianco@uniroma1.it.",
+        "Department of Agro-Food Science and Technology, University of Bologna, Piazza Goidanich 60, 47522 Cesena, Italy. l.laghi@unibo.it.",
+        "Department of Agro-Food Science and Technology, University of Bologna, Piazza Goidanich 60, 47522 Cesena, Italy. chenglin.zhu2@unibo.it.",
+        "Neonatology and Neonatal Intensive Care Unit, Department of Biomedical Science and Human Oncology, Aldo Moro University of Bari, 70100 Bari, Italy. manuela.capozza@uniba.it.",
+        "Neonatology and Neonatal Intensive Care Unit, Department of Biomedical Science and Human Oncology, Aldo Moro University of Bari, 70100 Bari, Italy. nicola.laforgia@uniba.it."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.3390/nu10020195",
+      "title": [
+        "Effectiveness and Safety of a Probiotic-Mixture for the Treatment of Infantile Colic: A Double-Blind, Randomized, Placebo-Controlled Clinical Trial with Fecal Real-Time PCR and NMR-Based Metabolomics Analysis"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {
+        "has-review": [
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.732666349.793562118",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                2,
+                10
+              ]
+            ],
+            "date-time": "2018-02-10T00:00:00Z",
+            "timestamp": 1518220800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            2,
+            10
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC5852771",
+      "disclosure_section_candidates": [],
+      "license_candidates": [
+        {
+          "license-type": "open-access"
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30005170%2C34383914%2C27225316%2C30696573%2C37080296%2C26165398%2C26921136%2C29945711%2C38471724%2C37490086%2C32023372%2C30528218%2C40665107%2C38236281%2C36936217%2C26813209%2C41204244%2C28276151%2C40334982%2C29260226%2C40535465%2C27444208%2C20091317%2C24690625%2C28940481%2C32102827%2C30269876%2C33315632%2C33294117%2C26840133%2C40792481%2C36440058%2C29439395%2C28657417%2C42371637%2C42773841%2C11165579%2C38592388%2C19054529%2C42660286%2C41207796%2C16616557%2C12481955%2C40898607%2C11843784%2C29355951%2C42500177%2C38298660%2C39214380%2C21529757%2C16521674%2C20207239%2C40509803%2C14995919%2C26365330%2C8008533%2C23158465%2C33874955%2C33990364%2C21121927%2C36717966%2C11159288%2C34555257%2C19691620%2C22365343%2C26044853%2C34617008%2C28158597%2C37119443%2C24947281%2C31856928%2C19808634%2C27631535%2C12396997%2C33227646%2C26165396%2C34578873%2C42494300%2C23083673%2C29415330%2C24522442%2C41494781%2C27935767%2C37844331%2C43012372%2C35871956%2C18458209%2C34962672%2C28324081%2C1677062%2C38197817%2C38447676%2C30659070%2C34308309%2C42848825%2C24642205%2C29800212%2C33040570%2C29279326%2C27809380&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:29.290717+00:00",
+      "sha256": "4d070c0ddf74ed3878091d7e5282f313c49d0dfdf5c87573b8414252d8d272cc"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.3390%2Fnu10020195",
+      "retrieved_at": "2026-11-28T20:21:51.982845+00:00",
+      "sha256": "feda902b00dac316206a0dff406cea1f514afcfe24a5abffb91d4423bc4f27bf"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5852771/fullTextXML",
+      "retrieved_at": "2026-11-28T20:22:01.191064+00:00",
+      "sha256": "1860eb1156140a7c0fd61cc30b0967fc8220003b33ea3204dcd89e37064eed1f"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

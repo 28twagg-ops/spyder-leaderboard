@@ -1,0 +1,129 @@
+{
+  "key": "pmid:43047302",
+  "record_ids": [
+    "P3-06"
+  ],
+  "retrieved_at": "2026-11-28T22:12:17.049815+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "43047302",
+      "title": "Hydrolyzed Collagen for Skin Aging Meta-Analyses Are Unreliable.",
+      "ids": {
+        "pubmed": "43047302",
+        "pmc": "PMC13618891",
+        "doi": "10.1111/jocd.71208",
+        "pii": "JOCD71208"
+      },
+      "publication_types": [
+        "Journal Article"
+      ],
+      "grants": [],
+      "coi_statement": "The authors declare no conflicts of interest.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "TCD Biostatistics Unit, Discipline of Public Health and Primary Care, School of Medicine Trinity College Dublin Dublin Ireland.",
+        "Self London London UK."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1111/jocd.71208",
+      "title": [
+        "Hydrolyzed Collagen for Skin Aging Meta‐Analyses Are Unreliable"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                9,
+                28
+              ]
+            ],
+            "date-time": "2026-09-28T00:00:00Z",
+            "timestamp": 1790553600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                9,
+                28
+              ]
+            ],
+            "date-time": "2026-09-28T00:00:00Z",
+            "timestamp": 1790553600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            28
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC13618891",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "jocd71208-sec-1016",
+          "heading": "Disclosure",
+          "text_sha256": "283e9ac9a09ccd5afb95ae3d8082f5cc5ca80b5a4435668230bd8534b69112e5",
+          "characters": 464
+        },
+        {
+          "tag": "sec",
+          "id": "jocd71208-sec-0021",
+          "heading": "Conflicts of Interest",
+          "text_sha256": "53ed6d93f768f703507e1826de5412807ee12a4ba39e9383bbde01e679e46dc7",
+          "characters": 66
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40324552%2C43047302%2C43047141%2C19083576%2C37286390%2C39694630%2C41995773%2C41006087%2C32282525%2C40139673%2C23633325%2C15778231%2C18947338%2C39793406%2C32427792%2C11835115%2C17567299%2C38323220%2C39666696%2C33970913%2C30737957%2C26720437%2C39102255%2C32202633%2C23980148%2C24205353%2C23134891%2C35168196%2C31749301%2C36582056%2C24947106%2C27342433%2C32371428%2C16817682%2C30224365%2C37448202%2C42374462%2C40965861%2C31509674%2C39145520%2C39209303%2C29030199%2C25255817%2C34559686%2C22863639%2C23237514%2C24731892%2C19793585%2C19291041%2C37432180%2C23949208%2C26362110%2C36547800%2C30618025%2C38820425%2C34796595%2C39516426%2C28560300%2C33411130%2C22148016%2C24612027%2C7956336%2C40489856%2C29351646%2C41771244%2C34595502%2C33993065%2C39780504%2C26892694%2C33471362%2C31642725%2C38037580%2C38340172%2C20354434%2C29049351%2C19692299%2C34511096%2C22425198%2C35041662%2C33914901%2C29648647%2C28854715%2C27125230%2C37719091%2C27192672%2C30337460%2C34928300%2C32217980%2C41691192%2C42707116%2C28724518%2C31477075%2C42483283%2C38148108%2C38191239%2C38864285%2C12576255%2C36418566%2C24983687%2C34936023&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:40.953871+00:00",
+      "sha256": "355706fb14998ecc1eabe585ee6e0807b50169f2bbb720bb97c75b2045247f3f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1111%2Fjocd.71208",
+      "retrieved_at": "2026-11-28T22:12:17.676939+00:00",
+      "sha256": "8d73b99e2768a3f170b7b2f149c60946369fbea825f4c84baf1adf6d7d0ef00c"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13618891/fullTextXML",
+      "retrieved_at": "2026-11-28T22:12:28.942116+00:00",
+      "sha256": "1bac5df4345987a42821b2fc7f76fc0a7bb66478f48d8fbe40d686d9fe21cd03"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

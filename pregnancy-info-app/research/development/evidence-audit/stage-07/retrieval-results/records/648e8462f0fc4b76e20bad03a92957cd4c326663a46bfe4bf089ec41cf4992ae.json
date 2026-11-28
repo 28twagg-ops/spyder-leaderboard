@@ -1,0 +1,161 @@
+{
+  "key": "pmid:28029926",
+  "record_ids": [
+    "I1-B01-085"
+  ],
+  "retrieved_at": "2026-11-28T21:04:09.474811+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "28029926",
+      "title": "Fish Oil-Derived Fatty Acids in Pregnancy and Wheeze and Asthma in Offspring.",
+      "ids": {
+        "pubmed": "28029926",
+        "doi": "10.1056/NEJMoa1503734"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "grants": [],
+      "coi_statement": null,
+      "integrity_links": [
+        {
+          "type": "CommentIn",
+          "pmid": "28029914",
+          "source": "N Engl J Med. 2016 Dec 29;375(26):2596-8. doi: 10.1056/NEJMe1611723."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "28039173",
+          "source": "BMJ. 2016 Dec 30;356:i6861. doi: 10.1136/bmj.i6861."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "28328329",
+          "source": "N Engl J Med. 2017 Mar 23;376(12):1191. doi: 10.1056/NEJMc1701020."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "28332383",
+          "source": "N Engl J Med. ;376(12):1190-1. doi: 10.1056/NEJMc1701020."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "28332384",
+          "source": "N Engl J Med. ;376(12):1191. doi: 10.1056/NEJMc1701020."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "28500062",
+          "source": "Evid Based Med. 2017 Jun;22(3):104. doi: 10.1136/ebmed-2017-110696."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "28803298",
+          "source": "MMW Fortschr Med. 2017 Aug;159(14):29. doi: 10.1007/s15006-017-9942-5."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "29155600",
+          "source": "Am J Respir Crit Care Med. 2018 Jan 1;197(1):127-129. doi: 10.1164/rccm.201707-1436RR."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "29400900",
+          "source": "J Fam Pract. 2018 Feb;67(2):100-102."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "29413335",
+          "source": "Ann Allergy Asthma Immunol. 2018 Feb;120(2):128-130. doi: 10.1016/j.anai.2017.12.015."
+        }
+      ],
+      "registry_candidates": [
+        "NCT00798226"
+      ],
+      "affiliations": [
+        "From COPSAC (Copenhagen Prospective Studies on Asthma in Childhood), Herlev and Gentofte Hospital, University of Copenhagen (H.B., J.S., B.L.C., N.H.V., E.B., A.-M.M.S., H.M.W., T.M.P., R.K.V., S.T., N.V.F., N.R.F., J.T., J.W., M.A.R., K.B.), and the Center for Fetal Programming, Statens Serum Institut (S.F.O.), Copenhagen, the Department of Pediatrics, Naestved Hospital, Naestved (J.S., E.B., T.M.P., R.K.V.), DTU Bioinformatics, Technical University of Denmark, Kongens Lyngby (A.G.P.), and Faculty of Science, Chemometrics and Analytical Technology, University of Copenhagen (M.A.R.) - all in Denmark; the Department of Kinesiology, University of Waterloo, Waterloo, ON, Canada (K.D.S.); and the Department of Nutrition, Harvard School of Public Health, Boston (S.F.O.).",
+        "From COPSAC (Copenhagen Prospective Studies on Asthma in Childhood), Herlev and Gentofte Hospital, University of Copenhagen (H.B., J.S., B.L.C., N.H.V., E.B., A.-M.M.S., H.M.W., T.M.P., R.K.V., S.T., N.V.F., N.R.F., J.T., J.W., M.A.R., K.B.), and the Center for Fetal Programming, Statens Serum Institut (S.F.O.), Copenhagen, the Department of Pediatrics, Naestved Hospital, Naestved (J.S., E.B., T.M.P., R.K.V.), DTU Bioinformatics, Technical University of Denmark, Kongens Lyngby (A.G.P.), and Faculty of Science, Chemometrics and Analytical Technology, University of Copenhagen (M.A.R.) - all in Denmark; the Department of Kinesiology, University of Waterloo, Waterloo, ON, Canada (K.D.S.); and the Department of Nutrition, Harvard School of Public Health, Boston (S.F.O.).",
+        "From COPSAC (Copenhagen Prospective Studies on Asthma in Childhood), Herlev and Gentofte Hospital, University of Copenhagen (H.B., J.S., B.L.C., N.H.V., E.B., A.-M.M.S., H.M.W., T.M.P., R.K.V., S.T., N.V.F., N.R.F., J.T., J.W., M.A.R., K.B.), and the Center for Fetal Programming, Statens Serum Institut (S.F.O.), Copenhagen, the Department of Pediatrics, Naestved Hospital, Naestved (J.S., E.B., T.M.P., R.K.V.), DTU Bioinformatics, Technical University of Denmark, Kongens Lyngby (A.G.P.), and Faculty of Science, Chemometrics and Analytical Technology, University of Copenhagen (M.A.R.) - all in Denmark; the Department of Kinesiology, University of Waterloo, Waterloo, ON, Canada (K.D.S.); and the Department of Nutrition, Harvard School of Public Health, Boston (S.F.O.).",
+        "From COPSAC (Copenhagen Prospective Studies on Asthma in Childhood), Herlev and Gentofte Hospital, University of Copenhagen (H.B., J.S., B.L.C., N.H.V., E.B., A.-M.M.S., H.M.W., T.M.P., R.K.V., S.T., N.V.F., N.R.F., J.T., J.W., M.A.R., K.B.), and the Center for Fetal Programming, Statens Serum Institut (S.F.O.), Copenhagen, the Department of Pediatrics, Naestved Hospital, Naestved (J.S., E.B., T.M.P., R.K.V.), DTU Bioinformatics, Technical University of Denmark, Kongens Lyngby (A.G.P.), and Faculty of Science, Chemometrics and Analytical Technology, University of Copenhagen (M.A.R.) - all in Denmark; the Department of Kinesiology, University of Waterloo, Waterloo, ON, Canada (K.D.S.); and the Department of Nutrition, Harvard School of Public Health, Boston (S.F.O.).",
+        "From COPSAC (Copenhagen Prospective Studies on Asthma in Childhood), Herlev and Gentofte Hospital, University of Copenhagen (H.B., J.S., B.L.C., N.H.V., E.B., A.-M.M.S., H.M.W., T.M.P., R.K.V., S.T., N.V.F., N.R.F., J.T., J.W., M.A.R., K.B.), and the Center for Fetal Programming, Statens Serum Institut (S.F.O.), Copenhagen, the Department of Pediatrics, Naestved Hospital, Naestved (J.S., E.B., T.M.P., R.K.V.), DTU Bioinformatics, Technical University of Denmark, Kongens Lyngby (A.G.P.), and Faculty of Science, Chemometrics and Analytical Technology, University of Copenhagen (M.A.R.) - all in Denmark; the Department of Kinesiology, University of Waterloo, Waterloo, ON, Canada (K.D.S.); and the Department of Nutrition, Harvard School of Public Health, Boston (S.F.O.).",
+        "From COPSAC (Copenhagen Prospective Studies on Asthma in Childhood), Herlev and Gentofte Hospital, University of Copenhagen (H.B., J.S., B.L.C., N.H.V., E.B., A.-M.M.S., H.M.W., T.M.P., R.K.V., S.T., N.V.F., N.R.F., J.T., J.W., M.A.R., K.B.), and the Center for Fetal Programming, Statens Serum Institut (S.F.O.), Copenhagen, the Department of Pediatrics, Naestved Hospital, Naestved (J.S., E.B., T.M.P., R.K.V.), DTU Bioinformatics, Technical University of Denmark, Kongens Lyngby (A.G.P.), and Faculty of Science, Chemometrics and Analytical Technology, University of Copenhagen (M.A.R.) - all in Denmark; the Department of Kinesiology, University of Waterloo, Waterloo, ON, Canada (K.D.S.); and the Department of Nutrition, Harvard School of Public Health, Boston (S.F.O.).",
+        "From COPSAC (Copenhagen Prospective Studies on Asthma in Childhood), Herlev and Gentofte Hospital, University of Copenhagen (H.B., J.S., B.L.C., N.H.V., E.B., A.-M.M.S., H.M.W., T.M.P., R.K.V., S.T., N.V.F., N.R.F., J.T., J.W., M.A.R., K.B.), and the Center for Fetal Programming, Statens Serum Institut (S.F.O.), Copenhagen, the Department of Pediatrics, Naestved Hospital, Naestved (J.S., E.B., T.M.P., R.K.V.), DTU Bioinformatics, Technical University of Denmark, Kongens Lyngby (A.G.P.), and Faculty of Science, Chemometrics and Analytical Technology, University of Copenhagen (M.A.R.) - all in Denmark; the Department of Kinesiology, University of Waterloo, Waterloo, ON, Canada (K.D.S.); and the Department of Nutrition, Harvard School of Public Health, Boston (S.F.O.).",
+        "From COPSAC (Copenhagen Prospective Studies on Asthma in Childhood), Herlev and Gentofte Hospital, University of Copenhagen (H.B., J.S., B.L.C., N.H.V., E.B., A.-M.M.S., H.M.W., T.M.P., R.K.V., S.T., N.V.F., N.R.F., J.T., J.W., M.A.R., K.B.), and the Center for Fetal Programming, Statens Serum Institut (S.F.O.), Copenhagen, the Department of Pediatrics, Naestved Hospital, Naestved (J.S., E.B., T.M.P., R.K.V.), DTU Bioinformatics, Technical University of Denmark, Kongens Lyngby (A.G.P.), and Faculty of Science, Chemometrics and Analytical Technology, University of Copenhagen (M.A.R.) - all in Denmark; the Department of Kinesiology, University of Waterloo, Waterloo, ON, Canada (K.D.S.); and the Department of Nutrition, Harvard School of Public Health, Boston (S.F.O.).",
+        "From COPSAC (Copenhagen Prospective Studies on Asthma in Childhood), Herlev and Gentofte Hospital, University of Copenhagen (H.B., J.S., B.L.C., N.H.V., E.B., A.-M.M.S., H.M.W., T.M.P., R.K.V., S.T., N.V.F., N.R.F., J.T., J.W., M.A.R., K.B.), and the Center for Fetal Programming, Statens Serum Institut (S.F.O.), Copenhagen, the Department of Pediatrics, Naestved Hospital, Naestved (J.S., E.B., T.M.P., R.K.V.), DTU Bioinformatics, Technical University of Denmark, Kongens Lyngby (A.G.P.), and Faculty of Science, Chemometrics and Analytical Technology, University of Copenhagen (M.A.R.) - all in Denmark; the Department of Kinesiology, University of Waterloo, Waterloo, ON, Canada (K.D.S.); and the Department of Nutrition, Harvard School of Public Health, Boston (S.F.O.).",
+        "From COPSAC (Copenhagen Prospective Studies on Asthma in Childhood), Herlev and Gentofte Hospital, University of Copenhagen (H.B., J.S., B.L.C., N.H.V., E.B., A.-M.M.S., H.M.W., T.M.P., R.K.V., S.T., N.V.F., N.R.F., J.T., J.W., M.A.R., K.B.), and the Center for Fetal Programming, Statens Serum Institut (S.F.O.), Copenhagen, the Department of Pediatrics, Naestved Hospital, Naestved (J.S., E.B., T.M.P., R.K.V.), DTU Bioinformatics, Technical University of Denmark, Kongens Lyngby (A.G.P.), and Faculty of Science, Chemometrics and Analytical Technology, University of Copenhagen (M.A.R.) - all in Denmark; the Department of Kinesiology, University of Waterloo, Waterloo, ON, Canada (K.D.S.); and the Department of Nutrition, Harvard School of Public Health, Boston (S.F.O.).",
+        "From COPSAC (Copenhagen Prospective Studies on Asthma in Childhood), Herlev and Gentofte Hospital, University of Copenhagen (H.B., J.S., B.L.C., N.H.V., E.B., A.-M.M.S., H.M.W., T.M.P., R.K.V., S.T., N.V.F., N.R.F., J.T., J.W., M.A.R., K.B.), and the Center for Fetal Programming, Statens Serum Institut (S.F.O.), Copenhagen, the Department of Pediatrics, Naestved Hospital, Naestved (J.S., E.B., T.M.P., R.K.V.), DTU Bioinformatics, Technical University of Denmark, Kongens Lyngby (A.G.P.), and Faculty of Science, Chemometrics and Analytical Technology, University of Copenhagen (M.A.R.) - all in Denmark; the Department of Kinesiology, University of Waterloo, Waterloo, ON, Canada (K.D.S.); and the Department of Nutrition, Harvard School of Public Health, Boston (S.F.O.).",
+        "From COPSAC (Copenhagen Prospective Studies on Asthma in Childhood), Herlev and Gentofte Hospital, University of Copenhagen (H.B., J.S., B.L.C., N.H.V., E.B., A.-M.M.S., H.M.W., T.M.P., R.K.V., S.T., N.V.F., N.R.F., J.T., J.W., M.A.R., K.B.), and the Center for Fetal Programming, Statens Serum Institut (S.F.O.), Copenhagen, the Department of Pediatrics, Naestved Hospital, Naestved (J.S., E.B., T.M.P., R.K.V.), DTU Bioinformatics, Technical University of Denmark, Kongens Lyngby (A.G.P.), and Faculty of Science, Chemometrics and Analytical Technology, University of Copenhagen (M.A.R.) - all in Denmark; the Department of Kinesiology, University of Waterloo, Waterloo, ON, Canada (K.D.S.); and the Department of Nutrition, Harvard School of Public Health, Boston (S.F.O.).",
+        "From COPSAC (Copenhagen Prospective Studies on Asthma in Childhood), Herlev and Gentofte Hospital, University of Copenhagen (H.B., J.S., B.L.C., N.H.V., E.B., A.-M.M.S., H.M.W., T.M.P., R.K.V., S.T., N.V.F., N.R.F., J.T., J.W., M.A.R., K.B.), and the Center for Fetal Programming, Statens Serum Institut (S.F.O.), Copenhagen, the Department of Pediatrics, Naestved Hospital, Naestved (J.S., E.B., T.M.P., R.K.V.), DTU Bioinformatics, Technical University of Denmark, Kongens Lyngby (A.G.P.), and Faculty of Science, Chemometrics and Analytical Technology, University of Copenhagen (M.A.R.) - all in Denmark; the Department of Kinesiology, University of Waterloo, Waterloo, ON, Canada (K.D.S.); and the Department of Nutrition, Harvard School of Public Health, Boston (S.F.O.).",
+        "From COPSAC (Copenhagen Prospective Studies on Asthma in Childhood), Herlev and Gentofte Hospital, University of Copenhagen (H.B., J.S., B.L.C., N.H.V., E.B., A.-M.M.S., H.M.W., T.M.P., R.K.V., S.T., N.V.F., N.R.F., J.T., J.W., M.A.R., K.B.), and the Center for Fetal Programming, Statens Serum Institut (S.F.O.), Copenhagen, the Department of Pediatrics, Naestved Hospital, Naestved (J.S., E.B., T.M.P., R.K.V.), DTU Bioinformatics, Technical University of Denmark, Kongens Lyngby (A.G.P.), and Faculty of Science, Chemometrics and Analytical Technology, University of Copenhagen (M.A.R.) - all in Denmark; the Department of Kinesiology, University of Waterloo, Waterloo, ON, Canada (K.D.S.); and the Department of Nutrition, Harvard School of Public Health, Boston (S.F.O.).",
+        "From COPSAC (Copenhagen Prospective Studies on Asthma in Childhood), Herlev and Gentofte Hospital, University of Copenhagen (H.B., J.S., B.L.C., N.H.V., E.B., A.-M.M.S., H.M.W., T.M.P., R.K.V., S.T., N.V.F., N.R.F., J.T., J.W., M.A.R., K.B.), and the Center for Fetal Programming, Statens Serum Institut (S.F.O.), Copenhagen, the Department of Pediatrics, Naestved Hospital, Naestved (J.S., E.B., T.M.P., R.K.V.), DTU Bioinformatics, Technical University of Denmark, Kongens Lyngby (A.G.P.), and Faculty of Science, Chemometrics and Analytical Technology, University of Copenhagen (M.A.R.) - all in Denmark; the Department of Kinesiology, University of Waterloo, Waterloo, ON, Canada (K.D.S.); and the Department of Nutrition, Harvard School of Public Health, Boston (S.F.O.).",
+        "From COPSAC (Copenhagen Prospective Studies on Asthma in Childhood), Herlev and Gentofte Hospital, University of Copenhagen (H.B., J.S., B.L.C., N.H.V., E.B., A.-M.M.S., H.M.W., T.M.P., R.K.V., S.T., N.V.F., N.R.F., J.T., J.W., M.A.R., K.B.), and the Center for Fetal Programming, Statens Serum Institut (S.F.O.), Copenhagen, the Department of Pediatrics, Naestved Hospital, Naestved (J.S., E.B., T.M.P., R.K.V.), DTU Bioinformatics, Technical University of Denmark, Kongens Lyngby (A.G.P.), and Faculty of Science, Chemometrics and Analytical Technology, University of Copenhagen (M.A.R.) - all in Denmark; the Department of Kinesiology, University of Waterloo, Waterloo, ON, Canada (K.D.S.); and the Department of Nutrition, Harvard School of Public Health, Boston (S.F.O.).",
+        "From COPSAC (Copenhagen Prospective Studies on Asthma in Childhood), Herlev and Gentofte Hospital, University of Copenhagen (H.B., J.S., B.L.C., N.H.V., E.B., A.-M.M.S., H.M.W., T.M.P., R.K.V., S.T., N.V.F., N.R.F., J.T., J.W., M.A.R., K.B.), and the Center for Fetal Programming, Statens Serum Institut (S.F.O.), Copenhagen, the Department of Pediatrics, Naestved Hospital, Naestved (J.S., E.B., T.M.P., R.K.V.), DTU Bioinformatics, Technical University of Denmark, Kongens Lyngby (A.G.P.), and Faculty of Science, Chemometrics and Analytical Technology, University of Copenhagen (M.A.R.) - all in Denmark; the Department of Kinesiology, University of Waterloo, Waterloo, ON, Canada (K.D.S.); and the Department of Nutrition, Harvard School of Public Health, Boston (S.F.O.).",
+        "From COPSAC (Copenhagen Prospective Studies on Asthma in Childhood), Herlev and Gentofte Hospital, University of Copenhagen (H.B., J.S., B.L.C., N.H.V., E.B., A.-M.M.S., H.M.W., T.M.P., R.K.V., S.T., N.V.F., N.R.F., J.T., J.W., M.A.R., K.B.), and the Center for Fetal Programming, Statens Serum Institut (S.F.O.), Copenhagen, the Department of Pediatrics, Naestved Hospital, Naestved (J.S., E.B., T.M.P., R.K.V.), DTU Bioinformatics, Technical University of Denmark, Kongens Lyngby (A.G.P.), and Faculty of Science, Chemometrics and Analytical Technology, University of Copenhagen (M.A.R.) - all in Denmark; the Department of Kinesiology, University of Waterloo, Waterloo, ON, Canada (K.D.S.); and the Department of Nutrition, Harvard School of Public Health, Boston (S.F.O.).",
+        "From COPSAC (Copenhagen Prospective Studies on Asthma in Childhood), Herlev and Gentofte Hospital, University of Copenhagen (H.B., J.S., B.L.C., N.H.V., E.B., A.-M.M.S., H.M.W., T.M.P., R.K.V., S.T., N.V.F., N.R.F., J.T., J.W., M.A.R., K.B.), and the Center for Fetal Programming, Statens Serum Institut (S.F.O.), Copenhagen, the Department of Pediatrics, Naestved Hospital, Naestved (J.S., E.B., T.M.P., R.K.V.), DTU Bioinformatics, Technical University of Denmark, Kongens Lyngby (A.G.P.), and Faculty of Science, Chemometrics and Analytical Technology, University of Copenhagen (M.A.R.) - all in Denmark; the Department of Kinesiology, University of Waterloo, Waterloo, ON, Canada (K.D.S.); and the Department of Nutrition, Harvard School of Public Health, Boston (S.F.O.)."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1056/nejmoa1503734",
+      "title": [
+        "Fish Oil–Derived Fatty Acids in Pregnancy and Wheeze and Asthma in Offspring"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {
+        "has-review": [
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.727149602.793540423",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.727149602.793530674",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.727149602.793531810",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.727149602.793526887",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2016,
+            12,
+            29
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42435808%2C29210520%2C28698916%2C30753625%2C25646337%2C34543432%2C28237085%2C28029926%2C33506965%2C37696621%2C39196551%2C30181143%2C30418579%2C24111502%2C41771441%2C21353220%2C30513445%2C30771607%2C12600867%2C19939985%2C34151973%2C9605804%2C32651998%2C28115667%2C31618430%2C41488590%2C19696205%2C32692805%2C38417549%2C28615372%2C41831611%2C33668050%2C36925072%2C30161206%2C28623904%2C33693757%2C27918586%2C20120792%2C27281806%2C20715595%2C27604770%2C21807696%2C34543890%2C26262896%2C36074245%2C25926416%2C26303808%2C41725074%2C42941376%2C34768563%2C41073992%2C33006501%2C29117764%2C22398174%2C43020746%2C40197635%2C41813052%2C41540240%2C28044049%2C29030386%2C32203234%2C30111722%2C28242860%2C30101329%2C28576897%2C39821586%2C42276953%2C29855271%2C42103157%2C39899612%2C26348751%2C41092685%2C40454163%2C29258549%2C41010522%2C42054043%2C42452940%2C42428974%2C35005038%2C39607079%2C41585845%2C17391562%2C34218184%2C36007302%2C29751442%2C37121346%2C34225757%2C42431301%2C36530934%2C38169488%2C37413928%2C38614630%2C42241937%2C42270650%2C37164515%2C37660633%2C41474812%2C39729872%2C42396264%2C35627403&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:36.823776+00:00",
+      "sha256": "e23351678bce8fee870ffdb023f97961c7f14507a014174071a7c538c6d283c8"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1056%2FNEJMoa1503734",
+      "retrieved_at": "2026-11-28T21:04:10.062200+00:00",
+      "sha256": "9c0f15e487268847870c8c781f324f177455a8c894034f1d45086132e51c4570"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

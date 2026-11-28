@@ -1,0 +1,106 @@
+{
+  "key": "pmid:33778349",
+  "record_ids": [
+    "P6-12"
+  ],
+  "retrieved_at": "2026-11-28T23:04:15.041528+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "33778349",
+      "title": "Birth weight and perfluorooctane sulfonic acid: a random-effects meta-regression analysis.",
+      "ids": {
+        "pubmed": "33778349",
+        "pmc": "PMC7941775",
+        "doi": "10.1097/EE9.0000000000000095"
+      },
+      "publication_types": [
+        "Journal Article"
+      ],
+      "grants": [],
+      "coi_statement": "3M was not involved in the preparation of the manuscript. The authors retained sole control of the manuscript content and the findings, and statements in this paper are those of the authors and not those of the author’s employer or the sponsors. No authors were directly compensated by 3M. This project was funded through a contract between 3M and Ramboll, an international science and engineering company that provided salary compensation to the authors. None of the authors are currently engaged to testify as experts on behalf of the sponsors in litigation related to the compound discussed in this manuscript.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Environment & Health, Ramboll, NC.",
+        "Environment & Health, Ramboll, NC.",
+        "Environment & Health, Ramboll, NC."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1097/ee9.0000000000000095",
+      "title": [
+        "Birth weight and perfluorooctane sulfonic acid: a random-effects meta-regression analysis"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                4,
+                23
+              ]
+            ],
+            "date-time": "2020-04-23T00:00:00Z",
+            "timestamp": 1587600000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            4,
+            23
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC7941775",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "sec21",
+          "heading": "Conflict of interest statement",
+          "text_sha256": "002824e7fccd67169b5271d8658984b4028abefff995b5c780ec61cff48e4493",
+          "characters": 643
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16002379%2C21507776%2C16451864%2C25861095%2C26694022%2C33778349%2C40847085%2C36706898%2C42034152%2C35816333%2C40132438%2C38331533%2C21450549%2C23443238%2C26947464%2C16256977%2C33395930%2C37128027%2C39692326%2C41761215%2C35730943%2C30213473%2C36214599%2C38169489%2C39500369%2C41480069%2C41686766%2C23411620%2C41875434%2C30927411%2C41386450%2C42494870%2C40724308%2C40500396%2C41740971%2C38452322%2C43060992%2C25444531%2C41007111%2C39211929%2C38091329%2C34186487%2C37327780%2C37074174%2C42666712%2C42026527&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:43.294412+00:00",
+      "sha256": "8005be893f8bb91ce9a104804376b9b68072139e94085a6afebdc724f72e2c4f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1097%2FEE9.0000000000000095",
+      "retrieved_at": "2026-11-28T23:04:15.642374+00:00",
+      "sha256": "ee7036063627967361d6ff95bc3f883b28d154a8c51e7bd0cf0edc77e581a605"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7941775/fullTextXML",
+      "retrieved_at": "2026-11-28T23:04:24.727599+00:00",
+      "sha256": "275e89722de2d2882408fd3e45e25fc269be18509b307f4699728187429952fb"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

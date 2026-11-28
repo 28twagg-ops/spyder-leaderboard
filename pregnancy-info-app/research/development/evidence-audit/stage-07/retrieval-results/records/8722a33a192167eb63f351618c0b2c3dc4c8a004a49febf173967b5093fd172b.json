@@ -1,0 +1,206 @@
+{
+  "key": "pmid:29973241",
+  "record_ids": [
+    "TH2-087"
+  ],
+  "retrieved_at": "2026-11-28T21:45:45.326623+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "29973241",
+      "title": "Safe Birth and Cultural Safety in southern Mexico: study protocol for a randomised controlled trial.",
+      "ids": {
+        "pubmed": "29973241",
+        "pmc": "PMC6033215",
+        "doi": "10.1186/s13063-018-2712-6",
+        "pii": "10.1186/s13063-018-2712-6"
+      },
+      "publication_types": [
+        "Clinical Trial Protocol",
+        "Journal Article"
+      ],
+      "grants": [
+        {
+          "id": "PDCPN-2013-214858",
+          "agency": "The National Council of Science and Technology of Mexico",
+          "country": ""
+        },
+        {
+          "id": "T244294C0G",
+          "agency": "McGill University (CA)",
+          "country": ""
+        },
+        {
+          "id": "FRQ-S fund 246806",
+          "agency": "The Quebec Population Health Research Network",
+          "country": ""
+        }
+      ],
+      "coi_statement": "ETHICS APPROVAL AND CONSENT TO PARTICIPATE: The Ethics Committee of the Centro de Investigación de Enfermedades Tropicales of the Universidad Autónoma de Guerrero approved the trial on 22 October 2013 (Reference 2013–014). Community assemblies representing the indigenous peoples involved in the trial approved the project between January and February 2015. The clinical practice of the government health staff in the intervention sites intervention will remain independent of the project. Each participant will give verbal informed consent. COMPETING INTERESTS: The authors declare that they have no competing interests. PUBLISHER’S NOTE: Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "CIET/PRAM, Department of Family Medicine, McGill University, 5858 Chemin de la Côte-des-Neiges 3rd Floor, Suite 300, Montreal, H3S 1Z1, Quebec, Canada. ivan.sarmiento@mail.mcgill.ca.",
+        "Escuela de Medicina y Ciencias de la Salud, Universidad del Rosario, Bogotá, Colombia. ivan.sarmiento@mail.mcgill.ca.",
+        "Centro de Investigación de Enfermedades Tropicales (CIET), Universidad Autónoma de Guerrero, Calle Pino s/n Colonia El Roble, postal code 39640, Acapulco, Guerrero, Mexico.",
+        "CIET/PRAM, Department of Family Medicine, McGill University, 5858 Chemin de la Côte-des-Neiges 3rd Floor, Suite 300, Montreal, H3S 1Z1, Quebec, Canada.",
+        "Centro de Investigación de Enfermedades Tropicales (CIET), Universidad Autónoma de Guerrero, Calle Pino s/n Colonia El Roble, postal code 39640, Acapulco, Guerrero, Mexico.",
+        "CIET/PRAM, Department of Family Medicine, McGill University, 5858 Chemin de la Côte-des-Neiges 3rd Floor, Suite 300, Montreal, H3S 1Z1, Quebec, Canada."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1186/s13063-018-2712-6",
+      "title": [
+        "Safe Birth and Cultural Safety in southern Mexico: study protocol for a randomised controlled trial"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "name": "The National Council of Science and Technology of Mexico",
+          "award": [
+            "PDCPN-2013-214858"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "PDCPN-2013-214858"
+              ]
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100008582",
+          "name": "McGill University",
+          "doi-asserted-by": "crossref",
+          "award": [
+            "T244294C0G"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "T244294C0G"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100008582",
+              "id-type": "DOI",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "name": "The Quebec Population Health Research Network",
+          "award": [
+            "FRQ-S fund 246806"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "FRQ-S fund 246806"
+              ]
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                7,
+                4
+              ]
+            ],
+            "date-time": "2018-07-04T00:00:00Z",
+            "timestamp": 1530662400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            7,
+            4
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC6033215",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "fcaeb0c1d7995dbe5a2ddb7ce8978c99116dcb474b0eb276f088459bc1030e60",
+          "characters": 73
+        },
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "8d6ec27ae0b4876fdb45a3aee9bab61ff0470fc0a9b1fd8b86c025f4a872d2b1",
+          "characters": 45
+        },
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "682967170f7d4ff7c8856b5eafea353adb99783abcfa4077f04a0d3588c01052",
+          "characters": 76
+        },
+        {
+          "tag": "sec",
+          "id": "FPar1",
+          "heading": "Funding",
+          "text_sha256": "c0ac8477bde870c7853d2810a44a2e35cb39307beae6eb49fc389106ae182a03",
+          "characters": 465
+        },
+        {
+          "tag": "sec",
+          "id": "FPar3",
+          "heading": "Competing interests",
+          "text_sha256": "4fc578c51b0796c054db49930f168dacf7c72566a6e2842f192a946bc393ae95",
+          "characters": 77
+        }
+      ],
+      "license_candidates": [
+        {
+          "license-type": "OpenAccess"
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30636636%2C32725809%2C35815097%2C42027115%2C32412417%2C39352942%2C42808599%2C33782086%2C36866469%2C41578268%2C42491974%2C26241428%2C38636537%2C42269702%2C41736089%2C34551744%2C43052803%2C41732926%2C25660465%2C31810217%2C40269899%2C38886787%2C36959588%2C16901666%2C29624949%2C36521900%2C19367345%2C21705765%2C37082394%2C12424164%2C19919700%2C40750871%2C29661239%2C24742223%2C19248648%2C41034748%2C19135261%2C37903136%2C38379023%2C16977638%2C27018256%2C39153470%2C20047722%2C36054950%2C37659150%2C36797354%2C21569234%2C34192598%2C25449451%2C19737413%2C33450288%2C16419446%2C34429308%2C21040536%2C36332962%2C37645589%2C12342712%2C42270156%2C33119079%2C27456151%2C25116652%2C26167656%2C36927859%2C41593435%2C26182983%2C34261513%2C42158244%2C30998436%2C9313183%2C41439093%2C42958690%2C43069103%2C32581815%2C41519415%2C39515097%2C31734622%2C12186200%2C17985826%2C36409192%2C12113324%2C26551528%2C15781099%2C18310201%2C38423547%2C33791313%2C32726727%2C23132403%2C31060983%2C36189713%2C35038990%2C34949629%2C29524774%2C9037932%2C36069564%2C32524605%2C8844924%2C29973241%2C39293822%2C36813231%2C22706624&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:38.313946+00:00",
+      "sha256": "89db8e74dfd375efd9331cc460eeb2572f8456f8f3c9baab488973362a0b932f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1186%2Fs13063-018-2712-6",
+      "retrieved_at": "2026-11-28T21:45:45.929849+00:00",
+      "sha256": "0b0023e19cab8a970a4693f5da3f32bbeddb18561c86fbf081402f9c27cbe4c4"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6033215/fullTextXML",
+      "retrieved_at": "2026-11-28T21:46:15.067694+00:00",
+      "sha256": "7b2d79d60fa220cd90d07589e2c675266e9fd9743038239a0b15f8783d3ab1af"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

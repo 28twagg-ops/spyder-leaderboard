@@ -1,0 +1,563 @@
+{
+  "key": "pmid:42335027",
+  "record_ids": [
+    "I1-B01-023"
+  ],
+  "retrieved_at": "2026-11-28T20:48:59.488786+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "42335027",
+      "title": "Parental body mass index and offspring childhood body size and eating behaviour: A structural equation modelling analysis in the Norwegian Mother, Father and Child Cohort Study.",
+      "ids": {
+        "pubmed": "42335027",
+        "pmc": "PMC13289933",
+        "doi": "10.1371/journal.pmed.1005094",
+        "pii": "PMEDICINE-D-24-02505"
+      },
+      "publication_types": [
+        "Journal Article"
+      ],
+      "grants": [],
+      "coi_statement": "I have read the journal’s policy and the authors of this manuscript have the following competing interests: DAL received support from Medtronic Ltd and Roche Diagnostics for research unrelated to that presented here. GDS is a member of the Editorial Board of PLOS Medicine. All other authors have no competing interests to declare.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Frazer Institute, The University of Queensland, Brisbane, Australia.",
+        "MRC Integrative Epidemiology Unit at the University of Bristol, Bristol, United Kingdom.",
+        "Population Health Sciences, Bristol Medical School, University of Bristol, Bristol, United Kingdom.",
+        "Department of Epidemiology and Biostatistics, Imperial College London, London, United Kingdom.",
+        "Social, Genetic and Developmental Psychiatry Centre, Institute of Psychiatry, Psychology and Neuroscience, King's College, London, United Kingdom.",
+        "PROMENTA Research Center, Department of Psychology, University of Oslo, Oslo, Norway.",
+        "Frazer Institute, The University of Queensland, Brisbane, Australia.",
+        "MRC Integrative Epidemiology Unit at the University of Bristol, Bristol, United Kingdom.",
+        "Institute for Molecular Bioscience, University of Queensland, Brisbane, Australia.",
+        "K.G. Jebsen Center for Genetic Epidemiology, Department of Public Health and Nursing, NTNU, Norwegian University of Science and Technology, Trondheim, Norway.",
+        "MRC Integrative Epidemiology Unit at the University of Bristol, Bristol, United Kingdom.",
+        "Population Health Sciences, Bristol Medical School, University of Bristol, Bristol, United Kingdom.",
+        "Research Department, Lovisenberg Diakonale Hospital, Oslo, Norway.",
+        "PsychGen Centre for Genetic Epidemiology and Mental Health, Division for Public Health and Prevention, Norwegian Institute of Public Health, Oslo, Norway.",
+        "PROMENTA Research Center, Department of Psychology, University of Oslo, Oslo, Norway.",
+        "PROMENTA Research Center, Department of Psychology, University of Oslo, Oslo, Norway.",
+        "PROMENTA Research Center, Department of Psychology, University of Oslo, Oslo, Norway.",
+        "Centre for Fertility and Health, Norwegian Institute of Public Health, Oslo, Norway.",
+        "MRC Integrative Epidemiology Unit at the University of Bristol, Bristol, United Kingdom.",
+        "Population Health Sciences, Bristol Medical School, University of Bristol, Bristol, United Kingdom.",
+        "MRC Integrative Epidemiology Unit at the University of Bristol, Bristol, United Kingdom.",
+        "Population Health Sciences, Bristol Medical School, University of Bristol, Bristol, United Kingdom.",
+        "PROMENTA Research Center, Department of Psychology, University of Oslo, Oslo, Norway.",
+        "Centre for Research on Equality in Education, Faculty of Educational Sciences, University of Oslo, Oslo, Norway.",
+        "Department of Child Health and Development, Norwegian Institute of Public Health, Oslo, Norway.",
+        "MRC Integrative Epidemiology Unit at the University of Bristol, Bristol, United Kingdom.",
+        "PROMENTA Research Center, Department of Psychology, University of Oslo, Oslo, Norway.",
+        "PsychGen Centre for Genetic Epidemiology and Mental Health, Division for Public Health and Prevention, Norwegian Institute of Public Health, Oslo, Norway.",
+        "Nic Waals Institute, Lovisenberg Diakonale Hospital, Oslo, Norway.",
+        "Frazer Institute, The University of Queensland, Brisbane, Australia.",
+        "MRC Integrative Epidemiology Unit at the University of Bristol, Bristol, United Kingdom.",
+        "Institute for Molecular Bioscience, University of Queensland, Brisbane, Australia."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1371/journal.pmed.1005094",
+      "title": [
+        "Parental body mass index and offspring childhood body size and eating behaviour: A structural equation modelling analysis in the Norwegian Mother, Father and Child Cohort Study"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/501100003506",
+          "name": "Helse- og Omsorgsdepartementet",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100003506",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100017488",
+          "name": "Utdannings- og forskningsdepartementet",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100017488",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000265",
+          "name": "Medical Research Council",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "MC_UU_00032/1, MC_UU_00032/5 & MC_UU_00032/6"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "MC_UU_00032/1, MC_UU_00032/5 & MC_UU_00032/6"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000265",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000781",
+          "name": "European Research Council",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "101021566"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "101021566"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000781",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000274",
+          "name": "British Heart Foundation",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "CH/F/20/90003, AA/18/1/34219"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "CH/F/20/90003, AA/18/1/34219"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000274",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100001794",
+          "name": "University of Queensland",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100001794",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000737",
+          "name": "University of Exeter",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100000737",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100006095",
+          "name": "Helse SÃ¸r-Ã˜st RHF",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "2018058, 2019097"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2018058, 2019097"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100006095",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000925",
+          "name": "National Health and Medical Research Council",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "APP2008723"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "APP2008723"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000925",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000925",
+          "name": "National Health and Medical Research Council",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "APP2017942, GNT1157714, GNT1183074"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "APP2017942, GNT1157714, GNT1183074"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000925",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100005416",
+          "name": "Norges ForskningsrÃ¥d",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "262700"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "262700"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100005416",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000781",
+          "name": "European Research Council",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "894675"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "894675"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000781",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100010269",
+          "name": "Wellcome Trust",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "220382/Z/20/Z"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "220382/Z/20/Z"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100010269",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100005416",
+          "name": "Norges ForskningsrÃ¥d",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "274611, 3006668"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "274611, 3006668"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100005416",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100006095",
+          "name": "Helse SÃ¸r-Ã˜st RHF",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "2018059, 2026069, 2019097, 2020022"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2018059, 2026069, 2019097, 2020022"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100006095",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100005416",
+          "name": "Norges ForskningsrÃ¥d",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "336078, 288083, 331640"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "336078, 288083, 331640"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100005416",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "name": "European Research Council",
+          "award": [
+            "GeoGen 101045526, ESSGN 101073237"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "GeoGen 101045526, ESSGN 101073237"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Svenska ForskningsrÃ¥det",
+          "award": [
+            "2024-06499_VR"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2024-06499_VR"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "European Research Council",
+          "award": [
+            "GeoGen 101045526"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "GeoGen 101045526"
+              ]
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100005416",
+          "name": "Norges ForskningsrÃ¥d",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "262177"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "262177"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100005416",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {
+        "has-part": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1005094.g001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1005094.g002",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1005094.g003",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1005094.g004",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1005094.t001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1005094.t002",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1005094.s001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1005094.s002",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1005094.s003",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1005094.s004",
+            "asserted-by": "subject"
+          }
+        ]
+      },
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                23
+              ]
+            ],
+            "date-time": "2026-06-23T00:00:00Z",
+            "timestamp": 1782172800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            23
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC13289933",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "553d0efd21453903df67d2c55dc3f81805065f1ea7b65cb3c0a4651676a8eb75",
+          "characters": 4519
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36334724%2C27647715%2C28692728%2C27464222%2C38157500%2C25705822%2C38804779%2C37018474%2C11242425%2C35919277%2C29803269%2C29950456%2C29880769%2C34806474%2C42661515%2C28092795%2C31569012%2C30913204%2C25626053%2C38837198%2C43039027%2C38164031%2C42564875%2C12055537%2C24201679%2C37368465%2C39499517%2C42957052%2C42349909%2C18326610%2C22665104%2C22152147%2C28779492%2C31006806%2C26607935%2C37031691%2C42421698%2C42945948%2C40651277%2C42379486%2C41532604%2C41903730%2C37187309%2C30475967%2C32966683%2C42335027%2C22897396%2C33123091%2C32160632%2C29049303%2C31335871%2C33202607%2C39064649%2C32414066%2C31141972%2C9800927%2C16188778%2C10217083%2C41916664%2C25869369%2C39582246%2C41632478%2C25266222%2C35965610%2C34403137%2C39021147%2C32087121%2C43039015%2C39536734%2C31394530%2C25823187%2C39162627%2C24598885%2C27356547%2C30003521%2C28402324%2C41850742%2C43022896%2C23587190%2C30089075%2C32773651%2C33226277%2C43008915%2C41955175%2C41447986%2C28063899%2C42002200%2C21752462%2C24950759%2C39854391%2C25784955%2C29474479%2C27473676%2C27405396%2C25340337%2C23435303%2C27438294%2C25833980%2C28275100%2C33704494&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:30.714250+00:00",
+      "sha256": "d5b1843b29eb03faa25887df9a4c79b4c96557ae3e151a240fbfab0c0f922a38"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1371%2Fjournal.pmed.1005094",
+      "retrieved_at": "2026-11-28T20:49:00.160143+00:00",
+      "sha256": "7159c2401da9e2f08c2110bcd20fd32926bf29f52b44a5920479195e6d8f3907"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13289933/fullTextXML",
+      "retrieved_at": "2026-11-28T20:49:16.802870+00:00",
+      "sha256": "fdaabfeb3065d81f6607e7d11c5a5be99c0b10ed40503dc8a5b711ba2361a53d"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

@@ -1,0 +1,124 @@
+{
+  "key": "doi:10.1016/s3050-5038(26)00191-3",
+  "record_ids": [
+    "DR003",
+    "P5-07"
+  ],
+  "retrieved_at": "2026-11-28T21:50:04.514317+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": null,
+    "crossref": {
+      "DOI": "10.1016/s3050-5038(26)00191-3",
+      "title": [
+        "Calcium supplementation for prevention of pre-eclampsia: a systematic review and individual participant data meta-analysis of randomised trials"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100004423",
+          "name": "World Health Organization",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100004423",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000265",
+          "name": "UK Research and Innovation Medical Research Council",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100000265",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2026-10-01T00:00:00Z",
+            "timestamp": 1790812800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2026-10-01T00:00:00Z",
+            "timestamp": 1790812800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                25
+              ]
+            ],
+            "date-time": "2026-06-25T00:00:00Z",
+            "timestamp": 1782345600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            10
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fs3050-5038%2826%2900191-3%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T21:50:05.428806+00:00",
+      "sha256": "a75d59397c4c18bb9b1d99d7029e3da58b6e78b16405d7878ea7d9570d47b7d6",
+      "error": "no unique exact match"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1016%2Fs3050-5038%2826%2900191-3",
+      "retrieved_at": "2026-11-28T21:50:06.053574+00:00",
+      "sha256": "13f32bfd44c5bafa4d6e2d9184547d5ea41d6f9a73af258dc8d107d78375ae9b"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

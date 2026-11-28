@@ -1,0 +1,140 @@
+{
+  "key": "pmid:29950456",
+  "record_ids": [
+    "I1-B03-014"
+  ],
+  "retrieved_at": "2026-11-28T20:42:55.462280+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "29950456",
+      "title": "Impact of a modified version of baby-led weaning on iron intake and status: a randomised controlled trial.",
+      "ids": {
+        "pubmed": "29950456",
+        "pmc": "PMC6020950",
+        "doi": "10.1136/bmjopen-2017-019036",
+        "pii": "bmjopen-2017-019036"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [],
+      "coi_statement": "Competing interests: None declared.",
+      "integrity_links": [],
+      "registry_candidates": [
+        "ACTRN12612001133820"
+      ],
+      "affiliations": [
+        "Department of Human Nutrition, University of Otago, Dunedin, Otago, New Zealand.",
+        "Department of Medicine, University of Otago, Dunedin, New Zealand.",
+        "Department of Medicine, University of Otago, Dunedin, New Zealand.",
+        "Department of Preventive and Social Medicine, University of Otago, Dunedin, New Zealand.",
+        "Department of Human Nutrition, University of Otago, Dunedin, Otago, New Zealand.",
+        "Department of Human Nutrition, University of Otago, Dunedin, Otago, New Zealand.",
+        "Department of Medicine, University of Otago, Dunedin, New Zealand.",
+        "Department of Women's and Children's Health, University of Otago, Dunedin, New Zealand.",
+        "Department of Women's and Children's Health, University of Otago, Dunedin, New Zealand.",
+        "Department of Human Nutrition, University of Otago, Dunedin, Otago, New Zealand.",
+        "Department of Human Nutrition, University of Otago, Dunedin, Otago, New Zealand."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1136/bmjopen-2017-019036",
+      "title": [
+        "Impact of a modified version of baby-led weaning on iron intake and status: a randomised controlled trial"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "name": "New Zealand Federation of Women’s Institutes"
+        },
+        {
+          "name": "New Zealand Lottery Health Research"
+        },
+        {
+          "DOI": "10.13039/100008247",
+          "name": "University of Otago",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100008247",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "name": "Karitane Products Society"
+        },
+        {
+          "name": "Perpetual Trustees"
+        },
+        {
+          "DOI": "10.13039/501100001054",
+          "name": "Meat & Livestock Australia",
+          "doi-asserted-by": "crossref",
+          "id": [
+            {
+              "id": "10.13039/501100001054",
+              "id-type": "DOI",
+              "asserted-by": "crossref"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            6
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC6020950",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "0a768c99afd3d5fb458dcee00942f973700e4e26b473e014e247176d103fa3d2",
+          "characters": 203
+        }
+      ],
+      "license_candidates": [
+        {
+          "license-type": "open-access"
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36334724%2C27647715%2C28692728%2C27464222%2C38157500%2C25705822%2C38804779%2C37018474%2C11242425%2C35919277%2C29803269%2C29950456%2C29880769%2C34806474%2C42661515%2C28092795%2C31569012%2C30913204%2C25626053%2C38837198%2C43039027%2C38164031%2C42564875%2C12055537%2C24201679%2C37368465%2C39499517%2C42957052%2C42349909%2C18326610%2C22665104%2C22152147%2C28779492%2C31006806%2C26607935%2C37031691%2C42421698%2C42945948%2C40651277%2C42379486%2C41532604%2C41903730%2C37187309%2C30475967%2C32966683%2C42335027%2C22897396%2C33123091%2C32160632%2C29049303%2C31335871%2C33202607%2C39064649%2C32414066%2C31141972%2C9800927%2C16188778%2C10217083%2C41916664%2C25869369%2C39582246%2C41632478%2C25266222%2C35965610%2C34403137%2C39021147%2C32087121%2C43039015%2C39536734%2C31394530%2C25823187%2C39162627%2C24598885%2C27356547%2C30003521%2C28402324%2C41850742%2C43022896%2C23587190%2C30089075%2C32773651%2C33226277%2C43008915%2C41955175%2C41447986%2C28063899%2C42002200%2C21752462%2C24950759%2C39854391%2C25784955%2C29474479%2C27473676%2C27405396%2C25340337%2C23435303%2C27438294%2C25833980%2C28275100%2C33704494&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:30.714250+00:00",
+      "sha256": "d5b1843b29eb03faa25887df9a4c79b4c96557ae3e151a240fbfab0c0f922a38"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1136%2Fbmjopen-2017-019036",
+      "retrieved_at": "2026-11-28T20:42:56.056911+00:00",
+      "sha256": "71f306f59a59a55d6da05d42f8dfe17e75350b96c4a8903b277c6c8d733ea906"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6020950/fullTextXML",
+      "retrieved_at": "2026-11-28T20:42:58.402069+00:00",
+      "sha256": "210911f835e5085bc5a75b13128333530571a3cfbae8281fe538adb4cfa839bc"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

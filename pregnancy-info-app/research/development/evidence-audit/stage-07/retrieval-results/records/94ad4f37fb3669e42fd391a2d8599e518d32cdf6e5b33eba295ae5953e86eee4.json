@@ -1,0 +1,83 @@
+{
+  "key": "doi:10.1038/s41598-026-72854-8",
+  "record_ids": [
+    "P3-26"
+  ],
+  "retrieved_at": "2026-11-28T22:14:41.919182+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": null,
+    "crossref": {
+      "DOI": "10.1038/s41598-026-72854-8",
+      "title": [
+        "A prospective split-scar randomized controlled trial of post-operative silicone tape improves scar appearance"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                9,
+                27
+              ]
+            ],
+            "date-time": "2026-09-27T00:00:00Z",
+            "timestamp": 1790467200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                9,
+                27
+              ]
+            ],
+            "date-time": "2026-09-27T00:00:00Z",
+            "timestamp": 1790467200000
+          },
+          "content-version": "am",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            27
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41598-026-72854-8%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:14:52.871421+00:00",
+      "sha256": "1c4a0f24fa1ac3fc0387ef862042c363a1cb8ec5b65171e1e2838e1691edea59",
+      "error": "no unique exact match"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1038%2Fs41598-026-72854-8",
+      "retrieved_at": "2026-11-28T22:14:53.632186+00:00",
+      "sha256": "847f33ccc2c1914fff9e45ebd41d38582816b4015ff14467448dd3f92df5a1de"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

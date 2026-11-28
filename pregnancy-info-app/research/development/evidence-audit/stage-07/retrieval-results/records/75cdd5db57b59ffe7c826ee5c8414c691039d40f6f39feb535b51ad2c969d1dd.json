@@ -1,0 +1,114 @@
+{
+  "key": "doi:10.1002/14651858.cd005297.pub3",
+  "record_ids": [
+    "S153"
+  ],
+  "retrieved_at": "2026-11-28T22:40:03.399261+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "28605006",
+      "pmcid": "PMC6481493",
+      "doi": "10.1002/14651858.cd005297.pub3",
+      "title": "Treating periodontal disease for preventing adverse birth outcomes in pregnant women.",
+      "authorString": "Iheozor-Ejiofor Z, Middleton P, Esposito M, Glenny AM.",
+      "pubYear": "2017",
+      "isOpenAccess": "N",
+      "pubTypeList": {
+        "pubType": [
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review",
+          "systematic-review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": null,
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2597-3266"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4037-2899"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "29568020",
+            "reference": "Evid Based Dent. 2018 Mar 23;19(1):12-13. doi: 10.1038/sj.ebd.6401286.",
+            "type": "Comment in",
+            "orderIn": 1
+          }
+        ]
+      }
+    },
+    "crossref": {
+      "DOI": "10.1002/14651858.cd005297.pub3",
+      "title": [
+        "Treating periodontal disease for preventing adverse birth outcomes in pregnant women"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": [
+        {
+          "DOI": "10.1002/14651858.cd005297.pub2",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2017,
+                6,
+                12
+              ]
+            ],
+            "date-time": "2017-06-12T00:00:00Z",
+            "timestamp": 1497225600000
+          }
+        }
+      ],
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            6,
+            12
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2F14651858.cd005297.pub3%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:40:07.542101+00:00",
+      "sha256": "1bde2f8b5b3008367201a6cb5a224bcb5711fd71b76cd51ac018b399d1decb0d"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1002%2F14651858.cd005297.pub3",
+      "retrieved_at": "2026-11-28T22:40:08.140414+00:00",
+      "sha256": "87ac7e0e3b9015317d94381a0abe4e546742bed7e47cbfdf06aadce16d40b286"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6481493/fullTextXML",
+      "retrieved_at": "2026-11-28T22:41:00.636692+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

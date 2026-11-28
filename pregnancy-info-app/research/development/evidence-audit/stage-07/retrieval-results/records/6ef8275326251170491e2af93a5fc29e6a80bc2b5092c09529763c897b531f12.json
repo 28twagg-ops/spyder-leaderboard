@@ -1,0 +1,155 @@
+{
+  "key": "pmid:34645600",
+  "record_ids": [
+    "P2-07"
+  ],
+  "retrieved_at": "2026-11-28T22:07:57.098128+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "34645600",
+      "title": "Conduct and reporting of formula milk trials: systematic review.",
+      "ids": {
+        "pubmed": "34645600",
+        "pmc": "PMC8513520",
+        "doi": "10.1136/bmj.n2202"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Systematic Review"
+      ],
+      "grants": [],
+      "coi_statement": "Competing interests: All authors have completed the ICMJE uniform disclosure form at www.icmje.org/disclosure-of-interest/ and declare support from Imperial Health Charity: RJB received personal fees from Cochrane, DBV Technologies, and Prota Therapeutics, and from expert witness work in cases of food anaphylaxis and class actions related to infant formula health claims, outside the submitted work, and received personal fees from Public Health England as a member of the UK Nutrition and Health Claims Committee and the Maternal and Child Nutrition Subgroup of the Scientific Advisory Committee on Nutrition. JL-B received fees from Danone Nutricia Research and the Food Standards Agency, outside of the submitted work. The University of Colorado receives remuneration for LB’s work as senior editor, Cochrane, which is outside the submitted work. The authors report no other relationships or activities that could appear to have influenced the submitted work.",
+      "integrity_links": [
+        {
+          "type": "ErratumIn",
+          "pmid": "34819301",
+          "source": "BMJ. 2021 Nov 24;375:n2890. doi: 10.1136/bmj.n2890."
+        }
+      ],
+      "registry_candidates": [],
+      "affiliations": [
+        "National Heart and Lung Institute, Imperial College London, London, UK.",
+        "Institute of Psychology, University of Wroclaw, Wroclaw, Poland.",
+        "Centre for Evidence Based Healthcare, Faculty of Medicine and Health Sciences, University of Nottingham, Nottingham, UK.",
+        "Imperial College Healthcare NHS Trust, London, UK.",
+        "National Heart and Lung Institute, Imperial College London, London, UK.",
+        "Department of Primary Care and Population Health, University of Nicosia Medical School, Nicosia, Cyprus.",
+        "National Heart and Lung Institute, Imperial College London, London, UK.",
+        "Program in Human Nutrition, Department of International Health, Johns Hopkins University, Baltimore, MD, USA.",
+        "Faculty of Medicine and Health, University of Sydney, Sydney, NSW, Australia.",
+        "Faculty of Medicine and Health, University of Sydney, Sydney, NSW, Australia.",
+        "Australian Institute of Health Innovation, Faculty of Medicine, Health and Human Sciences, Macquarie University, Sydney, NSW, Australia.",
+        "National Heart and Lung Institute, Imperial College London, London, UK.",
+        "National Heart and Lung Institute, Imperial College London, London, UK.",
+        "National Heart and Lung Institute, Imperial College London, London, UK.",
+        "National Heart and Lung Institute, Imperial College London, London, UK.",
+        "Center for Bioethics and Humanities, Schools of Medicine and Public Health, University of Colorado Anschutz Medical Center, Aurora, CO, USA.",
+        "National Heart and Lung Institute, Imperial College London, London, UK r.boyle@imperial.ac.uk.",
+        "Centre of Evidence Based Dermatology, University of Nottingham, Nottingham, UK."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1136/bmj.n2202",
+      "title": [
+        "Conduct and reporting of formula milk trials: systematic review"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {
+        "correction": [
+          {
+            "id-type": "doi",
+            "id": "10.1136/bmj.n2890",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "update-to": null,
+      "updated-by": [
+        {
+          "DOI": "10.1136/bmj.n2890",
+          "type": "correction",
+          "label": "Correction",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2021,
+                11,
+                24
+              ]
+            ],
+            "date-time": "2021-11-24T00:00:00Z",
+            "timestamp": 1637712000000
+          }
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                10,
+                13
+              ]
+            ],
+            "date-time": "2021-10-13T00:00:00Z",
+            "timestamp": 1634083200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            10,
+            13
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC8513520",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "sec16",
+          "heading": "Conflict of interest in recently published formula trials",
+          "text_sha256": "e06a488be742eaf7aa4190ebd99ab607fae8421ca5cc993bc93def6de0942065",
+          "characters": 2178
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=19782445%2C24535321%2C24330413%2C26980526%2C15170766%2C21742280%2C17992658%2C37978929%2C24269772%2C30876425%2C17293070%2C33782702%2C34249557%2C33794888%2C37452524%2C37419451%2C32559607%2C27769265%2C40902861%2C41984478%2C40610191%2C39721768%2C42417057%2C42430734%2C40847529%2C41567325%2C40249390%2C31572213%2C21487130%2C41373320%2C38008749%2C38472049%2C41255263%2C30146709%2C42769172%2C41255349%2C39436396%2C23022745%2C15499956%2C32659162%2C42684922%2C30293400%2C39500542%2C39375006%2C34850238%2C32119763%2C9241285%2C8987323%2C25527661%2C39408296%2C39471303%2C37093575%2C40426315%2C24100511%2C39694629%2C41017756%2C40909193%2C36331580%2C41401824%2C36934160%2C30614013%2C38886011%2C40959760%2C35202976%2C16305268%2C40575499%2C41558839%2C39356541%2C42431130%2C29947134%2C29217669%2C31910279%2C41995887%2C20113691%2C27802480%2C38432526%2C36852780%2C41099785%2C34099398%2C40460216%2C24698713%2C17020911%2C23178060%2C34645600%2C36792145%2C28107288%2C28281303%2C19881391%2C26956579%2C40640001%2C41249012%2C35590259%2C23759503%2C12671117%2C16856040%2C3517799%2C22966034%2C23633323%2C18715434%2C22594386&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:39.611056+00:00",
+      "sha256": "b91bd08387bb914c37f39adbc09b2b11961922ebc8d3603bfe06515e84b103ba"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1136%2Fbmj.n2202",
+      "retrieved_at": "2026-11-28T22:07:57.759097+00:00",
+      "sha256": "b39d65ce647478a8e31b91641f5510e35616cddd2fb2400bc2d7376fff07b5a2"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8513520/fullTextXML",
+      "retrieved_at": "2026-11-28T22:08:23.959512+00:00",
+      "sha256": "e95446009d4a58487057ea794eb46219c4e2d690ec1c0253fe261e8d7f9f502b"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

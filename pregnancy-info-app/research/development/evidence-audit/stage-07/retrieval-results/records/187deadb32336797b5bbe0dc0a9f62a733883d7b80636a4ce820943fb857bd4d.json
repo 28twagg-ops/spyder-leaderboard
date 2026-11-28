@@ -1,0 +1,113 @@
+{
+  "key": "pmid:40724308",
+  "record_ids": [
+    "P7-25"
+  ],
+  "retrieved_at": "2026-11-28T23:10:29.030646+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "40724308",
+      "title": "Moringa oleifera Supplementation as a Natural Galactagogue: A Systematic Review on Its Role in Supporting Milk Volume and Prolactin Levels.",
+      "ids": {
+        "pubmed": "40724308",
+        "pmc": "PMC12294722",
+        "doi": "10.3390/foods14142487",
+        "pii": "foods14142487"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "grants": [],
+      "coi_statement": "The authors declare no conflicts of interest.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of Agricultural Sciences, Unit of Food Science and Technology, University of Naples Federico II, 80055 Portici, Italy.",
+        "Department of Agricultural Sciences, Unit of Food Science and Technology, University of Naples Federico II, 80055 Portici, Italy.",
+        "Department of Medicine and Surgery, Università di Napoli Federico II, 80133 Naples, Italy.",
+        "Department of Nutrition and Food Technology, An-Najah National University, Nablus P4110257, Palestine.",
+        "Department of Nutrition and Food Technology, An-Najah National University, Nablus P4110257, Palestine.",
+        "Faculty of Science, An-Najah National University, P.O. Box 7, Nablus P4110257, Palestine.",
+        "Energy, Water and Food Security Research Center-Agriculture and Food Research Unit, Scientific Centers, An-Najah National University, P.O. Box 7, Nablus P4110257, Palestine.",
+        "Department of Agricultural Sciences, Unit of Food Science and Technology, University of Naples Federico II, 80055 Portici, Italy."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.3390/foods14142487",
+      "title": [
+        "Moringa oleifera Supplementation as a Natural Galactagogue: A Systematic Review on Its Role in Supporting Milk Volume and Prolactin Levels"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                7,
+                16
+              ]
+            ],
+            "date-time": "2025-07-16T00:00:00Z",
+            "timestamp": 1752624000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            16
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC12294722",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "1cd68a91ab9ded6c245656872d678c6f107f0e3fb9fb10ec2113e74127ff6e08",
+          "characters": 43
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16002379%2C21507776%2C16451864%2C25861095%2C26694022%2C33778349%2C40847085%2C36706898%2C42034152%2C35816333%2C40132438%2C38331533%2C21450549%2C23443238%2C26947464%2C16256977%2C33395930%2C37128027%2C39692326%2C41761215%2C35730943%2C30213473%2C36214599%2C38169489%2C39500369%2C41480069%2C41686766%2C23411620%2C41875434%2C30927411%2C41386450%2C42494870%2C40724308%2C40500396%2C41740971%2C38452322%2C43060992%2C25444531%2C41007111%2C39211929%2C38091329%2C34186487%2C37327780%2C37074174%2C42666712%2C42026527&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:43.294412+00:00",
+      "sha256": "8005be893f8bb91ce9a104804376b9b68072139e94085a6afebdc724f72e2c4f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.3390%2Ffoods14142487",
+      "retrieved_at": "2026-11-28T23:10:29.661766+00:00",
+      "sha256": "2d222c44ed20a59d0dd51b89c8287cf66aca6a0843851b1942fc41cd96bd5c3e"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12294722/fullTextXML",
+      "retrieved_at": "2026-11-28T23:10:34.648550+00:00",
+      "sha256": "6929d65107a1b47bc51ae767264b933da3d4dbc5577866c4b80af1e44e01032f"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

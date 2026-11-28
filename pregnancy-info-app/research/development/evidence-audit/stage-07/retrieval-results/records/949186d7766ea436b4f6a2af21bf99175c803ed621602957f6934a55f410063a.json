@@ -1,0 +1,177 @@
+{
+  "key": "pmid:29945711",
+  "record_ids": [
+    "CS5-008"
+  ],
+  "retrieved_at": "2026-11-28T20:14:49.251716+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "29945711",
+      "title": "Does progesterone prophylaxis to prevent preterm labour improve outcome? A randomised double-blind placebo-controlled trial (OPPTIMUM).",
+      "ids": {
+        "pubmed": "29945711",
+        "pmc": "PMC6036405",
+        "doi": "10.3310/hta22350"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [
+        {
+          "id": "G0501681",
+          "agency": "Medical Research Council",
+          "country": "United Kingdom"
+        },
+        {
+          "id": "HSRU1",
+          "agency": "Chief Scientist Office",
+          "country": "United Kingdom"
+        }
+      ],
+      "coi_statement": "Jane E Norman reports grants from the Medical Research Council (MRC), non-financial support from Besins Healthcare [(London, UK) in the form of donation of drugs for OPPTIMUM] during the conduct of the study, grants from other government bodies, including the National Institute for Health Research (NIHR), grants from Tommy’s baby charity and activity on a Data Safety and Monitoring Committee for GlaxoSmithKline plc (GSK; GSK House, Middlesex, UK) outside the submitted work. She chaired the National Institute for Health and Care Excellence (NICE) guideline development group on preterm labour and birth (the NICE guidelines were finalised before the OPPTIMUM study data were available), provides consultancy for GSK and for Dilafor (Solna, Sweden) and is a member of the Health Technology Assessment (HTA) Women and Children’s Health panel. Neil Marlow reports personal fees from Shire Plc (Dublin, Ireland), personal fees from Novartis International AG (Basel, Switzerland) and other from the NIHR Biomedical Research Centre, outside the submitted work. In addition, funding was obtained from the Department of Health and Social Care’s NIHR Biomedical Research Centre’s funding scheme at University College Hospital/University College London. Claudia-Martina Messow is Consultant Statistician at the Robertson Centre for Biostatistics, which conducts and supports collaborative research in major international multicentre clinical trials, epidemiological studies and other research projects, and was funded from the MRC–NIHR Efficacy and Mechanism Evaluation (EME) grant, which contributed to salary costs for this trial. Andrew Shennan reports grants from GSK and grants and non-financial support from Hologic Inc. (Marlborough, MA, USA) outside the submitted work. Philip R Bennett reports personal fees and grants from ObsEva Pharmaceuticals (Geneva, Switzerland), personal fees and grants from GSK and other from NIHR Biomedical Research Centre, outside the submitted work; In addition, he has a patent issued for microRNA markers to predict cervical shortening and preterm birth. Steven Thornton reports grants, personal fees and non-financial support from GSK, grants and non-financial support from Hologic, non-financial support from Ferring Pharmaceutical (Saint-Prex, Switzerland) and other from NIHR, outside the submitted work. John Norrie reports grants from the University of Glasgow and the University of Aberdeen. From 2010 to 2016, he was a member of the NIHR Health Technology Assessment (HTA) Commissioning Board. From 2015 to date, he is a member of the NIHR Journal Editorial Library and, from 2016 to date, he is Deputy Chair of the NIHR HTA General Board.",
+      "integrity_links": [],
+      "registry_candidates": [
+        "ISRCTN14568373"
+      ],
+      "affiliations": [
+        "Tommy's Centre for Maternal and Fetal Health, MRC Centre for Maternal and Fetal Health, University of Edinburgh, Edinburgh, UK.",
+        "Institute of Women's Health, University College London, London, UK.",
+        "Robertson Centre for Biostatistics, Institute of Health and Wellbeing, University of Glasgow, Glasgow, UK.",
+        "Women's Health Academic Centre, King's College London, London, UK.",
+        "Obstetrics and Gynaecology, Department of Surgery and Cancer, Imperial College London, London, UK.",
+        "Obstetrics and Gynaecology (Barts), Queen Mary University of London, London, UK.",
+        "The Medical School, University of Newcastle, Newcastle, UK.",
+        "Robertson Centre for Biostatistics, Institute of Health and Wellbeing, University of Glasgow, Glasgow, UK.",
+        "Division of Health Sciences, Warwick Medical School, University of Warwick, Coventry, UK.",
+        "Institute of Women's Health, University College London, London, UK.",
+        "School of Nursing, University of Manchester, Manchester, UK.",
+        "Tommy's Centre for Maternal and Fetal Health, MRC Centre for Maternal and Fetal Health, University of Edinburgh, Edinburgh, UK.",
+        "Centre for Healthcare Randomised Trials, Health Services Research Unit, University of Aberdeen, Aberdeen, UK."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.3310/hta22350",
+      "title": [
+        "Does progesterone prophylaxis to prevent preterm labour improve outcome? A randomised double-blind placebo-controlled trial (OPPTIMUM)"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/501100001922",
+          "name": "Efficacy and Mechanism Evaluation programme",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "09/800/27"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "09/800/27"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100001922",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000265",
+          "name": "Medical Research Council",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100000265",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {
+        "corrigendum": [
+          {
+            "id-type": "doi",
+            "id": "10.3310/hta22350-c201902",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "update-to": null,
+      "updated-by": [
+        {
+          "DOI": "10.3310/hta22350-c201902",
+          "type": "corrigendum",
+          "label": "Corrigendum",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2019,
+                2,
+                19
+              ]
+            ],
+            "date-time": "2019-02-19T00:00:00Z",
+            "timestamp": 1550534400000
+          }
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2018-06-01T00:00:00Z",
+            "timestamp": 1527811200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://www.nationalarchives.gov.uk/doc/non-commercial-government-licence/non-commercial-government-licence.htm"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            6
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30005170%2C34383914%2C27225316%2C30696573%2C37080296%2C26165398%2C26921136%2C29945711%2C38471724%2C37490086%2C32023372%2C30528218%2C40665107%2C38236281%2C36936217%2C26813209%2C41204244%2C28276151%2C40334982%2C29260226%2C40535465%2C27444208%2C20091317%2C24690625%2C28940481%2C32102827%2C30269876%2C33315632%2C33294117%2C26840133%2C40792481%2C36440058%2C29439395%2C28657417%2C42371637%2C42773841%2C11165579%2C38592388%2C19054529%2C42660286%2C41207796%2C16616557%2C12481955%2C40898607%2C11843784%2C29355951%2C42500177%2C38298660%2C39214380%2C21529757%2C16521674%2C20207239%2C40509803%2C14995919%2C26365330%2C8008533%2C23158465%2C33874955%2C33990364%2C21121927%2C36717966%2C11159288%2C34555257%2C19691620%2C22365343%2C26044853%2C34617008%2C28158597%2C37119443%2C24947281%2C31856928%2C19808634%2C27631535%2C12396997%2C33227646%2C26165396%2C34578873%2C42494300%2C23083673%2C29415330%2C24522442%2C41494781%2C27935767%2C37844331%2C43012372%2C35871956%2C18458209%2C34962672%2C28324081%2C1677062%2C38197817%2C38447676%2C30659070%2C34308309%2C42848825%2C24642205%2C29800212%2C33040570%2C29279326%2C27809380&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:29.290717+00:00",
+      "sha256": "4d070c0ddf74ed3878091d7e5282f313c49d0dfdf5c87573b8414252d8d272cc"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.3310%2Fhta22350",
+      "retrieved_at": "2026-11-28T20:14:50.024764+00:00",
+      "sha256": "76b9d9af85b89e85e9ac2e42128544c5974fcda4dc3f427b132d76212237206c"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6036405/fullTextXML",
+      "retrieved_at": "2026-11-28T20:15:33.268056+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

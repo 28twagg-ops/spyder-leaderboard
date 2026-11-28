@@ -1,0 +1,87 @@
+{
+  "key": "pmid:38148108",
+  "record_ids": [
+    "S066"
+  ],
+  "retrieved_at": "2026-11-28T22:26:59.573169+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "38148108",
+      "title": "Clinical and exercise professional opinion of return-to-running readiness after childbirth: an international Delphi study and consensus statement.",
+      "ids": {
+        "pubmed": "38148108",
+        "doi": "10.1136/bjsports-2023-107489",
+        "pii": "bjsports-2023-107489"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "grants": [],
+      "coi_statement": "Competing interests: ISM is an associate editor of BJSM.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of Rehabilitation Sciences, Doctor of Physical Therapy, Tufts University, Seattle, Washington, USA Shefalichristopher@gmail.com.",
+        "Elon University, Elon, North Carolina, USA.",
+        "Cardiff School of Sport and Health Sciences, Cardiff Metropolitan University, Cardiff, UK.",
+        "Private Practice, Physiomum, Surrey, UK.",
+        "Department of Sports Medicine, Norwegian School of Sports Sciences, Oslo, Norway.",
+        "Department of Obstetrics and Gynecology, Akershus University Hospital, Lorenskog, Norway.",
+        "Program for Pregnancy and Postpartum Health, Physical Activity and Diabetes Laboratory, Faculty of Kinesiology, Sport and Recreation, Women and Children's Health Research Institute, Alberta Diabetes Institute, University of Alberta, Edmonton, Alberta, Canada.",
+        "Perinatal Physical Activity Research Group, School of Psychology and Life Sciences, Section of Sport, Exercise and Rehabilitation Science, Canterbury Christ Church University, Canterbury, UK.",
+        "Active Pregnancy Foundation, None, UK.",
+        "The World of my Baby (WOMB), Faculty of Health Science, McMaster University, Hamilton, Ontario, Canada.",
+        "School of Health and Rehabilitation Sciences, The University of Queensland, Brisbane, Queensland, Australia.",
+        "Perinatal Physical Activity Research Group, School of Psychology and Life Sciences, Section of Sport, Exercise and Rehabilitation Science, Canterbury Christ Church University, Canterbury, UK.",
+        "Cardiff School of Sport and Health Sciences, Cardiff Metropolitan University, Cardiff, UK.",
+        "LLC, Intimate Rose, Medford, Oregon, USA.",
+        "Department of Physical Therapy, Carroll University, Waukesha, Wisconsin, USA.",
+        "Department of Orthopedics & Rehabilitation, University of Wisconsin-Madison, Madison, Wisconsin, USA."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1136/bjsports-2023-107489",
+      "title": [
+        "Clinical and exercise professional opinion of return-to-running readiness after childbirth: an international Delphi study and consensus statement"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "name": "MD is a Christenson Professor in Active Healthy Living"
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            12,
+            26
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40324552%2C43047302%2C43047141%2C19083576%2C37286390%2C39694630%2C41995773%2C41006087%2C32282525%2C40139673%2C23633325%2C15778231%2C18947338%2C39793406%2C32427792%2C11835115%2C17567299%2C38323220%2C39666696%2C33970913%2C30737957%2C26720437%2C39102255%2C32202633%2C23980148%2C24205353%2C23134891%2C35168196%2C31749301%2C36582056%2C24947106%2C27342433%2C32371428%2C16817682%2C30224365%2C37448202%2C42374462%2C40965861%2C31509674%2C39145520%2C39209303%2C29030199%2C25255817%2C34559686%2C22863639%2C23237514%2C24731892%2C19793585%2C19291041%2C37432180%2C23949208%2C26362110%2C36547800%2C30618025%2C38820425%2C34796595%2C39516426%2C28560300%2C33411130%2C22148016%2C24612027%2C7956336%2C40489856%2C29351646%2C41771244%2C34595502%2C33993065%2C39780504%2C26892694%2C33471362%2C31642725%2C38037580%2C38340172%2C20354434%2C29049351%2C19692299%2C34511096%2C22425198%2C35041662%2C33914901%2C29648647%2C28854715%2C27125230%2C37719091%2C27192672%2C30337460%2C34928300%2C32217980%2C41691192%2C42707116%2C28724518%2C31477075%2C42483283%2C38148108%2C38191239%2C38864285%2C12576255%2C36418566%2C24983687%2C34936023&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:40.953871+00:00",
+      "sha256": "355706fb14998ecc1eabe585ee6e0807b50169f2bbb720bb97c75b2045247f3f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1136%2Fbjsports-2023-107489",
+      "retrieved_at": "2026-11-28T22:27:00.189804+00:00",
+      "sha256": "92a753dd9b7862e03f03ef988f7d9f9cc4513f0f15afb1d28d4b9f103ae83911"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

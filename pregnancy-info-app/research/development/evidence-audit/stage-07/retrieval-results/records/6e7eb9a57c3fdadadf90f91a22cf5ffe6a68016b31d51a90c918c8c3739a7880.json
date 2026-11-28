@@ -1,0 +1,131 @@
+{
+  "key": "pmid:25266222",
+  "record_ids": [
+    "I1-B01-040"
+  ],
+  "retrieved_at": "2026-11-28T20:53:03.146106+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "25266222",
+      "title": "Using the infrastructure of a conditional cash transfer program to deliver a scalable integrated early child development program in Colombia: cluster randomized controlled trial.",
+      "ids": {
+        "pubmed": "25266222",
+        "pmc": "PMC4179481",
+        "doi": "10.1136/bmj.g5785"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [],
+      "coi_statement": "Competing interests: All authors have completed the ICMJE uniform disclosure form at www.icmje.org/coi_disclosure.pdf and declare: all authors had financial support from the Economic and Social Research Council, the Inter-American Development Bank, World Bank, the International Growth Center for the submitted work; no financial relationships with any organisations that might have an interest in the submitted work in the previous three years; no other relationships or activities that could appear to have influenced the submitted work.",
+      "integrity_links": [
+        {
+          "type": "ErratumIn",
+          "pmid": "",
+          "source": "BMJ. 2014;349:g6126"
+        }
+      ],
+      "registry_candidates": [
+        "ISRCTN18991160"
+      ],
+      "affiliations": [
+        "Department of Economics, University College London, London, UK.",
+        "Mathematica Policy Research, Princeton, NJ, USA.",
+        "Institute of Education, London WC1H 0AL, UK e.fitzsimons@ioe.ac.uk.",
+        "UCL Institute of Child Health, London, UK.",
+        "Department of Economics, Yale University, New Haven, CT, USA.",
+        "Centre for the evaluation of development policy, Institute for Fiscal Studies, London."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1136/bmj.g5785",
+      "title": [
+        "Using the infrastructure of a conditional cash transfer program to deliver a scalable integrated early child development program in Colombia: cluster randomized controlled trial"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": [
+        {
+          "DOI": "10.1136/bmj.g6126",
+          "type": "correction",
+          "label": "Correction",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2014,
+                10,
+                8
+              ]
+            ],
+            "date-time": "2014-10-08T00:00:00Z",
+            "timestamp": 1412726400000
+          }
+        }
+      ],
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2014,
+            9,
+            29
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC4179481",
+      "disclosure_section_candidates": [
+        {
+          "tag": "fn",
+          "id": null,
+          "heading": "",
+          "text_sha256": "34ac2db4586b5540a15a4da8776cd6350a5fee4e3f6ccb5d2369567b60d125ba",
+          "characters": 177
+        },
+        {
+          "tag": "fn",
+          "id": null,
+          "heading": "",
+          "text_sha256": "353b27656eda1efe6b61e23df4dcdaee55706a249a6b56e0347d121258be0b0e",
+          "characters": 539
+        }
+      ],
+      "license_candidates": [
+        {
+          "license-type": "open-access",
+          "{http://www.w3.org/1999/xlink}href": "http://creativecommons.org/licenses/by-nc/3.0/"
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36334724%2C27647715%2C28692728%2C27464222%2C38157500%2C25705822%2C38804779%2C37018474%2C11242425%2C35919277%2C29803269%2C29950456%2C29880769%2C34806474%2C42661515%2C28092795%2C31569012%2C30913204%2C25626053%2C38837198%2C43039027%2C38164031%2C42564875%2C12055537%2C24201679%2C37368465%2C39499517%2C42957052%2C42349909%2C18326610%2C22665104%2C22152147%2C28779492%2C31006806%2C26607935%2C37031691%2C42421698%2C42945948%2C40651277%2C42379486%2C41532604%2C41903730%2C37187309%2C30475967%2C32966683%2C42335027%2C22897396%2C33123091%2C32160632%2C29049303%2C31335871%2C33202607%2C39064649%2C32414066%2C31141972%2C9800927%2C16188778%2C10217083%2C41916664%2C25869369%2C39582246%2C41632478%2C25266222%2C35965610%2C34403137%2C39021147%2C32087121%2C43039015%2C39536734%2C31394530%2C25823187%2C39162627%2C24598885%2C27356547%2C30003521%2C28402324%2C41850742%2C43022896%2C23587190%2C30089075%2C32773651%2C33226277%2C43008915%2C41955175%2C41447986%2C28063899%2C42002200%2C21752462%2C24950759%2C39854391%2C25784955%2C29474479%2C27473676%2C27405396%2C25340337%2C23435303%2C27438294%2C25833980%2C28275100%2C33704494&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:30.714250+00:00",
+      "sha256": "d5b1843b29eb03faa25887df9a4c79b4c96557ae3e151a240fbfab0c0f922a38"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1136%2Fbmj.g5785",
+      "retrieved_at": "2026-11-28T20:53:03.734464+00:00",
+      "sha256": "9dd4a34f855360d01d12a0b5540eb18353dfb21c4f5b069f6151cc3fc8accbe0"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4179481/fullTextXML",
+      "retrieved_at": "2026-11-28T20:53:13.777601+00:00",
+      "sha256": "1bcd1fbf09b46df74a8086b50ae52cfa4c3cbed1d78d38a299358ab048bed8cb"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

@@ -1,0 +1,148 @@
+{
+  "key": "pmid:26607935",
+  "record_ids": [
+    "I1-B01-012"
+  ],
+  "retrieved_at": "2026-11-28T20:47:45.900912+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "26607935",
+      "title": "Lipid-based nutrient supplements for pregnant women reduce newborn stunting in a cluster-randomized controlled effectiveness trial in Bangladesh.",
+      "ids": {
+        "pubmed": "26607935",
+        "pmc": "PMC6443293",
+        "doi": "10.3945/ajcn.115.111336",
+        "pii": "S0002-9165(23)12120-4"
+      },
+      "publication_types": [
+        "Controlled Clinical Trial",
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [
+        {
+          "id": "D43 TW009343",
+          "agency": "FIC NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "R25 TW009343",
+          "agency": "FIC NIH HHS",
+          "country": "United States"
+        }
+      ],
+      "coi_statement": null,
+      "integrity_links": [],
+      "registry_candidates": [
+        "NCT01715038"
+      ],
+      "affiliations": [
+        "Departments of Nutrition and International Center for Diarrheal Disease Research, Dhaka, Bangladesh;",
+        "Departments of Nutrition and.",
+        "Consultant, Milton, MA; and.",
+        "International Center for Diarrheal Disease Research, Dhaka, Bangladesh;",
+        "International Center for Diarrheal Disease Research, Dhaka, Bangladesh;",
+        "Agricultural and Resource Economics, University of California, Davis, Davis, CA;",
+        "Departments of Nutrition and.",
+        "Department of Economics, University of California, Riverside, Riverside, CA;",
+        "LAMB, Dinajpur, Bangladesh.",
+        "LAMB, Dinajpur, Bangladesh.",
+        "Departments of Nutrition and.",
+        "Departments of Nutrition and kgdewey@ucdavis.edu."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.3945/ajcn.115.111336",
+      "title": [
+        "Lipid-based nutrient supplements for pregnant women reduce newborn stunting in a cluster-randomized controlled effectiveness trial in Bangladesh"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "name": "US Agency for International Development’s Food and Nutrition Technical Assistance III Project"
+        },
+        {
+          "DOI": "10.13039/100000002",
+          "name": "NIH",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100000002",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2016-01-01T00:00:00Z",
+            "timestamp": 1451606400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                2,
+                18
+              ]
+            ],
+            "date-time": "2023-02-18T00:00:00Z",
+            "timestamp": 1676678400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 2605,
+          "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2016,
+            1
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36334724%2C27647715%2C28692728%2C27464222%2C38157500%2C25705822%2C38804779%2C37018474%2C11242425%2C35919277%2C29803269%2C29950456%2C29880769%2C34806474%2C42661515%2C28092795%2C31569012%2C30913204%2C25626053%2C38837198%2C43039027%2C38164031%2C42564875%2C12055537%2C24201679%2C37368465%2C39499517%2C42957052%2C42349909%2C18326610%2C22665104%2C22152147%2C28779492%2C31006806%2C26607935%2C37031691%2C42421698%2C42945948%2C40651277%2C42379486%2C41532604%2C41903730%2C37187309%2C30475967%2C32966683%2C42335027%2C22897396%2C33123091%2C32160632%2C29049303%2C31335871%2C33202607%2C39064649%2C32414066%2C31141972%2C9800927%2C16188778%2C10217083%2C41916664%2C25869369%2C39582246%2C41632478%2C25266222%2C35965610%2C34403137%2C39021147%2C32087121%2C43039015%2C39536734%2C31394530%2C25823187%2C39162627%2C24598885%2C27356547%2C30003521%2C28402324%2C41850742%2C43022896%2C23587190%2C30089075%2C32773651%2C33226277%2C43008915%2C41955175%2C41447986%2C28063899%2C42002200%2C21752462%2C24950759%2C39854391%2C25784955%2C29474479%2C27473676%2C27405396%2C25340337%2C23435303%2C27438294%2C25833980%2C28275100%2C33704494&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:30.714250+00:00",
+      "sha256": "d5b1843b29eb03faa25887df9a4c79b4c96557ae3e151a240fbfab0c0f922a38"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.3945%2Fajcn.115.111336",
+      "retrieved_at": "2026-11-28T20:47:46.493330+00:00",
+      "sha256": "641ca3e765a11e7a927f131e666551aba43c1a55f044d5ad0254bebc9f03c0f1"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6443293/fullTextXML",
+      "retrieved_at": "2026-11-28T20:48:36.419609+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

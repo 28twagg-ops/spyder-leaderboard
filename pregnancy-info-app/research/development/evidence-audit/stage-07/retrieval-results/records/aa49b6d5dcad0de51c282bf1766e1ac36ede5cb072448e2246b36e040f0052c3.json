@@ -1,0 +1,115 @@
+{
+  "key": "pmid:42491974",
+  "record_ids": [
+    "I1-B04-029"
+  ],
+  "retrieved_at": "2026-11-28T21:29:31.724043+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "42491974",
+      "title": "Effectiveness of a breastfeeding education package on breastfeeding knowledge, attitude, self-efficacy, and breastfeeding practices among women with gestational diabetes mellitus: A randomized controlled trial.",
+      "ids": {
+        "pubmed": "42491974",
+        "pmc": "PMC13378859",
+        "doi": "10.4103/jehp.jehp_586_25",
+        "pii": "JEHP-15-242"
+      },
+      "publication_types": [
+        "Journal Article"
+      ],
+      "grants": [],
+      "coi_statement": "There are no conflicts of interest.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Centre for Dietetics Studies, Faculty of Health Sciences, UiTM Selangor Puncak Alam, 42300 Puncak Alam, Selangor Darul Ehsan, Malaysia.",
+        "Mother, Infant and Young Child Nutrition (MiChild) Research Group, Faculty of Health Sciences, UiTM Selangor Puncak Alam, 42300 Puncak Alam, Selangor Darul Ehsan, Malaysia.",
+        "Centre for Dietetics Studies, Faculty of Health Sciences, UiTM Selangor Puncak Alam, 42300 Puncak Alam, Selangor Darul Ehsan, Malaysia.",
+        "Mother, Infant and Young Child Nutrition (MiChild) Research Group, Faculty of Health Sciences, UiTM Selangor Puncak Alam, 42300 Puncak Alam, Selangor Darul Ehsan, Malaysia.",
+        "Public Health Unit, Faculty of Medicine and Health Sciences, Universiti Sains Islam Malaysia, Persiaran Ilmu, Putra Nilai, 71800, Nilai, Negeri Sembilan, Malaysia."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.4103/jehp.jehp_586_25",
+      "title": [
+        "Effectiveness of a breastfeeding education package on breastfeeding knowledge, attitude, self-efficacy, and breastfeeding practices among women with gestational diabetes mellitus: A randomized controlled trial"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2026-06-01T00:00:00Z",
+            "timestamp": 1780272000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            6
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC13378859",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "02b630678ea4680ec9f09e95dbe26d2738fb497db90086bbf2053663ce62d4cd",
+          "characters": 100
+        },
+        {
+          "tag": "sec",
+          "id": null,
+          "heading": "Conflicts of interest",
+          "text_sha256": "0006fc9a4487474b53a16e438b5657f4a916e74f37706eabbdab7a8513e3ca84",
+          "characters": 56
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30636636%2C32725809%2C35815097%2C42027115%2C32412417%2C39352942%2C42808599%2C33782086%2C36866469%2C41578268%2C42491974%2C26241428%2C38636537%2C42269702%2C41736089%2C34551744%2C43052803%2C41732926%2C25660465%2C31810217%2C40269899%2C38886787%2C36959588%2C16901666%2C29624949%2C36521900%2C19367345%2C21705765%2C37082394%2C12424164%2C19919700%2C40750871%2C29661239%2C24742223%2C19248648%2C41034748%2C19135261%2C37903136%2C38379023%2C16977638%2C27018256%2C39153470%2C20047722%2C36054950%2C37659150%2C36797354%2C21569234%2C34192598%2C25449451%2C19737413%2C33450288%2C16419446%2C34429308%2C21040536%2C36332962%2C37645589%2C12342712%2C42270156%2C33119079%2C27456151%2C25116652%2C26167656%2C36927859%2C41593435%2C26182983%2C34261513%2C42158244%2C30998436%2C9313183%2C41439093%2C42958690%2C43069103%2C32581815%2C41519415%2C39515097%2C31734622%2C12186200%2C17985826%2C36409192%2C12113324%2C26551528%2C15781099%2C18310201%2C38423547%2C33791313%2C32726727%2C23132403%2C31060983%2C36189713%2C35038990%2C34949629%2C29524774%2C9037932%2C36069564%2C32524605%2C8844924%2C29973241%2C39293822%2C36813231%2C22706624&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:38.313946+00:00",
+      "sha256": "89db8e74dfd375efd9331cc460eeb2572f8456f8f3c9baab488973362a0b932f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.4103%2Fjehp.jehp_586_25",
+      "retrieved_at": "2026-11-28T21:29:32.491587+00:00",
+      "sha256": "263e94d65891fcb740d66bfe18bf6f5ee9659d0b4652ca97726b97f3a8eb51b7"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13378859/fullTextXML",
+      "retrieved_at": "2026-11-28T21:29:56.582607+00:00",
+      "sha256": "1834bb7bf7d53724fa01e82b2c6970bb7863dd231ba1c1628dbd22bf07384c40"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

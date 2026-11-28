@@ -1,0 +1,140 @@
+{
+  "key": "pmid:43047141",
+  "record_ids": [
+    "P3-07",
+    "S012"
+  ],
+  "retrieved_at": "2026-11-28T22:12:28.944649+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "43047141",
+      "title": "Oral Collagen Peptides and Skin Rejuvenation: A Systematic Review and an Updated Meta-Analysis of Randomized Controlled Trials.",
+      "ids": {
+        "pubmed": "43047141",
+        "pmc": "PMC13370842",
+        "doi": "10.1111/jocd.71041",
+        "pii": "JOCD71041"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "grants": [],
+      "coi_statement": "The authors declare no conflicts of interest.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of Medicine Sir Syed College of Medical Sciences Karachi Pakistan.",
+        "Department of Medicine, Gomal Medical College Khyber Medical University Peshawar Pakistan.",
+        "Department of Medicine Rawalpindi Medical University Rawalpindi Pakistan.",
+        "Department of Medicine North Sichuan Medical College Nanchong China.",
+        "Department of Medicine Jinnah Sindh Medical University Karachi Pakistan.",
+        "Department of Medicine Karachi Medical and Dental College Karachi Pakistan.",
+        "Department of Medicine Khyber Medical University Peshawar Pakistan.",
+        "Department of Medicine, Gomal Medical College Khyber Medical University Peshawar Pakistan.",
+        "Department of Internal Medicine Lady Reading Hospital Peshawar Pakistan.",
+        "Department of Medicine Dow University of Health Sciences Karachi Pakistan.",
+        "Department of Medicine Afya Faculty of Medical Sciences of Pará (FACIMPA) Marabá Brazil.",
+        "Department of Medicine Kabul University of Medical Sciences \"Abu Ali Ibn Sina\" Kabul Afghanistan."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1111/jocd.71041",
+      "title": [
+        "Oral Collagen Peptides and Skin Rejuvenation: A Systematic Review and an Updated Meta‐Analysis of Randomized Controlled Trials"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                7,
+                15
+              ]
+            ],
+            "date-time": "2026-07-15T00:00:00Z",
+            "timestamp": 1784073600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 14,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2026-07-01T00:00:00Z",
+            "timestamp": 1782864000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            7
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC13370842",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "jocd71041-sec-0031",
+          "heading": "Funding",
+          "text_sha256": "aad0ea6039514c874d5801ebf18dfeedc156d498fe6f18de1fe1ab330bf8f9bd",
+          "characters": 42
+        },
+        {
+          "tag": "sec",
+          "id": "jocd71041-sec-0032",
+          "heading": "Conflicts of Interest",
+          "text_sha256": "53ed6d93f768f703507e1826de5412807ee12a4ba39e9383bbde01e679e46dc7",
+          "characters": 66
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40324552%2C43047302%2C43047141%2C19083576%2C37286390%2C39694630%2C41995773%2C41006087%2C32282525%2C40139673%2C23633325%2C15778231%2C18947338%2C39793406%2C32427792%2C11835115%2C17567299%2C38323220%2C39666696%2C33970913%2C30737957%2C26720437%2C39102255%2C32202633%2C23980148%2C24205353%2C23134891%2C35168196%2C31749301%2C36582056%2C24947106%2C27342433%2C32371428%2C16817682%2C30224365%2C37448202%2C42374462%2C40965861%2C31509674%2C39145520%2C39209303%2C29030199%2C25255817%2C34559686%2C22863639%2C23237514%2C24731892%2C19793585%2C19291041%2C37432180%2C23949208%2C26362110%2C36547800%2C30618025%2C38820425%2C34796595%2C39516426%2C28560300%2C33411130%2C22148016%2C24612027%2C7956336%2C40489856%2C29351646%2C41771244%2C34595502%2C33993065%2C39780504%2C26892694%2C33471362%2C31642725%2C38037580%2C38340172%2C20354434%2C29049351%2C19692299%2C34511096%2C22425198%2C35041662%2C33914901%2C29648647%2C28854715%2C27125230%2C37719091%2C27192672%2C30337460%2C34928300%2C32217980%2C41691192%2C42707116%2C28724518%2C31477075%2C42483283%2C38148108%2C38191239%2C38864285%2C12576255%2C36418566%2C24983687%2C34936023&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:40.953871+00:00",
+      "sha256": "355706fb14998ecc1eabe585ee6e0807b50169f2bbb720bb97c75b2045247f3f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1111%2Fjocd.71041",
+      "retrieved_at": "2026-11-28T22:12:29.538670+00:00",
+      "sha256": "4eab678fb81e7f89c12d33242df7bebe9c9faf4af54a70215ec31cbc6e60a011"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13370842/fullTextXML",
+      "retrieved_at": "2026-11-28T22:12:47.517862+00:00",
+      "sha256": "c9578447ac97c094016675ae121f8d9f64208163ae93db6fa21189e10a59b901"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

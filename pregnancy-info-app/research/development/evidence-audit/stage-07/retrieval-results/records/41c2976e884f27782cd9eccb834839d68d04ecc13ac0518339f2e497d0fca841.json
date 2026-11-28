@@ -1,0 +1,133 @@
+{
+  "key": "pmid:36418566",
+  "record_ids": [
+    "S071"
+  ],
+  "retrieved_at": "2026-11-28T22:28:19.857920+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "36418566",
+      "title": "Postpartum pelvic floor muscle training, levator ani avulsion and levator hiatus area: a randomized trial.",
+      "ids": {
+        "pubmed": "36418566",
+        "pmc": "PMC9870957",
+        "doi": "10.1007/s00192-022-05406-z",
+        "pii": "10.1007/s00192-022-05406-z"
+      },
+      "publication_types": [
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ],
+      "grants": [],
+      "coi_statement": "None.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of Rehabilitation Science and Health Technology, Faculty of Health Sciences, OsloMet - Oslo Metropolitan University, Pilestredet, P.O. Box 4, St. Olavs plass, NO-0130, Oslo, Norway. ghilde@oslomet.no.",
+        "Department of Obstetrics and Gynecology, Akershus University Hospital, Lørenskog, Norway.",
+        "Department of Obstetrics and Gynecology, Akershus University Hospital, Lørenskog, Norway.",
+        "Division Akershus University Hospital, Faculty of Medicine, University of Oslo, Oslo, Norway.",
+        "Department of Obstetrics and Gynecology, Akershus University Hospital, Lørenskog, Norway.",
+        "Division Akershus University Hospital, Faculty of Medicine, University of Oslo, Oslo, Norway.",
+        "Department of Obstetrics and Gynecology, Akershus University Hospital, Lørenskog, Norway.",
+        "Department of Sports Medicine, Norwegian School of Sport Sciences, Oslo, Norway."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1007/s00192-022-05406-z",
+      "title": [
+        "Postpartum pelvic floor muscle training, levator ani avulsion and levator hiatus area: a randomized trial"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "name": "OsloMet - Oslo Metropolitan University"
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                11,
+                23
+              ]
+            ],
+            "date-time": "2022-11-23T00:00:00Z",
+            "timestamp": 1669161600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                11,
+                23
+              ]
+            ],
+            "date-time": "2022-11-23T00:00:00Z",
+            "timestamp": 1669161600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            11,
+            23
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC9870957",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "01e417d776b12fce80325962f9bc3f191c7e1ee49697bbd9c8ccef5fc5d8604a",
+          "characters": 108
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40324552%2C43047302%2C43047141%2C19083576%2C37286390%2C39694630%2C41995773%2C41006087%2C32282525%2C40139673%2C23633325%2C15778231%2C18947338%2C39793406%2C32427792%2C11835115%2C17567299%2C38323220%2C39666696%2C33970913%2C30737957%2C26720437%2C39102255%2C32202633%2C23980148%2C24205353%2C23134891%2C35168196%2C31749301%2C36582056%2C24947106%2C27342433%2C32371428%2C16817682%2C30224365%2C37448202%2C42374462%2C40965861%2C31509674%2C39145520%2C39209303%2C29030199%2C25255817%2C34559686%2C22863639%2C23237514%2C24731892%2C19793585%2C19291041%2C37432180%2C23949208%2C26362110%2C36547800%2C30618025%2C38820425%2C34796595%2C39516426%2C28560300%2C33411130%2C22148016%2C24612027%2C7956336%2C40489856%2C29351646%2C41771244%2C34595502%2C33993065%2C39780504%2C26892694%2C33471362%2C31642725%2C38037580%2C38340172%2C20354434%2C29049351%2C19692299%2C34511096%2C22425198%2C35041662%2C33914901%2C29648647%2C28854715%2C27125230%2C37719091%2C27192672%2C30337460%2C34928300%2C32217980%2C41691192%2C42707116%2C28724518%2C31477075%2C42483283%2C38148108%2C38191239%2C38864285%2C12576255%2C36418566%2C24983687%2C34936023&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:40.953871+00:00",
+      "sha256": "355706fb14998ecc1eabe585ee6e0807b50169f2bbb720bb97c75b2045247f3f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1007%2Fs00192-022-05406-z",
+      "retrieved_at": "2026-11-28T22:28:20.468423+00:00",
+      "sha256": "563cd0b8e2dd7280eb6e60541f386eab0a494641006ccf0a943d0bb5bbe57feb"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9870957/fullTextXML",
+      "retrieved_at": "2026-11-28T22:28:23.005217+00:00",
+      "sha256": "09d57793175f445b170d3636e597ab4deb604c81c96925bc6ecad78f1f96b645"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

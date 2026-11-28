@@ -1,0 +1,184 @@
+{
+  "key": "pmid:37074174",
+  "record_ids": [
+    "P7-55"
+  ],
+  "retrieved_at": "2026-11-28T23:11:21.936677+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "37074174",
+      "title": "Maternal Bacterial Engraftment in Multiple Body Sites of Cesarean Section Born Neonates after Vaginal Seeding-a Randomized Controlled Trial.",
+      "ids": {
+        "pubmed": "37074174",
+        "pmc": "PMC10294643",
+        "doi": "10.1128/mbio.00491-23"
+      },
+      "publication_types": [
+        "Randomized Controlled Trial",
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, N.I.H., Intramural"
+      ],
+      "grants": [
+        {
+          "id": "K01 HL141589",
+          "agency": "NHLBI NIH HHS",
+          "country": "United States"
+        },
+        {
+          "id": "T32 HL007024",
+          "agency": "NHLBI NIH HHS",
+          "country": "United States"
+        }
+      ],
+      "coi_statement": "The authors declare no conflict of interest.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of Epidemiology, Johns Hopkins University Bloomberg School of Public Health, Baltimore, Maryland, USA.",
+        "Welch Center for Prevention, Epidemiology and Clinical Research, Baltimore, Maryland, USA.",
+        "Department of Epidemiology, Johns Hopkins University Bloomberg School of Public Health, Baltimore, Maryland, USA.",
+        "Welch Center for Prevention, Epidemiology and Clinical Research, Baltimore, Maryland, USA.",
+        "Department of Biochemistry and Microbiology, Rutgers University, New Brunswick, New Jersey, USA.",
+        "Department of Biochemistry and Microbiology, Rutgers University, New Brunswick, New Jersey, USA.",
+        "Clinical Microbiome Unit (CMU), Laboratory of Host Immunity and Microbiome, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Bethesda, Maryland, USA.",
+        "Inova Children's Hospital, Inova Health System, Falls Church, Virginia, USA.",
+        "Inova Children's Hospital, Inova Health System, Falls Church, Virginia, USA.",
+        "Department of Epidemiology, Johns Hopkins University Bloomberg School of Public Health, Baltimore, Maryland, USA.",
+        "Welch Center for Prevention, Epidemiology and Clinical Research, Baltimore, Maryland, USA.",
+        "Center for Advanced Biotechnology and Medicine, Rutgers University, New Brunswick, New Jersey, USA.",
+        "Center for Advanced Biotechnology and Medicine, Rutgers University, New Brunswick, New Jersey, USA.",
+        "Inova Women's Hospital, Inova Health System, Falls Church, Virginia, USA.",
+        "Department of Biochemistry and Microbiology, Rutgers University, New Brunswick, New Jersey, USA.",
+        "Clinical Microbiome Unit (CMU), Laboratory of Host Immunity and Microbiome, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Bethesda, Maryland, USA.",
+        "Department of Anthropology, Rutgers University, New Brunswick, New Jersey, USA.",
+        "Institute for Food, Nutrition and Health, Rutgers University, New Brunswick, New Jersey, USA.",
+        "Canadian Institute for Advanced Research (CIFAR), Toronto, Ontario, Canada.",
+        "Clinical Microbiome Unit (CMU), Laboratory of Host Immunity and Microbiome, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Bethesda, Maryland, USA.",
+        "Inova Children's Hospital, Inova Health System, Falls Church, Virginia, USA."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1128/mbio.00491-23",
+      "title": [
+        "Maternal Bacterial Engraftment in Multiple Body Sites of Cesarean Section Born Neonates after Vaginal Seeding—a Randomized Controlled Trial"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100000098",
+          "name": "HHS | NIH | NIH Clinical Center",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100000098",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100008309",
+          "name": "JHU | Johns Hopkins Bloomberg School of Public Health",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100008309",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100011132",
+          "name": "Rutgers, The State University of New Jersey",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100011132",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                27
+              ]
+            ],
+            "date-time": "2023-06-27T00:00:00Z",
+            "timestamp": 1687824000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                27
+              ]
+            ],
+            "date-time": "2023-06-27T00:00:00Z",
+            "timestamp": 1687824000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.asm.org/non-commercial-tdm-license"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            6,
+            27
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC10294643",
+      "disclosure_section_candidates": [],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16002379%2C21507776%2C16451864%2C25861095%2C26694022%2C33778349%2C40847085%2C36706898%2C42034152%2C35816333%2C40132438%2C38331533%2C21450549%2C23443238%2C26947464%2C16256977%2C33395930%2C37128027%2C39692326%2C41761215%2C35730943%2C30213473%2C36214599%2C38169489%2C39500369%2C41480069%2C41686766%2C23411620%2C41875434%2C30927411%2C41386450%2C42494870%2C40724308%2C40500396%2C41740971%2C38452322%2C43060992%2C25444531%2C41007111%2C39211929%2C38091329%2C34186487%2C37327780%2C37074174%2C42666712%2C42026527&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:43.294412+00:00",
+      "sha256": "8005be893f8bb91ce9a104804376b9b68072139e94085a6afebdc724f72e2c4f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1128%2Fmbio.00491-23",
+      "retrieved_at": "2026-11-28T23:11:22.519878+00:00",
+      "sha256": "cc0940baa4cd13f15b1139e45e30ffba694850887cdec1796346ece4dd910312"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10294643/fullTextXML",
+      "retrieved_at": "2026-11-28T23:11:36.689618+00:00",
+      "sha256": "e49dc8336af5d52febcc20b6d87f676beadf28ce623c5ce035207303d47a532b"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

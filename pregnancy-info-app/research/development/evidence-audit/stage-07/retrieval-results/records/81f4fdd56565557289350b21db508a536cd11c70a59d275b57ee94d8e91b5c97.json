@@ -1,0 +1,206 @@
+{
+  "key": "doi:10.1016/j.ajogmf.2023.101251",
+  "record_ids": [
+    "R011"
+  ],
+  "retrieved_at": "2026-11-28T22:58:26.124831+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "europe_pmc": {
+      "pmid": "38070679",
+      "pmcid": null,
+      "doi": "10.1016/j.ajogmf.2023.101251",
+      "title": "Omega-3 fatty acid supply in pregnancy for risk reduction of preterm and early preterm birth.",
+      "authorString": "Cetin I, Carlson SE, Burden C, da Fonseca EB, di Renzo GC, Hadjipanayis A, Harris WS, Kumar KR, Olsen SF, Mader S, McAuliffe FM, Muhlhausler B, Oken E, Poon LC, Poston L, Ramakrishnan U, Roehr CC, Savona-Ventura C, Smuts CM, Sotiriadis A, Su KP, Tribe RM, Vannice G, Koletzko B, Clinical Practice Guideline on behalf of Asia Pacific Health Association (Pediatric-Neonatology Branch), Child Health Foundation (Stiftung Kindergesundheit), European Academy of Paediatrics, European Board & College of Obstetrics and Gynaecology, European Foundation for the Care of Newborn Infants, European Society for Paediatric Research, and International Society for Developmental Origins of Health and Disease.",
+      "pubYear": "2024",
+      "isOpenAccess": "N",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "University Hospitals",
+            "orderIn": 0
+          },
+          {
+            "agency": "Else Kröner-Fresenius-Stiftung",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ludwig-Maximilians-Universität München",
+            "orderIn": 0
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6409-5238"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8855-8145"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4501-2502"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1100-2821"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1694-1238"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2513-3339"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3017-7096"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3579-1685"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3675-9978"
+          }
+        ]
+      },
+      "commentCorrectionList": null
+    },
+    "crossref": {
+      "DOI": "10.1016/j.ajogmf.2023.101251",
+      "title": [
+        "Omega-3 fatty acid supply in pregnancy for risk reduction of preterm and early preterm birth"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100012324",
+          "name": "University Hospitals",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100012324",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100003042",
+          "name": "Else Kröner-Fresenius-Stiftung",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100003042",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100005722",
+          "name": "Ludwig-Maximilians-Universität München",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100005722",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2024-02-01T00:00:00Z",
+            "timestamp": 1706745600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2024-02-01T00:00:00Z",
+            "timestamp": 1706745600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                4,
+                3
+              ]
+            ],
+            "date-time": "2024-04-03T00:00:00Z",
+            "timestamp": 1712102400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 62,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fj.ajogmf.2023.101251%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-28T22:58:27.075736+00:00",
+      "sha256": "27ed77e0b510256d97a0b4188570d027ec5ff4964336469f3573ea51776c975b"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1016%2Fj.ajogmf.2023.101251",
+      "retrieved_at": "2026-11-28T22:58:27.688806+00:00",
+      "sha256": "4802e32104ccea68bbd17d46537f47864082ef1da89905a93d3833268b8c2610"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

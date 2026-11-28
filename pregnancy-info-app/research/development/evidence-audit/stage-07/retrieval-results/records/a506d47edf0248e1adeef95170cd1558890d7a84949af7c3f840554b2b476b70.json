@@ -1,0 +1,131 @@
+{
+  "key": "pmid:35399341",
+  "record_ids": [
+    "S130"
+  ],
+  "retrieved_at": "2026-11-28T22:36:52.282738+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "35399341",
+      "title": "Positive perception and efficacy of compression stockings for prevention of lower limb edema in pregnant women.",
+      "ids": {
+        "pubmed": "35399341",
+        "pmc": "PMC8958436",
+        "doi": "10.1590/1677-5449.210101",
+        "pii": "jvbAO20210101"
+      },
+      "publication_types": [
+        "Journal Article"
+      ],
+      "grants": [],
+      "coi_statement": "Conflicts of interest: No conflicts of interest declared concerning the publication of this article.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Universidade Estadual Paulista \"Júlio de Mesquita Filho\" - UNESP, Botucatu, SP, Brasil.",
+        "Universidade Estadual Paulista \"Júlio de Mesquita Filho\" - UNESP, Botucatu, SP, Brasil.",
+        "Universidade Estadual Paulista \"Júlio de Mesquita Filho\" - UNESP, Botucatu, SP, Brasil.",
+        "Universidade Estadual Paulista \"Júlio de Mesquita Filho\" - UNESP, Botucatu, SP, Brasil."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1590/1677-5449.210101",
+      "title": [
+        "Percepção positiva e eficácia das meias de compressão na prevenção de edema em membros inferiores de gestantes"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2022-01-01T00:00:00Z",
+            "timestamp": 1640995200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2022-01-01T00:00:00Z",
+            "timestamp": 1640995200000
+          },
+          "content-version": "am",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2022-01-01T00:00:00Z",
+            "timestamp": 1640995200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2022
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC8958436",
+      "disclosure_section_candidates": [],
+      "license_candidates": [
+        {},
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35253295%2C39549917%2C11375230%2C29046273%2C1307234%2C25523279%2C11275030%2C15051552%2C25414888%2C39343171%2C31937153%2C40212279%2C26215715%2C41365815%2C22174426%2C23682615%2C43048788%2C38779373%2C35983466%2C27386466%2C30095630%2C42181655%2C34564840%2C30601234%2C28188151%2C42429937%2C40852404%2C26477632%2C35399341%2C41612579%2C26018758%2C42603043%2C23117270%2C29396468%2C42008245%2C12655910%2C19147637%2C15994688%2C17079762%2C41421601%2C19935025%2C23631579%2C18519992%2C19701034%2C36876161%2C42634996%2C28492048%2C35965909%2C9820259%2C24901279%2C26836801%2C38897685%2C29683911%2C42219800%2C39242994%2C41237450%2C40011016%2C29673874%2C41856159%2C38387036%2C23633020%2C37266593%2C35426735%2C25895506%2C27066123%2C34383792%2C35136878%2C8289849%2C32466864%2C16122896%2C38862966%2C41550351%2C26162104%2C25133362%2C23808916%2C39587534%2C37675058%2C24646819%2C30878323%2C32034969%2C37068907%2C41083953%2C36934466%2C40018828%2C25443629%2C27884128%2C41224804%2C41988841%2C34038632%2C35726558%2C27221288%2C38754454%2C40603555%2C31367035%2C33214530%2C40706055%2C32087126%2C40699587%2C37019542%2C40252729&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:42.184031+00:00",
+      "sha256": "411a7eb7594b8e4672b994cac56dc67c1c6fe73a68eb653518e03dd556a89466"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1590%2F1677-5449.210101",
+      "retrieved_at": "2026-11-28T22:36:52.894742+00:00",
+      "sha256": "36304804e87a344903574ae8c9e3b3abea817679f083167d35a2f9c960b39bda"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8958436/fullTextXML",
+      "retrieved_at": "2026-11-28T22:37:07.438591+00:00",
+      "sha256": "3fc829d853356d5fe00ba27f26d83f01aefb04a7c767863525dad68f5f99552c"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

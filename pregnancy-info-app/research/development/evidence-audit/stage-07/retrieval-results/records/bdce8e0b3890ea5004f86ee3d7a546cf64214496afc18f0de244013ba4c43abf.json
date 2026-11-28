@@ -1,0 +1,125 @@
+{
+  "key": "pmid:38886787",
+  "record_ids": [
+    "TH2-001"
+  ],
+  "retrieved_at": "2026-11-28T21:33:09.138140+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "38886787",
+      "title": "Understanding maternal Ethnomedical Folklore in Central Uganda: a cross-sectional study of herbal remedies for managing Postpartum hemorrhage, inducing uterine contractions and abortion in Najjembe sub-county, Buikwe district.",
+      "ids": {
+        "pubmed": "38886787",
+        "pmc": "PMC11181598",
+        "doi": "10.1186/s12905-024-03205-w",
+        "pii": "10.1186/s12905-024-03205-w"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "grants": [],
+      "coi_statement": "The authors declare no competing interests.",
+      "integrity_links": [],
+      "registry_candidates": [],
+      "affiliations": [
+        "Department of Plant Sciences, Microbiology, and Biotechnology, College of Natural Sciences, Makerere University, Kampala, Uganda. alice2nabatanzi@gmail.com.",
+        "Department of Medical Microbiology, Faculty of Health Sciences, Habib Medical School, Islamic University, Mbale, Uganda.",
+        "Department of Pharmacy, College of Health Sciences, Makerere University, Kampala, Uganda.",
+        "Department of Plant Sciences, Microbiology, and Biotechnology, College of Natural Sciences, Makerere University, Kampala, Uganda."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1186/s12905-024-03205-w",
+      "title": [
+        "Understanding maternal Ethnomedical Folklore in Central Uganda: a cross-sectional study of herbal remedies for managing Postpartum hemorrhage, inducing uterine contractions and abortion in Najjembe sub-county, Buikwe district"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {
+        "has-preprint": [
+          {
+            "id-type": "doi",
+            "id": "10.21203/rs.3.rs-3943357/v1",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                6,
+                17
+              ]
+            ],
+            "date-time": "2024-06-17T00:00:00Z",
+            "timestamp": 1718582400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                6,
+                17
+              ]
+            ],
+            "date-time": "2024-06-17T00:00:00Z",
+            "timestamp": 1718582400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            6,
+            17
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC11181598",
+      "disclosure_section_candidates": [],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30636636%2C32725809%2C35815097%2C42027115%2C32412417%2C39352942%2C42808599%2C33782086%2C36866469%2C41578268%2C42491974%2C26241428%2C38636537%2C42269702%2C41736089%2C34551744%2C43052803%2C41732926%2C25660465%2C31810217%2C40269899%2C38886787%2C36959588%2C16901666%2C29624949%2C36521900%2C19367345%2C21705765%2C37082394%2C12424164%2C19919700%2C40750871%2C29661239%2C24742223%2C19248648%2C41034748%2C19135261%2C37903136%2C38379023%2C16977638%2C27018256%2C39153470%2C20047722%2C36054950%2C37659150%2C36797354%2C21569234%2C34192598%2C25449451%2C19737413%2C33450288%2C16419446%2C34429308%2C21040536%2C36332962%2C37645589%2C12342712%2C42270156%2C33119079%2C27456151%2C25116652%2C26167656%2C36927859%2C41593435%2C26182983%2C34261513%2C42158244%2C30998436%2C9313183%2C41439093%2C42958690%2C43069103%2C32581815%2C41519415%2C39515097%2C31734622%2C12186200%2C17985826%2C36409192%2C12113324%2C26551528%2C15781099%2C18310201%2C38423547%2C33791313%2C32726727%2C23132403%2C31060983%2C36189713%2C35038990%2C34949629%2C29524774%2C9037932%2C36069564%2C32524605%2C8844924%2C29973241%2C39293822%2C36813231%2C22706624&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:38.313946+00:00",
+      "sha256": "89db8e74dfd375efd9331cc460eeb2572f8456f8f3c9baab488973362a0b932f"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1186%2Fs12905-024-03205-w",
+      "retrieved_at": "2026-11-28T21:33:09.772103+00:00",
+      "sha256": "ca12846c24c72e2c61de6ac7e710d5bf519b68b8bc7f664c6f18f1c5255f0448"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11181598/fullTextXML",
+      "retrieved_at": "2026-11-28T21:33:50.893345+00:00",
+      "sha256": "b02eb04068dadee36e5d9d618247831c7cce305cc65f31a09fbf09cb32bf69f3"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}

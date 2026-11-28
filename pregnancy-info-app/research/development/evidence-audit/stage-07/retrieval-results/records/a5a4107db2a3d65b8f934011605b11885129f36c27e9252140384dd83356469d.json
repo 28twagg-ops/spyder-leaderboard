@@ -1,0 +1,107 @@
+{
+  "key": "pmid:29279326",
+  "record_ids": [
+    "P7-41"
+  ],
+  "retrieved_at": "2026-11-28T20:38:14.355766+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "pubmed": {
+      "pmid": "29279326",
+      "title": "Lactobacillus reuteri to Treat Infant Colic: A Meta-analysis.",
+      "ids": {
+        "pubmed": "29279326",
+        "doi": "10.1542/peds.2017-1811",
+        "pii": "peds.2017-1811"
+      },
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "grants": [],
+      "coi_statement": "POTENTIAL CONFLICT OF INTEREST: Dr Sung reports personal fees from Mead Johnson Nutrition outside the submitted work; Dr Tancredi reports personal fees from Pfizer Consumer Healthcare outside the submitted work; Dr Cabana reports personal fees from BioGaia outside the submitted work; Dr Szajewska reports personal fees from BioGaia outside the submitted work; and Dr Dupont reports on the following outside the submitted work: Nutricia Research’s Scientific Advisory Board, Nestle Health Science Scientific Advisory Board, Sodilac Consulting, and Novalac clinical trials. Dr Savino reports the following outside the submitted work: received fees for scientific consultancy from Nestlé Italia (Assago, Milan), HiPP GmbH & Company Vertrieb KG (Germany), and Danone Trading BV (Amsterdam); he receives royalties from Springer for the book Nutrizione Parenterale in Pediatria and declares that the book does not cover any interventions investigated in the article and is outside the submitted work; he has received travel grants, accommodations, and meeting expenses from Cana Pharmaceutical Laboratories (Iraklio, Attica), Radiotelevisione Italiana (Rome), Nestlé Italy, and Nestlé France; he has received personal fees from Mead Johnson Nutrition Italy, Cana Laboratories (Thessaloniki, Greece), Nutricia (part of Groupe Danone; Dubai, United Arab Emirates, and Kuwait); HiPP GmbH & Company Vertrieb KG (Germany), and Menarini Farmaceutica Internazionale (Firenze); and he declares that none of these companies had any input or involvement in any aspect of the manuscript conducted by him or have a real or vested interest in the findings of the article. Dr Indrio reports, outside of the submitted work, being a consultant for BioGaia for an educational program for its Web site and being a speaker for the bureaus for the Nestle Nutrition Institute, Abbot Danone, and BioGaia at scientific events and lectures; and the other authors have indicated they have no potential conflicts of interest to disclose.",
+      "integrity_links": [
+        {
+          "type": "CommentIn",
+          "pmid": "29279327",
+          "source": "Pediatrics. 2018 Jan;141(1):e20173445. doi: 10.1542/peds.2017-3445."
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "30798794",
+          "source": "Ann Emerg Med. 2019 Mar;73(3):272-273. doi: 10.1016/j.annemergmed.2018.09.016."
+        }
+      ],
+      "registry_candidates": [],
+      "affiliations": [
+        "Murdoch Children's Research Institute, The Royal Children's Hospital, and the University of Melbourne, Melbourne, Victoria, Australia; valerie.sung@rch.org.au.",
+        "Department of Mathematics, Duquesne University, Pittsburgh, Pennsylvania.",
+        "University of Pittsburgh Medical Center St. Margaret's Hospital, Pittsburgh, Pennsylvania.",
+        "Department of Pediatrics, Epidemiology and Biostatistics, School of Medicine, University of California, San Francisco, San Francisco, California.",
+        "University of Toronto and The Hospital for Sick Children, Toronto, Ontario, Canada.",
+        "University of Toronto and The Hospital for Sick Children, Toronto, Ontario, Canada.",
+        "Ospendale Infantile Regina Margherita, Citta della Salute e della Scienza di Torino, Torino, Italy.",
+        "Department of Paediatrics, The Medical University of Warsaw, Warsaw, Poland.",
+        "Department of Neonatology, Nepean Hospital and Sydney Medical School Nepean, University of Sydney, Sydney, New South Wales, Australia.",
+        "Department of Pediatric Gastroenterology, Paris Descartes University and Necker-Enfants Malades Hospital, Paris, France.",
+        "Department of Pediatrics, University of Bari, Bari, Italy.",
+        "Bacteriology Unit, National Institute for Health and Welfare, Helsinki, Finland.",
+        "Department of Pediatrics and Adolescent Medicine, Turku University Hospital, Turku, Finland; and.",
+        "Department of Pediatrics, University of California Davis Health System, Sacramento, California."
+      ]
+    },
+    "crossref": {
+      "DOI": "10.1542/peds.2017-1811",
+      "title": [
+        "<i>Lactobacillus reuteri</i>\n                    to Treat Infant Colic: A Meta-analysis"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {
+        "has-review": [
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.732370060.793562115",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.732370060.793550152",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30005170%2C34383914%2C27225316%2C30696573%2C37080296%2C26165398%2C26921136%2C29945711%2C38471724%2C37490086%2C32023372%2C30528218%2C40665107%2C38236281%2C36936217%2C26813209%2C41204244%2C28276151%2C40334982%2C29260226%2C40535465%2C27444208%2C20091317%2C24690625%2C28940481%2C32102827%2C30269876%2C33315632%2C33294117%2C26840133%2C40792481%2C36440058%2C29439395%2C28657417%2C42371637%2C42773841%2C11165579%2C38592388%2C19054529%2C42660286%2C41207796%2C16616557%2C12481955%2C40898607%2C11843784%2C29355951%2C42500177%2C38298660%2C39214380%2C21529757%2C16521674%2C20207239%2C40509803%2C14995919%2C26365330%2C8008533%2C23158465%2C33874955%2C33990364%2C21121927%2C36717966%2C11159288%2C34555257%2C19691620%2C22365343%2C26044853%2C34617008%2C28158597%2C37119443%2C24947281%2C31856928%2C19808634%2C27631535%2C12396997%2C33227646%2C26165396%2C34578873%2C42494300%2C23083673%2C29415330%2C24522442%2C41494781%2C27935767%2C37844331%2C43012372%2C35871956%2C18458209%2C34962672%2C28324081%2C1677062%2C38197817%2C38447676%2C30659070%2C34308309%2C42848825%2C24642205%2C29800212%2C33040570%2C29279326%2C27809380&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-28T20:12:29.290717+00:00",
+      "sha256": "4d070c0ddf74ed3878091d7e5282f313c49d0dfdf5c87573b8414252d8d272cc"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1542%2Fpeds.2017-1811",
+      "retrieved_at": "2026-11-28T20:38:14.973604+00:00",
+      "sha256": "2286acf3c0eb869669e8a9e4bbf7d5b375e024e798b942050518d52b64d1b267"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
+  "clinical_review": false,
+  "publish": false,
+  "automation_allowed": false,
+  "full_appraisal": false
+}
