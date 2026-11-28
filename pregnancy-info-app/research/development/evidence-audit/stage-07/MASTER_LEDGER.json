@@ -20,8 +20,8 @@
     "hold_entries": 18,
     "exceptions": [],
     "full_external_appraisals": 0,
-    "partial_external_audit_records": 1324,
-    "pending_without_new_external_audit": 113,
+    "partial_external_audit_records": 1340,
+    "pending_without_new_external_audit": 97,
     "uncounted_integrity_holds_rechecked": 4,
     "archive_dispositions_complete": 1437,
     "archive_dispositions_pending": 0,
@@ -76,12 +76,13 @@
     "traditional_inventory_partial_checks": 111,
     "international_inventory_partial_checks": 201,
     "additional_version_holds": 2,
-    "additional_indexed_identity_or_source_checks_since_batch_28": 557,
+    "additional_indexed_identity_or_source_checks_since_batch_28": 573,
     "inherited_source_linkage_records": 47,
-    "direct_partial_external_records": 1277,
+    "direct_partial_external_records": 1293,
     "additional_retraction_exclusions_batch_44": 1,
     "media_identity_checks_batches_46_47": 40,
-    "media_identity_checks_batches_52_53": 45
+    "media_identity_checks_batches_52_53": 45,
+    "media_identity_checks_batch_55": 8
   },
   "manifest": [
     {
@@ -6736,7 +6737,7 @@
       "candidates": [],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -6744,7 +6745,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "55"
     },
     {
       "id": "COMP03",
@@ -8792,7 +8794,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -8800,7 +8802,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "55"
     },
     {
       "id": "H046",
@@ -10311,7 +10314,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -10321,7 +10324,8 @@
       "identity_group": null,
       "cohort_family_candidates": [
         "LEAP"
-      ]
+      ],
+      "audit_batch": "55"
     },
     {
       "id": "PED-OMWANA",
@@ -10821,7 +10825,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -10831,7 +10835,8 @@
       "identity_group": null,
       "cohort_family_candidates": [
         "Fertility retraction chain"
-      ]
+      ],
+      "audit_batch": "55"
     },
     {
       "id": "PED-MATISSE",
@@ -15732,7 +15737,7 @@
       "candidates": [],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -15740,7 +15745,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "55"
     },
     {
       "id": "P5-23",
@@ -18440,7 +18446,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -18448,7 +18454,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "55"
     },
     {
       "id": "P7-28",
@@ -19208,7 +19215,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -19216,7 +19223,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "55"
     },
     {
       "id": "P7-57",
@@ -19619,7 +19627,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -19627,7 +19635,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "55"
     },
     {
       "id": "P9-G04",
@@ -26432,7 +26441,7 @@
       "file": 13,
       "index": 43,
       "url": "https://parentingscience.com/infant-sleep-aid/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26440,7 +26449,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "55"
     },
     {
       "id": "MED3-045",
@@ -26448,7 +26458,7 @@
       "file": 13,
       "index": 44,
       "url": "https://parentingscience.com/attachment-parenting/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26456,7 +26466,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "55"
     },
     {
       "id": "MED3-046",
@@ -26464,7 +26475,7 @@
       "file": 13,
       "index": 45,
       "url": "https://parentingscience.com/newborn-feeding-schedule/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26472,7 +26483,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "55"
     },
     {
       "id": "MED3-047",
@@ -26480,7 +26492,7 @@
       "file": 13,
       "index": 46,
       "url": "https://parentingscience.com/baby-sleep-patterns/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26488,7 +26500,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "55"
     },
     {
       "id": "MED3-048",
@@ -26496,7 +26509,7 @@
       "file": 13,
       "index": 47,
       "url": "https://parentingscience.com/ferber-method/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26504,7 +26517,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "55"
     },
     {
       "id": "MED3-049",
@@ -26512,7 +26526,7 @@
       "file": 13,
       "index": 48,
       "url": "https://parentingscience.com/infant-sleep-training/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26520,7 +26534,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "55"
     },
     {
       "id": "MED3-050",
@@ -26885,7 +26900,7 @@
       "file": 13,
       "index": 70,
       "url": "https://bornathomefilm.com/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26893,7 +26908,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "55"
     },
     {
       "id": "MED3-072",
@@ -27037,7 +27053,7 @@
       "file": 13,
       "index": 79,
       "url": "https://www.emjreviews.com/en-us/amj/reproductive-health/podcasts/pollution-pregnancy-and-paediatrics/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27045,7 +27061,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "55"
     },
     {
       "id": "MED3-081",
@@ -33365,6 +33382,12 @@
       "scope": "Indexed identities and limited design/disclosure notes; dependent duplicate publication links",
       "commit": "e4a28a7ad8fcdb9c3cea8c6b01ca95b3b69826a4",
       "file": "BATCH_54_REMAINING_INDEXED_IDENTITIES.json"
+    },
+    {
+      "batch": "55",
+      "scope": "Media and guidance provenance, commercial funding context and correction record; no holds lifted",
+      "commit": "764de912e10aaa789bf61e79987808dc24e2e9b3",
+      "file": "BATCH_55_MEDIA_AND_GUIDANCE_IDENTITIES.json"
     }
   ],
   "next_batches": {
