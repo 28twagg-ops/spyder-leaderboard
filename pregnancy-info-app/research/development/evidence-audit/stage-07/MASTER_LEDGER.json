@@ -11869,7 +11869,7 @@
       "identity_group": null,
       "cohort_family_candidates": [],
       "audit_batch": "42",
-      "deep_appraisal_batch": "63",
+      "deep_appraisal_batch": "71",
       "deep_appraisal_status": "in_progress"
     },
     {
@@ -15308,7 +15308,7 @@
       "identity_group": null,
       "cohort_family_candidates": [],
       "audit_batch": "42",
-      "deep_appraisal_batch": "63",
+      "deep_appraisal_batch": "71",
       "deep_appraisal_status": "in_progress"
     },
     {
@@ -33773,6 +33773,12 @@
       "scope": "Completion-first: two original FDA regulatory communications appraised in all applicable dimensions; no clinical release.",
       "commit": "d1ee19db15064517881b5e6e8944776794a57441",
       "file": "BATCH_70_REGULATORY_SOURCE_CLOSURE.json"
+    },
+    {
+      "batch": "71",
+      "scope": "Completion-first gap work: CDC source version and reference reconciliation; FDA closure verification and five unresolved access retries.",
+      "commit": "a7d3182743bd79edda9c981acf1c434a2f3e12ed",
+      "file": "BATCH_71_COMPLETION_FIRST_SOURCE_RECHECK.json"
     }
   ],
   "next_batches": {
