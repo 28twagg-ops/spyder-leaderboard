@@ -1,0 +1,127 @@
+{
+  "batch": "58",
+  "date": "2026-11-28",
+  "scope": "Indexed and publisher source identity, commercial disclosures and alternate media locators; no full appraisal, no clinical or rights clearance.",
+  "records": [
+    {
+      "id": "P2-12",
+      "archived_url": "https://www.bmj.com/content/352/bmj.i974",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/26956579/",
+      "note": "Hydrolysed formula allergy/autoimmune disease systematic review commissioned by UK Food Standards Agency; reported lack of support for specific FDA eczema claim and earlier review conclusion; distinguish allergy prevention from treatment of diagnosed allergy.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P3-04",
+      "archived_url": "https://eurekabiomedical.com/index.php/EHI/article/view/124",
+      "verified_locator": "https://www.eurekabiomedical.com/index.php/EHI/article/view/124",
+      "note": "Indonesian journal topical virgin coconut oil striae gravidarum prevention/severity randomized trial; verify allocation, blinding, measurement, funding and independent replication before efficacy claims.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P4-09",
+      "archived_url": "https://doi.org/10.1096/fj.202101217R",
+      "verified_locator": "https://faseb.onlinelibrary.wiley.com/doi/full/10.1096/fj.202101217R",
+      "note": "Cornell controlled feeding trial seven-year sustained attention follow-up; dependent cohort; NICHD traineeship and Egg Nutrition Center Young Investigator Research Award disclosed for author CLB. Award is a commercial-interest flag, not proof of biased result; trial sponsor role unresolved.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P4-23",
+      "archived_url": "https://www.healthychildren.org/english/ages-stages/gradeschool/school/pages/7-myths-facts-bilingual-children-learning-language.aspx",
+      "verified_locator": "https://www.healthychildren.org/english/ages-stages/gradeschool/school/pages/7-myths-facts-bilingual-children-learning-language.aspx",
+      "note": "AAP consumer guidance page currently titled Young Children Learning Multiple Languages: Parent FAQs; not primary developmental evidence.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P5-07",
+      "archived_url": "https://research.birmingham.ac.uk/en/publications/calcium-supplementation-for-prevention-of-pre-eclampsia-a-systema/",
+      "verified_locator": "https://research.birmingham.ac.uk/en/publications/calcium-supplementation-for-prevention-of-pre-eclampsia-a-systema/",
+      "note": "University repository identifies DOI 10.1016/S3050-5038(26)00191-3; exact same publication as DR003 in batch 57, not independent review.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-57",
+      "archived_url": "https://publications.aap.org/pediatrics/article-abstract/149/2/e2021055554/184545",
+      "verified_locator": "https://publications.aap.org/pediatrics/article/149/2/e2021055554/184545/",
+      "note": "AAP clinical report on infectious risks in alternative perinatal practices; distinguishes water immersion in first-stage labour from delivery, and discusses vaginal seeding, lotus birth and placentophagy; not an RCT; retain all clinical safety holds.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-083",
+      "archived_url": "https://www.youtube.com/watch?v=yVGImDt08l4",
+      "verified_locator": "https://www.c-possible.net/mediatheque/polluants-sommes-nous-tous-exposes-30-minutes-sante",
+      "note": "Third-party resource catalog explicitly references archived YouTube ID yVGImDt08l4, titled Polluants: sommes-nous tous exposés?; video itself and transcript not verified; no reuse approval.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-B02-016",
+      "archived_url": "https://www.epsjv.fiocruz.br/podcast/agosto-dourado-voce-sabia-que-a-amamentacao-reduz-o-risco-de-alguns-tipos-de-cancer",
+      "verified_locator": "https://www.epsjv.fiocruz.br/node/9800",
+      "note": "Fiocruz same-title alternate institutional page on breastfeeding and cancer; published advocacy/interview context located, exact archived audio and claim verification still pending.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-B02-024",
+      "archived_url": "https://www.crumii.com/categories/srhrandowomensmedical/321",
+      "verified_locator": "https://www.crumii.com/categories/srhrandowomensmedical/321",
+      "note": "Japanese Crumii edited interview dated 2026-05-14, based on an original YouTube discussion; personal and professional experiences, not independent clinical evidence. Translation, book interests, underlying claims and media rights unresolved.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-B02-028",
+      "archived_url": "https://www.europe1.fr/emissions/sage-meuf-le-podcast-maternite-qui-vous-accompagne-pendant-votre-grossesse-et-apres-laccouchement/est-ce-vraiment-mieux-dallaiter-mon-bebe-69379",
+      "verified_locator": "https://www.europe1.fr/emissions/sage-meuf-le-podcast-maternite-qui-vous-accompagne-pendant-votre-grossesse-et-apres-laccouchement/est-ce-vraiment-mieux-dallaiter-mon-bebe-69379",
+      "note": "Europe 1 Studio Sage-Meuf breastfeeding episode, 2022-10-03. Page discloses Carrefour support for French midwives' college through per-listen donations, guest lactation book authorship. Sponsor editorial influence not established; transcript and rights pending.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-B02-035",
+      "archived_url": "https://afro.who.int/countries/cameroon/news/when-science-protects-most-vulnerable-interview-professor-anne-esther-njom-nlend-cameroon",
+      "verified_locator": "https://www.afro.who.int/pt/node/23008?form=FUNKUKTZPCK",
+      "note": "WHO Africa Cameroon interview with paediatrician Anne Esther Njom Nlend; same-title alternate WHO regional page, public-health communication not independent study.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-B02-038",
+      "archived_url": "https://afro.who.int/countries/central-african-republic/news/regina-patricia-pepa-midwife-taking-challenges-help-women-central-african-republic",
+      "verified_locator": "https://www.afro.who.int/fr/countries/central-african-republic/news/regina-patricia-pepa-au-plus-pres-de-la-vie-malgre-les-defis",
+      "note": "WHO Africa Central African Republic midwife feature; parallel French/English institutional story, not comparative outcome evidence; rights and claim tracing pending.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    }
+  ]
+}
