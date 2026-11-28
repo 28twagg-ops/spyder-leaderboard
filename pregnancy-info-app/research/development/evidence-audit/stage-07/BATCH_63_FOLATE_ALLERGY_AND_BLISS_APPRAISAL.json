@@ -1,0 +1,430 @@
+{
+  "batch": "63",
+  "date": "2026-11-28",
+  "scope": "Original publisher, abstract and institutional guidance cross-checks. Source access level and unresolved dimensions explicit. Duplicate records are not independent studies.",
+  "records": [
+    {
+      "id": "P5-02",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/1677062/",
+        "https://www.sciencedirect.com/science/article/pii/014067369190133A"
+      ],
+      "dimensions": {
+        "identity_version": "MRC Vitamin Study, Lancet 1991, seven countries, factorial randomized double-blind prevention trial.",
+        "cohort_overlap": "1817 randomized; 1195 pregnancies with known NTD outcome. Review membership candidate for CD007950; do not add pooled counts.",
+        "funding_in_kind": "MRC study group named; full financial and in-kind acknowledgements not inspected.",
+        "commercial_interests": "Historical disclosures not fully retrieved.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "Recurrence-risk population; outcome ascertainment restricted to informative pregnancies; examine reasons for missing outcomes and stopping rule before formal RoB2.",
+        "retraction_correction": "No complete correction/retraction search yet.",
+        "contradictory_outcomes": "6 affected pregnancies in folic-acid groups vs 21 in groups without folic acid; RR 0.28 (95% CI 0.12–0.71). Not a universal absolute risk estimate.",
+        "clinical_safety": "High-risk recurrence prevention is not average-risk dosing evidence; avoid automated high-dose recommendations.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "EV-ART-002."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "S085",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/26662928/",
+        "https://www.cochrane.org/evidence/CD007950_suplementos-de-acido-folico-antes-da-concepcao-e-no-inicio-da-gravidez-ate-12-semanas-para-prevencao",
+        "https://pubmed.ncbi.nlm.nih.gov/20927767/"
+      ],
+      "dimensions": {
+        "identity_version": "2015 Cochrane CD007950 update; two inventory aliases, earlier 2010 version not independent.",
+        "cohort_overlap": "Five studies and 6708 births with relevant outcome information. Original trial membership/overlap requires reconciliation.",
+        "funding_in_kind": "Review funding and original trial funding unresolved.",
+        "commercial_interests": "Unresolved.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "Search through August 2015; participant blinding reported but outcome assessor blinding unclear in all five trials; independent AMSTAR2 and trial-level appraisal pending.",
+        "retraction_correction": "Version identified; included study integrity unresolved.",
+        "contradictory_outcomes": "NTDs RR 0.31 (0.17–0.58), review-rated high-quality evidence. Does not establish superiority of alternative folate formulations or prevention of every malformation.",
+        "clinical_safety": "Evidence supports prevention around conception, not individualized dose for prior affected pregnancy.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "EV-ART-002; S085 is archive alias."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P5-01",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/26662928/",
+        "https://www.cochrane.org/evidence/CD007950_suplementos-de-acido-folico-antes-da-concepcao-e-no-inicio-da-gravidez-ate-12-semanas-para-prevencao",
+        "https://pubmed.ncbi.nlm.nih.gov/20927767/"
+      ],
+      "dimensions": {
+        "identity_version": "2015 Cochrane CD007950 update; two inventory aliases, earlier 2010 version not independent.",
+        "cohort_overlap": "Five studies and 6708 births with relevant outcome information. Original trial membership/overlap requires reconciliation.",
+        "funding_in_kind": "Review funding and original trial funding unresolved.",
+        "commercial_interests": "Unresolved.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "Search through August 2015; participant blinding reported but outcome assessor blinding unclear in all five trials; independent AMSTAR2 and trial-level appraisal pending.",
+        "retraction_correction": "Version identified; included study integrity unresolved.",
+        "contradictory_outcomes": "NTDs RR 0.31 (0.17–0.58), review-rated high-quality evidence. Does not establish superiority of alternative folate formulations or prevention of every malformation.",
+        "clinical_safety": "Evidence supports prevention around conception, not individualized dose for prior affected pregnancy.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "EV-ART-002; S085 is archive alias."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "S088",
+      "source_urls": [
+        "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication",
+        "https://pubmed.ncbi.nlm.nih.gov/37526713/"
+      ],
+      "dimensions": {
+        "identity_version": "USPSTF 2023 reaffirmation, Grade A, same recommendation in two inventory records.",
+        "cohort_overlap": "Guideline synthesis, no independent trial; evidence update not a new population.",
+        "funding_in_kind": "Public task force; evidence report support and panel disclosures not extracted individually.",
+        "commercial_interests": "Unresolved individual panel declarations.",
+        "sponsor_role": "Public recommendation; full evidence-review sponsor role unresolved.",
+        "methodological_bias": "Reaffirmation of established recommendation; assess evidence update, high-risk exclusions, and post-fortification applicability separately.",
+        "retraction_correction": "2023 statement retrieved; no exhaustive subsequent notice search.",
+        "contradictory_outcomes": "Average-risk preventive recommendation 400–800 mcg/day, beginning at least one month before conception and continuing early pregnancy; not a comparative trial of folate forms.",
+        "clinical_safety": "Prior NTD-affected pregnancy and other high-risk conditions require clinician-directed decisions.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "EV-ART-002; S088 archive alias."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P5-03",
+      "source_urls": [
+        "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication",
+        "https://pubmed.ncbi.nlm.nih.gov/37526713/"
+      ],
+      "dimensions": {
+        "identity_version": "USPSTF 2023 reaffirmation, Grade A, same recommendation in two inventory records.",
+        "cohort_overlap": "Guideline synthesis, no independent trial; evidence update not a new population.",
+        "funding_in_kind": "Public task force; evidence report support and panel disclosures not extracted individually.",
+        "commercial_interests": "Unresolved individual panel declarations.",
+        "sponsor_role": "Public recommendation; full evidence-review sponsor role unresolved.",
+        "methodological_bias": "Reaffirmation of established recommendation; assess evidence update, high-risk exclusions, and post-fortification applicability separately.",
+        "retraction_correction": "2023 statement retrieved; no exhaustive subsequent notice search.",
+        "contradictory_outcomes": "Average-risk preventive recommendation 400–800 mcg/day, beginning at least one month before conception and continuing early pregnancy; not a comparative trial of folate forms.",
+        "clinical_safety": "Prior NTD-affected pregnancy and other high-risk conditions require clinician-directed decisions.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "EV-ART-002; S088 archive alias."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P5-04",
+      "source_urls": [
+        "https://www.cdc.gov/folic-acid/data-research/mthfr/",
+        "https://www.cdc.gov/folic-acid/hcp/clinical-overview/"
+      ],
+      "dimensions": {
+        "identity_version": "Two distinct CDC educational pages, one public-facing, one clinician-facing; same evidence base, not independent trials.",
+        "cohort_overlap": "Secondary interpretation of genetic and folate research; no independent efficacy count.",
+        "funding_in_kind": "US federal public health publisher; page-specific financial declarations not available.",
+        "commercial_interests": "No individual author disclosures retrieved.",
+        "sponsor_role": "CDC authorship/communication; evidence study sponsors unresolved.",
+        "methodological_bias": "Narrative educational guidance; primary comparative clinical outcomes need separate appraisal.",
+        "retraction_correction": "Current pages retrieved; version history and primary reference corrections not exhaustively checked.",
+        "contradictory_outcomes": "Common MTHFR variants do not establish need to avoid folic acid; CDC identifies folic acid as the form with demonstrated NTD prevention. Blood folate surrogate does not establish equivalent NTD prevention by another form.",
+        "clinical_safety": "Do not equate common variants with rare metabolic disorders or automate genetic dosing.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "EV-ART-002."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "DR027",
+      "source_urls": [
+        "https://www.cdc.gov/folic-acid/data-research/mthfr/",
+        "https://www.cdc.gov/folic-acid/hcp/clinical-overview/"
+      ],
+      "dimensions": {
+        "identity_version": "Two distinct CDC educational pages, one public-facing, one clinician-facing; same evidence base, not independent trials.",
+        "cohort_overlap": "Secondary interpretation of genetic and folate research; no independent efficacy count.",
+        "funding_in_kind": "US federal public health publisher; page-specific financial declarations not available.",
+        "commercial_interests": "No individual author disclosures retrieved.",
+        "sponsor_role": "CDC authorship/communication; evidence study sponsors unresolved.",
+        "methodological_bias": "Narrative educational guidance; primary comparative clinical outcomes need separate appraisal.",
+        "retraction_correction": "Current pages retrieved; version history and primary reference corrections not exhaustively checked.",
+        "contradictory_outcomes": "Common MTHFR variants do not establish need to avoid folic acid; CDC identifies folic acid as the form with demonstrated NTD prevention. Blood folate surrogate does not establish equivalent NTD prevention by another form.",
+        "clinical_safety": "Do not equate common variants with rare metabolic disorders or automate genetic dosing.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "EV-ART-002."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "PED-LEAP",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/25705822/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4416404/",
+        "https://pubmed.ncbi.nlm.nih.gov/27464222/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202125/"
+      ],
+      "dimensions": {
+        "identity_version": "LEAP, NEJM 2015, NCT00329784; corrected publication family.",
+        "cohort_overlap": "640 randomized high-risk infants; subsequent LEAP-On and LEAP-Trio are follow-ups, EAT pooled analysis overlaps LEAP.",
+        "funding_in_kind": "NIAID and others; pooled-analysis disclosure corroborates public and charity support and reports National Peanut Board funding in wider study work; exact original trial award allocation needs original disclosure extraction.",
+        "commercial_interests": "Later pooled analysis discloses commercial relationships for investigator Lack; do not retroactively attribute all later ties to 2015 trial without original forms.",
+        "sponsor_role": "NIAID safety monitoring board noted; complete original funder roles unresolved.",
+        "methodological_bias": "Randomized open dietary intervention, high-risk infants aged 4 to under 11 months; 617 had oral challenge and 11 diagnostic algorithm. Baseline sensitization strata must be preserved; adherence and exclusions require protocol check.",
+        "retraction_correction": "2016 correction confirmed; original correction full text blocked (403), affected fields unresolved.",
+        "contradictory_outcomes": "Baseline negative skin test: allergy 13.7% avoidance vs 1.9% consumption; positive stratum 35.3% vs 10.6%. Not evidence of universal prevention or home treatment for established allergy.",
+        "clinical_safety": "Risk stratification, developmental readiness, age-appropriate texture and clinician assessment for high-risk infants; no whole nuts or DIY challenge.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "EV-ART-047; keep correction-dependent numerical use on hold."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "PED-CORRECTION",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/27464222/",
+        "https://www.nejm.org/doi/full/10.1056/NEJMx150044",
+        "https://pubmed.ncbi.nlm.nih.gov/25705822/"
+      ],
+      "dimensions": {
+        "identity_version": "NEJM correction DOI 10.1056/NEJMx150044 (2016) to LEAP.",
+        "cohort_overlap": "Correction is not new evidence or participant count.",
+        "funding_in_kind": "Not applicable to standalone correction; parent study funding assessed separately.",
+        "commercial_interests": "Parent study disclosures pending.",
+        "sponsor_role": "Not applicable to standalone correction; original sponsor role unresolved.",
+        "methodological_bias": "Not a new study; exact amended fields needed for validity review.",
+        "retraction_correction": "Notice identity verified; full notice inaccessible (403). Do not presume changes are immaterial.",
+        "contradictory_outcomes": "No independent effect estimate.",
+        "clinical_safety": "Keep affected claim and chart verification pending.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "EV-ART-047."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "PED-LEAPFOLLOW",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38804779/",
+        "https://www.nih.gov/news-events/news-releases/introducing-peanut-infancy-prevents-peanut-allergy-into-adolescence",
+        "https://www.nih.gov/news-events/nih-research-matters/providing-lasting-protection-peanut-allergy"
+      ],
+      "dimensions": {
+        "identity_version": "LEAP-Trio 2024 DOI 10.1056/EVIDoa2300311; original index inaccessible at direct open, NIH report identifies study.",
+        "cohort_overlap": "Same original randomized LEAP cohort followed into adolescence; not independent replication.",
+        "funding_in_kind": "NIAID grants UM1AI109565, UM2AI117870, U01AI178772 per NIH.",
+        "commercial_interests": "Original author forms not accessed.",
+        "sponsor_role": "NIH describes funding; original publication role declaration unresolved.",
+        "methodological_bias": "Long-term follow-up; assess differential participation, missing outcomes, post-trial exposure and diagnostic methods; NIH summary only.",
+        "retraction_correction": "Original full text and correction check unresolved.",
+        "contradictory_outcomes": "NIH reports durable reduction in peanut allergy; exact effect estimates held pending primary text.",
+        "clinical_safety": "Not evidence for treating established allergy; high-risk pathways unchanged.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "EV-ART-047."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "PED-ALLERGY",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/28054723/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5226648/",
+        "https://pubmed.ncbi.nlm.nih.gov/28065278/"
+      ],
+      "dimensions": {
+        "identity_version": "NIAID 2017 addendum guideline; multiple journal versions of same panel document.",
+        "cohort_overlap": "Guidance derived partly from LEAP; no independent trial count.",
+        "funding_in_kind": "NIAID-sponsored expert panel.",
+        "commercial_interests": "Panel disclosure section not accessible in direct PMC open.",
+        "sponsor_role": "NIAID convened stakeholders and sponsored guidance; detailed individual roles unresolved.",
+        "methodological_bias": "Three risk strata; recommendation evidence and consensus process not independently AGREE-II assessed.",
+        "retraction_correction": "Exact archived PDF and current update status unresolved; indexed guideline corroborated.",
+        "contradictory_outcomes": "Risk-stratified prevention guidance is distinct from clinical diagnosis or treatment.",
+        "clinical_safety": "Severe eczema/egg allergy warrants assessment prior to introduction; age-appropriate food forms required.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "EV-ART-047."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "PED-BLISSGROW",
+      "source_urls": [
+        "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2634362",
+        "https://pubmed.ncbi.nlm.nih.gov/28692728/",
+        "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?id=363183"
+      ],
+      "dimensions": {
+        "identity_version": "Taylor et al. 2017 DOI 10.1001/jamapediatrics.2017.1284, NZ BLISS ACTRN12612001133820.",
+        "cohort_overlap": "206 randomized mother–infant pairs; choking, zinc, iron and nutrient reports are same trial.",
+        "funding_in_kind": "Lottery Health Research, Meat & Livestock Australia, Karitane Products Society, Perpetual Trustees, NZ Federation of Women's Institutes, University of Otago; Heinz Watties in-kind support; Karitane fellowship and university scholarships.",
+        "commercial_interests": "Authors reported none; industry funding and product contributions nevertheless present.",
+        "sponsor_role": "Authors explicitly state funders had no design, conduct, data, manuscript or publication role; not independently verified.",
+        "methodological_bias": "Modified baby-led intervention with extra professional contacts; cannot blind parents; 40/206 missing 24-month BMI, imputation reported; relatively advantaged population; formal protocol comparison pending.",
+        "retraction_correction": "Full publisher text accessed; independent integrity search incomplete.",
+        "contradictory_outcomes": "BMI z score not significantly different at 12 or 24 months; no demonstrated obesity-prevention benefit; food fussiness parent-reported.",
+        "clinical_safety": "Not generalizable to unmodified baby-led weaning or infants with feeding difficulties.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "EV-ART-046."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "PED-BLISSCHOKE",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/27647715/",
+        "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2634362"
+      ],
+      "dimensions": {
+        "identity_version": "Fangupo et al. Pediatrics 2016 DOI 10.1542/peds.2016-0772.",
+        "cohort_overlap": "Same 206 BLISS pairs; no additional independent trial.",
+        "funding_in_kind": "Original abstract indexes non-US government support; companion growth report identifies industry/public/in-kind support. Paper-specific disclosures not verified.",
+        "commercial_interests": "Original paper declarations unresolved.",
+        "sponsor_role": "Original paper sponsor-role declaration unresolved; companion statement cannot substitute.",
+        "methodological_bias": "Parent reports, calendars and food records; gagging distinguished from choking; small sample for serious rare harms.",
+        "retraction_correction": "Original full paper and version review pending.",
+        "contradictory_outcomes": "35% reported at least one choking event at 6–8 months; no significant group differences; gagging differed by age. Does not establish equivalence or eliminate choking risk.",
+        "clinical_safety": "Structured choking-prevention education is part of intervention; do not recommend unrestricted BLW.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "EV-ART-046."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "I1-B03-013",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/29803269/",
+        "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?id=363183"
+      ],
+      "dimensions": {
+        "identity_version": "BLISS zinc intake/status secondary report (2018).",
+        "cohort_overlap": "Same BLISS intervention and cohort; not independent replication.",
+        "funding_in_kind": "Companion trial funding documented; paper-specific statement unresolved.",
+        "commercial_interests": "Unresolved.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "Biochemical and dietary outcomes; sample availability, analysis denominators and prespecification pending.",
+        "retraction_correction": "Full text and notices unresolved.",
+        "contradictory_outcomes": "Authors report no lower zinc intake or status with modified BLW; not proof of nutritional equivalence across all diets.",
+        "clinical_safety": "No extrapolation to unmodified BLW or high-risk infants.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "EV-ART-046 candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "I1-B03-014",
+      "source_urls": [
+        "https://bmjopen.bmj.com/content/8/6/e019036",
+        "https://pubmed.ncbi.nlm.nih.gov/29950456/"
+      ],
+      "dimensions": {
+        "identity_version": "Daniels et al. 2018 BLISS iron intake/status secondary outcomes, DOI 10.1136/bmjopen-2017-019036.",
+        "cohort_overlap": "206 randomized, 101 control and 105 BLISS; same trial; no extra independent count.",
+        "funding_in_kind": "Companion study funding documented; paper-specific disclosure extraction pending.",
+        "commercial_interests": "Unresolved.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "Prespecified secondary outcomes; 87 did not provide blood sample for reported reasons including failed draws and consent; investigate selective missingness and uncertainty.",
+        "retraction_correction": "Full integrity and protocol comparison pending.",
+        "contradictory_outcomes": "Dietary iron difference at 7 months 0.6 mg/day (−1.0 to 2.3); 12 months −0.1 (−1.6 to 1.4), neither significant; no proof of equivalence.",
+        "clinical_safety": "Ensure iron adequacy; findings limited to modified supported feeding approach.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "EV-ART-046 candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "I1-B03-016",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/29880769/"
+      ],
+      "dimensions": {
+        "identity_version": "BLISS infant food and nutrient intakes report, 2018.",
+        "cohort_overlap": "Same BLISS family; no independent study count.",
+        "funding_in_kind": "Companion trial disclosures known; original article-specific funding unresolved.",
+        "commercial_interests": "Unresolved.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "Dietary measurement and missing records need full-text review.",
+        "retraction_correction": "Unresolved.",
+        "contradictory_outcomes": "Distinct dietary intake report; no numerical claim extracted from index alone.",
+        "clinical_safety": "Do not infer all nutrient needs met.",
+        "media_trace": "Not applicable to text research/guidance appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no asset reuse approved.",
+        "article_applicability": "EV-ART-046 candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    }
+  ]
+}
