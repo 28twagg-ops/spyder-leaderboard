@@ -91,7 +91,7 @@
     "media_identity_checks_batch_60": 9,
     "preliminary_screening_attempted_records": 1437,
     "preliminary_screening_unresolved_access_records": 5,
-    "deep_appraisal_started_records": 12,
+    "deep_appraisal_started_records": 19,
     "deep_appraisal_integrity_rechecks_batch_61": 4,
     "downstream_review_leads_batch_61": 8
   },
@@ -17905,7 +17905,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "54"
+      "audit_batch": "54",
+      "deep_appraisal_batch": "62",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P7-04",
@@ -17931,7 +17933,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "57"
+      "audit_batch": "57",
+      "deep_appraisal_batch": "62",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P7-05",
@@ -17986,7 +17990,9 @@
       "disposition_batch": "02",
       "identity_group": "IDG-048",
       "cohort_family_candidates": [],
-      "audit_batch": "57"
+      "audit_batch": "57",
+      "deep_appraisal_batch": "62",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P7-07",
@@ -19181,7 +19187,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "54"
+      "audit_batch": "54",
+      "deep_appraisal_batch": "62",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P7-51",
@@ -19257,7 +19265,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "54"
+      "audit_batch": "54",
+      "deep_appraisal_batch": "62",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P7-54",
@@ -19333,7 +19343,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "55"
+      "audit_batch": "55",
+      "deep_appraisal_batch": "62",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P7-57",
@@ -19358,7 +19370,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "58"
+      "audit_batch": "58",
+      "deep_appraisal_batch": "62",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P7-58",
@@ -33561,6 +33575,12 @@
       "scope": "Deeper dimension-level evidence appraisal and downstream retraction investigation; no full appraisals or clinical approvals",
       "commit": "5a38d9b0b6f485d27ae7345562cdc34c995976a9",
       "file": "BATCH_61_DEEP_APPRAISAL_INTEGRITY_AND_OUTCOMES.json"
+    },
+    {
+      "batch": "62",
+      "scope": "Traditional practices, ginger/raspberry leaf, guideline correction, vaginal seeding and placentophagy; outcome-specific safety appraisal",
+      "commit": "ef8e3f33325a7d87c4db3dfbb1c9353e85b21278",
+      "file": "BATCH_62_TRADITIONAL_PRACTICES_AND_NEONATAL_SAFETY.json"
     }
   ],
   "next_batches": {
