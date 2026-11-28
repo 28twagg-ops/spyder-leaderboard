@@ -1,0 +1,394 @@
+{
+  "batch": "66",
+  "date": "2026-11-28",
+  "scope": "External publisher/PubMed indexed checks; explicit access limits. Deeper review appraisal and downstream dependency trace; no full appraisal or release.",
+  "records": [
+    {
+      "id": "S090",
+      "source_urls": [
+        "https://doi.org/10.1002/14651858.cd008873.pub5",
+        "https://pubmed.ncbi.nlm.nih.gov/39077939/"
+      ],
+      "dimensions": {
+        "identity_version": "2024 Cochrane review, identical DOI; aliases not independent.",
+        "cohort_overlap": "Prior version 30 studies; 20 moved to awaiting classification, one excluded, one added; updated evidence set must not be pooled with previous version.",
+        "funding_in_kind": "Not retrieved.",
+        "commercial_interests": "Not retrieved.",
+        "sponsor_role": "Not retrieved.",
+        "methodological_bias": "Search December 2022, explicit trustworthiness assessment; no independent AMSTAR2 rating.",
+        "retraction_correction": "Publisher describes governance, feasibility and author-contact problems, including Asemi 2013b awaiting classification; exact DOI mapping to retracted GDM trial not assumed.",
+        "contradictory_outcomes": "GDM RR 0.53 (95% CI 0.03–8.28), preeclampsia RR 0.53 (0.21–1.33), both from one study of 165; very uncertain. Separate from dose-comparison review.",
+        "clinical_safety": "No high-dose recommendation or confident preventive claim.",
+        "media_trace": "Not applicable: text research.",
+        "visual_rights": "Not applicable: no figure reuse.",
+        "article_applicability": "Pregnancy nutrition, GDM/preeclampsia; verify exact article linkage."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P5-17",
+      "source_urls": [
+        "https://doi.org/10.1002/14651858.cd008873.pub5",
+        "https://pubmed.ncbi.nlm.nih.gov/39077939/"
+      ],
+      "dimensions": {
+        "identity_version": "2024 Cochrane review, identical DOI; aliases not independent.",
+        "cohort_overlap": "Prior version 30 studies; 20 moved to awaiting classification, one excluded, one added; updated evidence set must not be pooled with previous version.",
+        "funding_in_kind": "Not retrieved.",
+        "commercial_interests": "Not retrieved.",
+        "sponsor_role": "Not retrieved.",
+        "methodological_bias": "Search December 2022, explicit trustworthiness assessment; no independent AMSTAR2 rating.",
+        "retraction_correction": "Publisher describes governance, feasibility and author-contact problems, including Asemi 2013b awaiting classification; exact DOI mapping to retracted GDM trial not assumed.",
+        "contradictory_outcomes": "GDM RR 0.53 (95% CI 0.03–8.28), preeclampsia RR 0.53 (0.21–1.33), both from one study of 165; very uncertain. Separate from dose-comparison review.",
+        "clinical_safety": "No high-dose recommendation or confident preventive claim.",
+        "media_trace": "Not applicable: text research.",
+        "visual_rights": "Not applicable: no figure reuse.",
+        "article_applicability": "Pregnancy nutrition, GDM/preeclampsia; verify exact article linkage."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "GE002",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/43012372/",
+        "https://www.cochrane.org/evidence/CD013446_regimens-vitamin-d-supplementation-women-during-pregnancy"
+      ],
+      "dimensions": {
+        "identity_version": "2026 Cochrane CD013446 dose-regimen review; two locators for same update.",
+        "cohort_overlap": "Active-dose comparisons; not equivalent to supplement versus none; included-study integrity map pending.",
+        "funding_in_kind": "Not retrieved.",
+        "commercial_interests": "Not retrieved.",
+        "sponsor_role": "Not retrieved.",
+        "methodological_bias": "April 2026 search; authors' certainty ratings only; inspect trustworthiness screening and individual trial membership.",
+        "retraction_correction": "No clearance of included trials; original P5-18 hold preserved.",
+        "contradictory_outcomes": "At least 601 vs at most 600 IU/day: GDM RR .54 (.34–.86), 5 studies 1846; at least 4000 vs lower: GDM RR .86 (.55–1.35), 5 studies 2420; preeclampsia RR .90 (.65–1.25). Different contrasts cannot establish linear dose response.",
+        "clinical_safety": "Uncertain adverse effects; no individualized dose automation.",
+        "media_trace": "Not applicable: text research.",
+        "visual_rights": "Not applicable: no figure reuse.",
+        "article_applicability": "Vitamin D content, preserve specific hold."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P5-18",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/43012372/",
+        "https://www.cochrane.org/evidence/CD013446_regimens-vitamin-d-supplementation-women-during-pregnancy"
+      ],
+      "dimensions": {
+        "identity_version": "2026 Cochrane CD013446 dose-regimen review; two locators for same update.",
+        "cohort_overlap": "Active-dose comparisons; not equivalent to supplement versus none; included-study integrity map pending.",
+        "funding_in_kind": "Not retrieved.",
+        "commercial_interests": "Not retrieved.",
+        "sponsor_role": "Not retrieved.",
+        "methodological_bias": "April 2026 search; authors' certainty ratings only; inspect trustworthiness screening and individual trial membership.",
+        "retraction_correction": "No clearance of included trials; original P5-18 hold preserved.",
+        "contradictory_outcomes": "At least 601 vs at most 600 IU/day: GDM RR .54 (.34–.86), 5 studies 1846; at least 4000 vs lower: GDM RR .86 (.55–1.35), 5 studies 2420; preeclampsia RR .90 (.65–1.25). Different contrasts cannot establish linear dose response.",
+        "clinical_safety": "Uncertain adverse effects; no individualized dose automation.",
+        "media_trace": "Not applicable: text research.",
+        "visual_rights": "Not applicable: no figure reuse.",
+        "article_applicability": "Vitamin D content, preserve specific hold."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "S095",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38447676/",
+        "https://www.sciencedirect.com/science/article/pii/S258993332400048X",
+        "https://research.monash.edu/en/publications/the-effects-of-probiotics-administration-during-pregnancy-on-pree/"
+      ],
+      "dimensions": {
+        "identity_version": "McDougall et al. 2024, DOI 10.1016/j.ajogmf.2024.101322; PII and indexed publication linked, pre-proof not independent.",
+        "cohort_overlap": "11 trials for preeclampsia, 18 preterm birth; outcome-specific denominators; overlap with prevention Cochrane review candidate, membership not verified.",
+        "funding_in_kind": "J.P.V. NHMRC Investigator Grant GNT1194248; full funding extraction unresolved.",
+        "commercial_interests": "Publisher snippet reports no author COI; not independent verification.",
+        "sponsor_role": "Not retrieved.",
+        "methodological_bias": "Registered CRD42023421613; low certainty for reported outcomes; strain and population heterogeneity; full review appraisal pending.",
+        "retraction_correction": "Retraction dependency membership and sensitivity analyses not verified; do not infer inclusion from citation.",
+        "contradictory_outcomes": "Preeclampsia RR 1.14 (.84–1.53), 2401 women; preterm birth RR .93 (.66–1.30), 4016 women. Contrasts with 2021 Cochrane PE signal, does not exclude meaningful harm.",
+        "clinical_safety": "No routine prevention recommendation.",
+        "media_trace": "Not applicable: text research.",
+        "visual_rights": "Not applicable: no figure reuse.",
+        "article_applicability": "EV-ART-009 candidate, verify linkage."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "R019",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38447676/",
+        "https://www.sciencedirect.com/science/article/pii/S258993332400048X",
+        "https://research.monash.edu/en/publications/the-effects-of-probiotics-administration-during-pregnancy-on-pree/"
+      ],
+      "dimensions": {
+        "identity_version": "McDougall et al. 2024, DOI 10.1016/j.ajogmf.2024.101322; PII and indexed publication linked, pre-proof not independent.",
+        "cohort_overlap": "11 trials for preeclampsia, 18 preterm birth; outcome-specific denominators; overlap with prevention Cochrane review candidate, membership not verified.",
+        "funding_in_kind": "J.P.V. NHMRC Investigator Grant GNT1194248; full funding extraction unresolved.",
+        "commercial_interests": "Publisher snippet reports no author COI; not independent verification.",
+        "sponsor_role": "Not retrieved.",
+        "methodological_bias": "Registered CRD42023421613; low certainty for reported outcomes; strain and population heterogeneity; full review appraisal pending.",
+        "retraction_correction": "Retraction dependency membership and sensitivity analyses not verified; do not infer inclusion from citation.",
+        "contradictory_outcomes": "Preeclampsia RR 1.14 (.84–1.53), 2401 women; preterm birth RR .93 (.66–1.30), 4016 women. Contrasts with 2021 Cochrane PE signal, does not exclude meaningful harm.",
+        "clinical_safety": "No routine prevention recommendation.",
+        "media_trace": "Not applicable: text research.",
+        "visual_rights": "Not applicable: no figure reuse.",
+        "article_applicability": "EV-ART-009 candidate, verify linkage."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P5-12",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38447676/",
+        "https://www.sciencedirect.com/science/article/pii/S258993332400048X",
+        "https://research.monash.edu/en/publications/the-effects-of-probiotics-administration-during-pregnancy-on-pree/"
+      ],
+      "dimensions": {
+        "identity_version": "McDougall et al. 2024, DOI 10.1016/j.ajogmf.2024.101322; PII and indexed publication linked, pre-proof not independent.",
+        "cohort_overlap": "11 trials for preeclampsia, 18 preterm birth; outcome-specific denominators; overlap with prevention Cochrane review candidate, membership not verified.",
+        "funding_in_kind": "J.P.V. NHMRC Investigator Grant GNT1194248; full funding extraction unresolved.",
+        "commercial_interests": "Publisher snippet reports no author COI; not independent verification.",
+        "sponsor_role": "Not retrieved.",
+        "methodological_bias": "Registered CRD42023421613; low certainty for reported outcomes; strain and population heterogeneity; full review appraisal pending.",
+        "retraction_correction": "Retraction dependency membership and sensitivity analyses not verified; do not infer inclusion from citation.",
+        "contradictory_outcomes": "Preeclampsia RR 1.14 (.84–1.53), 2401 women; preterm birth RR .93 (.66–1.30), 4016 women. Contrasts with 2021 Cochrane PE signal, does not exclude meaningful harm.",
+        "clinical_safety": "No routine prevention recommendation.",
+        "media_trace": "Not applicable: text research.",
+        "visual_rights": "Not applicable: no figure reuse.",
+        "article_applicability": "EV-ART-009 candidate, verify linkage."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "H029",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/35871956/"
+      ],
+      "dimensions": {
+        "identity_version": "Systematic review of GDM prevention in overweight/obese pregnant women.",
+        "cohort_overlap": "Primary trial overlap with SPRING and other prevention reviews unresolved.",
+        "funding_in_kind": "Not retrieved.",
+        "commercial_interests": "Not retrieved.",
+        "sponsor_role": "Not retrieved.",
+        "methodological_bias": "Search through Sept 2020 regardless of language/publication status; high heterogeneity for excess weight gain (I² 91.2%); abstract only.",
+        "retraction_correction": "Included study integrity pending.",
+        "contradictory_outcomes": "GDM RR 1.03 (.81–1.30); no significant difference; not equivalence.",
+        "clinical_safety": "No blanket recommendation; distinguish prevention from treatment.",
+        "media_trace": "Not applicable: text research.",
+        "visual_rights": "Not applicable: no figure reuse.",
+        "article_applicability": "Pregnancy GDM article candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "H030",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/36530883/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9751955/"
+      ],
+      "dimensions": {
+        "identity_version": "2022 prevention systematic review, 2921 participants without diagnosed glucose disturbance.",
+        "cohort_overlap": "Overlap with Cochrane and BMI-specific reviews unresolved.",
+        "funding_in_kind": "Not retrieved; PMC direct access captcha.",
+        "commercial_interests": "Not retrieved.",
+        "sponsor_role": "Not retrieved.",
+        "methodological_bias": "Prevention population, review-level assessment incomplete.",
+        "retraction_correction": "No included-trial integrity clearance.",
+        "contradictory_outcomes": "Authors report no significant secondary outcome benefit/harm including preeclampsia; exact GDM effect and confidence interval not extracted.",
+        "clinical_safety": "No proof of absence of risk.",
+        "media_trace": "Not applicable: text research.",
+        "visual_rights": "Not applicable: no figure reuse.",
+        "article_applicability": "GDM prevention candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "DR005",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/37844331/"
+      ],
+      "dimensions": {
+        "identity_version": "2024 systematic review on probiotics and preeclampsia.",
+        "cohort_overlap": "Overlap with other pregnancy probiotic reviews not independently reconciled.",
+        "funding_in_kind": "Not retrieved.",
+        "commercial_interests": "Not extracted.",
+        "sponsor_role": "Not retrieved.",
+        "methodological_bias": "Eight databases, registries and grey literature through Feb 2022; Latin alphabet restriction; authors rate certainty very low.",
+        "retraction_correction": "Trial integrity and overlap unresolved.",
+        "contradictory_outcomes": "Very low certainty; no reliable protective claim.",
+        "clinical_safety": "Do not use as substitute for clinical preeclampsia prevention.",
+        "media_trace": "Not applicable: text research.",
+        "visual_rights": "Not applicable: no figure reuse.",
+        "article_applicability": "Pregnancy hypertension candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "CS5-014",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38236281/",
+        "https://www.preprints.org/manuscript/202309.0526"
+      ],
+      "dimensions": {
+        "identity_version": "Wu et al. 2024 DOI 10.1007/s00404-023-07346-5; preprint linked to publication, author list differs.",
+        "cohort_overlap": "15 RCTs, 1006 GDM patients; full included-trial table not retrieved. Jamilian 2019 dependency unresolved for final version.",
+        "funding_in_kind": "Not retrieved.",
+        "commercial_interests": "Not retrieved.",
+        "sponsor_role": "Not retrieved.",
+        "methodological_bias": "Search Aug 22 2023, metabolic markers primary, secondary maternal/neonatal outcomes; full methods and prespecification pending.",
+        "retraction_correction": "Do not classify as confirmed pooled retracted study until final included-study table checked. Preprint does not substitute for final article.",
+        "contradictory_outcomes": "Reported FBG MD −2.58 (−4.38 to −.79), NICU RR .60 (.40–.89); these estimates are provisional until membership/sensitivity review.",
+        "clinical_safety": "No treatment or dosing recommendation.",
+        "media_trace": "Not applicable: text research.",
+        "visual_rights": "Not applicable: no figure reuse.",
+        "article_applicability": "GDM established treatment evidence candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    }
+  ],
+  "downstream_dependencies": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11196533/",
+      "title": "Dietary supplements effect on metabolic markers in non-pharmacologically managed GDM",
+      "relationship": "Included-study table explicitly identifies IRCT201706075623N119 and Jamilian 2019 intervention arms; matches retracted publication PMID 30459099. Included in review dataset; specific pooled outcome participation/sensitivity pending.",
+      "access_scope": "Search-indexed table or reference text; direct PMC access returned captcha for selected records. Not verified full outcome-level contribution.",
+      "action": "Hold affected estimates until exact source and reanalysis verified. Do not add as independent studies or new inventory records.",
+      "publish": false
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8308478/",
+      "title": "Dietary supplements on oxidative stress in pregnant women with GDM: network meta-analysis",
+      "relationship": "Included-study table labels Jamilian 2018, three arms (30/29/28), same intervention as PMID 30459099; year label likely online publication. Exact reference confirmation and outcome-level pooling pending; strong match, not fully verified exact DOI.",
+      "access_scope": "Search-indexed table or reference text; direct PMC access returned captcha for selected records. Not verified full outcome-level contribution.",
+      "action": "Hold affected estimates until exact source and reanalysis verified. Do not add as independent studies or new inventory records.",
+      "publish": false
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8465224/",
+      "title": "Diet and pre-intervention washout modifies effects of probiotics on GDM",
+      "relationship": "Included-study table lists Jamilian 2019 probiotic-only and placebo arms, 29/28, matching retracted 30459099. Exclude all arms of retracted report, not only vitamin D combination. Exact reference and pooled outcome contributions pending.",
+      "access_scope": "Search-indexed table or reference text; direct PMC access returned captcha for selected records. Not verified full outcome-level contribution.",
+      "action": "Hold affected estimates until exact source and reanalysis verified. Do not add as independent studies or new inventory records.",
+      "publish": false
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10097303/",
+      "title": "Effects of probiotics on glycemic control and metabolic parameters in GDM",
+      "relationship": "Table lists Jamilian 2019, same 29/28 arms, species and duration. Strong match to retracted 30459099; exact reference and pooled outcomes pending.",
+      "access_scope": "Search-indexed table or reference text; direct PMC access returned captcha for selected records. Not verified full outcome-level contribution.",
+      "action": "Hold affected estimates until exact source and reanalysis verified. Do not add as independent studies or new inventory records.",
+      "publish": false
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1155/2023/1907222",
+      "title": "Vitamin D supplementation for outcomes of patients with GDM and neonates",
+      "relationship": "Included table shows Asemi 2013, 27/27, matching retracted PMID 24132976 candidate. Verify exact bibliography and each pooled result.",
+      "access_scope": "Search-indexed table or reference text; direct PMC access returned captcha for selected records. Not verified full outcome-level contribution.",
+      "action": "Hold affected estimates until exact source and reanalysis verified. Do not add as independent studies or new inventory records.",
+      "publish": false
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7589556/",
+      "title": "Associations of dietary bioactive compounds with maternal adiposity and inflammation in GDM",
+      "relationship": "Narrative evidence table identifies Jamilian 2019, 87 participants and same three arms; do not treat narrative summary as pooled estimate.",
+      "access_scope": "Search-indexed table or reference text; direct PMC access returned captcha for selected records. Not verified full outcome-level contribution.",
+      "action": "Hold affected estimates until exact source and reanalysis verified. Do not add as independent studies or new inventory records.",
+      "publish": false
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8773111/",
+      "title": "GDM crosslink among inflammation, nitroxidative stress, microbiota and alternative therapies",
+      "relationship": "Narrative table includes Jamilian 2019; reference and quoted outcomes require exclusion; no assertion of statistical pooling.",
+      "access_scope": "Search-indexed table or reference text; direct PMC access returned captcha for selected records. Not verified full outcome-level contribution.",
+      "action": "Hold affected estimates until exact source and reanalysis verified. Do not add as independent studies or new inventory records.",
+      "publish": false
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11830623/",
+      "title": "Vitamin D on susceptibility of GDM: mini-review",
+      "relationship": "Table contains Jamilian vitamin D plus probiotic comparison; likely retracted 30459099, confirm reference; not independently established pooled effect.",
+      "access_scope": "Search-indexed table or reference text; direct PMC access returned captcha for selected records. Not verified full outcome-level contribution.",
+      "action": "Hold affected estimates until exact source and reanalysis verified. Do not add as independent studies or new inventory records.",
+      "publish": false
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12073199/",
+      "title": "Influences of oral probiotics on immunometabolic response during pregnancy and lactation",
+      "relationship": "Included table lists Jamilian 2019, 87 participants; original reference and outcome influence pending.",
+      "access_scope": "Search-indexed table or reference text; direct PMC access returned captcha for selected records. Not verified full outcome-level contribution.",
+      "action": "Hold affected estimates until exact source and reanalysis verified. Do not add as independent studies or new inventory records.",
+      "publish": false
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41756807/",
+      "title": "Effects of probiotics in pregnant women with GDM: overview of systematic reviews",
+      "relationship": "PubMed references include 30459099; citation alone does not establish pooling or contamination. Trace underlying reviews.",
+      "access_scope": "Search-indexed table or reference text; direct PMC access returned captcha for selected records. Not verified full outcome-level contribution.",
+      "action": "Hold affected estimates until exact source and reanalysis verified. Do not add as independent studies or new inventory records.",
+      "publish": false
+    }
+  ],
+  "integrity_notices": [
+    {
+      "original": "24132976",
+      "notice": "33966084",
+      "status": "retracted"
+    },
+    {
+      "original": "30459099",
+      "notice": "40849194",
+      "status": "retracted"
+    },
+    {
+      "original": "25372774",
+      "notice": "40648094",
+      "status": "expression_of_concern"
+    }
+  ],
+  "bulk_retrieval_blocker": "Europe PMC API direct DNS resolution failed in execution container; web API URL inaccessible. Public web search used instead."
+}
