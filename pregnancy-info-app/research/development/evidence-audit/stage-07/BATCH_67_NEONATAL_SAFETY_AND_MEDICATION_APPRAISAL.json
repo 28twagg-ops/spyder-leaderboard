@@ -1,0 +1,345 @@
+{
+  "batch": "67",
+  "date": "2026-11-28",
+  "scope": "External regulator, publisher and indexed research appraisal; partial disclosures and unresolved methodology identified; no complete formal appraisal.",
+  "records": [
+    {
+      "id": "PED-PROBIO",
+      "source_urls": [
+        "https://www.fda.gov/safety/medical-product-safety-information/risk-invasive-disease-preterm-infants-given-probiotics-formulated-contain-live-bacteria-or-yeast",
+        "https://www.fda.gov/news-events/press-announcements/fda-raises-concerns-about-probiotic-products-sold-use-hospitalized-preterm-infants"
+      ],
+      "dimensions": {
+        "identity_version": "FDA 2023 regulatory communication and companion press statement; distinct documents, same safety signal.",
+        "cohort_overlap": "US regulatory safety reporting, not independent randomized evidence; same reported fatal case must not be counted twice.",
+        "funding_in_kind": "Federal agency; no individual disclosure extracted.",
+        "commercial_interests": "Not applicable to regulatory document as a sponsored trial; underlying manufacturer relationships remain separate.",
+        "sponsor_role": "Reported events do not establish incidence without denominators; reporting bias and clinical context.",
+        "methodological_bias": "Current page verified; full subsequent alert history pending.",
+        "retraction_correction": "One fatal case and other reported invasive disease events; risk must be considered alongside NEC efficacy review.",
+        "contradictory_outcomes": "No home or unsupervised neonatal probiotic recommendation; FDA states no approved probiotic drug/biologic for infants in this warning.",
+        "clinical_safety": "Neonatal safety, infant probiotic content.",
+        "media_trace": "Not applicable to text appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no figure reuse."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-44",
+      "source_urls": [
+        "https://www.fda.gov/safety/medical-product-safety-information/risk-invasive-disease-preterm-infants-given-probiotics-formulated-contain-live-bacteria-or-yeast",
+        "https://www.fda.gov/news-events/press-announcements/fda-raises-concerns-about-probiotic-products-sold-use-hospitalized-preterm-infants"
+      ],
+      "dimensions": {
+        "identity_version": "FDA 2023 regulatory communication and companion press statement; distinct documents, same safety signal.",
+        "cohort_overlap": "US regulatory safety reporting, not independent randomized evidence; same reported fatal case must not be counted twice.",
+        "funding_in_kind": "Federal agency; no individual disclosure extracted.",
+        "commercial_interests": "Not applicable to regulatory document as a sponsored trial; underlying manufacturer relationships remain separate.",
+        "sponsor_role": "Reported events do not establish incidence without denominators; reporting bias and clinical context.",
+        "methodological_bias": "Current page verified; full subsequent alert history pending.",
+        "retraction_correction": "One fatal case and other reported invasive disease events; risk must be considered alongside NEC efficacy review.",
+        "contradictory_outcomes": "No home or unsupervised neonatal probiotic recommendation; FDA states no approved probiotic drug/biologic for infants in this warning.",
+        "clinical_safety": "Neonatal safety, infant probiotic content.",
+        "media_trace": "Not applicable to text appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no figure reuse."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-43",
+      "source_urls": [
+        "https://www.cochrane.org/evidence/CD005496_probiotics-prevention-necrotising-enterocolitis-very-preterm-or-very-low-birth-weight-infants",
+        "https://www.fda.gov/news-events/press-announcements/fda-raises-concerns-about-probiotic-products-sold-use-hospitalized-preterm-infants"
+      ],
+      "dimensions": {
+        "identity_version": "Cochrane 2023 CD005496; 60 trials, 11156 infants.",
+        "cohort_overlap": "Primary trial membership unresolved; do not add trial total to other reviews.",
+        "funding_in_kind": "Funding and trial-level commercial contributions unresolved.",
+        "commercial_interests": "Unresolved.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "Half of trials had unclear allocation concealment or masking; variable preparations; median trial size 145; authors' GRADE, not independently rerated.",
+        "retraction_correction": "Included-study integrity and postpublication changes pending.",
+        "contradictory_outcomes": "NEC RR .54 (.46–.65), 57 trials, 10918, low certainty; extremely preterm/ELBW RR .92 (.69–1.22), 10 trials, low certainty. FDA invasive infection risk is a different endpoint.",
+        "clinical_safety": "No universal recommendation; neonatal specialist and product-specific quality controls necessary.",
+        "media_trace": "Not applicable to text appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no figure reuse.",
+        "article_applicability": "Neonatal nutrition and safety."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "PED-DONOR",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39239939/",
+        "https://doi.org/10.1002/14651858.CD002971.pub6"
+      ],
+      "dimensions": {
+        "identity_version": "2024 Cochrane CD002971.pub6; 12 trials, 2296 infants.",
+        "cohort_overlap": "Primary trial membership and versions pending.",
+        "funding_in_kind": "Unresolved.",
+        "commercial_interests": "Unresolved.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "Search Feb 2024; sensitivity restriction to 4 low-risk trials also favors donor milk; historical feeding protocols and growth missingness matter.",
+        "retraction_correction": "No exhaustive integrity search.",
+        "contradictory_outcomes": "NEC RR .53 (.37–.76), risk difference −.03 (−.05 to −.01), 11 trials 2261 infants, high certainty per authors; low-risk subset RR .39 (.22–.70).",
+        "clinical_safety": "Applies to very preterm/VLBW infants when maternal milk unavailable; screened donor milk is not informal milk sharing.",
+        "media_trace": "Not applicable to text appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no figure reuse.",
+        "article_applicability": "Neonatal feeding candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "PED-MATISSE",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/37018474/",
+        "https://pubmed.ncbi.nlm.nih.gov/39746206/",
+        "https://pubmed.ncbi.nlm.nih.gov/41962084/",
+        "https://www.fda.gov/news-events/press-announcements/fda-approves-first-vaccine-pregnant-individuals-prevent-rsv-infants"
+      ],
+      "dimensions": {
+        "identity_version": "MATISSE phase 3 NCT04424316; follow-up safety and gestational subgroup publications same trial.",
+        "cohort_overlap": "3682 vaccine and 3676 placebo maternal participants; 3570 and 3558 infants evaluated; follow-ups and label dependent.",
+        "funding_in_kind": "Pfizer funded and sponsored.",
+        "commercial_interests": "Company employees among later subgroup authors; original full author forms unresolved.",
+        "sponsor_role": "Sponsor funding explicit; precise design, analysis, writing and data access role unresolved.",
+        "methodological_bias": "Randomized placebo controlled; cumulative endpoints and multiplicity-adjusted intervals; gestational subgroup requires separate assessment.",
+        "retraction_correction": "Full protocol and correction checks pending.",
+        "contradictory_outcomes": "Severe medically attended RSV lower respiratory illness: 90d 6 vs 33, VE 81.8%, 99.5% CI 40.6–96.3; 180d 19 vs 62, VE 69.4%, 97.58% CI 44.3–84.1; not all RSV infections. FDA reports numerical preterm birth imbalance 5.7 vs 4.7%.",
+        "clinical_safety": "Do not equate timing or efficacy with HARMONIE; follow applicable label and clinician guidance; no automation.",
+        "media_trace": "Not applicable to text appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no figure reuse.",
+        "article_applicability": "EV-ART-013 candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "PED-RSVLABEL",
+      "source_urls": [
+        "https://www.fda.gov/vaccines-blood-biologics/abrysvo",
+        "https://www.fda.gov/news-events/press-announcements/fda-approves-first-vaccine-pregnant-individuals-prevent-rsv-infants",
+        "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=be18292e-b1a2-4815-a0ed-003efaa6bea3&type=display"
+      ],
+      "dimensions": {
+        "identity_version": "Abrysvo regulatory label corroborated by FDA and DailyMed HTML; exact archived PDF version not inspected.",
+        "cohort_overlap": "MATISSE label data are same trial, not independent replication.",
+        "funding_in_kind": "Manufacturer product label, Pfizer.",
+        "commercial_interests": "Product-specific commercial interest explicit; FDA regulatory decision distinct from manufacturer.",
+        "sponsor_role": "Regulatory labeling separate from independent study design; underlying sponsor roles pending.",
+        "methodological_bias": "Label is regulatory risk summary, not independent trial.",
+        "retraction_correction": "FDA product page lists GBS warning 2025; exact PDF revision and scope of age-specific warning pending.",
+        "contradictory_outcomes": "Preterm birth 207/3659 vs 172/3646; numerical imbalance, no causal conclusion. Approved maternal indication 32–36 weeks.",
+        "clinical_safety": "Do not generalize adult GBS warning to quantified maternal risk without data; no automated eligibility.",
+        "media_trace": "Not applicable to text appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no figure reuse.",
+        "article_applicability": "EV-ART-013 candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "PED-HARMONIE",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38157500/",
+        "https://pubmed.ncbi.nlm.nih.gov/40379431/"
+      ],
+      "dimensions": {
+        "identity_version": "HARMONIE phase 3b NCT05437510; subsequent 180-day report same trial.",
+        "cohort_overlap": "Distinct from MATISSE; primary and follow-up not independently additive.",
+        "funding_in_kind": "Sanofi and AstraZeneca funded.",
+        "commercial_interests": "180-day follow-up declares multiple manufacturer grants, honoraria and consulting fees, including Sanofi/AstraZeneca; original author-specific forms pending.",
+        "sponsor_role": "Sponsor participation beyond funding unresolved.",
+        "methodological_bias": "Pragmatic randomized standard-care comparator; hospitalization and positive RSV test endpoint; open design potentially affects care-seeking; country estimates multiplicity adjusted.",
+        "retraction_correction": "Protocol and corrections unresolved.",
+        "contradictory_outcomes": "Country-specific efficacy against hospitalization 89.6% France, 74.2% Germany, 83.4% UK; no head-to-head comparison to maternal vaccination.",
+        "clinical_safety": "Product-specific clinical indications; infant age/gestation restrictions and current guidance.",
+        "media_trace": "Not applicable to text appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no figure reuse.",
+        "article_applicability": "Infant RSV article candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "PED-RSV",
+      "source_urls": [
+        "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/infants-young-children.html",
+        "https://www.cdc.gov/mmwr/volumes/74/wr/mm7432a3.htm",
+        "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/pregnant-people.html"
+      ],
+      "dimensions": {
+        "identity_version": "CDC RSV guidance plus 2025 ACIP clesrovimab recommendation.",
+        "cohort_overlap": "Guidelines not primary trials; newer antibody is distinct from nirsevimab.",
+        "funding_in_kind": "US public agency.",
+        "commercial_interests": "Panel individual declarations unresolved.",
+        "sponsor_role": "Guideline agency role explicit; trial sponsor roles assessed separately.",
+        "methodological_bias": "Clinical guidance, not a causal efficacy study; regional seasonality, eligibility, timing and risk strata.",
+        "retraction_correction": "Current pages checked; wording differences at 14-day boundary must be reconciled before automation.",
+        "contradictory_outcomes": "Either maternal vaccination or infant antibody generally recommended; clesrovimab now included for eligible infants; not treatment of active RSV.",
+        "clinical_safety": "No duplicate routine immunization recommendation; individualized clinician assessment for exceptions.",
+        "media_trace": "Not applicable to text appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no figure reuse.",
+        "article_applicability": "RSV article candidate; current guidance required."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "CS5-038",
+      "source_urls": [
+        "https://jamanetwork.com/journals/jama/fullarticle/2817406",
+        "https://pubmed.ncbi.nlm.nih.gov/38592388/"
+      ],
+      "dimensions": {
+        "identity_version": "Swedish population and sibling comparison 2024, DOI 10.1001/jama.2024.3172.",
+        "cohort_overlap": "Same cohort for conventional and sibling analysis; not independent populations.",
+        "funding_in_kind": "NIH/NINDS R01NS107607.",
+        "commercial_interests": "Johansson founder of Neobiomics infant supplement startup; Lee personal fees from two law firms and AlphaSights; other grants per JAMA disclosure. No proof of influence.",
+        "sponsor_role": "Funding role requires exact statement retrieval.",
+        "methodological_bias": "Sibling comparison controls shared familial factors but not nonshared confounding, exposure misclassification or all indication effects; large registry cohort, nonrandomized.",
+        "retraction_correction": "Correction/retraction and complete sensitivity assessment pending.",
+        "contradictory_outcomes": "Autism HR 1.05 (1.02–1.08) conventional vs .98 (.93–1.04) sibling; ADHD 1.07 (1.05–1.10) vs .98 (.94–1.02); attenuation argues against simple causal inference.",
+        "clinical_safety": "Do not state proven zero risk or recommend withholding necessary fever treatment.",
+        "media_trace": "Not applicable to text appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no figure reuse.",
+        "article_applicability": "Pregnancy medication safety article candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "CS5-041",
+      "source_urls": [
+        "https://www.bmj.com/content/391/bmj-2025-088141",
+        "https://pubmed.ncbi.nlm.nih.gov/41207796/"
+      ],
+      "dimensions": {
+        "identity_version": "BMJ 2025 umbrella review of systematic reviews.",
+        "cohort_overlap": "Only one included review incorporated two sibling-controlled primary studies; Swedish study overlaps CS5-038.",
+        "funding_in_kind": "Funding unresolved; direct BMJ access 403.",
+        "commercial_interests": "Unresolved.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "Search through Sep 30 2025; reviews with inappropriate study designs and incomplete publication bias assessment identified; review-level overlap unresolved.",
+        "retraction_correction": "Primary study integrity pending.",
+        "contradictory_outcomes": "Sibling-adjusted associations attenuate toward null; observational pooled associations not causal.",
+        "clinical_safety": "Do not infer universal safety from null results, nor causal autism risk from unadjusted results.",
+        "media_trace": "Not applicable to text appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no figure reuse.",
+        "article_applicability": "Pregnancy medication safety candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "CS5-036",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/42773841/"
+      ],
+      "dimensions": {
+        "identity_version": "2026 Spanish umbrella review DOI 10.1111/dmcn.70512, PROSPERO CRD420251243790.",
+        "cohort_overlap": "Seven meta-analyses; more than 3 million nominal participants, substantial overlap; not unique persons.",
+        "funding_in_kind": "Unresolved.",
+        "commercial_interests": "Unresolved.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "Six databases through Nov 2025; AMSTAR2, corrected covered area, ROBINS-E; quality-restricted models attenuated estimates; independent review not performed.",
+        "retraction_correction": "Primary study and review integrity unresolved.",
+        "contradictory_outcomes": "Unrestricted pooled RR 1.17 autism and 1.29 ADHD; restricted models attenuated toward null; exact restricted estimates not extracted.",
+        "clinical_safety": "No robust causal relationship supported; clinical benefit-risk assessment rather than blanket avoidance.",
+        "media_trace": "Not applicable to text appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no figure reuse.",
+        "article_applicability": "Pregnancy medication safety candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "CS5-040",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/42660286/"
+      ],
+      "dimensions": {
+        "identity_version": "2026 prescription-based pregnancy cohort with outcomes by age 6.",
+        "cohort_overlap": "Independent cohort identity and overlap not yet resolved.",
+        "funding_in_kind": "Unresolved.",
+        "commercial_interests": "Unresolved.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "Redeemed prescriptions are exposure proxy, OTC use and adherence not captured by definition; diagnosis by age 6 may miss later outcomes.",
+        "retraction_correction": "Full text and integrity unresolved.",
+        "contradictory_outcomes": "Adjusted RR ASD 1.15 (.96–1.39), ADHD 1.09 (.85–1.40); no significant association but CIs not equivalence.",
+        "clinical_safety": "No claim of zero risk or automated medication advice.",
+        "media_trace": "Not applicable to text appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no figure reuse.",
+        "article_applicability": "Pregnancy medication safety candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "CS5-047",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/42500177/",
+        "https://pubmed.ncbi.nlm.nih.gov/42773841/"
+      ],
+      "dimensions": {
+        "identity_version": "2026 observational systematic review PROSPERO CRD420251160888.",
+        "cohort_overlap": "Primary cohorts likely overlap with umbrella reviews; quantify membership.",
+        "funding_in_kind": "Unresolved.",
+        "commercial_interests": "Unresolved.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "Search through Oct 2025; ROBINS-E reported; separate diagnosis and symptom outcomes, evaluate confounding/selection before causal interpretation.",
+        "retraction_correction": "Integrity and sensitivity analyses pending.",
+        "contradictory_outcomes": "Pooled 18% elevated ASD diagnosis association; 16% symptom increase nonsignificant; contrasts with quality-restricted sibling evidence. No causal conclusion.",
+        "clinical_safety": "Do not use pooled association to discourage necessary pain or fever care.",
+        "media_trace": "Not applicable to text appraisal.",
+        "visual_rights": "Not applicable to text-only appraisal; no figure reuse.",
+        "article_applicability": "Pregnancy medication safety candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    }
+  ]
+}
