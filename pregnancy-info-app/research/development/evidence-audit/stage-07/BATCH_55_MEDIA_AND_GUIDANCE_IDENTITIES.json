@@ -1,0 +1,167 @@
+{
+  "batch": "55",
+  "date": "2026-11-28",
+  "scope": "Media identity from direct or indexed pages, clinical guidance and integrity-record identity; no full appraisal.",
+  "records": [
+    {
+      "id": "MED3-044",
+      "archived_url": "https://parentingscience.com/infant-sleep-aid/",
+      "verified_locator": "https://parentingscience.com/infant-sleep-aid/",
+      "note": "Indexed Parenting Science infant sleep tips; source blocked direct; claims and safe sleep cross-check pending.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-045",
+      "archived_url": "https://parentingscience.com/attachment-parenting/",
+      "verified_locator": "https://parentingscience.com/attachment-parenting/",
+      "note": "Indexed Parenting Science attachment parenting commentary; author perspective and evidence tracing pending.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-046",
+      "archived_url": "https://parentingscience.com/newborn-feeding-schedule/",
+      "verified_locator": "https://parentingscience.com/newborn-feeding-schedule/",
+      "note": "Indexed newborn feeding cue commentary; do not extrapolate to at-risk infants or ignore weight and intake assessment.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-047",
+      "archived_url": "https://parentingscience.com/baby-sleep-patterns/",
+      "verified_locator": "https://parentingscience.com/baby-sleep-patterns/",
+      "note": "Indexed infant sleep patterns commentary; age-specific claims and safety verification pending.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-048",
+      "archived_url": "https://parentingscience.com/ferber-method/",
+      "verified_locator": "https://parentingscience.com/ferber-method/",
+      "note": "Indexed Ferber-method commentary; compare age, trial populations and outcomes.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-049",
+      "archived_url": "https://parentingscience.com/infant-sleep-training/",
+      "verified_locator": "https://parentingscience.com/infant-sleep-training/",
+      "note": "Indexed alternatives to extinction sleep-training commentary; claims and rights pending.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-071",
+      "archived_url": "https://bornathomefilm.com/",
+      "verified_locator": "https://bornathomefilm.com/watch/",
+      "note": "Homebirth documentary promotional landing page; paid rental and advocacy framing, selection bias; not comparative safety evidence.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-080",
+      "archived_url": "https://www.emjreviews.com/en-us/amj/reproductive-health/podcasts/pollution-pregnancy-and-paediatrics/",
+      "verified_locator": "https://www.emjreviews.com/en-us/amj/reproductive-health/podcasts/pollution-pregnancy-and-paediatrics/",
+      "note": "Direct EMJ podcast page dated 30 Oct 2025, interview with Tracey Woodruff; sponsorship and transcript claims not verified.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "COMP02",
+      "archived_url": "https://apps.apple.com/us/app/babycenter-pregnancy-tracker/id386022579",
+      "verified_locator": "https://apps.apple.com/us/app/babycenter-pregnancy-tracker/id386022579",
+      "note": "Indexed app store listing, product comparison only; developer claims are not independent clinical validation.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P5-22",
+      "archived_url": "https://www.nestlefoundation.org/about",
+      "verified_locator": "https://www.nestlefoundation.org/about",
+      "note": "Foundation self-discloses origin in a 1966 corporate donation and asserts independent governance; self-report does not independently establish independence or individual study sponsor roles.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "PED-CORRECTION",
+      "archived_url": "https://www.nejm.org/doi/full/10.1056/NEJMx150044",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/27464222/",
+      "note": "NEJM correction record 10.1056/NEJMx150044 for LEAP peanut consumption trial; not independent trial or clearance of corrected outcomes.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "PED-FERTILITY-HOLD",
+      "archived_url": "https://doi.org/10.5534/wjmh.230106",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/38164031/",
+      "note": "Physical activity and fertility parameters RCT meta-analysis, 10.5534/wjmh.230106; existing hold unchanged; publication integrity and outcome-level review pending.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "H045",
+      "archived_url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2017/03/carrier-screening-for-genetic-conditions",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/28225426/",
+      "note": "ACOG Committee Opinion 691, genetic carrier screening; clinical version and population applicability pending.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P9-G03",
+      "archived_url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/05/optimizing-postpartum-care",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/29683911/",
+      "note": "ACOG Committee Opinion 736, optimizing postpartum care, not independent outcome trial; version and local applicability pending.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-56",
+      "archived_url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2017/11/vaginal-seeding",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/29064974/",
+      "note": "ACOG Committee Opinion 725 restricts vaginal seeding to approved research pending adequate safety and efficacy data; safety hold retained.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-27",
+      "archived_url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2021/02/breastfeeding-challenges",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/33481531/",
+      "note": "ACOG Committee Opinion 820, breastfeeding challenges; disclosures submitted, individual conflicts and current guidance pending.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    }
+  ]
+}
