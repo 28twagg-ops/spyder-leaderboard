@@ -1,0 +1,424 @@
+{
+  "batch": "72",
+  "date": "2026-11-28",
+  "scope": "Resolve source-specific disclosure, sponsor-role and exact-alias dimensions for four existing folate appraisals using original full text.",
+  "records": [
+    {
+      "id": "S085",
+      "source_type": "systematic review",
+      "source_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783750/",
+        "https://pubmed.ncbi.nlm.nih.gov/26662928/",
+        "https://pubmed.ncbi.nlm.nih.gov/20927767/",
+        "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication"
+      ],
+      "dimensions": {
+        "identity_version": {
+          "status": "verified",
+          "finding": "De-Regil et al., Cochrane 2015 CD007950.pub3; PMC full text, PMID 26662928. Prior 2010 pub2 is an earlier version, not independent.",
+          "locators": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783750/",
+            "https://pubmed.ncbi.nlm.nih.gov/26662928/",
+            "https://pubmed.ncbi.nlm.nih.gov/20927767/"
+          ]
+        },
+        "cohort_overlap": {
+          "status": "verified",
+          "finding": "Included studies section lists five pre-2001 trials: Laurence 1981, MRC 1991, Kirke 1992, Czeizel 1994, ICMR 2000. S085 and P5-01 share identical URL and publication; P5-02 is MRC trial, included, not independent of pooled effect. 6708 births for primary NTD outcome, not all randomized women.",
+          "locators": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783750/ (Included studies; Analysis 1.1)"
+          ]
+        },
+        "funding_in_kind": {
+          "status": "verified",
+          "finding": "Review reports internal support from Liverpool, WHO and Micronutrient Initiative; external support from NIHR (earlier update), Gates Foundation, CDC/NCBDDD and HRP. No assumption that these funders financed every underlying trial.",
+          "locators": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783750/ (Sources of support)"
+          ]
+        },
+        "commercial_interests": {
+          "status": "verified",
+          "finding": "One author employed by Micronutrient Initiative; two WHO authors disclose institutional nutrition-program contributors including Gates, Micronutrient Initiative, CDC, USAID, GAIN and Harvest Plus. Fourth author reports no known interests. This is disclosure evidence, not independent proof of absence of conflicts.",
+          "locators": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783750/ (Declarations of interest)"
+          ]
+        },
+        "sponsor_role": {
+          "status": "verified",
+          "finding": "Authors state nutrition donors have no decision role in guideline questions, composition, review conduct/interpretation or recommendations. Scope is disclosed institutional role, not an independently verified claim about trial funders.",
+          "locators": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783750/ (Declarations of interest)"
+          ]
+        },
+        "methodological_bias": {
+          "status": "unresolved",
+          "finding": "Two-reviewer extraction and domain appraisal; registry search to Aug 2015; only Kirke met authors' high-quality rule. Concealment and assessor blinding uncertain; pregnancy-conditioned denominators, losses up to 20%, unavailable trial protocols and too few studies for publication-bias testing. Czeizel unblinding and early ICMR stop documented. Independent full review-level AMSTAR 2 still pending.",
+          "locators": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783750/ (Methods; Risk of bias in included studies)"
+          ]
+        },
+        "retraction_correction": {
+          "status": "unresolved",
+          "finding": "Targeted DOI integrity search returned original and earlier review, no notice identified; included trial-by-trial integrity and publisher update check outstanding.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/26662928/",
+            "https://pubmed.ncbi.nlm.nih.gov/20927767/"
+          ]
+        },
+        "contradictory_outcomes": {
+          "status": "verified",
+          "finding": "Pooled NTD RR 0.31 (0.17–0.58), five trials/6708 births. Only one first-occurrence trial, four recurrence trials; do not generalize effect magnitude to average-risk population or alternative folate compounds. Later USPSTF cites null Japanese and North American observations alongside positive Norwegian period-specific findings.",
+          "locators": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783750/ (Analysis 1.1; Discussion)",
+            "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication (Supporting Evidence)"
+          ]
+        },
+        "clinical_safety": {
+          "status": "verified",
+          "finding": "Periconceptional prevention, not established effect on all congenital anomalies. Sparse maternal outcomes and wide intervals limit broad safety claims. No dose automation or equivalence claim for methylfolate.",
+          "locators": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783750/ (Discussion)",
+            "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication"
+          ]
+        },
+        "media_trace": {
+          "status": "not_applicable",
+          "finding": "Text-only systematic review, not a media item."
+        },
+        "visual_rights": {
+          "status": "not_applicable",
+          "finding": "No figure or asset selected; no reuse permission granted."
+        },
+        "article_applicability": {
+          "status": "verified",
+          "finding": "Baseline alias S085 has no direct article ID in ledger; same publication as EV-ART-002 source P5-01. Candidate relationship only; no article modification.",
+          "locators": [
+            "MASTER_LEDGER.json",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783750/"
+          ]
+        }
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P5-01",
+      "source_type": "systematic review",
+      "source_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783750/",
+        "https://pubmed.ncbi.nlm.nih.gov/26662928/",
+        "https://pubmed.ncbi.nlm.nih.gov/20927767/",
+        "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication"
+      ],
+      "dimensions": {
+        "identity_version": {
+          "status": "verified",
+          "finding": "De-Regil et al., Cochrane 2015 CD007950.pub3; PMC full text, PMID 26662928. Prior 2010 pub2 is an earlier version, not independent.",
+          "locators": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783750/",
+            "https://pubmed.ncbi.nlm.nih.gov/26662928/",
+            "https://pubmed.ncbi.nlm.nih.gov/20927767/"
+          ]
+        },
+        "cohort_overlap": {
+          "status": "verified",
+          "finding": "Included studies section lists five pre-2001 trials: Laurence 1981, MRC 1991, Kirke 1992, Czeizel 1994, ICMR 2000. S085 and P5-01 share identical URL and publication; P5-02 is MRC trial, included, not independent of pooled effect. 6708 births for primary NTD outcome, not all randomized women.",
+          "locators": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783750/ (Included studies; Analysis 1.1)"
+          ]
+        },
+        "funding_in_kind": {
+          "status": "verified",
+          "finding": "Review reports internal support from Liverpool, WHO and Micronutrient Initiative; external support from NIHR (earlier update), Gates Foundation, CDC/NCBDDD and HRP. No assumption that these funders financed every underlying trial.",
+          "locators": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783750/ (Sources of support)"
+          ]
+        },
+        "commercial_interests": {
+          "status": "verified",
+          "finding": "One author employed by Micronutrient Initiative; two WHO authors disclose institutional nutrition-program contributors including Gates, Micronutrient Initiative, CDC, USAID, GAIN and Harvest Plus. Fourth author reports no known interests. This is disclosure evidence, not independent proof of absence of conflicts.",
+          "locators": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783750/ (Declarations of interest)"
+          ]
+        },
+        "sponsor_role": {
+          "status": "verified",
+          "finding": "Authors state nutrition donors have no decision role in guideline questions, composition, review conduct/interpretation or recommendations. Scope is disclosed institutional role, not an independently verified claim about trial funders.",
+          "locators": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783750/ (Declarations of interest)"
+          ]
+        },
+        "methodological_bias": {
+          "status": "unresolved",
+          "finding": "Two-reviewer extraction and domain appraisal; registry search to Aug 2015; only Kirke met authors' high-quality rule. Concealment and assessor blinding uncertain; pregnancy-conditioned denominators, losses up to 20%, unavailable trial protocols and too few studies for publication-bias testing. Czeizel unblinding and early ICMR stop documented. Independent full review-level AMSTAR 2 still pending.",
+          "locators": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783750/ (Methods; Risk of bias in included studies)"
+          ]
+        },
+        "retraction_correction": {
+          "status": "unresolved",
+          "finding": "Targeted DOI integrity search returned original and earlier review, no notice identified; included trial-by-trial integrity and publisher update check outstanding.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/26662928/",
+            "https://pubmed.ncbi.nlm.nih.gov/20927767/"
+          ]
+        },
+        "contradictory_outcomes": {
+          "status": "verified",
+          "finding": "Pooled NTD RR 0.31 (0.17–0.58), five trials/6708 births. Only one first-occurrence trial, four recurrence trials; do not generalize effect magnitude to average-risk population or alternative folate compounds. Later USPSTF cites null Japanese and North American observations alongside positive Norwegian period-specific findings.",
+          "locators": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783750/ (Analysis 1.1; Discussion)",
+            "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication (Supporting Evidence)"
+          ]
+        },
+        "clinical_safety": {
+          "status": "verified",
+          "finding": "Periconceptional prevention, not established effect on all congenital anomalies. Sparse maternal outcomes and wide intervals limit broad safety claims. No dose automation or equivalence claim for methylfolate.",
+          "locators": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783750/ (Discussion)",
+            "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication"
+          ]
+        },
+        "media_trace": {
+          "status": "not_applicable",
+          "finding": "Text-only systematic review, not a media item."
+        },
+        "visual_rights": {
+          "status": "not_applicable",
+          "finding": "No figure or asset selected; no reuse permission granted."
+        },
+        "article_applicability": {
+          "status": "verified",
+          "finding": "Existing EV-ART-002 source; supports bounded prevention claim, not every folate formulation or clinical dosing.",
+          "locators": [
+            "MASTER_LEDGER.json",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783750/"
+          ]
+        }
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "S088",
+      "source_type": "guideline reaffirmation",
+      "source_urls": [
+        "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication",
+        "https://jamanetwork.com/journals/jama/fullarticle/2807739",
+        "https://jamanetwork.com/journals/jama/fullarticle/2807740",
+        "https://www.uspreventiveservicestaskforce.org/uspstf/about-uspstf/methods-and-processes/procedure-manual/procedure-manual-section-1",
+        "https://pubmed.ncbi.nlm.nih.gov/37526717/"
+      ],
+      "dimensions": {
+        "identity_version": {
+          "status": "verified",
+          "finding": "August 1 2023 USPSTF reaffirmation, JAMA DOI 10.1001/jama.2023.12876; official HTML and journal publication read. 10.1001/jama.2023.14061 is a separate patient page, not a correction.",
+          "locators": [
+            "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication",
+            "https://jamanetwork.com/journals/jama/fullarticle/2807739",
+            "https://pubmed.ncbi.nlm.nih.gov/37526717/"
+          ]
+        },
+        "cohort_overlap": {
+          "status": "verified",
+          "finding": "S088/P5-03 exact URL aliases. The commissioned 2023 evidence update DOI 10.1001/jama.2023.9864 underlies this guidance and must not be counted as independent evidence. Four publications reflect three new NTD observational studies.",
+          "locators": [
+            "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication",
+            "https://jamanetwork.com/journals/jama/fullarticle/2807740"
+          ]
+        },
+        "funding_in_kind": {
+          "status": "verified",
+          "finding": "Congress mandates AHRQ operational support for USPSTF. Recommendation authors receive honoraria and travel reimbursement; supporting review funded by AHRQ contract 75Q80120D00007 task order 01.",
+          "locators": [
+            "https://jamanetwork.com/journals/jama/fullarticle/2807739 (Article Information)",
+            "https://jamanetwork.com/journals/jama/fullarticle/2807740 (Article Information)"
+          ]
+        },
+        "commercial_interests": {
+          "status": "unresolved",
+          "finding": "Recommendation reports compliance with conflict policy and meeting compensation; underlying review declares none. Individual recommendation-author ICMJE forms and topic-specific historical recusals not extracted. Current policy cannot establish historical individual absence.",
+          "locators": [
+            "https://jamanetwork.com/journals/jama/fullarticle/2807739",
+            "https://jamanetwork.com/journals/jama/fullarticle/2807740",
+            "https://www.uspreventiveservicestaskforce.org/uspstf/about-uspstf/methods-and-processes/procedure-manual/procedure-manual-section-1"
+          ]
+        },
+        "sponsor_role": {
+          "status": "verified",
+          "finding": "AHRQ helped design research plan, commission review, coordinate external and public input and prepare recommendation text; did not approve final statement or decide submission. Review sponsor helped scope and supervised standards but reported no selection, quality appraisal or synthesis role.",
+          "locators": [
+            "https://jamanetwork.com/journals/jama/fullarticle/2807739 (Role of Funder/Sponsor)",
+            "https://jamanetwork.com/journals/jama/fullarticle/2807740 (Role of Funder/Sponsor)"
+          ]
+        },
+        "methodological_bias": {
+          "status": "unresolved",
+          "finding": "Targeted reaffirmation rather than new de novo synthesis; review searched four source categories 2015–2021, surveillance through Feb 2023. New benefit studies observational, with confounding/fortification/adherence differences. Public comment Feb–Mar 2023. Full guideline-specific independent appraisal pending.",
+          "locators": [
+            "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication",
+            "https://jamanetwork.com/journals/jama/fullarticle/2807740"
+          ]
+        },
+        "retraction_correction": {
+          "status": "unresolved",
+          "finding": "Journal and PubMed targeted DOI checks show no matching correction notice; related patient page verified separately. Full cited-source integrity and version review not done.",
+          "locators": [
+            "https://jamanetwork.com/journals/jama/fullarticle/2807739",
+            "https://pubmed.ncbi.nlm.nih.gov/37526717/"
+          ]
+        },
+        "contradictory_outcomes": {
+          "status": "verified",
+          "finding": "Norway period 2006–2013 showed association; Japan cohort and US/Canada high-risk case-control found no significant associations. Harms evidence for ASD, twins and cancer not evidence of universal safety. Reaffirmation does not establish alternative folate compound equivalence.",
+          "locators": [
+            "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication (Supporting Evidence; Research Needs and Gaps)",
+            "https://jamanetwork.com/journals/jama/fullarticle/2807740"
+          ]
+        },
+        "clinical_safety": {
+          "status": "verified",
+          "finding": "Average-risk people planning or capable of pregnancy; prior NTD or other very-high-risk circumstances need individualized clinician care. No genotype-driven dosing or blanket high-dose recommendation.",
+          "locators": [
+            "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication (Practice Considerations)"
+          ]
+        },
+        "media_trace": {
+          "status": "not_applicable",
+          "finding": "Text-only guideline; no external media selected."
+        },
+        "visual_rights": {
+          "status": "not_applicable",
+          "finding": "No asset selected or licensed."
+        },
+        "article_applicability": {
+          "status": "verified",
+          "finding": "Baseline alias S088 has no direct article; same source as P5-03 linked to EV-ART-002; candidate only.",
+          "locators": [
+            "MASTER_LEDGER.json",
+            "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication"
+          ]
+        }
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P5-03",
+      "source_type": "guideline reaffirmation",
+      "source_urls": [
+        "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication",
+        "https://jamanetwork.com/journals/jama/fullarticle/2807739",
+        "https://jamanetwork.com/journals/jama/fullarticle/2807740",
+        "https://www.uspreventiveservicestaskforce.org/uspstf/about-uspstf/methods-and-processes/procedure-manual/procedure-manual-section-1",
+        "https://pubmed.ncbi.nlm.nih.gov/37526717/"
+      ],
+      "dimensions": {
+        "identity_version": {
+          "status": "verified",
+          "finding": "August 1 2023 USPSTF reaffirmation, JAMA DOI 10.1001/jama.2023.12876; official HTML and journal publication read. 10.1001/jama.2023.14061 is a separate patient page, not a correction.",
+          "locators": [
+            "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication",
+            "https://jamanetwork.com/journals/jama/fullarticle/2807739",
+            "https://pubmed.ncbi.nlm.nih.gov/37526717/"
+          ]
+        },
+        "cohort_overlap": {
+          "status": "verified",
+          "finding": "S088/P5-03 exact URL aliases. The commissioned 2023 evidence update DOI 10.1001/jama.2023.9864 underlies this guidance and must not be counted as independent evidence. Four publications reflect three new NTD observational studies.",
+          "locators": [
+            "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication",
+            "https://jamanetwork.com/journals/jama/fullarticle/2807740"
+          ]
+        },
+        "funding_in_kind": {
+          "status": "verified",
+          "finding": "Congress mandates AHRQ operational support for USPSTF. Recommendation authors receive honoraria and travel reimbursement; supporting review funded by AHRQ contract 75Q80120D00007 task order 01.",
+          "locators": [
+            "https://jamanetwork.com/journals/jama/fullarticle/2807739 (Article Information)",
+            "https://jamanetwork.com/journals/jama/fullarticle/2807740 (Article Information)"
+          ]
+        },
+        "commercial_interests": {
+          "status": "unresolved",
+          "finding": "Recommendation reports compliance with conflict policy and meeting compensation; underlying review declares none. Individual recommendation-author ICMJE forms and topic-specific historical recusals not extracted. Current policy cannot establish historical individual absence.",
+          "locators": [
+            "https://jamanetwork.com/journals/jama/fullarticle/2807739",
+            "https://jamanetwork.com/journals/jama/fullarticle/2807740",
+            "https://www.uspreventiveservicestaskforce.org/uspstf/about-uspstf/methods-and-processes/procedure-manual/procedure-manual-section-1"
+          ]
+        },
+        "sponsor_role": {
+          "status": "verified",
+          "finding": "AHRQ helped design research plan, commission review, coordinate external and public input and prepare recommendation text; did not approve final statement or decide submission. Review sponsor helped scope and supervised standards but reported no selection, quality appraisal or synthesis role.",
+          "locators": [
+            "https://jamanetwork.com/journals/jama/fullarticle/2807739 (Role of Funder/Sponsor)",
+            "https://jamanetwork.com/journals/jama/fullarticle/2807740 (Role of Funder/Sponsor)"
+          ]
+        },
+        "methodological_bias": {
+          "status": "unresolved",
+          "finding": "Targeted reaffirmation rather than new de novo synthesis; review searched four source categories 2015–2021, surveillance through Feb 2023. New benefit studies observational, with confounding/fortification/adherence differences. Public comment Feb–Mar 2023. Full guideline-specific independent appraisal pending.",
+          "locators": [
+            "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication",
+            "https://jamanetwork.com/journals/jama/fullarticle/2807740"
+          ]
+        },
+        "retraction_correction": {
+          "status": "unresolved",
+          "finding": "Journal and PubMed targeted DOI checks show no matching correction notice; related patient page verified separately. Full cited-source integrity and version review not done.",
+          "locators": [
+            "https://jamanetwork.com/journals/jama/fullarticle/2807739",
+            "https://pubmed.ncbi.nlm.nih.gov/37526717/"
+          ]
+        },
+        "contradictory_outcomes": {
+          "status": "verified",
+          "finding": "Norway period 2006–2013 showed association; Japan cohort and US/Canada high-risk case-control found no significant associations. Harms evidence for ASD, twins and cancer not evidence of universal safety. Reaffirmation does not establish alternative folate compound equivalence.",
+          "locators": [
+            "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication (Supporting Evidence; Research Needs and Gaps)",
+            "https://jamanetwork.com/journals/jama/fullarticle/2807740"
+          ]
+        },
+        "clinical_safety": {
+          "status": "verified",
+          "finding": "Average-risk people planning or capable of pregnancy; prior NTD or other very-high-risk circumstances need individualized clinician care. No genotype-driven dosing or blanket high-dose recommendation.",
+          "locators": [
+            "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication (Practice Considerations)"
+          ]
+        },
+        "media_trace": {
+          "status": "not_applicable",
+          "finding": "Text-only guideline; no external media selected."
+        },
+        "visual_rights": {
+          "status": "not_applicable",
+          "finding": "No asset selected or licensed."
+        },
+        "article_applicability": {
+          "status": "verified",
+          "finding": "Existing EV-ART-002 guidance source.",
+          "locators": [
+            "MASTER_LEDGER.json",
+            "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication"
+          ]
+        }
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    }
+  ],
+  "limitations": "Independent formal bias appraisal, historical individual disclosures and included-study integrity remain unresolved. No records promoted. Targeted integrity search is not exhaustive. No medical publication or visual approval."
+}
