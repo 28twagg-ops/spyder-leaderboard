@@ -91,9 +91,10 @@
     "media_identity_checks_batch_60": 9,
     "preliminary_screening_attempted_records": 1437,
     "preliminary_screening_unresolved_access_records": 5,
-    "deep_appraisal_started_records": 45,
+    "deep_appraisal_started_records": 56,
     "deep_appraisal_integrity_rechecks_batch_61": 4,
-    "downstream_review_leads_batch_61": 8
+    "downstream_review_leads_batch_61": 8,
+    "downstream_dependency_leads_batch_66": 10
   },
   "manifest": [
     {
@@ -2427,7 +2428,9 @@
       "disposition_batch": "02",
       "identity_group": "IDG-019",
       "cohort_family_candidates": [],
-      "audit_batch": "26"
+      "audit_batch": "26",
+      "deep_appraisal_batch": "66",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "S092",
@@ -2583,7 +2586,9 @@
       "cohort_family_candidates": [
         "Pregnancy probiotics"
       ],
-      "audit_batch": "26"
+      "audit_batch": "26",
+      "deep_appraisal_batch": "66",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "S096",
@@ -7400,7 +7405,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "59"
+      "audit_batch": "59",
+      "deep_appraisal_batch": "66",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "N301",
@@ -8488,7 +8495,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "36"
+      "audit_batch": "36",
+      "deep_appraisal_batch": "66",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "H030",
@@ -8510,7 +8519,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "37"
+      "audit_batch": "37",
+      "deep_appraisal_batch": "66",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "H031",
@@ -11264,7 +11275,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "40"
+      "audit_batch": "40",
+      "deep_appraisal_batch": "66",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "DR006",
@@ -12060,7 +12073,9 @@
       "disposition_batch": "02",
       "identity_group": "IDG-065",
       "cohort_family_candidates": [],
-      "audit_batch": "48"
+      "audit_batch": "48",
+      "deep_appraisal_batch": "66",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "GE003",
@@ -15556,7 +15571,9 @@
         "Pregnancy probiotics"
       ],
       "audit_batch": "38",
-      "inherited_source_record": "S095"
+      "inherited_source_record": "S095",
+      "deep_appraisal_batch": "66",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P5-13",
@@ -15746,7 +15763,9 @@
       "identity_group": "IDG-019",
       "cohort_family_candidates": [],
       "audit_batch": "38",
-      "inherited_source_record": "S090"
+      "inherited_source_record": "S090",
+      "deep_appraisal_batch": "66",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P5-18",
@@ -15775,7 +15794,9 @@
       "disposition_batch": "02",
       "identity_group": "IDG-065",
       "cohort_family_candidates": [],
-      "audit_batch": "42"
+      "audit_batch": "42",
+      "deep_appraisal_batch": "66",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P5-19",
@@ -29824,7 +29845,9 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "09"
+      "audit_batch": "09",
+      "deep_appraisal_batch": "66",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "CS5-015",
@@ -33662,6 +33685,12 @@
       "batch": "65",
       "scope": "Targeted addendum to batch 64. Prior appraisal visible before verification.",
       "file": "BATCH_65_ADORE_SOURCE_RECHECK.json"
+    },
+    {
+      "batch": "66",
+      "scope": "Vitamin D and probiotic review appraisal and downstream retraction-dependent study tables",
+      "commit": "bba354f4eebaec6d6adcd2d8fac6eecb0317633d",
+      "file": "BATCH_66_RETRACTION_DEPENDENCY_AND_REVIEW_APPRAISAL.json"
     }
   ],
   "next_batches": {
