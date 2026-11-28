@@ -1,0 +1,217 @@
+{
+  "batch": "56",
+  "date": "2026-11-28",
+  "scope": "Externally retrieved publisher and index identities, selected design, disclosure and integrity flags; full appraisal remains unresolved.",
+  "records": [
+    {
+      "id": "DR011",
+      "archived_url": "https://www.mdpi.com/2227-9032/13/23/3103",
+      "verified_locator": "https://www.mdpi.com/2227-9032/13/23/3103",
+      "note": "Post-cesarean first-time mothers mobile exercise program randomized trial; population-specific, no general postpartum clearance.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "DR012",
+      "archived_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10680311/",
+      "verified_locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10680311/",
+      "note": "2023 Pilates study in primiparous women, Korean and Hong Kong affiliations; inter-recti distance and muscular outcomes not interchangeable with clinical recovery.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "DR021",
+      "archived_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9214906/",
+      "verified_locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9214906/",
+      "note": "Male factor infertility exercise network meta-analysis; primary study overlap and integrity checks required; no independent trial count.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "DR007",
+      "archived_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5305059/",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/28192525/",
+      "note": "Prospective breast measurements and ptosis study in 605 Asian breast disease patients; population mismatch with healthy pregnant women; indirect evidence only.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "DR031",
+      "archived_url": "https://doi.org/10.1177/0268355519846740",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/31042105/",
+      "note": "Compression stockings and venous disease signs in pregnancy; Brazilian institutional repository corroborates DOI; symptom-specific evidence, no extrapolation to VTE prevention.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "GE001",
+      "archived_url": "https://doi.org/10.1371/journal.pmed.1005274",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/42848825/",
+      "note": "2026 ADORE secondary genotype-informed DHA analysis, DOI 10.1371/journal.pmed.1005274; same publication as P5-16, not independent replication or dosing recommendation.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P5-16",
+      "archived_url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005274",
+      "verified_locator": "https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005274",
+      "note": "Same ADORE secondary publication as GE001; genotype-stratified findings require external validation.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P1-01",
+      "archived_url": "https://doi.org/10.1002/14651858.MR000033.pub3",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/28207928/",
+      "note": "Cochrane methodological review on industry sponsorship and research outcomes, not intervention evidence or proof of bias in any specific trial.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P4-03",
+      "archived_url": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2478386",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/26720437/",
+      "note": "Toy type and parent-infant communication; intermediate interaction outcomes, not long-term developmental efficacy.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P4-04",
+      "archived_url": "https://doi.org/10.1001/jamapediatrics.2024.2620",
+      "verified_locator": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2821940",
+      "note": "Screen use contexts and cognitive/psychosocial outcomes systematic review; separate context and exposure outcomes, assess confounding.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P4-05",
+      "archived_url": "https://doi.org/10.1001/jamapediatrics.2020.0327",
+      "verified_locator": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2762864",
+      "note": "Screen use and language skills meta-analysis; publisher explicitly links correction. Corrected version and affected results require verification before use.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P4-07",
+      "archived_url": "https://doi.org/10.1371/journal.pone.0078946",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/24205353/",
+      "note": "Finnish prenatal music exposure neural effects study; neural response surrogate not proof of higher intelligence or developmental benefit.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P4-12",
+      "archived_url": "https://jamanetwork.com/journals/jama/fullarticle/2612605",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/28324081/",
+      "note": "Seven-year follow-up of prenatal DHA RCT; follow-up not independent cohort; assess attrition and original trial linkage.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P4-15",
+      "archived_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2845770",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/41774442/",
+      "note": "Japan Environment and Children's Study cohort: maternal physical activity and early neurodevelopment; observational association, confounding and cohort overlap.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P4-16",
+      "archived_url": "https://doi.org/10.1111/cdev.13885",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/36582056/",
+      "note": "Prenatal anxiety/stress and cognitive function meta-analysis; publisher notes NHMRC support APP1176077; no individual causal inference.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P5-09",
+      "archived_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10921922/",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/38197817/",
+      "note": "Two low-dose calcium pregnancy randomized trials in India and Tanzania; NIH grant indexed; comparator, noninferiority margin and baseline intake require appraisal.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P6-08",
+      "archived_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5765748/",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/27474229/",
+      "note": "CHAMACOS cohort pesticide exposure, childhood adversity and IQ; observational interaction, one author reported volunteer Organic Center board role; cohort linkage required.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P6-21",
+      "archived_url": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2794076",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/35816333/",
+      "note": "Pooled 16 US cohorts, prenatal phthalate biomarkers and preterm birth; not 16 new independent publications; confounding and overlapping cohorts pending.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P6-31",
+      "archived_url": "https://www.ncbi.nlm.nih.gov/books/NBK543883/",
+      "verified_locator": "https://www.ncbi.nlm.nih.gov/books/NBK543883/",
+      "note": "NTP CLARITY-BPA core rat study; academic components share animals born to same exposed dams; NIEHS/FDA program, US government report public domain but asset-level rights not cleared; not human clinical evidence.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-22",
+      "archived_url": "https://pubmed.ncbi.nlm.nih.gov/42494870/",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/42494870/",
+      "note": "2026 acupuncture timing/dose network meta-analysis as adjunct to assisted reproduction; dependent primary trials, no general fertility claim.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-61",
+      "archived_url": "https://pubmed.ncbi.nlm.nih.gov/42666712/",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/42666712/",
+      "note": "2026 umbrella review/meta-meta-analysis of activity and perinatal depression/anxiety; review overlap, condition-specific outcomes and clinical safety pending.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    }
+  ]
+}
