@@ -1,0 +1,709 @@
+{
+  "batch": "73",
+  "date": "2026-11-28",
+  "scope": "Version-integrity and disclosure rechecks: vitamin D review mismatch, SPRING registry-to-publication linkage, colic commercial disclosures and LEAP erratum.",
+  "records": [
+    {
+      "id": "P5-18",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/43012372/",
+        "https://www.cochrane.org/evidence/CD013446_regimens-vitamin-d-supplementation-women-during-pregnancy",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6776191/"
+      ],
+      "dimensions": {
+        "identity_version": {
+          "status": "verified",
+          "finding": "2019 CD013446 and updated 2026-11-11 CD013446.pub2 are separate versions of the same review. PubMed identifies update and embargo of PMC full text until 2027-11-11.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/43012372/",
+            "https://www.cochrane.org/evidence/CD013446_regimens-vitamin-d-supplementation-women-during-pregnancy"
+          ]
+        },
+        "cohort_overlap": {
+          "status": "unresolved",
+          "finding": "2026 PubMed abstract reports 25 studies, 7008 women; Cochrane page main summary agrees but its expanded abstract reports 30 trials and 7289 women, matching older results. Exact study membership and exclusions not inspected.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/43012372/",
+            "https://www.cochrane.org/evidence/CD013446_regimens-vitamin-d-supplementation-women-during-pregnancy",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6776191/"
+          ]
+        },
+        "funding_in_kind": {
+          "status": "verified",
+          "finding": "2026 disclosure reports no dedicated review grant, but Cuthbert and Weeks received Liverpool consultancy support through a CIFF-funded trustworthiness-screening project.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/43012372/ (Funding; conflict of interest)"
+          ]
+        },
+        "commercial_interests": {
+          "status": "verified",
+          "finding": "PubMed disclosure identifies Finkelstein institutional CDC, NIH and USDA grants unrelated to this review, Cochrane editorial role with no involvement in its editing, and other authors' reported lack of direct financial interests. Declared relationships only.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/43012372/ (Conflict of interest)"
+          ]
+        },
+        "sponsor_role": {
+          "status": "verified",
+          "finding": "Disclosure reports CIFF did not direct design, conduct or reporting; other underlying trial sponsor roles not inferred.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/43012372/ (Conflict of interest)"
+          ]
+        },
+        "methodological_bias": {
+          "status": "unresolved",
+          "finding": "Search April 2026, duplicate extraction, RoB 1, GRADE. Most outcomes low certainty; review-level appraisal and primary-study trustworthiness table unavailable.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/43012372/"
+          ]
+        },
+        "retraction_correction": {
+          "status": "unresolved",
+          "finding": "Confirmed mixed-version discrepancy on Cochrane page: updated title/date and plain-language summary but legacy expanded abstract. Do not extract from webpage expanded abstract. Full review and integrity exclusion table required; prior hold retained.",
+          "locators": [
+            "https://www.cochrane.org/evidence/CD013446_regimens-vitamin-d-supplementation-women-during-pregnancy",
+            "https://pubmed.ncbi.nlm.nih.gov/43012372/",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6776191/"
+          ]
+        },
+        "contradictory_outcomes": {
+          "status": "verified",
+          "finding": "Version-specific GDM comparison higher vs lower 600 IU cutoff: legacy RR .54 (.34–.86), 5 trials/1846; 2026 indexed abstract RR .85 (.52–1.40), 6 studies/2373. Not evidence of efficacy equivalence or causation from dose. Hold numeric publication until reconciled.",
+          "locators": [
+            "https://www.cochrane.org/evidence/CD013446_regimens-vitamin-d-supplementation-women-during-pregnancy",
+            "https://pubmed.ncbi.nlm.nih.gov/43012372/"
+          ]
+        },
+        "clinical_safety": {
+          "status": "verified",
+          "finding": "No high-dose or routine supplementation recommendation from these estimates; adverse event reporting heterogeneous, individualized deficiency treatment separate.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/43012372/"
+          ]
+        },
+        "media_trace": {
+          "status": "not_applicable",
+          "finding": "Text-only review.",
+          "locators": []
+        },
+        "visual_rights": {
+          "status": "not_applicable",
+          "finding": "No figure reuse authorized.",
+          "locators": []
+        },
+        "article_applicability": {
+          "status": "verified",
+          "finding": "Existing EV-ART-009 source; all disputed estimates remain held.",
+          "locators": [
+            "MASTER_LEDGER.json"
+          ]
+        }
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "GE002",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/43012372/",
+        "https://www.cochrane.org/evidence/CD013446_regimens-vitamin-d-supplementation-women-during-pregnancy",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6776191/"
+      ],
+      "dimensions": {
+        "identity_version": {
+          "status": "verified",
+          "finding": "2019 CD013446 and updated 2026-11-11 CD013446.pub2 are separate versions of the same review. PubMed identifies update and embargo of PMC full text until 2027-11-11.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/43012372/",
+            "https://www.cochrane.org/evidence/CD013446_regimens-vitamin-d-supplementation-women-during-pregnancy"
+          ]
+        },
+        "cohort_overlap": {
+          "status": "unresolved",
+          "finding": "2026 PubMed abstract reports 25 studies, 7008 women; Cochrane page main summary agrees but its expanded abstract reports 30 trials and 7289 women, matching older results. Exact study membership and exclusions not inspected.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/43012372/",
+            "https://www.cochrane.org/evidence/CD013446_regimens-vitamin-d-supplementation-women-during-pregnancy",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6776191/"
+          ]
+        },
+        "funding_in_kind": {
+          "status": "verified",
+          "finding": "2026 disclosure reports no dedicated review grant, but Cuthbert and Weeks received Liverpool consultancy support through a CIFF-funded trustworthiness-screening project.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/43012372/ (Funding; conflict of interest)"
+          ]
+        },
+        "commercial_interests": {
+          "status": "verified",
+          "finding": "PubMed disclosure identifies Finkelstein institutional CDC, NIH and USDA grants unrelated to this review, Cochrane editorial role with no involvement in its editing, and other authors' reported lack of direct financial interests. Declared relationships only.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/43012372/ (Conflict of interest)"
+          ]
+        },
+        "sponsor_role": {
+          "status": "verified",
+          "finding": "Disclosure reports CIFF did not direct design, conduct or reporting; other underlying trial sponsor roles not inferred.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/43012372/ (Conflict of interest)"
+          ]
+        },
+        "methodological_bias": {
+          "status": "unresolved",
+          "finding": "Search April 2026, duplicate extraction, RoB 1, GRADE. Most outcomes low certainty; review-level appraisal and primary-study trustworthiness table unavailable.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/43012372/"
+          ]
+        },
+        "retraction_correction": {
+          "status": "unresolved",
+          "finding": "Confirmed mixed-version discrepancy on Cochrane page: updated title/date and plain-language summary but legacy expanded abstract. Do not extract from webpage expanded abstract. Full review and integrity exclusion table required; prior hold retained.",
+          "locators": [
+            "https://www.cochrane.org/evidence/CD013446_regimens-vitamin-d-supplementation-women-during-pregnancy",
+            "https://pubmed.ncbi.nlm.nih.gov/43012372/",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6776191/"
+          ]
+        },
+        "contradictory_outcomes": {
+          "status": "verified",
+          "finding": "Version-specific GDM comparison higher vs lower 600 IU cutoff: legacy RR .54 (.34–.86), 5 trials/1846; 2026 indexed abstract RR .85 (.52–1.40), 6 studies/2373. Not evidence of efficacy equivalence or causation from dose. Hold numeric publication until reconciled.",
+          "locators": [
+            "https://www.cochrane.org/evidence/CD013446_regimens-vitamin-d-supplementation-women-during-pregnancy",
+            "https://pubmed.ncbi.nlm.nih.gov/43012372/"
+          ]
+        },
+        "clinical_safety": {
+          "status": "verified",
+          "finding": "No high-dose or routine supplementation recommendation from these estimates; adverse event reporting heterogeneous, individualized deficiency treatment separate.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/43012372/"
+          ]
+        },
+        "media_trace": {
+          "status": "not_applicable",
+          "finding": "Text-only review.",
+          "locators": []
+        },
+        "visual_rights": {
+          "status": "not_applicable",
+          "finding": "No figure reuse authorized.",
+          "locators": []
+        },
+        "article_applicability": {
+          "status": "verified",
+          "finding": "Candidate EV-ART-009; update relationship, not independent evidence.",
+          "locators": [
+            "MASTER_LEDGER.json"
+          ]
+        }
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "R017",
+      "source_urls": [
+        "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+        "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+        "https://pubmed.ncbi.nlm.nih.gov/23442391/"
+      ],
+      "dimensions": {
+        "identity_version": {
+          "status": "verified",
+          "finding": "SPRING protocol/registry and 2019 trial DOI 10.2337/dc18-2248 share ACTRN12611001208998. Registry registered 2011-11-23, updated 2015-10-14, first enrolment recorded 2012-11-01.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+            "https://pubmed.ncbi.nlm.nih.gov/23442391/"
+          ]
+        },
+        "cohort_overlap": {
+          "status": "verified",
+          "finding": "Registry target 540, results report 411 completers. R001/P5-13 same PMID; R017 protocol registry is not an additional independent trial. Registry auto-added citations are not automatically verified cohort links.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/"
+          ]
+        },
+        "funding_in_kind": {
+          "status": "unresolved",
+          "finding": "Registry names NHMRC and hospital sponsors; indexed Cochrane disclosure notes Chr Hansen donation of probiotic and placebo. Original full results funding statement not verified in this pass.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+            "https://ichgcp.net/fi/clinical-trials-registry/publications/15618-probiotics-for-preventing-gestational-diabetes"
+          ]
+        },
+        "commercial_interests": {
+          "status": "unresolved",
+          "finding": "In-kind industry support lead identified; author-specific disclosures and supply terms unresolved.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738"
+          ]
+        },
+        "sponsor_role": {
+          "status": "unresolved",
+          "finding": "Royal Brisbane and Women's Hospital primary sponsor, Mater Mothers Hospital secondary; hospital pharmacy manages sequence. Detailed analysis and publication roles unresolved.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738"
+          ]
+        },
+        "methodological_bias": {
+          "status": "unresolved",
+          "finding": "Prospective registration; masked parallel design and BMI/site stratification. Registry target and analyzed sample differ; exact recruitment, attrition, analysis population and changes require results full text.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/"
+          ]
+        },
+        "retraction_correction": {
+          "status": "unresolved",
+          "finding": "Registry still reports recruiting on old 2015 update despite 2019 publication. Stale registry state not a retraction; complete publisher integrity check outstanding.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/"
+          ]
+        },
+        "contradictory_outcomes": {
+          "status": "verified",
+          "finding": "Primary GDM endpoint 38/207 probiotic vs 25/204 placebo, p=.10. Preeclampsia secondary 9.2% vs 4.9%, p=.09; not confirmed causal harm, but safety signal. Weight gain and SGA secondary findings do not override primary outcome; multiplicity unresolved.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/"
+          ]
+        },
+        "clinical_safety": {
+          "status": "verified",
+          "finding": "No prophylactic probiotic recommendation for GDM from this trial. Formulation/population-specific findings; no broad safety extrapolation.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/"
+          ]
+        },
+        "media_trace": {
+          "status": "not_applicable",
+          "finding": "Text-only registry/trial.",
+          "locators": []
+        },
+        "visual_rights": {
+          "status": "not_applicable",
+          "finding": "No asset reuse.",
+          "locators": []
+        },
+        "article_applicability": {
+          "status": "unresolved",
+          "finding": "No directly assigned article in ledger for these IDs; candidate GDM prevention context; exact crosswalk pending.",
+          "locators": [
+            "MASTER_LEDGER.json"
+          ]
+        }
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "R001",
+      "source_urls": [
+        "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+        "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+        "https://pubmed.ncbi.nlm.nih.gov/23442391/"
+      ],
+      "dimensions": {
+        "identity_version": {
+          "status": "verified",
+          "finding": "SPRING protocol/registry and 2019 trial DOI 10.2337/dc18-2248 share ACTRN12611001208998. Registry registered 2011-11-23, updated 2015-10-14, first enrolment recorded 2012-11-01.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+            "https://pubmed.ncbi.nlm.nih.gov/23442391/"
+          ]
+        },
+        "cohort_overlap": {
+          "status": "verified",
+          "finding": "Registry target 540, results report 411 completers. R001/P5-13 same PMID; R017 protocol registry is not an additional independent trial. Registry auto-added citations are not automatically verified cohort links.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/"
+          ]
+        },
+        "funding_in_kind": {
+          "status": "unresolved",
+          "finding": "Registry names NHMRC and hospital sponsors; indexed Cochrane disclosure notes Chr Hansen donation of probiotic and placebo. Original full results funding statement not verified in this pass.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+            "https://ichgcp.net/fi/clinical-trials-registry/publications/15618-probiotics-for-preventing-gestational-diabetes"
+          ]
+        },
+        "commercial_interests": {
+          "status": "unresolved",
+          "finding": "In-kind industry support lead identified; author-specific disclosures and supply terms unresolved.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738"
+          ]
+        },
+        "sponsor_role": {
+          "status": "unresolved",
+          "finding": "Royal Brisbane and Women's Hospital primary sponsor, Mater Mothers Hospital secondary; hospital pharmacy manages sequence. Detailed analysis and publication roles unresolved.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738"
+          ]
+        },
+        "methodological_bias": {
+          "status": "unresolved",
+          "finding": "Prospective registration; masked parallel design and BMI/site stratification. Registry target and analyzed sample differ; exact recruitment, attrition, analysis population and changes require results full text.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/"
+          ]
+        },
+        "retraction_correction": {
+          "status": "unresolved",
+          "finding": "Registry still reports recruiting on old 2015 update despite 2019 publication. Stale registry state not a retraction; complete publisher integrity check outstanding.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/"
+          ]
+        },
+        "contradictory_outcomes": {
+          "status": "verified",
+          "finding": "Primary GDM endpoint 38/207 probiotic vs 25/204 placebo, p=.10. Preeclampsia secondary 9.2% vs 4.9%, p=.09; not confirmed causal harm, but safety signal. Weight gain and SGA secondary findings do not override primary outcome; multiplicity unresolved.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/"
+          ]
+        },
+        "clinical_safety": {
+          "status": "verified",
+          "finding": "No prophylactic probiotic recommendation for GDM from this trial. Formulation/population-specific findings; no broad safety extrapolation.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/"
+          ]
+        },
+        "media_trace": {
+          "status": "not_applicable",
+          "finding": "Text-only registry/trial.",
+          "locators": []
+        },
+        "visual_rights": {
+          "status": "not_applicable",
+          "finding": "No asset reuse.",
+          "locators": []
+        },
+        "article_applicability": {
+          "status": "unresolved",
+          "finding": "No directly assigned article in ledger for these IDs; candidate GDM prevention context; exact crosswalk pending.",
+          "locators": [
+            "MASTER_LEDGER.json"
+          ]
+        }
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P5-13",
+      "source_urls": [
+        "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+        "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+        "https://pubmed.ncbi.nlm.nih.gov/23442391/"
+      ],
+      "dimensions": {
+        "identity_version": {
+          "status": "verified",
+          "finding": "SPRING protocol/registry and 2019 trial DOI 10.2337/dc18-2248 share ACTRN12611001208998. Registry registered 2011-11-23, updated 2015-10-14, first enrolment recorded 2012-11-01.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+            "https://pubmed.ncbi.nlm.nih.gov/23442391/"
+          ]
+        },
+        "cohort_overlap": {
+          "status": "verified",
+          "finding": "Registry target 540, results report 411 completers. R001/P5-13 same PMID; R017 protocol registry is not an additional independent trial. Registry auto-added citations are not automatically verified cohort links.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/"
+          ]
+        },
+        "funding_in_kind": {
+          "status": "unresolved",
+          "finding": "Registry names NHMRC and hospital sponsors; indexed Cochrane disclosure notes Chr Hansen donation of probiotic and placebo. Original full results funding statement not verified in this pass.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+            "https://ichgcp.net/fi/clinical-trials-registry/publications/15618-probiotics-for-preventing-gestational-diabetes"
+          ]
+        },
+        "commercial_interests": {
+          "status": "unresolved",
+          "finding": "In-kind industry support lead identified; author-specific disclosures and supply terms unresolved.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738"
+          ]
+        },
+        "sponsor_role": {
+          "status": "unresolved",
+          "finding": "Royal Brisbane and Women's Hospital primary sponsor, Mater Mothers Hospital secondary; hospital pharmacy manages sequence. Detailed analysis and publication roles unresolved.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738"
+          ]
+        },
+        "methodological_bias": {
+          "status": "unresolved",
+          "finding": "Prospective registration; masked parallel design and BMI/site stratification. Registry target and analyzed sample differ; exact recruitment, attrition, analysis population and changes require results full text.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/"
+          ]
+        },
+        "retraction_correction": {
+          "status": "unresolved",
+          "finding": "Registry still reports recruiting on old 2015 update despite 2019 publication. Stale registry state not a retraction; complete publisher integrity check outstanding.",
+          "locators": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/"
+          ]
+        },
+        "contradictory_outcomes": {
+          "status": "verified",
+          "finding": "Primary GDM endpoint 38/207 probiotic vs 25/204 placebo, p=.10. Preeclampsia secondary 9.2% vs 4.9%, p=.09; not confirmed causal harm, but safety signal. Weight gain and SGA secondary findings do not override primary outcome; multiplicity unresolved.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/"
+          ]
+        },
+        "clinical_safety": {
+          "status": "verified",
+          "finding": "No prophylactic probiotic recommendation for GDM from this trial. Formulation/population-specific findings; no broad safety extrapolation.",
+          "locators": [
+            "https://pubmed.ncbi.nlm.nih.gov/30659070/"
+          ]
+        },
+        "media_trace": {
+          "status": "not_applicable",
+          "finding": "Text-only registry/trial.",
+          "locators": []
+        },
+        "visual_rights": {
+          "status": "not_applicable",
+          "finding": "No asset reuse.",
+          "locators": []
+        },
+        "article_applicability": {
+          "status": "unresolved",
+          "finding": "No directly assigned article in ledger for these IDs; candidate GDM prevention context; exact crosswalk pending.",
+          "locators": [
+            "MASTER_LEDGER.json"
+          ]
+        }
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-41",
+      "source_urls": [
+        "https://publications.aap.org/pediatrics/article-abstract/141/1/e20171811/37745/Lactobacillus-reuteri-to-Treat-Infant-Colic-A-Meta",
+        "https://pubmed.ncbi.nlm.nih.gov/29279326/",
+        "https://bmjopen.bmj.com/content/4/12/e006475",
+        "https://www.bmj.com/content/348/bmj.G2107"
+      ],
+      "dimensions": {
+        "identity_version": {
+          "status": "verified",
+          "finding": "2018 Pediatrics DOI 10.1542/peds.2017-1811; IPD protocol 2014. Abstract selection line has DSM17398 inconsistent with title/objective DSM17938; hold strain transcription until full text verified.",
+          "locators": [
+            "https://publications.aap.org/pediatrics/article-abstract/141/1/e20171811/37745/Lactobacillus-reuteri-to-Treat-Infant-Colic-A-Meta",
+            "https://bmjopen.bmj.com/content/4/12/e006475"
+          ]
+        },
+        "cohort_overlap": {
+          "status": "unresolved",
+          "finding": "Four trials, 345 infants. IPD synthesis not independent population; protocol explicitly discusses contradictory 2014 Australian trial. Exact included-study table not inspected.",
+          "locators": [
+            "https://publications.aap.org/pediatrics/article-abstract/141/1/e20171811/37745/Lactobacillus-reuteri-to-Treat-Infant-Colic-A-Meta",
+            "https://bmjopen.bmj.com/content/4/12/e006475",
+            "https://www.bmj.com/content/348/bmj.G2107"
+          ]
+        },
+        "funding_in_kind": {
+          "status": "verified",
+          "finding": "All authors declare support from ISAPP for submitted work.",
+          "locators": [
+            "https://publications.aap.org/pediatrics/article-abstract/141/1/e20171811/37745/Lactobacillus-reuteri-to-Treat-Infant-Colic-A-Meta (Financial disclosure)"
+          ]
+        },
+        "commercial_interests": {
+          "status": "verified",
+          "finding": "Disclosure lists outside fees/consultancy or other commercial relationships involving BioGaia, Mead Johnson, Pfizer consumer healthcare, Nestlé, Danone, Nutricia and other firms among multiple authors; other authors report no potential conflict. No inference of influence.",
+          "locators": [
+            "https://publications.aap.org/pediatrics/article-abstract/141/1/e20171811/37745/Lactobacillus-reuteri-to-Treat-Infant-Colic-A-Meta (Potential conflict of interest)"
+          ]
+        },
+        "sponsor_role": {
+          "status": "unresolved",
+          "finding": "ISAPP support disclosed, but detailed funding section and role statement restricted in publisher HTML.",
+          "locators": [
+            "https://publications.aap.org/pediatrics/article-abstract/141/1/e20171811/37745/Lactobacillus-reuteri-to-Treat-Infant-Colic-A-Meta"
+          ]
+        },
+        "methodological_bias": {
+          "status": "unresolved",
+          "finding": "IPD mixed model, four double-blind trials; subgroup by feeding type planned in protocol. Full missing-data assessment, interaction estimates and trial-level integrity unavailable.",
+          "locators": [
+            "https://publications.aap.org/pediatrics/article-abstract/141/1/e20171811/37745/Lactobacillus-reuteri-to-Treat-Infant-Colic-A-Meta",
+            "https://bmjopen.bmj.com/content/4/12/e006475"
+          ]
+        },
+        "retraction_correction": {
+          "status": "unresolved",
+          "finding": "Strain-number discrepancy in published abstract; no formal correction confirmed; complete review and individual trial integrity checks pending.",
+          "locators": [
+            "https://publications.aap.org/pediatrics/article-abstract/141/1/e20171811/37745/Lactobacillus-reuteri-to-Treat-Infant-Colic-A-Meta",
+            "https://pubmed.ncbi.nlm.nih.gov/29279326/"
+          ]
+        },
+        "contradictory_outcomes": {
+          "status": "verified",
+          "finding": "Day 21 adjusted crying/fussing change difference −25.4 min (95% CI −47.3 to −3.5); breastfed subgroup signal, insufficient formula-fed evidence. Australian trial showed conflicting findings; review cannot establish universal benefit.",
+          "locators": [
+            "https://publications.aap.org/pediatrics/article-abstract/141/1/e20171811/37745/Lactobacillus-reuteri-to-Treat-Infant-Colic-A-Meta",
+            "https://www.bmj.com/content/348/bmj.G2107"
+          ]
+        },
+        "clinical_safety": {
+          "status": "verified",
+          "finding": "Existing specific hold preserved; no broad infant probiotic recommendation or extrapolation to preterm neonates.",
+          "locators": [
+            "https://publications.aap.org/pediatrics/article-abstract/141/1/e20171811/37745/Lactobacillus-reuteri-to-Treat-Infant-Colic-A-Meta"
+          ]
+        },
+        "media_trace": {
+          "status": "not_applicable",
+          "finding": "Text-only research.",
+          "locators": []
+        },
+        "visual_rights": {
+          "status": "not_applicable",
+          "finding": "No asset reused.",
+          "locators": []
+        },
+        "article_applicability": {
+          "status": "verified",
+          "finding": "Existing EV-ART-040 source, quantitative and clinical hold retained.",
+          "locators": [
+            "MASTER_LEDGER.json"
+          ]
+        }
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "PED-CORRECTION",
+      "source_urls": [
+        "https://www.nejm.org/doi/full/10.1056/NEJMx150044",
+        "https://pubmed.ncbi.nlm.nih.gov/27464222/",
+        "https://doi.org/10.1056/NEJMoa1414850"
+      ],
+      "dimensions": {
+        "identity_version": {
+          "status": "verified",
+          "finding": "2016 NEJM erratum DOI 10.1056/NEJMx150044; PMID 27464222; indexed publisher correction excerpt retrieved, direct publisher page 403.",
+          "locators": [
+            "https://www.nejm.org/doi/full/10.1056/NEJMx150044",
+            "https://pubmed.ncbi.nlm.nih.gov/27464222/"
+          ]
+        },
+        "cohort_overlap": {
+          "status": "verified",
+          "finding": "Correction belongs to LEAP original DOI 10.1056/NEJMoa1414850; not independent evidence.",
+          "locators": [
+            "https://www.nejm.org/doi/full/10.1056/NEJMx150044",
+            "https://doi.org/10.1056/NEJMoa1414850"
+          ]
+        },
+        "funding_in_kind": {
+          "status": "not_applicable",
+          "finding": "Erratum itself is not a funded clinical intervention; original trial funding appraised separately.",
+          "locators": []
+        },
+        "commercial_interests": {
+          "status": "unresolved",
+          "finding": "Original trial relationships separate; full erratum access unavailable to verify any additional declarations.",
+          "locators": [
+            "https://www.nejm.org/doi/full/10.1056/NEJMx150044"
+          ]
+        },
+        "sponsor_role": {
+          "status": "not_applicable",
+          "finding": "Correction is a publication record, not additional trial sponsorship.",
+          "locators": []
+        },
+        "methodological_bias": {
+          "status": "verified",
+          "finding": "Correction changes Figure 3 IgG4:IgE unit conversion and formula; affects mechanistic figure interpretation, not proof of changed clinical endpoint.",
+          "locators": [
+            "https://www.nejm.org/doi/full/10.1056/NEJMx150044"
+          ]
+        },
+        "retraction_correction": {
+          "status": "verified",
+          "finding": "Indexed correction text specifies micrograms/L instead of milligrams/L, removes erroneous 1000 multiplier from ratio numerator. Do not reproduce uncorrected legend.",
+          "locators": [
+            "https://www.nejm.org/doi/full/10.1056/NEJMx150044"
+          ]
+        },
+        "contradictory_outcomes": {
+          "status": "unresolved",
+          "finding": "Clinical endpoint unchanged not independently confirmed against full corrected article; no new efficacy conclusion.",
+          "locators": [
+            "https://doi.org/10.1056/NEJMoa1414850"
+          ]
+        },
+        "clinical_safety": {
+          "status": "verified",
+          "finding": "No new intervention recommendation; maintain original LEAP applicability and safety holds.",
+          "locators": [
+            "https://doi.org/10.1056/NEJMoa1414850"
+          ]
+        },
+        "media_trace": {
+          "status": "not_applicable",
+          "finding": "Text erratum.",
+          "locators": []
+        },
+        "visual_rights": {
+          "status": "not_applicable",
+          "finding": "No figure reuse; correction does not grant rights.",
+          "locators": []
+        },
+        "article_applicability": {
+          "status": "verified",
+          "finding": "Candidate EV-ART-047 provenance correction; no chart use until figure verified.",
+          "locators": [
+            "MASTER_LEDGER.json",
+            "https://www.nejm.org/doi/full/10.1056/NEJMx150044"
+          ]
+        }
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    }
+  ],
+  "limitations": "Fresh public source checks: registry HTML, indexed abstracts, publisher disclosure HTML and indexed correction excerpt. Restricted full texts and incomplete design assessments prevent full closures. No clinical or visual release."
+}
