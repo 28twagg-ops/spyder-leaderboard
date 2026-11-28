@@ -1,0 +1,276 @@
+{
+  "batch": "64",
+  "date": "2026-11-28",
+  "scope": "Original publisher and indexed evidence on DHA, choline, breastfeeding promotion; dependent cohorts and funding separated; no full appraisal or clinical clearance.",
+  "records": [
+    {
+      "id": "R007",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/34308309/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8257993/",
+        "https://pubmed.ncbi.nlm.nih.gov/28193189/"
+      ],
+      "dimensions": {
+        "identity_version": "ADORE 2021 randomized double-blind Bayesian adaptive dose superiority trial; two archive aliases.",
+        "cohort_overlap": "One trial: 1032 outcome participants, 492 lower and 540 higher dose. Protocol and genotype analysis are dependent records.",
+        "funding_in_kind": "NICHD grant; DSM Nutritional Products provided all DHA capsules.",
+        "commercial_interests": "Individual original author declarations not fully retrieved; commercial in-kind support confirmed.",
+        "sponsor_role": "Authors report DSM had no role in study or writing; public grantor role needs separate extraction.",
+        "methodological_bias": "Active-dose comparator, not zero-DHA control; Bayesian posterior probability is not frequentist p value; subgroup/status interactions and protocol deviations need review.",
+        "retraction_correction": "No full integrity clearance.",
+        "contradictory_outcomes": "Early preterm birth 12/492 (2.4%) vs 9/540 (1.7%) for 200 vs 1000 mg; binary-model posterior probability 0.81. Time-to-event model differs (0.91). High initial DHA status showed no clear dose advantage; avoid combining estimands.",
+        "clinical_safety": "No universal high-dose or genetic dosing recommendation. Separate gestational outcomes from child cognition.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "Not applicable to text appraisal; no figure rights approved.",
+        "article_applicability": "EV-ART-007."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P5-15",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/34308309/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8257993/",
+        "https://pubmed.ncbi.nlm.nih.gov/28193189/"
+      ],
+      "dimensions": {
+        "identity_version": "ADORE 2021 randomized double-blind Bayesian adaptive dose superiority trial; two archive aliases.",
+        "cohort_overlap": "One trial: 1032 outcome participants, 492 lower and 540 higher dose. Protocol and genotype analysis are dependent records.",
+        "funding_in_kind": "NICHD grant; DSM Nutritional Products provided all DHA capsules.",
+        "commercial_interests": "Individual original author declarations not fully retrieved; commercial in-kind support confirmed.",
+        "sponsor_role": "Authors report DSM had no role in study or writing; public grantor role needs separate extraction.",
+        "methodological_bias": "Active-dose comparator, not zero-DHA control; Bayesian posterior probability is not frequentist p value; subgroup/status interactions and protocol deviations need review.",
+        "retraction_correction": "No full integrity clearance.",
+        "contradictory_outcomes": "Early preterm birth 12/492 (2.4%) vs 9/540 (1.7%) for 200 vs 1000 mg; binary-model posterior probability 0.81. Time-to-event model differs (0.91). High initial DHA status showed no clear dose advantage; avoid combining estimands.",
+        "clinical_safety": "No universal high-dose or genetic dosing recommendation. Separate gestational outcomes from child cognition.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "Not applicable to text appraisal; no figure rights approved.",
+        "article_applicability": "EV-ART-007."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "H028",
+      "source_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5307851/",
+        "https://pubmed.ncbi.nlm.nih.gov/28193189/",
+        "https://ods.od.nih.gov/Funding/abstract.aspx?g=5R01HD083292-05"
+      ],
+      "dimensions": {
+        "identity_version": "2017 ADORE protocol; University of Kansas Medical Center primary sponsor.",
+        "cohort_overlap": "Protocol of same ADORE trial, no independent results.",
+        "funding_in_kind": "NICHD R01 HD083292; NIH grant abstract corroborates.",
+        "commercial_interests": "Full protocol disclosures pending.",
+        "sponsor_role": "Institutional sponsor distinct from grant funder; detailed roles pending.",
+        "methodological_bias": "Planned response-adaptive randomization; compare analysis plan to actual implementation and amendments.",
+        "retraction_correction": "Protocol version history not fully checked.",
+        "contradictory_outcomes": "Hypothesis and planned dose comparison only; no efficacy observations.",
+        "clinical_safety": "Protocol not evidence to recommend treatment.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "Not applicable to text appraisal; no figure rights approved.",
+        "article_applicability": "EV-ART-007 methodology companion."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "GE001",
+      "source_urls": [
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005274",
+        "https://pubmed.ncbi.nlm.nih.gov/42848825/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13660990/"
+      ],
+      "dimensions": {
+        "identity_version": "2026 PLOS Medicine ADORE FADS Indel secondary/post hoc analysis; duplicate archive aliases.",
+        "cohort_overlap": "761 of 1032 ADORE participants genotyped, same parent trial not replication.",
+        "funding_in_kind": "NIH R01HD083292; parent trial DSM capsule contribution noted separately.",
+        "commercial_interests": "Authors declared no competing interests in this article.",
+        "sponsor_role": "Authors state sponsor had no design, data analysis, publication or manuscript role.",
+        "methodological_bias": "Genotyped subset, post hoc/prospective-retrospective analysis; assess selection, interaction, multiplicity, IPW and model assumptions; data and code available but not independently rerun.",
+        "retraction_correction": "New publication; independent correction/retraction check not complete.",
+        "contradictory_outcomes": "I-allele group EPB 1.1% high dose (95% CrI 0.2–2.8) vs 4.3% low (2.0–7.3), posterior probability 0.99; prolonged gestation more frequent in high-dose D/D subgroup. Candidate biomarker, not validated prescribing rule.",
+        "clinical_safety": "Require independent prospective validation and clinical review before genetic dosing; no automated advice.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "Not applicable to text appraisal; no figure rights approved.",
+        "article_applicability": "EV-ART-007; preserve hold."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P5-16",
+      "source_urls": [
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005274",
+        "https://pubmed.ncbi.nlm.nih.gov/42848825/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13660990/"
+      ],
+      "dimensions": {
+        "identity_version": "2026 PLOS Medicine ADORE FADS Indel secondary/post hoc analysis; duplicate archive aliases.",
+        "cohort_overlap": "761 of 1032 ADORE participants genotyped, same parent trial not replication.",
+        "funding_in_kind": "NIH R01HD083292; parent trial DSM capsule contribution noted separately.",
+        "commercial_interests": "Authors declared no competing interests in this article.",
+        "sponsor_role": "Authors state sponsor had no design, data analysis, publication or manuscript role.",
+        "methodological_bias": "Genotyped subset, post hoc/prospective-retrospective analysis; assess selection, interaction, multiplicity, IPW and model assumptions; data and code available but not independently rerun.",
+        "retraction_correction": "New publication; independent correction/retraction check not complete.",
+        "contradictory_outcomes": "I-allele group EPB 1.1% high dose (95% CrI 0.2–2.8) vs 4.3% low (2.0–7.3), posterior probability 0.99; prolonged gestation more frequent in high-dose D/D subgroup. Candidate biomarker, not validated prescribing rule.",
+        "clinical_safety": "Require independent prospective validation and clinical review before genetic dosing; no automated advice.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "Not applicable to text appraisal; no figure rights approved.",
+        "article_applicability": "EV-ART-007; preserve hold."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P4-09",
+      "source_urls": [
+        "https://faseb.onlinelibrary.wiley.com/doi/full/10.1096/fj.202101217R",
+        "https://pubmed.ncbi.nlm.nih.gov/34962672/",
+        "https://ecommons.cornell.edu/entities/publication/3c49aa02-7e13-4e65-9817-0f9182db4f73"
+      ],
+      "dimensions": {
+        "identity_version": "Cornell controlled feeding trial 7-year sustained attention follow-up, FASEB J 2022.",
+        "cohort_overlap": "20 children followed; companion dissertation and conference reports not independent. Original randomized pregnancy cohort size and attrition need reconciliation.",
+        "funding_in_kind": "Author CLB supported by NICHD traineeship and Egg Nutrition Center Young Investigator award; other study funding unresolved.",
+        "commercial_interests": "Commercial-sector award is recorded, not proof of distortion; complete declarations pending.",
+        "sponsor_role": "Award role in study not established.",
+        "methodological_bias": "Small follow-up, active comparison 930 vs 480 mg/day in third trimester, controlled feeding, task-specific endpoint; multiple outcomes and attrition require review.",
+        "retraction_correction": "Full correction and protocol search pending.",
+        "contradictory_outcomes": "Task-specific sustained attention score favored high-dose group (p=.02); no general IQ, autism prevention or universal dose conclusion.",
+        "clinical_safety": "Do not recommend higher dose based on 20-child follow-up; evaluate dietary adequacy separately.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "Not applicable to text appraisal; no figure rights approved.",
+        "article_applicability": "EV-ART-008."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P4-12",
+      "source_urls": [
+        "https://jamanetwork.com/journals/jama/fullarticle/2612605",
+        "https://pubmed.ncbi.nlm.nih.gov/28324081/"
+      ],
+      "dimensions": {
+        "identity_version": "DOMInO 7-year DHA follow-up, JAMA 2017, DOI 10.1001/jama.2016.21303.",
+        "cohort_overlap": "Same DOMInO cohort as earlier 18-month and 4-year follow-ups; 543 children with tabulated group data, no new independent randomized cohort.",
+        "funding_in_kind": "NHMRC grants 349301 and 1048493; study products donated by company; exact company to confirm from full acknowledgment.",
+        "commercial_interests": "Makrides advisory boards Nestlé Nutrition Institute, Fonterra, True Origins; honoraria paid to institution. Gould institution received Nestlé Nutrition Institute honoraria.",
+        "sponsor_role": "Authors state funders and product donor had no research or publication role.",
+        "methodological_bias": "Blinded psychologist assessments; selected follow-up sample, weighted analysis, secondary endpoints and parent-reported behavior require multiplicity/attrition scrutiny.",
+        "retraction_correction": "Full publisher text reviewed; independent notice search pending.",
+        "contradictory_outcomes": "Full-scale IQ adjusted difference 1.30 (95% CI −0.47–3.08), p=.15; parent-rated behavior and executive function showed worse scores in DHA group, exploratory secondary findings; no general IQ benefit.",
+        "clinical_safety": "Separate cognition from preterm-birth outcomes; no reason to generalize secondary adverse findings into blanket avoidance.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "Not applicable to text appraisal; no figure rights approved.",
+        "article_applicability": "EV-ART-007."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "PED-PROBIT",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11242425/",
+        "https://jamanetwork.com/journals/jama/fullarticle/193490",
+        "https://pubmed.ncbi.nlm.nih.gov/23471837/"
+      ],
+      "dimensions": {
+        "identity_version": "Belarus PROBIT cluster-randomized breastfeeding promotion trial, JAMA 2001.",
+        "cohort_overlap": "31 participating hospital/polyclinic clusters, 17,046 pairs, 16,492 followed through first year. Follow-ups dependent.",
+        "funding_in_kind": "Original paper funding and in-kind extraction incomplete; public research funding in later follow-ups not attributed to original without verification.",
+        "commercial_interests": "Original disclosures unresolved.",
+        "sponsor_role": "WHO/UNICEF Baby-Friendly model is intervention basis, not proof of sponsorship or trial control.",
+        "methodological_bias": "Randomized promotion/support, not assignment to breastmilk versus formula. Cluster correlation, outcome ascertainment and transferability from Belarus in 1990s require consideration.",
+        "retraction_correction": "No independent correction check.",
+        "contradictory_outcomes": "GI infection 9.1% vs 13.2%, adjusted OR .60 (.40–.91); eczema 3.3% vs 6.3%, OR .54 (.31–.95); no significant respiratory infection reduction.",
+        "clinical_safety": "Do not shame formula users or delay necessary supplementation; evidence applies to support program and outcomes.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "Not applicable to text appraisal; no figure rights approved.",
+        "article_applicability": "EV-ART-032 candidate."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P2-03",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18458209/",
+        "https://pubmed.ncbi.nlm.nih.gov/23471837/",
+        "https://pubmed.ncbi.nlm.nih.gov/29677187/"
+      ],
+      "dimensions": {
+        "identity_version": "PROBIT 6.5-year cognitive follow-up 2008.",
+        "cohort_overlap": "13,889 followed, same original 17,046 mother-infant pairs; not independent replication.",
+        "funding_in_kind": "Paper-specific funding unresolved.",
+        "commercial_interests": "Unresolved.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "Cluster-randomized promotion, not direct milk assignment; follow-up attrition and assessor blinding need full-text review.",
+        "retraction_correction": "PubMed lists published commentary and reply; not itself a correction or retraction. Formal integrity check pending.",
+        "contradictory_outcomes": "Authors report cognitive benefit at early school age; exact domain-specific estimates require full-text extraction and comparison to adolescent follow-up.",
+        "clinical_safety": "Do not imply guaranteed IQ gain or infer individual child outcomes.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "Not applicable to text appraisal; no figure rights approved.",
+        "article_applicability": "EV-ART-032."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P2-02",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/29677187/",
+        "https://doi.org/10.1371/journal.pmed.1002554",
+        "https://pubmed.ncbi.nlm.nih.gov/23471837/"
+      ],
+      "dimensions": {
+        "identity_version": "PROBIT age-16 neurocognitive follow-up, PLOS Medicine 2018.",
+        "cohort_overlap": "13,557 of original 17,046 (79.5%) followed; same cluster-randomized study.",
+        "funding_in_kind": "Original article funding not fully extracted.",
+        "commercial_interests": "Unresolved.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "Prespecified ITT, cluster-adjusted outcomes in seven domains and global score; missingness and multiplicity need examination; do not pool early and late time points as independent.",
+        "retraction_correction": "Original correction/version review unresolved.",
+        "contradictory_outcomes": "Examines persistence of early-school cognitive effect; domain-specific estimates pending full text; no generic claim that effect persists unchanged.",
+        "clinical_safety": "No causal claim about individual feeding decisions or all health outcomes.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "Not applicable to text appraisal; no figure rights approved.",
+        "article_applicability": "EV-ART-032."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    }
+  ]
+}
