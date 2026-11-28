@@ -91,7 +91,7 @@
     "media_identity_checks_batch_60": 9,
     "preliminary_screening_attempted_records": 1437,
     "preliminary_screening_unresolved_access_records": 5,
-    "deep_appraisal_started_records": 56,
+    "deep_appraisal_started_records": 69,
     "deep_appraisal_integrity_rechecks_batch_61": 4,
     "downstream_review_leads_batch_61": 8,
     "downstream_dependency_leads_batch_66": 10
@@ -9741,7 +9741,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "35"
+      "audit_batch": "35",
+      "deep_appraisal_batch": "67",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "PED-AUDITORY",
@@ -10177,7 +10179,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "37"
+      "audit_batch": "37",
+      "deep_appraisal_batch": "67",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "PED-JAUNDICE",
@@ -10874,7 +10878,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "37"
+      "audit_batch": "37",
+      "deep_appraisal_batch": "67",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "PED-FERTILITY-HOLD",
@@ -10946,7 +10952,9 @@
       "cohort_family_candidates": [
         "MATISSE"
       ],
-      "audit_batch": "31"
+      "audit_batch": "31",
+      "deep_appraisal_batch": "67",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "PED-HARMONIE",
@@ -10974,7 +10982,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "31"
+      "audit_batch": "31",
+      "deep_appraisal_batch": "67",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "PED-BEEP",
@@ -11138,7 +11148,9 @@
       "cohort_family_candidates": [
         "MATISSE"
       ],
-      "audit_batch": "59"
+      "audit_batch": "59",
+      "deep_appraisal_batch": "67",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "DR001",
@@ -19090,7 +19102,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "41"
+      "audit_batch": "41",
+      "deep_appraisal_batch": "67",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P7-44",
@@ -19116,7 +19130,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "41"
+      "audit_batch": "41",
+      "deep_appraisal_batch": "67",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P7-45",
@@ -30225,7 +30241,9 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "10"
+      "audit_batch": "10",
+      "deep_appraisal_batch": "67",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "CS5-037",
@@ -30259,7 +30277,9 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "07"
+      "audit_batch": "07",
+      "deep_appraisal_batch": "67",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "CS5-039",
@@ -30294,7 +30314,9 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "07"
+      "audit_batch": "07",
+      "deep_appraisal_batch": "67",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "CS5-041",
@@ -30311,7 +30333,9 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "10"
+      "audit_batch": "10",
+      "deep_appraisal_batch": "67",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "CS5-042",
@@ -30419,7 +30443,9 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "10"
+      "audit_batch": "10",
+      "deep_appraisal_batch": "67",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "CS5-048",
@@ -33691,6 +33717,12 @@
       "scope": "Vitamin D and probiotic review appraisal and downstream retraction-dependent study tables",
       "commit": "bba354f4eebaec6d6adcd2d8fac6eecb0317633d",
       "file": "BATCH_66_RETRACTION_DEPENDENCY_AND_REVIEW_APPRAISAL.json"
+    },
+    {
+      "batch": "67",
+      "scope": "Neonatal probiotic and donor milk safety, RSV efficacy and commercial funding, acetaminophen confounding",
+      "commit": "e0b1899d310483515551c4030bf67d292924e642",
+      "file": "BATCH_67_NEONATAL_SAFETY_AND_MEDICATION_APPRAISAL.json"
     }
   ],
   "next_batches": {
