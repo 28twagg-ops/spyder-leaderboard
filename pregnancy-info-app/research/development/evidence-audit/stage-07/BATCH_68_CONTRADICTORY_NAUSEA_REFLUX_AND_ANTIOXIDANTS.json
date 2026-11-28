@@ -1,0 +1,225 @@
+{
+  "batch": "68",
+  "date": "2026-11-28",
+  "scope": "Contradictory evidence on acupuncture, infant lansoprazole, antioxidant prevention and Japanese acetaminophen cohort; confirmed Adelaide cohort overlap.",
+  "records": [
+    {
+      "id": "CS5-037",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11165579/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10828706/"
+      ],
+      "dimensions": {
+        "identity_version": "Knight et al 2001, DOI 10.1016/s0029-7844(00)01152-2, PubMed abstract.",
+        "cohort_overlap": "Exeter UK trial distinct from Adelaide; included in Heliyon 2024 Table 1 (22 vs 17 analyzed in review; 55 randomized in primary abstract). Do not add review as independent evidence.",
+        "funding_in_kind": "PubMed tags non-US government research support; exact funder and in-kind support unresolved.",
+        "commercial_interests": "Unresolved: source-specific verification still needed.",
+        "sponsor_role": "Unresolved: source-specific verification still needed.",
+        "methodological_bias": "Subject and observer masked, 55 randomized, 6–10 gestational weeks; self-reported VAS over three weeks, review denominator discrepancy requires full attrition accounting. No formal RoB 2.",
+        "retraction_correction": "Unresolved: source-specific verification still needed.",
+        "contradictory_outcomes": "Nausea improved over time in both arms, group p=.9, interaction p=.8; not equivalence proof. Contrasts with no-treatment comparisons in Adelaide.",
+        "clinical_safety": "Does not establish rare-event safety or replace evaluation for dehydration/hyperemesis.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "No asset reused; not applicable to this text appraisal. Figure permissions not granted.",
+        "article_applicability": "Pregnancy nausea, adjunctive acupuncture; exact article mapping pending."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "CS5-039",
+      "source_urls": [
+        "https://www.em-consulte.com/article/336102/article/multicenter-double-blind-randomized-placebo-contro",
+        "https://pubmed.ncbi.nlm.nih.gov/19054529/",
+        "https://doi.org/10.1002/14651858.CD008550.pub3"
+      ],
+      "dimensions": {
+        "identity_version": "Orenstein et al 2009, DOI 10.1016/j.jpeds.2008.09.054, NCT00324974. Publisher abstract and disclosure.",
+        "cohort_overlap": "162 infants in trial also represented in 2023 Cochrane review; not additive.",
+        "funding_in_kind": "Takeda sponsored trial and analysis; no financial support for preparation of manuscript reported.",
+        "commercial_interests": "Three academic authors disclosed consultancy with Takeda and same-class manufacturers; two authors employed by Takeda.",
+        "sponsor_role": "Trial and analysis explicitly sponsored; exact data access and design responsibilities unresolved.",
+        "methodological_bias": "Four-week double-blind parallel trial; symptomatic rather than objective acid-confirmed GERD population, parent-reported feeding crying endpoint, attrition/protocol details pending.",
+        "retraction_correction": "Unresolved: source-specific verification still needed.",
+        "contradictory_outcomes": "Response 44/81 in each arm; treatment-emergent events 62% vs 46%, p=.058; serious events 10 vs 2, p=.032, especially lower respiratory infections.",
+        "clinical_safety": "Retain specific existing serious adverse event flag. No routine PPI for infant crying; distinct from confirmed erosive disease; clinician review.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "No asset reused; not applicable to this text appraisal. Figure permissions not granted.",
+        "article_applicability": "Infant reflux and medication safety candidate; article ID pending."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "CS5-042",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/16616557/",
+        "https://researchnow.flinders.edu.au/en/publications/vitamin-c-and-vitamin-e-in-pregnant-women-at-risk-for-pre-eclamps/",
+        "https://www.isrctn.com/ISRCTN62368611",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6718237/"
+      ],
+      "dimensions": {
+        "identity_version": "UK VIP Poston et al 2006, DOI 10.1016/S0140-6736(06)68433-X; ISRCTN62368611.",
+        "cohort_overlap": "Distinct from WHO multicountry VIP ISRCTN86677348; UK trial included in Cochrane antioxidant review. Verify other companion records.",
+        "funding_in_kind": "Wellcome Trust and Tommy's charity according to institutional publication; in-kind supplies unresolved.",
+        "commercial_interests": "Unresolved: source-specific verification still needed.",
+        "sponsor_role": "Registry identifies King's College London as sponsor; exact funder involvement in analysis and supplies unresolved.",
+        "methodological_bias": "Randomized placebo-controlled, 25 hospitals, 2404 treated, 2395 analyzed; intention-to-treat reported. Full protocol, allocation and multiplicity checks pending.",
+        "retraction_correction": "Unresolved: source-specific verification still needed.",
+        "contradictory_outcomes": "Pre-eclampsia RR .97 (95% CI .80–1.17); low birthweight RR 1.15 (1.02–1.30); SGA RR 1.12 (.96–1.31).",
+        "clinical_safety": "High-dose combined antioxidant regimen failed prevention; low birthweight signal; do not generalize to ordinary dietary intake or routine prenatal vitamins.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "No asset reused; not applicable to this text appraisal. Figure permissions not granted.",
+        "article_applicability": "Pre-eclampsia prevention and supplement safety candidate; mapping pending."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "CS5-043",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/12481955/",
+        "https://www.sciencedirect.com/science/article/pii/S0965229902905236",
+        "https://pubmed.ncbi.nlm.nih.gov/11843784/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10828706/"
+      ],
+      "dimensions": {
+        "identity_version": "Smith et al 2002 pregnancy outcomes companion to Adelaide trial; indexed abstract; publisher access 403.",
+        "cohort_overlap": "Confirmed same 593-person randomized trial as CS5-045, same authors, hospital, population and four arms; separate outcomes but not independent cohort. Review table repeats shared comparator arms.",
+        "funding_in_kind": "Non-US government research support indexing; specific funding unresolved.",
+        "commercial_interests": "Unresolved: source-specific verification still needed.",
+        "sponsor_role": "Unresolved: source-specific verification still needed.",
+        "methodological_bias": "Safety follow-up of randomized cohort; rare-event power, ascertainment and missing outcome denominators unresolved.",
+        "retraction_correction": "Unresolved: source-specific verification still needed.",
+        "contradictory_outcomes": "Indexed abstract reports no between-group difference in perinatal outcomes or congenital anomalies; does not establish equivalence or exclude rare harm.",
+        "clinical_safety": "No blanket safety guarantee; do not generalize to all needling or moxibustion.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "No asset reused; not applicable to this text appraisal. Figure permissions not granted.",
+        "article_applicability": "Pregnancy nausea and procedure safety candidate; mapping pending."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "CS5-044",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/40898607/",
+        "https://onlinelibrary.wiley.com/doi/10.1111/ppe.70071",
+        "https://onlinelibrary.wiley.com/doi/10.1111/ppe.70096"
+      ],
+      "dimensions": {
+        "identity_version": "Okubo et al, 2025 online/2026 issue; DOI 10.1111/ppe.70071, Japanese administrative cohort.",
+        "cohort_overlap": "Distinct from Swedish CS5-038; matching, sibling and sensitivity analyses same Japanese source cohort, not independent studies.",
+        "funding_in_kind": "Japanese public grants JST JPMJPR22R4, MHLW 23HA1002 and Cabinet Office R05S042-A.",
+        "commercial_interests": "Authors explicitly declare no conflicts; independent verification of all outside relationships not performed.",
+        "sponsor_role": "Unresolved: source-specific verification still needed.",
+        "methodological_bias": "217602 children, 85853 exposed; PS-matched 42123 per arm; exposure misclassification and confounding by indication remain. Sibling, negative-control and probabilistic sensitivity analyses address but do not eliminate bias.",
+        "retraction_correction": "Published commentary DOI 10.1111/ppe.70096 identified; full critique and formal integrity check pending.",
+        "contradictory_outcomes": "Matched HR composite 1.08 (1.00–1.16), ADHD 1.22 (1.09–1.36), ASD 1.06 (.98–1.15), ID 1.02 (.90–1.19); authors caution sensitivity checks indicate bias. No causal claim.",
+        "clinical_safety": "No blanket recommendation to avoid needed fever/pain treatment; do not claim zero risk.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "No asset reused; not applicable to this text appraisal. Figure permissions not granted.",
+        "article_applicability": "Pregnancy medication evidence alongside Swedish sibling comparison, exact article mapping pending."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "CS5-045",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11843784/",
+        "https://digital.library.adelaide.edu.au/items/0fd58c47-e119-47f1-818e-bb7ab4852e87",
+        "https://pubmed.ncbi.nlm.nih.gov/12481955/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10828706/"
+      ],
+      "dimensions": {
+        "identity_version": "Smith et al 2002 Birth DOI 10.1046/j.1523-536x.2002.00149.x.",
+        "cohort_overlap": "Same 593 women as CS5-043; companion safety paper; shared comparators in four-arm trial must be handled correctly in review.",
+        "funding_in_kind": "Non-US government support indexing; exact grants and in-kind unresolved.",
+        "commercial_interests": "Unresolved: source-specific verification still needed.",
+        "sponsor_role": "Unresolved: source-specific verification still needed.",
+        "methodological_bias": "Single-blind four-arm trial, 593 randomized, weekly treatment for four weeks; self-report, no-treatment comparison vulnerable to expectancy and attention bias. Multiplicity and attrition unresolved.",
+        "retraction_correction": "Unresolved: source-specific verification still needed.",
+        "contradictory_outcomes": "Traditional and P6 groups improved some nausea/retching outcomes vs no acupuncture; sham also improved from week 3. No vomiting differences. Knight sham-controlled trial null for group effect.",
+        "clinical_safety": "Adjunct only; no inference on dehydration, severe hyperemesis or rare fetal harm.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "No asset reused; not applicable to this text appraisal. Figure permissions not granted.",
+        "article_applicability": "Pregnancy nausea candidate; exact mapping pending."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "CS5-046",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/29355951/",
+        "https://obgyn.onlinelibrary.wiley.com/doi/10.1002/ijgo.12446"
+      ],
+      "dimensions": {
+        "identity_version": "2018 review DOI 10.1002/ijgo.12446; indexed conclusion and publisher metadata, full text not inspected.",
+        "cohort_overlap": "Review includes pregnancy conditions beyond nausea; exact included trial matrix unresolved.",
+        "funding_in_kind": "Unresolved: source-specific verification still needed.",
+        "commercial_interests": "Unresolved: source-specific verification still needed.",
+        "sponsor_role": "Unresolved: source-specific verification still needed.",
+        "methodological_bias": "Review scope heterogeneous; formal AMSTAR 2 and extraction unresolved.",
+        "retraction_correction": "Unresolved: source-specific verification still needed.",
+        "contradictory_outcomes": "Authors conclude evidence for outpatient acupuncture across pregnancy conditions limited; no numerical result extracted.",
+        "clinical_safety": "Not adequate for procedural safety or replacing standard evaluation.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "No asset reused; not applicable to this text appraisal. Figure permissions not granted.",
+        "article_applicability": "Pregnancy discomfort and acupuncture candidate; mapping pending."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "CS5-048",
+      "source_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10828706/",
+        "https://pubmed.ncbi.nlm.nih.gov/38298660/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13493242/"
+      ],
+      "dimensions": {
+        "identity_version": "Heliyon 2024 DOI 10.1016/j.heliyon.2024.e24439, PMC full text sections 3–5 and declarations.",
+        "cohort_overlap": "Table 1 lists Smith four-arm shared comparators and Knight; overlap confirmed. Need verify handling of repeated controls for each pooled endpoint. Review is not independent of CS5-037/043/045.",
+        "funding_in_kind": "Funding section says not applicable; underlying trial funding unknown.",
+        "commercial_interests": "Authors declare no known competing interests; underlying trial interests unresolved.",
+        "sponsor_role": "No sponsor identified in funding section; underlying trial roles not verified.",
+        "methodological_bias": "Publication bias for ineffective-rate p=.002, PUQE p=.009; sham subgroup I² 69%, two studies. Text contains apparent missing minus signs in WMD and interval estimates; hold transcription until forest plots checked. AMSTAR 2 not completed.",
+        "retraction_correction": "Unresolved: source-specific verification still needed.",
+        "contradictory_outcomes": "Ineffective-rate RR vs sham .34 (.06–2.13), vs no treatment .33 (.22–.51); outcome-specific PUQE signal differs; severe adverse events RR .77 (.52–1.14); needle-related events RR 15.47 (5.30–45.16).",
+        "clinical_safety": "No moxibustion safety trials reported; severe event null not proof of safety. No automated recommendation.",
+        "media_trace": "Not applicable to text research appraisal.",
+        "visual_rights": "No asset reused; not applicable to this text appraisal. Figure permissions not granted.",
+        "article_applicability": "Pregnancy nausea adjunctive approaches; numerical chart hold, exact article mapping pending."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    }
+  ],
+  "limitations": "Text-source appraisal only; no complete formal bias assessment or exhaustive integrity checks. No medical approval or reuse authorization. Additional review PMC13493242 is a contextual lead only, not a new inventory record."
+}
