@@ -20,8 +20,8 @@
     "hold_entries": 18,
     "exceptions": [],
     "full_external_appraisals": 0,
-    "partial_external_audit_records": 1078,
-    "pending_without_new_external_audit": 359,
+    "partial_external_audit_records": 1167,
+    "pending_without_new_external_audit": 270,
     "uncounted_integrity_holds_rechecked": 4,
     "archive_dispositions_complete": 1437,
     "archive_dispositions_pending": 0,
@@ -76,9 +76,11 @@
     "traditional_inventory_partial_checks": 111,
     "international_inventory_partial_checks": 201,
     "additional_version_holds": 2,
-    "additional_indexed_identity_or_source_checks_since_batch_28": 316,
+    "additional_indexed_identity_or_source_checks_since_batch_28": 405,
     "inherited_source_linkage_records": 42,
-    "direct_partial_external_records": 1036
+    "direct_partial_external_records": 1125,
+    "additional_retraction_exclusions_batch_44": 1,
+    "media_identity_checks_batches_46_47": 40
   },
   "manifest": [
     {
@@ -8087,7 +8089,7 @@
       "candidates": [],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -8095,7 +8097,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "H015",
@@ -9024,7 +9027,7 @@
       "candidates": [],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -9032,7 +9035,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "IA001",
@@ -10192,7 +10196,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -10200,7 +10204,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "PED-GROWTH",
@@ -10243,7 +10248,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -10251,7 +10256,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "PED-ACTIVE",
@@ -10266,7 +10272,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -10274,7 +10280,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "PED-CORRECTION",
@@ -10350,7 +10357,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -10358,7 +10365,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "PED-CHOLINE",
@@ -10462,7 +10470,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -10470,7 +10478,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "PED-POISON",
@@ -10487,7 +10496,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -10495,7 +10504,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "PED-CRY",
@@ -10538,7 +10548,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -10546,7 +10556,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "PED-DRI-elements",
@@ -10563,7 +10574,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -10571,7 +10582,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "PED-DRI-macronutrients",
@@ -10587,7 +10599,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -10595,7 +10607,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "PED-HAPO",
@@ -11182,7 +11195,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -11190,7 +11203,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "44"
     },
     {
       "id": "DR007",
@@ -11231,7 +11245,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -11239,7 +11253,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "44"
     },
     {
       "id": "DR009",
@@ -11278,7 +11293,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -11286,7 +11301,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "44"
     },
     {
       "id": "DR011",
@@ -11442,7 +11458,7 @@
       "candidates": [],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -11450,7 +11466,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "44"
     },
     {
       "id": "DR018",
@@ -11640,7 +11657,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -11650,7 +11667,10 @@
       "identity_group": null,
       "cohort_family_candidates": [
         "Fertility retraction chain"
-      ]
+      ],
+      "audit_batch": "44",
+      "integrity_flag": "retracted per PubMed; exclude from evidence synthesis",
+      "audit_exclusion": true
     },
     {
       "id": "DR025",
@@ -11672,7 +11692,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -11682,7 +11702,8 @@
       "identity_group": null,
       "cohort_family_candidates": [
         "Fertility retraction chain"
-      ]
+      ],
+      "audit_batch": "44"
     },
     {
       "id": "DR026",
@@ -11697,7 +11718,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -11705,7 +11726,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "44"
     },
     {
       "id": "DR027",
@@ -11861,7 +11883,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -11869,7 +11891,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "44"
     },
     {
       "id": "GE001",
@@ -11973,7 +11996,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -11981,7 +12004,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "44"
     },
     {
       "id": "GE005",
@@ -12066,7 +12090,7 @@
       "candidates": [],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -12074,7 +12098,8 @@
       "disposition": "hold_identity_overlap_review",
       "disposition_batch": "02",
       "identity_group": "IDG-067",
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "44"
     },
     {
       "id": "P1-01",
@@ -12156,7 +12181,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -12164,7 +12189,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "44"
     },
     {
       "id": "P1-05",
@@ -12492,7 +12518,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -12502,7 +12528,8 @@
       "identity_group": null,
       "cohort_family_candidates": [
         "PROBIT"
-      ]
+      ],
+      "audit_batch": "44"
     },
     {
       "id": "P2-04",
@@ -12567,7 +12594,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -12575,7 +12602,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "44"
     },
     {
       "id": "P2-07",
@@ -13073,7 +13101,7 @@
       "outcomes": [
         "P2-E14"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -13081,7 +13109,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "44"
     },
     {
       "id": "P2-25",
@@ -13145,7 +13174,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -13153,7 +13182,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "P2-28",
@@ -13250,7 +13280,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -13258,7 +13288,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "P2-32",
@@ -13464,7 +13495,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -13472,7 +13503,8 @@
       "disposition": "hold_identity_overlap_review",
       "disposition_batch": "02",
       "identity_group": "IDG-004",
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "44"
     },
     {
       "id": "P3-06",
@@ -13715,7 +13747,7 @@
       "candidates": [],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -13723,7 +13755,8 @@
       "disposition": "hold_identity_overlap_review",
       "disposition_batch": "02",
       "identity_group": "IDG-061",
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "44"
     },
     {
       "id": "P3-15",
@@ -14141,7 +14174,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -14149,7 +14182,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "P3-31",
@@ -14268,7 +14302,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -14276,7 +14310,8 @@
       "disposition": "hold_identity_overlap_review",
       "disposition_batch": "02",
       "identity_group": "IDG-008",
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "44"
     },
     {
       "id": "P4-01",
@@ -14570,7 +14605,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -14578,7 +14613,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "44"
     },
     {
       "id": "P4-11",
@@ -14648,7 +14684,7 @@
       "candidates": [],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -14656,7 +14692,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "44"
     },
     {
       "id": "P4-14",
@@ -14804,7 +14841,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -14812,7 +14849,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "44"
     },
     {
       "id": "P4-20",
@@ -14934,7 +14972,7 @@
       "candidates": [],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -14942,7 +14980,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "44"
     },
     {
       "id": "P5-01",
@@ -15572,7 +15611,7 @@
       "outcomes": [
         "P5-E22"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -15580,7 +15619,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "44"
     },
     {
       "id": "P5-21",
@@ -15602,7 +15642,7 @@
         "P5-E23",
         "P5-E24"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -15610,7 +15650,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "44"
     },
     {
       "id": "P5-22",
@@ -15863,7 +15904,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -15871,7 +15912,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "P6-01",
@@ -16043,7 +16085,7 @@
       "outcomes": [
         "P6-E04"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -16053,7 +16095,8 @@
       "identity_group": null,
       "cohort_family_candidates": [
         "CHAMACOS"
-      ]
+      ],
+      "audit_batch": "45"
     },
     {
       "id": "P6-08",
@@ -16125,7 +16168,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -16133,7 +16176,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "P6-11",
@@ -16176,7 +16220,7 @@
         "P6-E07",
         "P6-E08"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -16184,7 +16228,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "P6-13",
@@ -16204,7 +16249,7 @@
         "P6-E09",
         "P6-E10"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -16212,7 +16257,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "P6-14",
@@ -16251,7 +16297,7 @@
         "P6-E12",
         "P6-E13"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -16259,7 +16305,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "P6-16",
@@ -16466,7 +16513,7 @@
         "P6-E22",
         "P6-E23"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -16476,7 +16523,8 @@
       "identity_group": null,
       "cohort_family_candidates": [
         "Phthalate pooled cohorts and ECHO"
-      ]
+      ],
+      "audit_batch": "45"
     },
     {
       "id": "P6-24",
@@ -16578,7 +16626,7 @@
         "P6-E28",
         "P6-E29"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -16586,7 +16634,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "P6-28",
@@ -16599,7 +16648,7 @@
       "candidates": [],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -16607,7 +16656,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "P6-29",
@@ -16901,7 +16951,7 @@
       "candidates": [],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -16911,7 +16961,8 @@
       "identity_group": null,
       "cohort_family_candidates": [
         "HAPIN"
-      ]
+      ],
+      "audit_batch": "45"
     },
     {
       "id": "P6-41",
@@ -16928,7 +16979,7 @@
         "P6-E34",
         "P6-E35"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -16936,7 +16987,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "P6-42",
@@ -16953,7 +17005,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -16961,7 +17013,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "45"
     },
     {
       "id": "P6-43",
@@ -25546,7 +25599,7 @@
       "file": 13,
       "index": 1,
       "url": "https://evidencebasedbirth.com/ebb-414-evidence-on-natural-labor-induction-acupuncture-acupressure-and-breast-stimulation/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25554,7 +25607,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-003",
@@ -25562,7 +25616,7 @@
       "file": 13,
       "index": 2,
       "url": "https://evidencebasedbirth.com/ebb-139-red-raspberry-leaf-tea/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25570,7 +25624,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-004",
@@ -25578,7 +25633,7 @@
       "file": 13,
       "index": 3,
       "url": "https://evidencebasedbirth.com/evidence-for-the-vitamin-k-shot-in-newborns/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25586,7 +25641,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-005",
@@ -25594,7 +25650,7 @@
       "file": 13,
       "index": 4,
       "url": "https://evidencebasedbirth.com/evidence-birthing-positions/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25602,7 +25658,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-006",
@@ -25610,7 +25667,7 @@
       "file": 13,
       "index": 5,
       "url": "https://evidencebasedbirth.com/ebb-410-evidence-and-controversy-surrounding-freebirth/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25618,7 +25675,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-007",
@@ -25626,7 +25684,7 @@
       "file": 13,
       "index": 6,
       "url": "https://evidencebasedbirth.com/fetal-position-during-labor-with-ld-nurse-ann-marie-gilligan/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25634,7 +25692,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-008",
@@ -25642,7 +25701,7 @@
       "file": 13,
       "index": 7,
       "url": "https://evidencebasedbirth.com/evidence-on-pitocin-during-the-third-stage-of-labor/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25650,7 +25709,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-009",
@@ -25658,7 +25718,7 @@
       "file": 13,
       "index": 8,
       "url": "https://evidencebasedbirth.com/waterbirth-and-the-newborn-microbiome/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25666,7 +25726,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-010",
@@ -25674,7 +25735,7 @@
       "file": 13,
       "index": 9,
       "url": "https://evidencebasedbirth.com/ebb-359-mini-q-and-a-on-early-induction-for-gestational-hypertension-acupuncture-acupressure-for-labor-and-time-intervals-between-pregnancies/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25682,7 +25743,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-011",
@@ -25690,7 +25752,7 @@
       "file": 13,
       "index": 10,
       "url": "https://evidencebasedbirth.com/pelvic-biomechanics-and-movement-in-labor-with-brittany-sharpe-mccollum/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25698,7 +25760,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-012",
@@ -25706,7 +25769,7 @@
       "file": 13,
       "index": 11,
       "url": "https://evidencebasedbirth.com/ebb-392-enduring-a-54-hour-long-labor-induction-for-preeclampsia-with-paige-wener-and-kevin-booth-graduates-of-the-ebb-childbirth-class/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25714,7 +25777,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-013",
@@ -25722,7 +25786,7 @@
       "file": 13,
       "index": 12,
       "url": "https://evidencebasedbirth.com/replay-ebb-357-making-decisions-about-elective-induction-of-labor-with-dr-ann-peralta-kari-radoff-cnm-from-partner-to-decide/",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25730,7 +25794,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-014",
@@ -25738,7 +25803,7 @@
       "file": 13,
       "index": 13,
       "url": "https://www.buzzsprout.com/1178486/episodes/15727556-what-you-didn-t-know-about-donor-milk-and-milk-sharing",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25746,7 +25811,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-015",
@@ -25754,7 +25820,7 @@
       "file": 13,
       "index": 14,
       "url": "https://www.buzzsprout.com/1178486/episodes/15531523-kangaroo-mother-care-and-zero-separation-with-dr-nils-bergman",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25762,7 +25828,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-016",
@@ -25770,7 +25837,7 @@
       "file": 13,
       "index": 15,
       "url": "https://www.buzzsprout.com/1178486/episodes/15341484-to-nipple-shield-or-not-to-nipple-shield",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25778,7 +25845,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-017",
@@ -25786,7 +25854,7 @@
       "file": 13,
       "index": 16,
       "url": "https://www.buzzsprout.com/1178486/episodes/15197092-op-position-in-pregnancy-labour-and-birth",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25794,7 +25862,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-018",
@@ -25802,7 +25871,7 @@
       "file": 13,
       "index": 17,
       "url": "https://www.buzzsprout.com/1178486/episodes/15024328-newborn-weight-loss",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25810,7 +25879,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-019",
@@ -25818,7 +25888,7 @@
       "file": 13,
       "index": 18,
       "url": "https://www.buzzsprout.com/1178486/episodes/14676670-pregnancy-sickness-and-hyperemesis-breakthrough-with-professor-sir-stephen-o-rahilly-frs",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25826,7 +25896,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-020",
@@ -25834,7 +25905,7 @@
       "file": 13,
       "index": 19,
       "url": "https://www.buzzsprout.com/1178486/episodes/14377414-born-at-home-with-amanda-banks-and-eleanor-currie",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25842,7 +25913,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-021",
@@ -25850,7 +25922,7 @@
       "file": 13,
       "index": 20,
       "url": "https://www.buzzsprout.com/1178486/episodes/14277557-breastfeeding-and-medication-with-wendy-jones-bsc-msc-phd-mrpharms",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25858,7 +25930,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-022",
@@ -25866,7 +25939,7 @@
       "file": 13,
       "index": 21,
       "url": "https://www.buzzsprout.com/1178486/episodes/13976940-freebirth-stories-with-professor-emerita-mavis-kirkham",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25874,7 +25947,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-023",
@@ -25882,7 +25956,7 @@
       "file": 13,
       "index": 22,
       "url": "https://www.buzzsprout.com/1178486/episodes/13841990-labour-pauses-failure-to-progress-or-just-normal-an-interview-with-dr-marina-weckend",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25890,7 +25964,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-024",
@@ -25898,7 +25973,7 @@
       "file": 13,
       "index": 23,
       "url": "https://www.buzzsprout.com/1178486/episodes/13706096-late-preterm-and-early-term-infants-why-these-babies-struggle-so-much-with-breastfeeding",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25906,7 +25981,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-025",
@@ -25914,7 +25990,7 @@
       "file": 13,
       "index": 24,
       "url": "https://www.buzzsprout.com/1178486/episodes/13456102-plus-size-pregnancy-an-interview-with-dr-sara-wickham",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25922,7 +25998,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-026",
@@ -25930,7 +26007,7 @@
       "file": 13,
       "index": 25,
       "url": "https://www.buzzsprout.com/1178486/episodes/13088938-breastfeeding-aversion-agitation-and-dysphoric-milk-ejection-reflex-an-interview-with-zainab-yate",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25938,7 +26015,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-027",
@@ -25946,7 +26024,7 @@
       "file": 13,
       "index": 26,
       "url": "https://www.buzzsprout.com/1178486/episodes/12979860-the-unbelievable-tactics-of-the-formula-industry-do-not-think-you-can-skip-this-episode",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25954,7 +26032,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-028",
@@ -25962,7 +26041,7 @@
       "file": 13,
       "index": 27,
       "url": "https://www.buzzsprout.com/1178486/episodes/12531617-nipples-shields-infant-sucking-pumping-and-milk-volumes-an-interview-with-prof-donna-geddes",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25970,7 +26049,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-029",
@@ -25978,7 +26058,7 @@
       "file": 13,
       "index": 28,
       "url": "https://www.buzzsprout.com/1178486/episodes/12235424-sids-bed-sharing-and-an-anthropological-look-at-motherhood-and-infancy-an-interview-with-prof-helen-ball",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -25986,7 +26066,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "46"
     },
     {
       "id": "MED3-030",
@@ -26881,7 +26962,7 @@
       "file": 13,
       "index": 83,
       "url": "https://www.who.int/podcasts/episode/science-in-5/episode--41---vaccines--pregnancy--menstruation--lactation-and-fertility",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26889,7 +26970,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "47"
     },
     {
       "id": "MED3-085",
@@ -26897,7 +26979,7 @@
       "file": 13,
       "index": 84,
       "url": "https://www.who.int/podcasts/episode/science-in-5/episode-144-little-lungs-big-risks-the-rsv-threat-to-infants",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26905,7 +26987,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "47"
     },
     {
       "id": "MED3-086",
@@ -26913,7 +26996,7 @@
       "file": 13,
       "index": 85,
       "url": "https://www.who.int/podcasts/series/science-in-5/episode-136-healthy-births-saving-mothers",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26921,7 +27004,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "47"
     },
     {
       "id": "MED3-087",
@@ -26929,7 +27013,7 @@
       "file": 13,
       "index": 86,
       "url": "https://www.unicef.org/parenting/child-development/how-babies-learn-through-play",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26937,7 +27021,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "47"
     },
     {
       "id": "MED3-088",
@@ -26945,7 +27030,7 @@
       "file": 13,
       "index": 87,
       "url": "https://www.unicef.org/lac/en/parenting-lac/nurturing-care/breastfeeding-what-to-know-video",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26953,7 +27038,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "47"
     },
     {
       "id": "MED3-089",
@@ -26961,7 +27047,7 @@
       "file": 13,
       "index": 88,
       "url": "https://www.unicef.org/lac/en/parenting-lac/early-learning/building-babies-brains-through-play-video",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26969,7 +27055,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "47"
     },
     {
       "id": "MED3-090",
@@ -26977,7 +27064,7 @@
       "file": 13,
       "index": 89,
       "url": "https://www.unicef.org/parenting/health/newborn-baby-health",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -26985,7 +27072,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "47"
     },
     {
       "id": "MED3-091",
@@ -26993,7 +27081,7 @@
       "file": 13,
       "index": 90,
       "url": "https://www.unicef.org/lac/en/parenting-lac/nurturing-care/7-questions-about-babies-every-new-parent-asks-video",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27001,7 +27089,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "47"
     },
     {
       "id": "MED3-092",
@@ -27009,7 +27098,7 @@
       "file": 13,
       "index": 91,
       "url": "https://www.unicef.org/parenting/child-care/bond-with-your-baby",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27017,7 +27106,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "47"
     },
     {
       "id": "MED3-093",
@@ -27025,7 +27115,7 @@
       "file": 13,
       "index": 92,
       "url": "https://www.unicef.org/eca/stories/breastfeeding-science-milk-production",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27033,7 +27123,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "47"
     },
     {
       "id": "MED3-094",
@@ -27041,7 +27132,7 @@
       "file": 13,
       "index": 93,
       "url": "https://www.unicef.org/parenting/child-development/when-do-babies-begin-to-learn",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27049,7 +27140,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "47"
     },
     {
       "id": "MED3-095",
@@ -27057,7 +27149,7 @@
       "file": 13,
       "index": 94,
       "url": "https://www.unicef.org/lac/crianza/alimento-nutricion/cuales-los-mejores-primeros-alimentos-para-bebe-video",
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_media_identity_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -27065,7 +27157,8 @@
       "disposition": "media_context_not_independent_evidence",
       "disposition_batch": "03",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "47"
     },
     {
       "id": "MED3-096",
@@ -33042,6 +33135,30 @@
       "scope": "Australian parenting education, university research media and commercial nutrition blog source identities; no transcript, claim or reuse approval",
       "commit": "8f068fd580cc61cdd9c4d9ad51a22d893c5539cd",
       "file": "BATCH_43_INTERNATIONAL_MEDIA_PROVENANCE.json"
+    },
+    {
+      "batch": "44",
+      "scope": "Direct PubMed identity and title-level study-design screening; explicit retraction exclusion",
+      "commit": "71e99cebc5faea1bfc42c5a23d23ede9b001534d",
+      "file": "BATCH_44_CLINICAL_INDEX_AND_RETRACTION.json"
+    },
+    {
+      "batch": "45",
+      "scope": "Direct official guidance identity checks and environmental PubMed study identity screens",
+      "commit": "c8b8912b3cfff6bcb6c1e1d6f2d95b1258aa38d1",
+      "file": "BATCH_45_OFFICIAL_AND_ENVIRONMENTAL_INDEX.json"
+    },
+    {
+      "batch": "46",
+      "scope": "Direct episode/article landing-page retrieval; editorial and commercial context; no claim or transcript appraisal",
+      "commit": "43a26b4b29c3c503f2a4cd8166e025f99633730a",
+      "file": "BATCH_46_BIRTH_AND_MIDWIFERY_MEDIA_PROVENANCE.json"
+    },
+    {
+      "batch": "47",
+      "scope": "Direct international public-health media landing-page identity checks",
+      "commit": "8e268fdcb8987e3f5b310206b77b1ec3acb1ed71",
+      "file": "BATCH_47_UNICEF_AND_WHO_MEDIA_PROVENANCE.json"
     }
   ],
   "next_batches": {
@@ -33060,7 +33177,7 @@
     "archive_disposition_pass": "complete",
     "full_original_source_verification": "incomplete",
     "clinical_release": "held",
-    "note": "Preliminary record coverage includes direct external checks and exact-URL inherited source linkage (separately counted); inherited entries are not fresh checks, independent evidence or claim-level appraisals. Media landing-page checks are identity only, not transcript or reuse approval. Full appraisals and clinical/publication gates remain incomplete.",
+    "note": "Preliminary record coverage includes direct indexed/publication/official-source and media landing-page identity checks, and exact-URL inherited source linkage (separately counted). No source or media identity check implies complete funding, bias, integrity, claim, rights or clinical appraisal. DR024 explicitly retracted in PubMed; excluded from efficacy use. All release gates held.",
     "visual_publisher_policy_pass": "complete_for_57_expansion_visuals",
     "contradictory_evidence_identity_screen": "83 of 83 publication records have partial external checks; not formal appraisals",
     "underpublished_identity_screen": "75 of 75 records have partial external checks; two embargo/withheld access holds recorded; not formal appraisals"
