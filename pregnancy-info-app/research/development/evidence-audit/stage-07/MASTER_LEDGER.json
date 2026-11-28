@@ -91,7 +91,7 @@
     "media_identity_checks_batch_60": 9,
     "preliminary_screening_attempted_records": 1437,
     "preliminary_screening_unresolved_access_records": 5,
-    "deep_appraisal_started_records": 19,
+    "deep_appraisal_started_records": 35,
     "deep_appraisal_integrity_rechecks_batch_61": 4,
     "downstream_review_leads_batch_61": 8
   },
@@ -2299,7 +2299,9 @@
       "disposition_batch": "02",
       "identity_group": "IDG-015",
       "cohort_family_candidates": [],
-      "audit_batch": "26"
+      "audit_batch": "26",
+      "deep_appraisal_batch": "63",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "S086",
@@ -2372,7 +2374,9 @@
       "disposition_batch": "02",
       "identity_group": "IDG-017",
       "cohort_family_candidates": [],
-      "audit_batch": "26"
+      "audit_batch": "26",
+      "deep_appraisal_batch": "63",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "S089",
@@ -9449,7 +9453,9 @@
       "cohort_family_candidates": [
         "LEAP"
       ],
-      "audit_batch": "31"
+      "audit_batch": "31",
+      "deep_appraisal_batch": "63",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "PED-iKMC",
@@ -9821,7 +9827,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "59"
+      "audit_batch": "59",
+      "deep_appraisal_batch": "63",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "PED-CPR",
@@ -10364,7 +10372,9 @@
       "cohort_family_candidates": [
         "LEAP"
       ],
-      "audit_batch": "55"
+      "audit_batch": "55",
+      "deep_appraisal_batch": "63",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "PED-OMWANA",
@@ -10505,7 +10515,9 @@
       "cohort_family_candidates": [
         "LEAP"
       ],
-      "audit_batch": "31"
+      "audit_batch": "31",
+      "deep_appraisal_batch": "63",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "PED-ANAPHYLAXIS",
@@ -11034,7 +11046,9 @@
       "cohort_family_candidates": [
         "BLISS"
       ],
-      "audit_batch": "31"
+      "audit_batch": "31",
+      "deep_appraisal_batch": "63",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "PED-BLISSCHOKE",
@@ -11069,7 +11083,9 @@
       "cohort_family_candidates": [
         "BLISS"
       ],
-      "audit_batch": "31"
+      "audit_batch": "31",
+      "deep_appraisal_batch": "63",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "PED-RSVLABEL",
@@ -11818,7 +11834,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "42"
+      "audit_batch": "42",
+      "deep_appraisal_batch": "63",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "DR028",
@@ -15153,7 +15171,9 @@
       "identity_group": "IDG-015",
       "cohort_family_candidates": [],
       "audit_batch": "38",
-      "inherited_source_record": "S085"
+      "inherited_source_record": "S085",
+      "deep_appraisal_batch": "63",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P5-02",
@@ -15181,7 +15201,9 @@
       "disposition_batch": "02",
       "identity_group": "IDG-018",
       "cohort_family_candidates": [],
-      "audit_batch": "57"
+      "audit_batch": "57",
+      "deep_appraisal_batch": "63",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P5-03",
@@ -15208,7 +15230,9 @@
       "identity_group": "IDG-017",
       "cohort_family_candidates": [],
       "audit_batch": "38",
-      "inherited_source_record": "S088"
+      "inherited_source_record": "S088",
+      "deep_appraisal_batch": "63",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P5-04",
@@ -15234,7 +15258,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "42"
+      "audit_batch": "42",
+      "deep_appraisal_batch": "63",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P5-05",
@@ -22716,7 +22742,9 @@
       "cohort_family_candidates": [
         "BLISS"
       ],
-      "audit_batch": "21"
+      "audit_batch": "21",
+      "deep_appraisal_batch": "63",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "I1-B03-014",
@@ -22736,7 +22764,9 @@
       "cohort_family_candidates": [
         "BLISS"
       ],
-      "audit_batch": "21"
+      "audit_batch": "21",
+      "deep_appraisal_batch": "63",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "I1-B03-015",
@@ -22776,7 +22806,9 @@
       "cohort_family_candidates": [
         "BLISS"
       ],
-      "audit_batch": "21"
+      "audit_batch": "21",
+      "deep_appraisal_batch": "63",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "I1-B03-017",
@@ -33581,6 +33613,12 @@
       "scope": "Traditional practices, ginger/raspberry leaf, guideline correction, vaginal seeding and placentophagy; outcome-specific safety appraisal",
       "commit": "ef8e3f33325a7d87c4db3dfbb1c9353e85b21278",
       "file": "BATCH_62_TRADITIONAL_PRACTICES_AND_NEONATAL_SAFETY.json"
+    },
+    {
+      "batch": "63",
+      "scope": "Folate prevention, LEAP correction and infant allergy, BLISS shared cohort and industry support",
+      "commit": "c320d12361e8c5683a530e2d7dfa6753c1148b0a",
+      "file": "BATCH_63_FOLATE_ALLERGY_AND_BLISS_APPRAISAL.json"
     }
   ],
   "next_batches": {
