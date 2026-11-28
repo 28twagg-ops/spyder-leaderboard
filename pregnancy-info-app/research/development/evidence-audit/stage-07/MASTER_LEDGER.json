@@ -94,7 +94,9 @@
     "deep_appraisal_started_records": 85,
     "deep_appraisal_integrity_rechecks_batch_61": 4,
     "downstream_review_leads_batch_61": 8,
-    "downstream_dependency_leads_batch_66": 10
+    "downstream_dependency_leads_batch_66": 10,
+    "bulk_archive_extracted_records": 1437,
+    "bulk_archive_retrieval_groups": 1356
   },
   "manifest": [
     {
@@ -33819,6 +33821,25 @@
     "contradictory_evidence_identity_screen": "83 of 83 publication records have partial external checks; not formal appraisals",
     "underpublished_identity_screen": "75 of 75 records have partial external checks; two embargo/withheld access holds recorded; not formal appraisals",
     "preliminary_screening_attempt_pass": "complete_all_records_attempted_five_unresolved",
-    "deep_appraisal_pass": "started"
-  }
+    "deep_appraisal_pass": "started",
+    "bulk_archive_extraction": "complete_all_1437_no_new_external_verification"
+  },
+  "bulk_archive_batches": [
+    {
+      "batch": "75",
+      "file": "BATCH_75_BULK_300_ARCHIVE_EXTRACTION.json",
+      "count": 300
+    },
+    {
+      "batch": "76",
+      "file": "BATCH_76_BULK_500_ARCHIVE_EXTRACTION.json",
+      "count": 500
+    },
+    {
+      "batch": "77",
+      "file": "BATCH_77_BULK_637_ARCHIVE_EXTRACTION.json",
+      "count": 637,
+      "commit": "639878d5d33b1acea769dde1482c1cfd0e66928e"
+    }
+  ]
 }
