@@ -20,8 +20,8 @@
     "hold_entries": 18,
     "exceptions": [],
     "full_external_appraisals": 0,
-    "partial_external_audit_records": 1361,
-    "pending_without_new_external_audit": 76,
+    "partial_external_audit_records": 1384,
+    "pending_without_new_external_audit": 53,
     "uncounted_integrity_holds_rechecked": 4,
     "archive_dispositions_complete": 1437,
     "archive_dispositions_pending": 0,
@@ -76,14 +76,15 @@
     "traditional_inventory_partial_checks": 111,
     "international_inventory_partial_checks": 201,
     "additional_version_holds": 2,
-    "additional_indexed_identity_or_source_checks_since_batch_28": 594,
+    "additional_indexed_identity_or_source_checks_since_batch_28": 617,
     "inherited_source_linkage_records": 47,
-    "direct_partial_external_records": 1314,
+    "direct_partial_external_records": 1337,
     "additional_retraction_exclusions_batch_44": 1,
     "media_identity_checks_batches_46_47": 40,
     "media_identity_checks_batches_52_53": 45,
     "media_identity_checks_batch_55": 8,
-    "additional_correction_holds_batch_56": 1
+    "additional_correction_holds_batch_56": 1,
+    "additional_correction_holds_batch_57": 1
   },
   "manifest": [
     {
@@ -7712,7 +7713,7 @@
       "candidates": [],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -7720,7 +7721,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "57"
     },
     {
       "id": "N325",
@@ -11105,7 +11107,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -11113,7 +11115,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "57"
     },
     {
       "id": "DR003",
@@ -11138,7 +11141,7 @@
         "DR-N03",
         "DR-N04"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -11148,7 +11151,8 @@
       "identity_group": "IDG-060",
       "cohort_family_candidates": [
         "Calcium"
-      ]
+      ],
+      "audit_batch": "57"
     },
     {
       "id": "DR004",
@@ -11163,7 +11167,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -11171,7 +11175,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "57"
     },
     {
       "id": "DR005",
@@ -11528,7 +11533,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -11536,7 +11541,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "57"
     },
     {
       "id": "DR020",
@@ -11615,7 +11621,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -11625,7 +11631,8 @@
       "identity_group": null,
       "cohort_family_candidates": [
         "Fertility retraction chain"
-      ]
+      ],
+      "audit_batch": "57"
     },
     {
       "id": "DR023",
@@ -13766,7 +13773,7 @@
       "outcomes": [
         "P3-E17"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -13774,7 +13781,8 @@
       "disposition": "hold_identity_overlap_review",
       "disposition_batch": "02",
       "identity_group": "IDG-007",
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "57"
     },
     {
       "id": "P3-13",
@@ -13794,7 +13802,7 @@
         "P3-E18",
         "P3-E19"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -13802,7 +13810,8 @@
       "disposition": "hold_identity_overlap_review",
       "disposition_batch": "02",
       "identity_group": "IDG-046",
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "57"
     },
     {
       "id": "P3-14",
@@ -14146,7 +14155,7 @@
       "candidates": [],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -14154,7 +14163,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "57"
     },
     {
       "id": "P3-27",
@@ -15117,7 +15127,7 @@
       "outcomes": [
         "P5-E02"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -15125,7 +15135,8 @@
       "disposition": "hold_identity_overlap_review",
       "disposition_batch": "02",
       "identity_group": "IDG-018",
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "57"
     },
     {
       "id": "P5-03",
@@ -16023,7 +16034,7 @@
         "P6-E02",
         "P6-E03"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -16031,7 +16042,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "57"
     },
     {
       "id": "P6-02",
@@ -16863,7 +16875,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -16871,7 +16883,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "57"
     },
     {
       "id": "P6-34",
@@ -16910,7 +16923,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -16918,7 +16931,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "57"
     },
     {
       "id": "P6-36",
@@ -16994,7 +17008,7 @@
       "candidates": [],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -17004,7 +17018,8 @@
       "identity_group": null,
       "cohort_family_candidates": [
         "UGAAR"
-      ]
+      ],
+      "audit_batch": "57"
     },
     {
       "id": "P6-39",
@@ -17026,7 +17041,7 @@
       "outcomes": [
         "P6-E32"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -17036,7 +17051,8 @@
       "identity_group": null,
       "cohort_family_candidates": [
         "HAPIN"
-      ]
+      ],
+      "audit_batch": "57"
     },
     {
       "id": "P6-40",
@@ -17254,7 +17270,7 @@
       "candidates": [],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -17262,7 +17278,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "57"
     },
     {
       "id": "P6-G01",
@@ -17802,7 +17819,7 @@
         "P7-E01",
         "P7-E02"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -17810,7 +17827,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "57"
     },
     {
       "id": "P7-03",
@@ -17849,7 +17867,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -17857,7 +17875,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "57"
     },
     {
       "id": "P7-05",
@@ -17903,7 +17922,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -17911,7 +17930,8 @@
       "disposition": "hold_identity_overlap_review",
       "disposition_batch": "02",
       "identity_group": "IDG-048",
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "57"
     },
     {
       "id": "P7-07",
@@ -18150,7 +18170,7 @@
         "P7-E16",
         "P7-E17"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -18158,7 +18178,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "57"
     },
     {
       "id": "P7-16",
@@ -18250,7 +18271,7 @@
       "outcomes": [
         "P7-E20"
       ],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -18258,7 +18279,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "57"
     },
     {
       "id": "P7-20",
@@ -18769,7 +18791,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -18777,7 +18799,8 @@
       "disposition": "hold_relevance_and_source_appraisal",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "57"
     },
     {
       "id": "P7-40",
@@ -19013,7 +19036,7 @@
       ],
       "claims": [],
       "outcomes": [],
-      "status": "archive_disposition_complete_external_audit_unresolved",
+      "status": "partial_external_indexed_identity_or_original_source_check",
       "clinical_review": false,
       "publish": false,
       "automation_allowed": false,
@@ -19021,7 +19044,8 @@
       "disposition": "hold_claim_verification",
       "disposition_batch": "02",
       "identity_group": null,
-      "cohort_family_candidates": []
+      "cohort_family_candidates": [],
+      "audit_batch": "57"
     },
     {
       "id": "P7-48",
@@ -33416,6 +33440,12 @@
       "scope": "Verified research identities and selected methodological flags; P4-05 correction review pending; GE001/P5-16 same source",
       "commit": "77986b0d3e6aa0cb455c441144e06a47dfd20f4f",
       "file": "BATCH_56_INDEXED_RESEARCH_AND_COHORT_LINKS.json"
+    },
+    {
+      "batch": "57",
+      "scope": "Research source identity; corrected RCOG guideline, CaPE protocol and dependent review flags",
+      "commit": "39d8c22b878926785b6bab49cc5a73d322b33951",
+      "file": "BATCH_57_TRIAL_PROTOCOLS_GUIDELINES_AND_ENVIRONMENT.json"
     }
   ],
   "next_batches": {
