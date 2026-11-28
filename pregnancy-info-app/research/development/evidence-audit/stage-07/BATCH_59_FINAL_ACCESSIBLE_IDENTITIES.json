@@ -1,0 +1,277 @@
+{
+  "batch": "59",
+  "date": "2026-11-28",
+  "scope": "Direct and indexed identities, selected funding and safety flags; alternate locators explicitly distinguished from original source verification.",
+  "records": [
+    {
+      "id": "S203",
+      "archived_url": "https://irep.ntu.ac.uk/id/eprint/53662/1/2386876_Griggs.pdf",
+      "verified_locator": "https://irep.ntu.ac.uk/id/eprint/53662/",
+      "note": "Reeves, James and Griggs 2025, DOI 10.1123/wspaj.2024-0125; 323 questionnaires and 13 focus-group participants, self-report and active-prepregnancy selection; not a trial of ptosis prevention; repository manuscript is copyrighted, no reuse approval.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "R017",
+      "archived_url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+      "verified_locator": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738",
+      "note": "SPRING ACTRN12611001208998 prospective registration, NHMRC funding; Royal Brisbane and Women's Hospital primary sponsor and Mater Mothers Hospital secondary sponsor. Registry last updated 2015, not results; link outcome publications before independent counting.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "R018",
+      "archived_url": "https://www.sciencedirect.com/science/article/pii/S0002937819304788",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/30878323/",
+      "note": "Exact PII S0002-9378(19)30478-8, HUMBA randomized trial, New Zealand; distinct from SPRING; publisher inaccessible, index identity confirmed.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "R019",
+      "archived_url": "https://www.ajogmfm.org/article/S258993332400048X/pdf",
+      "verified_locator": "https://colab.ws/articles/10.1016%2Fj.ajogmf.2024.101322",
+      "note": "Exact PII S258993332400048X mapped to DOI 10.1016/j.ajogmf.2024.101322, McDougall et al. systematic review of probiotics and preeclampsia. Publisher PDF blocked; secondary index only; not independent of included trials.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "N323",
+      "archived_url": "https://www.medlineplus.gov/druginfo/natural/1606.html",
+      "verified_locator": "https://www.medlineplus.gov/druginfo/natural/1606.html",
+      "note": "Collagen peptides secondary monograph, Natural Medicines methodology. Pregnancy/lactation safety data insufficient; explicitly advises avoidance. Nonpregnant skin outcomes cannot establish pregnancy benefit.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "G002",
+      "archived_url": "https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-centella-asiatica-l-urb-herba-revision-1_en.pdf",
+      "verified_locator": "https://www.ema.europa.eu/en/medicines/herbal/centellae-asiaticae-herba",
+      "note": "EMA Centella asiatica revision 1 monograph listed by regulator. Version identity only; no pregnancy safety or efficacy conclusion and no asset reuse clearance.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "PED-FETUS",
+      "archived_url": "https://www.acog.org/womens-health/faqs/how-your-fetus-grows-during-pregnancy",
+      "verified_locator": "https://www.nichd.nih.gov/health/topics/pregnancy/conditioninfo",
+      "note": "NICHD bibliography corroborates ACOG fetal growth patient education title; Texas State handbook also references exact archived URL. Original blocked; exact version and claims pending.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "PED-ALLERGY",
+      "archived_url": "https://www.niaid.nih.gov/sites/default/files/addendum-peanut-allergy-prevention-guidelines.pdf",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/28054723/",
+      "note": "NIAID-sponsored expert panel 2017 peanut allergy prevention addendum; guideline not independent trial; risk-stratified applicability and updated guidance pending.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "PED-WINDOW",
+      "archived_url": "https://cdn.who.int/media/docs/default-source/child-growth/child-growth-standards/indicators/motor-development-milestones/mm_windows_table.pdf",
+      "verified_locator": "https://www.who.int/toolkits/child-growth-standards/standards/motor-development-milestones",
+      "note": "WHO companion table listed on institutional page, study PMID 16817682; reference windows for healthy children, not hard diagnostic cutoffs or independent efficacy trial.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "PED-MILK",
+      "archived_url": "https://www.cdc.gov/breastfeeding/pdf/preparation-of-breast-milk_h.pdf",
+      "verified_locator": "https://stacks.cdc.gov/view/cdc/157288",
+      "note": "CDC archive identifies exact filename, 2024 storage/preparation handout; compare 2019 version and current CDC guidance before use; asset-specific rights pending.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "PED-RSVLABEL",
+      "archived_url": "https://www.fda.gov/media/168889/download",
+      "verified_locator": "https://www.fda.gov/vaccines-blood-biologics/abrysvo",
+      "note": "FDA product page and Immunize.org exact link corroborate Abrysvo label; manufacturer label and MATISSE trial not independent populations. Version and endpoint-specific verification pending.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "GE007",
+      "archived_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=993a5325-cd10-4450-b5ea-1c0a90510df6",
+      "verified_locator": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=993a5325-cd10-4450-b5ea-1c0a90510df6",
+      "note": "Exact set ID acitretin prescription retinoid label; pregnancy contraindication and boxed warning must be preserved; product labeling not independent efficacy evidence.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P1-12",
+      "archived_url": "https://publications.aap.org/pediatrics/article/29/1/121/77640/A-CHILD-ORIENTED-APPROACH-TO-TOILET-TRAINING",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/13872676/",
+      "note": "Brazelton 1962 child-oriented toilet training, Pediatrics 29:121–128; historical publication, design and transferability not established by identity.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P6-16",
+      "archived_url": "https://jamanetwork.com/journals/jama/fullarticle/1104903",
+      "verified_locator": "https://jamanetwork.com/journals/jama/fullarticle/1104903",
+      "note": "Grandjean et al. 2012 PFAS exposure and child vaccine antibody concentrations, DOI 10.1001/jama.2011.2034; publisher correction on incorrect dates at https://jamanetwork.com/journals/jama/fullarticle/1105083. Correction review hold; antibody concentrations not direct clinical disease endpoints.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P6-17",
+      "archived_url": "https://www.nationalacademies.org/read/26156/chapter/2",
+      "verified_locator": "https://www.nationalacademies.org/read/26156/chapter/2",
+      "note": "2022 NASEM PFAS exposure, testing and clinical follow-up summary, DOI 10.17226/26156; guidance synthesis rather than independent cohort.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P6-24",
+      "archived_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2850460",
+      "verified_locator": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2850460",
+      "note": "Buckley et al. ECHO chemical exposure and birth outcomes. NIH cooperative agreement, NIH participated in program design and approved protocol but did not access central database or perform publication analyses per declaration. Authors Braun disclosed litigation expert witness fees and Schmidt Linus BioTechnology fees outside submitted work. Retain specific outcome hold and overlap caution.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-40",
+      "archived_url": "https://www.bmj.com/content/348/bmj.g2107.full",
+      "verified_locator": "https://pubmed.ncbi.nlm.nih.gov/24690625/",
+      "note": "Sung et al. 2014 BMJ g2107, randomized double-blind L reuteri infant colic trial; findings do not support general probiotic recommendation; mixed breast/formula fed population. Link to IPD reviews as dependent.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-60",
+      "archived_url": "https://www.ncbi.nlm.nih.gov/books/NBK586699/",
+      "verified_locator": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?server=pvlb7srch14&v%3Afile=viv_1wDfqL&v%3Astate=root%7Croot-190-10%7C0",
+      "note": "NLM index identifies exact Bookshelf NBK586699 as WHO recommendations evidence chapter for preterm or low-birthweight infants; direct captcha; population not healthy term infant guidance.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P9-G02",
+      "archived_url": "https://www.acog.org/womens-health/faqs/prenatal-care",
+      "verified_locator": "https://ltnr.ca/morty/?mortyurl=https%3A%2F%2Fwww.acog.org%2Fwomens-health%2Ffaqs%2Fprenatal-care",
+      "note": "Search-indexed copy identifies ACOG FAQ199 and exact archived URL; untrusted mirror used only for identity, original blocked. ACOG consensus PMID 40245426 is a separate corroborating document, not exact FAQ verification.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P9-G12",
+      "archived_url": "https://www.acog.org/womens-health/faqs/postpartum-birth-control",
+      "verified_locator": "https://pcainitiative.acog.org/postpartum-contraception/options-for-postpartum-contraception/",
+      "note": "ACOG initiative references FAQ194 Postpartum Birth Control; original blocked. Verify current version and clinical eligibility separately.",
+      "status": "partial_external_indexed_identity_or_original_source_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "M01",
+      "archived_url": "https://www.youtube.com/watch?v=JFJtUtKQCuM",
+      "verified_locator": "https://www.youtube.com/watch?v=JFJtUtKQCuM",
+      "note": "Video title How to do pelvic floor exercises | NHS; title only, no transcript, demonstration, applicability or rights review.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-B02-002",
+      "archived_url": "https://www.radiopodcast.unam.mx/podcast/audio/30811",
+      "verified_locator": "https://www.radiopodcast.unam.mx/podcast/audio/30811",
+      "note": "Radio UNAM Hipócrates 2.0 maternal-fetal medicine, guest Dulce Camarena Cabrera; UNAM/PUIS co-production; all rights reserved; no transcript review.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-B02-003",
+      "archived_url": "https://www.radiopodcast.unam.mx/podcast/audio/43422",
+      "verified_locator": "https://www.radiopodcast.unam.mx/podcast/audio/43422",
+      "note": "Radio UNAM Más Salud breastfeeding and public health, UNAM Faculty of Medicine breastfeeding group; all rights reserved; cognitive claims need primary evidence.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-B02-004",
+      "archived_url": "https://www.radiopodcast.unam.mx/podcast/audio/28828",
+      "verified_locator": "https://www.radiopodcast.unam.mx/podcast/audio/28828",
+      "note": "Radio UNAM nutrition and pregnancy interview, Gerardo Reyes Diaz; UNAM Faculty of Medicine co-production; claims, translation and rights pending.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-B02-005",
+      "archived_url": "https://www.radiopodcast.unam.mx/podcast/audio/44068",
+      "verified_locator": "https://www.radiopodcast.unam.mx/podcast/audio/44068",
+      "note": "Radio UNAM paracetamol in pregnancy discussion, José María Torres Rincón; expert commentary in response to political statements; drug safety claims not independently verified.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-B02-006",
+      "archived_url": "https://www.radiopodcast.unam.mx/podcast/audio/48220",
+      "verified_locator": "https://www.radiopodcast.unam.mx/podcast/audio/48220",
+      "note": "Radio UNAM science of breastfeeding episode, Marco Antonio Mendoza Ojeda; infant microbiome and metabolic disease claims require tracing to studies; all rights reserved.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-B02-007",
+      "archived_url": "https://www.radiopodcast.unam.mx/podcast/audio/36631",
+      "verified_locator": "https://www.radiopodcast.unam.mx/podcast/audio/36631",
+      "note": "Radio UNAM maternal mental health, Ingrid Vargas Huicochea; UNAM Faculty of Medicine co-production; clinical warning signs and claims require independent checking.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    }
+  ]
+}
