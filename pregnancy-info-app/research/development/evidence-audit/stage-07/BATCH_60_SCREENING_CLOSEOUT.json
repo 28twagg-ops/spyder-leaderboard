@@ -1,0 +1,154 @@
+{
+  "batch": "60",
+  "date": "2026-11-28",
+  "scope": "Final remaining source identity screening attempts; no full appraisal. Confirmed alternate episode listings count as partial only; unavailable records explicitly remain unresolved, excluded from partial coverage.",
+  "records": [
+    {
+      "id": "MED3-B02-019",
+      "archived_url": "https://podcasts.apple.com/jp/podcast/episode/id1828109269?i=1000744600439",
+      "verified_locator": "https://podcastrepublic.net/podcast/1828109269",
+      "note": "Same Apple series ID and exact episode title #20, 2026-01-10, sushi during pregnancy; independent catalog listing only, Apple episode ID not reverified; local food safety context and claims pending.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-B02-020",
+      "archived_url": "https://podcasts.apple.com/jp/podcast/episode/id1828109269?i=1000738302464",
+      "verified_locator": "https://podcastrepublic.net/podcast/1828109269",
+      "note": "Same series ID, episode #18, 2025-11-25, early pregnancy nutrition; title match, exact Apple episode ID not reverified; claims and sponsorship pending.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-B02-021",
+      "archived_url": "https://podcasts.apple.com/jp/podcast/episode/id1828109269?i=1000736957125",
+      "verified_locator": "https://podcastrepublic.net/podcast/1828109269",
+      "note": "Same series ID, episode #17, 2025-11-16, breastfeeding commentary; title match only, no independent outcome evidence.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-B02-022",
+      "archived_url": "https://podcasts.apple.com/jp/podcast/episode/id1828109269?i=1000735048399",
+      "verified_locator": "https://podcastrepublic.net/podcast/1828109269",
+      "note": "Same series ID, episode #15, 2025-11-03, postpartum support; title match only, exact episode ID not reverified; content and rights pending.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-B02-023",
+      "archived_url": "https://www.youtube.com/watch?v=3bUpS65TBuk",
+      "verified_locator": "https://www.youtube.com/watch?v=3bUpS65TBuk",
+      "note": "Exact video ID indexed, Japanese midwife channel, 2022-06-04, postpartum precautions including bleeding; description only, clinical claims and emergency safety pending.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-B02-025",
+      "archived_url": "https://podcasts.apple.com/jp/podcast/episode/id1835129803?i=1000745198110",
+      "verified_locator": "https://podcasts.apple.com/jp/podcast/19-%E3%83%91%E3%83%91%E3%81%AB%E3%82%82%E3%81%8D%E3%81%84%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84-%E6%AF%8D%E4%B9%B3%E8%82%B2%E5%85%90%E3%81%8C%E3%81%BB%E3%81%BC%E8%BB%8C%E9%81%93%E3%81%AB%E4%B9%97%E3%82%8B%E3%81%BE%E3%81%A7/id1835129803?i=1000745198110",
+      "note": "Exact Apple series and episode IDs matched by full slug; personal breastfeeding experience and linked products; companion author profile https://note.com/mamaken_hachi/n/n9fb09ebb395d discloses Amazon Associates enrollment. No primary research evidence or clinical clearance.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-B02-027",
+      "archived_url": "https://podcasts.apple.com/id/podcast/tanda-bahaya-kehamilan/id1516849149?i=1000649173375&l=id",
+      "verified_locator": "https://podcasts.apple.com/us/podcast/ibu-bayi-podcast/id1516849149",
+      "note": "Same Apple series ID and matching Indonesian title, March 14 2024; episode listing not exact ID, danger-sign claims require clinical review; no audio verification.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-B02-029",
+      "archived_url": "https://www.youtube.com/watch?v=10klMVYw_B4",
+      "verified_locator": "https://www.fondationmustela.com/fr/informer-pour-sensibiliser/podcasts/accouche-le-podcast-qui-raconte-lintimite-de-la-naissance/episode-12",
+      "note": "Original foundation episode 12 matching title, not exact YouTube upload confirmed. Both invited experts received Foundation Mustela research awards in 2021/2022 as disclosed; editorial influence not established. Claims and rights pending.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-B02-032",
+      "archived_url": "https://www.youtube.com/watch?v=cVUZYXzvGUI",
+      "verified_locator": "https://www.youtube.com/watch?v=cVUZYXzvGUI",
+      "note": "Exact Arabic video ID indexed, Mind channel, Rعاية medical podcast, guest Dr Ashar Al-Muslim, 2026-08-20. Description and chapter list only; translation, sponsorship, claims and rights unresolved.",
+      "status": "partial_external_media_identity_check",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    }
+  ],
+  "blocked": [
+    {
+      "id": "M02",
+      "archived_url": "https://www.youtube.com/watch?v=APCdcePoMik",
+      "archived_title": "Prenatal physiotherapy: pelvic floor exercise",
+      "attempt_result": "YouTube fetch failed; exact ID and title search did not identify matching video. General pelvic-floor guidance is not a substitute for exact-source identity.",
+      "status": "archive_disposition_complete_external_audit_unresolved",
+      "disposition": "retain_unverified_source_hold",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "M10",
+      "archived_url": "https://www.youtube.com/watch?v=pozcaggYIWk",
+      "archived_title": "Pregnancy nutrition Q&A",
+      "attempt_result": "YouTube fetch failed; exact ID and generic title search did not identify matching video.",
+      "status": "archive_disposition_complete_external_audit_unresolved",
+      "disposition": "retain_unverified_source_hold",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "G003",
+      "archived_url": "https://www.youtube.com/watch?v=bSmPmsgcq80",
+      "archived_title": "NHS South Yorkshire: Pelvic Health - Exercises",
+      "attempt_result": "YouTube fetch failed; exact ID and publisher/title search did not identify matching video.",
+      "status": "archive_disposition_complete_external_audit_unresolved",
+      "disposition": "retain_unverified_source_hold",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "DR028",
+      "archived_url": "https://www.acog.org/womens-health/experts-and-stories/the-latest/planning-to-get-pregnant-plan-to-see-your-obgyn",
+      "archived_title": "Planning to Get Pregnant? Plan to See Your Ob-Gyn",
+      "attempt_result": "ACOG original returned 402; third-party blog references exact title and URL but insufficient independent provenance. Related ACOG guideline PMID 30575679 and CDC planning guidance are separate sources, not verification of this article.",
+      "status": "archive_disposition_complete_external_audit_unresolved",
+      "disposition": "retain_unverified_source_hold",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-B02-033",
+      "archived_url": "https://www.youtube.com/watch?v=9iUv1CcE6Og",
+      "archived_title": "Spiritual Breastfeeding",
+      "attempt_result": "YouTube fetch failed and exact ID/title search did not identify matching Hindi video.",
+      "status": "archive_disposition_complete_external_audit_unresolved",
+      "disposition": "retain_unverified_source_hold",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    }
+  ]
+}
