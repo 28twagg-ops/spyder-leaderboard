@@ -91,7 +91,7 @@
     "media_identity_checks_batch_60": 9,
     "preliminary_screening_attempted_records": 1437,
     "preliminary_screening_unresolved_access_records": 5,
-    "deep_appraisal_started_records": 77,
+    "deep_appraisal_started_records": 85,
     "deep_appraisal_integrity_rechecks_batch_61": 4,
     "downstream_review_leads_batch_61": 8,
     "downstream_dependency_leads_batch_66": 10
@@ -30495,7 +30495,9 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "10"
+      "audit_batch": "10",
+      "deep_appraisal_batch": "69",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "CS5-050",
@@ -30512,7 +30514,9 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "07"
+      "audit_batch": "07",
+      "deep_appraisal_batch": "69",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "CS5-051",
@@ -30529,7 +30533,9 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "10"
+      "audit_batch": "10",
+      "deep_appraisal_batch": "69",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "CS5-052",
@@ -30546,7 +30552,9 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "10"
+      "audit_batch": "10",
+      "deep_appraisal_batch": "69",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "CS5-053",
@@ -30563,7 +30571,9 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "10"
+      "audit_batch": "10",
+      "deep_appraisal_batch": "69",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "CS5-054",
@@ -30580,7 +30590,9 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "10"
+      "audit_batch": "10",
+      "deep_appraisal_batch": "69",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "CS5-055",
@@ -30597,7 +30609,9 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "10"
+      "audit_batch": "10",
+      "deep_appraisal_batch": "69",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "CS5-056",
@@ -30614,7 +30628,9 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "09"
+      "audit_batch": "09",
+      "deep_appraisal_batch": "69",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "CS5-057",
@@ -33745,6 +33761,12 @@
       "scope": "Contradictory evidence on acupuncture, infant lansoprazole, antioxidant prevention and Japanese acetaminophen cohort; confirmed Adelaide cohort overlap.",
       "commit": "a9c77ad89a5c7f3e74b6e5e7d4d2666c78045b08",
       "file": "BATCH_68_CONTRADICTORY_NAUSEA_REFLUX_AND_ANTIOXIDANTS.json"
+    },
+    {
+      "batch": "69",
+      "scope": "Antioxidant prevention, acupuncture for nausea and pelvic pain, Iranian zinc trial, and crossover infant colic trial.",
+      "commit": "b7d4e1a3a39c66faa1fcb44ad662c6891c41ac3a",
+      "file": "BATCH_69_ANTIOXIDANT_PELVIC_PAIN_AND_COLIC_APPRAISAL.json"
     }
   ],
   "next_batches": {
