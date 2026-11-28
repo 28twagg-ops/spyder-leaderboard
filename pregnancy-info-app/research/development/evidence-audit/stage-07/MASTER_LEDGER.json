@@ -91,7 +91,7 @@
     "media_identity_checks_batch_60": 9,
     "preliminary_screening_attempted_records": 1437,
     "preliminary_screening_unresolved_access_records": 5,
-    "deep_appraisal_started_records": 35,
+    "deep_appraisal_started_records": 45,
     "deep_appraisal_integrity_rechecks_batch_61": 4,
     "downstream_review_leads_batch_61": 8
   },
@@ -7119,7 +7119,9 @@
       "cohort_family_candidates": [
         "ADORE"
       ],
-      "audit_batch": "31"
+      "audit_batch": "31",
+      "deep_appraisal_batch": "64",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "R008",
@@ -8459,7 +8461,9 @@
       "cohort_family_candidates": [
         "ADORE"
       ],
-      "audit_batch": "36"
+      "audit_batch": "36",
+      "deep_appraisal_batch": "64",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "H029",
@@ -9946,7 +9950,9 @@
       "cohort_family_candidates": [
         "PROBIT"
       ],
-      "audit_batch": "04"
+      "audit_batch": "04",
+      "deep_appraisal_batch": "64",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "PED-SETTLE",
@@ -12018,7 +12024,9 @@
       "cohort_family_candidates": [
         "ADORE"
       ],
-      "audit_batch": "56"
+      "audit_batch": "56",
+      "deep_appraisal_batch": "64",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "GE002",
@@ -12604,7 +12612,9 @@
       "cohort_family_candidates": [
         "PROBIT"
       ],
-      "audit_batch": "04"
+      "audit_batch": "04",
+      "deep_appraisal_batch": "64",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P2-03",
@@ -12637,7 +12647,9 @@
       "cohort_family_candidates": [
         "PROBIT"
       ],
-      "audit_batch": "44"
+      "audit_batch": "44",
+      "deep_appraisal_batch": "64",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P2-04",
@@ -14740,7 +14752,9 @@
       "cohort_family_candidates": [
         "Cornell choline"
       ],
-      "audit_batch": "58"
+      "audit_batch": "58",
+      "deep_appraisal_batch": "64",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P4-10",
@@ -14825,7 +14839,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "56"
+      "audit_batch": "56",
+      "deep_appraisal_batch": "64",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P4-13",
@@ -15647,7 +15663,9 @@
       "cohort_family_candidates": [
         "ADORE"
       ],
-      "audit_batch": "31"
+      "audit_batch": "31",
+      "deep_appraisal_batch": "64",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P5-16",
@@ -15684,7 +15702,9 @@
       "cohort_family_candidates": [
         "ADORE"
       ],
-      "audit_batch": "56"
+      "audit_batch": "56",
+      "deep_appraisal_batch": "64",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P5-17",
@@ -33619,6 +33639,12 @@
       "scope": "Folate prevention, LEAP correction and infant allergy, BLISS shared cohort and industry support",
       "commit": "c320d12361e8c5683a530e2d7dfa6753c1148b0a",
       "file": "BATCH_63_FOLATE_ALLERGY_AND_BLISS_APPRAISAL.json"
+    },
+    {
+      "batch": "64",
+      "scope": "ADORE and DOMInO DHA outcomes, Cornell choline, PROBIT cohort and disclosures",
+      "commit": "4cabfc776fc27cad7326b4a3183804171318d2eb",
+      "file": "BATCH_64_DHA_CHOLINE_AND_BREASTFEEDING_COHORTS.json"
     }
   ],
   "next_batches": {
