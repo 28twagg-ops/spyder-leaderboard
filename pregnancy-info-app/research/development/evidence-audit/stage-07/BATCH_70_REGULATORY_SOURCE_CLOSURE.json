@@ -1,0 +1,232 @@
+{
+  "batch": "70",
+  "date": "2026-11-28",
+  "scope": "Completion-first: two original FDA regulatory communications appraised in all applicable dimensions; no clinical release.",
+  "records": [
+    {
+      "id": "PED-PROBIO",
+      "source_type": "institutional regulatory communication",
+      "appraisal_scope": "Historical 2023 US regulatory safety notice; appraisal of this document only, not an efficacy study, not verification of all underlying reports or current product availability.",
+      "source_urls": [
+        "https://www.fda.gov/safety/medical-product-safety-information/risk-invasive-disease-preterm-infants-given-probiotics-formulated-contain-live-bacteria-or-yeast",
+        "https://www.fda.gov/news-events/press-announcements/fda-raises-concerns-about-probiotic-products-sold-use-hospitalized-preterm-infants",
+        "https://www.fda.gov/news-events/press-announcements/fda-roundup-september-29-2023",
+        "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/2023-safety-and-availability-communications",
+        "https://www.cochrane.org/evidence/CD005496_probiotics-prevention-necrotising-enterocolitis-very-preterm-or-very-low-birth-weight-infants",
+        "https://onlinelibrary.wiley.com/doi/full/10.1002/jpn3.12204",
+        "https://ods.od.nih.gov/factsheets/Probiotics-HealthProfessional/",
+        "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/abbott-laboratories-669353-10242023",
+        "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/infinant-health-inc-formerly-evolve-biosystems-inc-667715-09282023"
+      ],
+      "dimensions": {
+        "identity_version": {
+          "status": "verified",
+          "finding": "Official FDA MedWatch safety summary of September 29 2023 provider letter; title and URL matched crosswalk. Original letter date corroborated by official archive and roundup. Not treating web crawl date as publication date.",
+          "locators": [
+            "https://www.fda.gov/safety/medical-product-safety-information/risk-invasive-disease-preterm-infants-given-probiotics-formulated-contain-live-bacteria-or-yeast",
+            "https://www.fda.gov/news-events/press-announcements/fda-roundup-september-29-2023",
+            "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/2023-safety-and-availability-communications"
+          ]
+        },
+        "cohort_overlap": {
+          "status": "verified",
+          "finding": "Companion FDA documents describe the same 2023 fatal infection safety signal. Neither is a new clinical cohort; no independent event or population count.",
+          "locators": [
+            "https://www.fda.gov/safety/medical-product-safety-information/risk-invasive-disease-preterm-infants-given-probiotics-formulated-contain-live-bacteria-or-yeast",
+            "https://www.fda.gov/news-events/press-announcements/fda-raises-concerns-about-probiotic-products-sold-use-hospitalized-preterm-infants"
+          ]
+        },
+        "funding_in_kind": {
+          "status": "not_applicable",
+          "finding": "Institutional FDA safety notice issued under regulatory authority; no clinical research funding or in-kind intervention allocation is being reported. Individual agency staff finances not assessed and no claim of universal financial independence."
+        },
+        "commercial_interests": {
+          "status": "verified",
+          "finding": "Agency's regulatory interest in enforcement distinguished from commercial interests of the named product manufacturers; no product promotion by FDA. Manufacturer marketing and agency enforcement documented in warning letters. No inference about unreported individual relationships.",
+          "locators": [
+            "https://www.fda.gov/safety/medical-product-safety-information/risk-invasive-disease-preterm-infants-given-probiotics-formulated-contain-live-bacteria-or-yeast",
+            "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/abbott-laboratories-669353-10242023",
+            "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/infinant-health-inc-formerly-evolve-biosystems-inc-667715-09282023"
+          ]
+        },
+        "sponsor_role": {
+          "status": "not_applicable",
+          "finding": "No sponsored clinical trial in this record; FDA is the issuer and investigator of safety reports, not a study sponsor. Underlying case reports and efficacy studies are separate records."
+        },
+        "methodological_bias": {
+          "status": "verified",
+          "finding": "Regulatory warning based on case reports, surveillance and enforcement, not a controlled study or systematic review. Reporting and ascertainment bias and absent exposure denominators preclude incidence or comparative causal effect estimates; formal RCT bias tool inappropriate.",
+          "locators": [
+            "https://www.fda.gov/safety/medical-product-safety-information/risk-invasive-disease-preterm-infants-given-probiotics-formulated-contain-live-bacteria-or-yeast",
+            "https://www.fda.gov/news-events/press-announcements/fda-raises-concerns-about-probiotic-products-sold-use-hospitalized-preterm-infants"
+          ]
+        },
+        "retraction_correction": {
+          "status": "verified",
+          "finding": "Official documents remain accessible; archive and later NIH discussion corroborate 2023 action. Targeted search found no withdrawal of these notices; do not treat this as exhaustive monitoring or as a current product approval check.",
+          "locators": [
+            "https://www.fda.gov/safety/medical-product-safety-information/risk-invasive-disease-preterm-infants-given-probiotics-formulated-contain-live-bacteria-or-yeast",
+            "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/2023-safety-and-availability-communications",
+            "https://ods.od.nih.gov/factsheets/Probiotics-HealthProfessional/"
+          ]
+        },
+        "contradictory_outcomes": {
+          "status": "verified",
+          "finding": "Cochrane 2023 reports possible NEC benefit in broader preterm/VLBW populations with lower certainty for extremely preterm infants. European 2024 statement favors conditional strain-specific use with quality safeguards and discloses numerous industry ties, including institutional educational grants. These address benefit-risk tradeoffs, not negation of the FDA safety signal. No pooled rates imported.",
+          "locators": [
+            "https://www.cochrane.org/evidence/CD005496_probiotics-prevention-necrotising-enterocolitis-very-preterm-or-very-low-birth-weight-infants",
+            "https://onlinelibrary.wiley.com/doi/full/10.1002/jpn3.12204",
+            "https://www.fda.gov/safety/medical-product-safety-information/risk-invasive-disease-preterm-infants-given-probiotics-formulated-contain-live-bacteria-or-yeast"
+          ]
+        },
+        "clinical_safety": {
+          "status": "verified",
+          "finding": "Limit use to historical US hospital preterm-infant safety context. No parent-directed administration, universal avoidance claim, or efficacy claim. Existing global clinical hold remains; clinician review and updated regulatory status required before advice.",
+          "locators": [
+            "https://www.fda.gov/safety/medical-product-safety-information/risk-invasive-disease-preterm-infants-given-probiotics-formulated-contain-live-bacteria-or-yeast",
+            "https://www.cochrane.org/evidence/CD005496_probiotics-prevention-necrotising-enterocolitis-very-preterm-or-very-low-birth-weight-infants",
+            "https://onlinelibrary.wiley.com/doi/full/10.1002/jpn3.12204"
+          ]
+        },
+        "media_trace": {
+          "status": "verified",
+          "finding": "Original FDA institutional text directly read, not an unverified podcast or independent research report; October press release links the earlier provider communication.",
+          "locators": [
+            "https://www.fda.gov/safety/medical-product-safety-information/risk-invasive-disease-preterm-infants-given-probiotics-formulated-contain-live-bacteria-or-yeast",
+            "https://www.fda.gov/news-events/press-announcements/fda-raises-concerns-about-probiotic-products-sold-use-hospitalized-preterm-infants"
+          ]
+        },
+        "visual_rights": {
+          "status": "not_applicable",
+          "finding": "Text-only paraphrase and citation; no asset or third-party image selected; no reuse authorization."
+        },
+        "article_applicability": {
+          "status": "verified",
+          "finding": "Crosswalk proposes EV-ART-037 and EV-ART-052, not direct citation. Suitable only as historical regulatory safety context; no claim or article release authorized.",
+          "locators": [
+            "research/source-review/crosswalk-331-440.json",
+            "https://www.fda.gov/safety/medical-product-safety-information/risk-invasive-disease-preterm-infants-given-probiotics-formulated-contain-live-bacteria-or-yeast"
+          ]
+        }
+      },
+      "appraisal_status": "complete",
+      "full_appraisal": true,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-44",
+      "source_type": "institutional regulatory communication",
+      "appraisal_scope": "Historical 2023 US regulatory safety notice; appraisal of this document only, not an efficacy study, not verification of all underlying reports or current product availability.",
+      "source_urls": [
+        "https://www.fda.gov/news-events/press-announcements/fda-raises-concerns-about-probiotic-products-sold-use-hospitalized-preterm-infants",
+        "https://www.fda.gov/safety/medical-product-safety-information/risk-invasive-disease-preterm-infants-given-probiotics-formulated-contain-live-bacteria-or-yeast",
+        "https://www.fda.gov/news-events/press-announcements/fda-roundup-september-29-2023",
+        "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/2023-safety-and-availability-communications",
+        "https://www.cochrane.org/evidence/CD005496_probiotics-prevention-necrotising-enterocolitis-very-preterm-or-very-low-birth-weight-infants",
+        "https://onlinelibrary.wiley.com/doi/full/10.1002/jpn3.12204",
+        "https://ods.od.nih.gov/factsheets/Probiotics-HealthProfessional/",
+        "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/abbott-laboratories-669353-10242023",
+        "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/infinant-health-inc-formerly-evolve-biosystems-inc-667715-09282023"
+      ],
+      "dimensions": {
+        "identity_version": {
+          "status": "verified",
+          "finding": "Official FDA news release dated October 26 2023; title and URL matched crosswalk.",
+          "locators": [
+            "https://www.fda.gov/news-events/press-announcements/fda-raises-concerns-about-probiotic-products-sold-use-hospitalized-preterm-infants",
+            "https://www.fda.gov/news-events/press-announcements/fda-roundup-september-29-2023",
+            "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/2023-safety-and-availability-communications"
+          ]
+        },
+        "cohort_overlap": {
+          "status": "verified",
+          "finding": "Companion FDA documents describe the same 2023 fatal infection safety signal. Neither is a new clinical cohort; no independent event or population count.",
+          "locators": [
+            "https://www.fda.gov/safety/medical-product-safety-information/risk-invasive-disease-preterm-infants-given-probiotics-formulated-contain-live-bacteria-or-yeast",
+            "https://www.fda.gov/news-events/press-announcements/fda-raises-concerns-about-probiotic-products-sold-use-hospitalized-preterm-infants"
+          ]
+        },
+        "funding_in_kind": {
+          "status": "not_applicable",
+          "finding": "Institutional FDA safety notice issued under regulatory authority; no clinical research funding or in-kind intervention allocation is being reported. Individual agency staff finances not assessed and no claim of universal financial independence."
+        },
+        "commercial_interests": {
+          "status": "verified",
+          "finding": "Agency's regulatory interest in enforcement distinguished from commercial interests of the named product manufacturers; no product promotion by FDA. Manufacturer marketing and agency enforcement documented in warning letters. No inference about unreported individual relationships.",
+          "locators": [
+            "https://www.fda.gov/news-events/press-announcements/fda-raises-concerns-about-probiotic-products-sold-use-hospitalized-preterm-infants",
+            "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/abbott-laboratories-669353-10242023",
+            "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/infinant-health-inc-formerly-evolve-biosystems-inc-667715-09282023"
+          ]
+        },
+        "sponsor_role": {
+          "status": "not_applicable",
+          "finding": "No sponsored clinical trial in this record; FDA is the issuer and investigator of safety reports, not a study sponsor. Underlying case reports and efficacy studies are separate records."
+        },
+        "methodological_bias": {
+          "status": "verified",
+          "finding": "Regulatory warning based on case reports, surveillance and enforcement, not a controlled study or systematic review. Reporting and ascertainment bias and absent exposure denominators preclude incidence or comparative causal effect estimates; formal RCT bias tool inappropriate.",
+          "locators": [
+            "https://www.fda.gov/news-events/press-announcements/fda-raises-concerns-about-probiotic-products-sold-use-hospitalized-preterm-infants",
+            "https://www.fda.gov/news-events/press-announcements/fda-raises-concerns-about-probiotic-products-sold-use-hospitalized-preterm-infants"
+          ]
+        },
+        "retraction_correction": {
+          "status": "verified",
+          "finding": "Official documents remain accessible; archive and later NIH discussion corroborate 2023 action. Targeted search found no withdrawal of these notices; do not treat this as exhaustive monitoring or as a current product approval check.",
+          "locators": [
+            "https://www.fda.gov/news-events/press-announcements/fda-raises-concerns-about-probiotic-products-sold-use-hospitalized-preterm-infants",
+            "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/2023-safety-and-availability-communications",
+            "https://ods.od.nih.gov/factsheets/Probiotics-HealthProfessional/"
+          ]
+        },
+        "contradictory_outcomes": {
+          "status": "verified",
+          "finding": "Cochrane 2023 reports possible NEC benefit in broader preterm/VLBW populations with lower certainty for extremely preterm infants. European 2024 statement favors conditional strain-specific use with quality safeguards and discloses numerous industry ties, including institutional educational grants. These address benefit-risk tradeoffs, not negation of the FDA safety signal. No pooled rates imported.",
+          "locators": [
+            "https://www.cochrane.org/evidence/CD005496_probiotics-prevention-necrotising-enterocolitis-very-preterm-or-very-low-birth-weight-infants",
+            "https://onlinelibrary.wiley.com/doi/full/10.1002/jpn3.12204",
+            "https://www.fda.gov/news-events/press-announcements/fda-raises-concerns-about-probiotic-products-sold-use-hospitalized-preterm-infants"
+          ]
+        },
+        "clinical_safety": {
+          "status": "verified",
+          "finding": "Limit use to historical US hospital preterm-infant safety context. No parent-directed administration, universal avoidance claim, or efficacy claim. Existing global clinical hold remains; clinician review and updated regulatory status required before advice.",
+          "locators": [
+            "https://www.fda.gov/news-events/press-announcements/fda-raises-concerns-about-probiotic-products-sold-use-hospitalized-preterm-infants",
+            "https://www.cochrane.org/evidence/CD005496_probiotics-prevention-necrotising-enterocolitis-very-preterm-or-very-low-birth-weight-infants",
+            "https://onlinelibrary.wiley.com/doi/full/10.1002/jpn3.12204"
+          ]
+        },
+        "media_trace": {
+          "status": "verified",
+          "finding": "Original FDA institutional text directly read, not an unverified podcast or independent research report; October press release links the earlier provider communication.",
+          "locators": [
+            "https://www.fda.gov/news-events/press-announcements/fda-raises-concerns-about-probiotic-products-sold-use-hospitalized-preterm-infants",
+            "https://www.fda.gov/news-events/press-announcements/fda-raises-concerns-about-probiotic-products-sold-use-hospitalized-preterm-infants"
+          ]
+        },
+        "visual_rights": {
+          "status": "not_applicable",
+          "finding": "Text-only paraphrase and citation; no asset or third-party image selected; no reuse authorization."
+        },
+        "article_applicability": {
+          "status": "verified",
+          "finding": "Crosswalk directly associates EV-ART-052; suitable only as historical regulatory safety context, not efficacy evidence. No new publication or change to article.",
+          "locators": [
+            "research/source-review/crosswalk-661-770.json",
+            "https://www.fda.gov/news-events/press-announcements/fda-raises-concerns-about-probiotic-products-sold-use-hospitalized-preterm-infants"
+          ]
+        }
+      },
+      "appraisal_status": "complete",
+      "full_appraisal": true,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    }
+  ],
+  "limitations": "Source-type-specific closure under existing all-applicable-dimensions rule. No new primary clinical research appraisal, no blanket regulator-independence claim, no approval of clinical or visual content. Cochrane and ESPGHAN cited as contextual contradictory evidence, not counted as completed appraisals."
+}
