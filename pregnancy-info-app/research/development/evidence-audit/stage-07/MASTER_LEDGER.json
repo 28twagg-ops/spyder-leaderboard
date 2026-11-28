@@ -33799,6 +33799,12 @@
       "scope": "SPRING original full-text recovery and disclosure verification; randomized denominator discrepancy flagged. LEAP correction independently corroborated.",
       "commit": "52235f0cc92a577b11be2fd0438a1b401bf3ae50",
       "file": "BATCH_74_SPRING_FULL_TEXT_DISCLOSURES.json"
+    },
+    {
+      "batch": "78",
+      "scope": "External PubMed pilot: 20 targeted records, 11 usable results, nine retrieval failures; funding and commercial disclosure checks where available.",
+      "commit": "7798697d47cc59195eff978f26d03d4646e4b86b",
+      "file": "BATCH_78_EXTERNAL_RETRIEVAL_PILOT.json"
     }
   ],
   "next_batches": {
