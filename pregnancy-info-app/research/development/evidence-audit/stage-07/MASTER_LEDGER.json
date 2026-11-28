@@ -7121,7 +7121,10 @@
       ],
       "audit_batch": "31",
       "deep_appraisal_batch": "64",
-      "deep_appraisal_status": "in_progress"
+      "deep_appraisal_status": "in_progress",
+      "deep_appraisal_followup_batches": [
+        "65"
+      ]
     },
     {
       "id": "R008",
@@ -12026,7 +12029,10 @@
       ],
       "audit_batch": "56",
       "deep_appraisal_batch": "64",
-      "deep_appraisal_status": "in_progress"
+      "deep_appraisal_status": "in_progress",
+      "deep_appraisal_followup_batches": [
+        "65"
+      ]
     },
     {
       "id": "GE002",
@@ -15665,7 +15671,10 @@
       ],
       "audit_batch": "31",
       "deep_appraisal_batch": "64",
-      "deep_appraisal_status": "in_progress"
+      "deep_appraisal_status": "in_progress",
+      "deep_appraisal_followup_batches": [
+        "65"
+      ]
     },
     {
       "id": "P5-16",
@@ -15704,7 +15713,10 @@
       ],
       "audit_batch": "56",
       "deep_appraisal_batch": "64",
-      "deep_appraisal_status": "in_progress"
+      "deep_appraisal_status": "in_progress",
+      "deep_appraisal_followup_batches": [
+        "65"
+      ]
     },
     {
       "id": "P5-17",
@@ -33645,6 +33657,11 @@
       "scope": "ADORE and DOMInO DHA outcomes, Cornell choline, PROBIT cohort and disclosures",
       "commit": "4cabfc776fc27cad7326b4a3183804171318d2eb",
       "file": "BATCH_64_DHA_CHOLINE_AND_BREASTFEEDING_COHORTS.json"
+    },
+    {
+      "batch": "65",
+      "scope": "Targeted addendum to batch 64. Prior appraisal visible before verification.",
+      "file": "BATCH_65_ADORE_SOURCE_RECHECK.json"
     }
   ],
   "next_batches": {

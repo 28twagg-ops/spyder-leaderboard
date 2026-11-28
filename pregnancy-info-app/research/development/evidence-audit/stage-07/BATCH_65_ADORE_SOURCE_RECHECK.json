@@ -1,0 +1,99 @@
+{
+  "batch": "65",
+  "date": "2026-11-28",
+  "scope": "Targeted addendum to batch 64. Prior appraisal visible before verification.",
+  "publications": [
+    {
+      "doi": "10.1016/j.eclinm.2021.100905",
+      "ids": [
+        "R007",
+        "P5-15"
+      ],
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8257993/",
+      "locators": [
+        "§2.7",
+        "Acknowledgments, Declaration of Competing Interest",
+        "Table 2, footnotes a–c",
+        "§2.6"
+      ],
+      "findings": [
+        "NICHD financed the trial. DSM supplied capsules. Authors attribute data access and submission decisions to the investigators and report no research role for either funding source.",
+        "The acknowledgments disclose Carlson’s outside fees from DSM and Mead Johnson, Valentine’s employment at RB Nutrition, and Weiner’s screening patent interests. The standalone disclosure heading omits this detail.",
+        "Of 1,100 randomized, 1,032 had observed outcomes. Missing outcomes were imputed for modeling. Table 2 distinguishes the adaptation model (posterior probability 0.81) from the alternative model (0.91). The baseline DHA interaction was added during the trial."
+      ],
+      "open": [
+        "Verify dated registry amendments and notice links",
+        "Independently review missing-outcome assumptions and exact article wording"
+      ]
+    },
+    {
+      "doi": "10.1371/journal.pmed.1005274",
+      "ids": [
+        "GE001",
+        "P5-16"
+      ],
+      "source": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005274",
+      "locators": [
+        "Methods, Procedures",
+        "Fig 3",
+        "Results, genotype-by-dose interaction"
+      ],
+      "findings": [
+        "828 consented to genetic research. Complete data were available for 761, comprising 365 lower-dose and 396 higher-dose participants from the same randomized cohort.",
+        "The genotype interaction for birth before 34 weeks had a posterior log odds ratio of 3.17 (95% credible interval 0.58 to 6.27). For birth before 37 weeks it was 0.08 (−0.93 to 1.12). Genotype-directed treatment was never randomized and the interaction was post hoc."
+      ],
+      "open": [
+        "Check correction history and selection sensitivity",
+        "Retain hold on genotype-directed dosing"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "id": "R007",
+      "article_links": [],
+      "article_candidates": [],
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "GE001",
+      "article_links": [],
+      "article_candidates": [
+        "EV-ART-007"
+      ],
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P5-15",
+      "article_links": [
+        "EV-ART-007"
+      ],
+      "article_candidates": [
+        "EV-ART-007"
+      ],
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P5-16",
+      "article_links": [
+        "EV-ART-007"
+      ],
+      "article_candidates": [
+        "EV-ART-007"
+      ],
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    }
+  ]
+}
