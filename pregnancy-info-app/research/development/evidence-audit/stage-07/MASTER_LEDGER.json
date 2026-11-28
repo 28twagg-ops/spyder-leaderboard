@@ -90,7 +90,10 @@
     "additional_correction_holds_batch_59": 1,
     "media_identity_checks_batch_60": 9,
     "preliminary_screening_attempted_records": 1437,
-    "preliminary_screening_unresolved_access_records": 5
+    "preliminary_screening_unresolved_access_records": 5,
+    "deep_appraisal_started_records": 12,
+    "deep_appraisal_integrity_rechecks_batch_61": 4,
+    "downstream_review_leads_batch_61": 8
   },
   "manifest": [
     {
@@ -2535,7 +2538,9 @@
       "cohort_family_candidates": [
         "Pregnancy probiotics"
       ],
-      "audit_batch": "04"
+      "audit_batch": "04",
+      "deep_appraisal_batch": "61",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "S095",
@@ -2598,7 +2603,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "26"
+      "audit_batch": "26",
+      "deep_appraisal_batch": "61",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "S097",
@@ -2620,7 +2627,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "26"
+      "audit_batch": "26",
+      "deep_appraisal_batch": "61",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "S098",
@@ -6941,7 +6950,9 @@
       "cohort_family_candidates": [
         "SPRING"
       ],
-      "audit_batch": "31"
+      "audit_batch": "31",
+      "deep_appraisal_batch": "61",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "R002",
@@ -7334,7 +7345,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "59"
+      "audit_batch": "59",
+      "deep_appraisal_batch": "61",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "R018",
@@ -15389,7 +15402,9 @@
       "cohort_family_candidates": [
         "Calcium"
       ],
-      "audit_batch": "56"
+      "audit_batch": "56",
+      "deep_appraisal_batch": "61",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P5-10",
@@ -15452,7 +15467,9 @@
       "cohort_family_candidates": [
         "Pregnancy probiotics"
       ],
-      "audit_batch": "04"
+      "audit_batch": "04",
+      "deep_appraisal_batch": "61",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P5-12",
@@ -15528,7 +15545,9 @@
         "Pregnancy probiotics",
         "SPRING"
       ],
-      "audit_batch": "31"
+      "audit_batch": "31",
+      "deep_appraisal_batch": "61",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P5-14",
@@ -18345,7 +18364,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "54"
+      "audit_batch": "54",
+      "deep_appraisal_batch": "61",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P7-21",
@@ -18373,7 +18394,9 @@
       "disposition_batch": "02",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "54"
+      "audit_batch": "54",
+      "deep_appraisal_batch": "61",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P7-22",
@@ -18874,7 +18897,9 @@
       "cohort_family_candidates": [
         "Colic probiotics"
       ],
-      "audit_batch": "59"
+      "audit_batch": "59",
+      "deep_appraisal_batch": "61",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P7-41",
@@ -18913,7 +18938,9 @@
       "cohort_family_candidates": [
         "Colic probiotics"
       ],
-      "audit_batch": "49"
+      "audit_batch": "49",
+      "deep_appraisal_batch": "61",
+      "deep_appraisal_status": "in_progress"
     },
     {
       "id": "P7-42",
@@ -33528,6 +33555,12 @@
       "scope": "Final source identity screening attempts; confirmed alternate listings and explicit unresolved access holds",
       "commit": "d95866941dd630c6c460d922e703566787332ba7",
       "file": "BATCH_60_SCREENING_CLOSEOUT.json"
+    },
+    {
+      "batch": "61",
+      "scope": "Deeper dimension-level evidence appraisal and downstream retraction investigation; no full appraisals or clinical approvals",
+      "commit": "5a38d9b0b6f485d27ae7345562cdc34c995976a9",
+      "file": "BATCH_61_DEEP_APPRAISAL_INTEGRITY_AND_OUTCOMES.json"
     }
   ],
   "next_batches": {
@@ -33550,6 +33583,7 @@
     "visual_publisher_policy_pass": "complete_for_57_expansion_visuals",
     "contradictory_evidence_identity_screen": "83 of 83 publication records have partial external checks; not formal appraisals",
     "underpublished_identity_screen": "75 of 75 records have partial external checks; two embargo/withheld access holds recorded; not formal appraisals",
-    "preliminary_screening_attempt_pass": "complete_all_records_attempted_five_unresolved"
+    "preliminary_screening_attempt_pass": "complete_all_records_attempted_five_unresolved",
+    "deep_appraisal_pass": "started"
   }
 }
