@@ -1,0 +1,418 @@
+{
+  "batch": "61",
+  "date": "2026-11-28",
+  "scope": "Deeper dimension-level appraisal from retrieved publisher, PubMed and institutional source text; not formal complete appraisals. Full article access varies; external discovery leads are not new inventory records.",
+  "records": [
+    {
+      "id": "S094",
+      "source_urls": [
+        "https://www.cochrane.org/evidence/CD009951_probiotics-prevent-gestational-diabetes-mellitus",
+        "https://pubmed.ncbi.nlm.nih.gov/33870484/",
+        "https://pubmed.ncbi.nlm.nih.gov/30659070/"
+      ],
+      "dimensions": {
+        "identity_version": "Same 2021 Cochrane update CD009951.pub3 in two languages; 7 trials, 1647 participants.",
+        "cohort_overlap": "Duplicate publication, not two reviews; SPRING is a primary trial candidate; complete membership map pending.",
+        "funding_in_kind": "Review disclosures not fully accessed.",
+        "commercial_interests": "Unresolved.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "Search ended March 2020; RCTs, strains and population heterogeneous; outcome-level certainty reported by authors, not independent AMSTAR2.",
+        "retraction_correction": "No clearance of included primary studies; exact review version identified.",
+        "contradictory_outcomes": "Preeclampsia RR 1.85 (95% CI 1.04–3.29; 4 trials, 955 women), review-rated high certainty. Prevention distinct from treatment; later reviews require separate comparison.",
+        "clinical_safety": "Do not recommend routine probiotic supplements to prevent GDM; not a statement about all fermented foods.",
+        "media_trace": "not applicable to research record; no media claim evaluated",
+        "visual_rights": "not applicable to text evidence appraisal; no figure reuse approved",
+        "article_applicability": "EV-ART-009; retain safety hold."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P5-11",
+      "source_urls": [
+        "https://www.cochrane.org/evidence/CD009951_probiotics-prevent-gestational-diabetes-mellitus",
+        "https://pubmed.ncbi.nlm.nih.gov/33870484/",
+        "https://pubmed.ncbi.nlm.nih.gov/30659070/"
+      ],
+      "dimensions": {
+        "identity_version": "Same 2021 Cochrane update CD009951.pub3 in two languages; 7 trials, 1647 participants.",
+        "cohort_overlap": "Duplicate publication, not two reviews; SPRING is a primary trial candidate; complete membership map pending.",
+        "funding_in_kind": "Review disclosures not fully accessed.",
+        "commercial_interests": "Unresolved.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "Search ended March 2020; RCTs, strains and population heterogeneous; outcome-level certainty reported by authors, not independent AMSTAR2.",
+        "retraction_correction": "No clearance of included primary studies; exact review version identified.",
+        "contradictory_outcomes": "Preeclampsia RR 1.85 (95% CI 1.04–3.29; 4 trials, 955 women), review-rated high certainty. Prevention distinct from treatment; later reviews require separate comparison.",
+        "clinical_safety": "Do not recommend routine probiotic supplements to prevent GDM; not a statement about all fermented foods.",
+        "media_trace": "not applicable to research record; no media claim evaluated",
+        "visual_rights": "not applicable to text evidence appraisal; no figure reuse approved",
+        "article_applicability": "EV-ART-009; retain safety hold."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "S096",
+      "source_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7386668/",
+        "https://www.cochrane.org/evidence/CD012970_probiotics-added-treatment-gestational-diabetes-improve-mother-and-baby-outcomes"
+      ],
+      "dimensions": {
+        "identity_version": "Cochrane 2020 treatment review CD012970.pub2.",
+        "cohort_overlap": "Jamilian 2019 listed awaiting classification, not included in pooled results as verified by indexed full text. Do not label this review contaminated merely because it cites the trial.",
+        "funding_in_kind": "Primary trial funding described in review: Iranian universities, Thai Research Fund, EU and Irish hospital funding; review's own funding pending.",
+        "commercial_interests": "Unresolved.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "Search July 2019; low/very-low certainty for several maternal/neonatal outcomes, small trials; no independent AMSTAR2.",
+        "retraction_correction": "Retracted 2019 co-supplement trial not pooled at this review version; other trial integrity pending.",
+        "contradictory_outcomes": "Clinical outcome effects uncertain; one 60-person trial found no difference in insulin need.",
+        "clinical_safety": "Not substitute for GDM monitoring or treatment.",
+        "media_trace": "not applicable to research record; no media claim evaluated",
+        "visual_rights": "not applicable to text evidence appraisal; no figure reuse approved",
+        "article_applicability": "Candidate GDM article linkage only; no release."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "S097",
+      "source_urls": [
+        "https://jcs.tbzmed.ac.ir/FullHtml/jcs-30302",
+        "https://pubmed.ncbi.nlm.nih.gov/35919277/"
+      ],
+      "dimensions": {
+        "identity_version": "Movaghar et al. 2022, DOI 10.34172/jcs.2021.027. Full publisher HTML reviewed.",
+        "cohort_overlap": "Table 2: Nabhani 2018, Hajifaraji 2017, Badehnoosh 2018, Karamali 2018, Lindsay 2015. Jamilian 2019 absent. Several overlap S096; not independently additive.",
+        "funding_in_kind": "Acknowledgments identify Tabriz University of Medical Sciences grant 63416; separate Funding section says not applicable. Record inconsistency.",
+        "commercial_interests": "Authors declare none; external conflicts not independently established.",
+        "sponsor_role": "No explicit grantor-role declaration located; unresolved.",
+        "methodological_bias": "English/Persian search through July 2020, duplicate assessment, one inaccessible study, 5 trials, 402 reported analyzed. Table 2 assigned samples sum 428; reconcile attrition. SBP/DBP I2 98/99%; abstract and results disagree on CI sign for DBP; do not publish estimates pending correction. Original review's RoB judgments not independent trial-level reassessment.",
+        "retraction_correction": "Three named retracted/concern vitamin D GDM trials absent from Table 2; independent integrity search for the five included trials unresolved.",
+        "contradictory_outcomes": "Preeclampsia OR 1.56 (0.61–3.98); wide CI not evidence of no effect. Prevention review differs by population.",
+        "clinical_safety": "Do not infer benefit or safety from small heterogeneous trials.",
+        "media_trace": "not applicable to research record; no media claim evaluated",
+        "visual_rights": "not applicable to text evidence appraisal; no figure reuse approved",
+        "article_applicability": "GDM/hypertensive disorder candidate; quantitative charts on hold."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "R001",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+        "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738"
+      ],
+      "dimensions": {
+        "identity_version": "SPRING results DOI 10.2337/dc18-2248; R001/P5-13 same paper; R017 registry companion ACTRN12611001208998 (prior batch).",
+        "cohort_overlap": "One randomized trial, registry is not another study.",
+        "funding_in_kind": "Prior registry notes NHMRC; original outcome paper funding/in-kind not independently retrieved this session.",
+        "commercial_interests": "Unresolved.",
+        "sponsor_role": "Registry sponsors not same as commercial funder; paper role unresolved.",
+        "methodological_bias": "Double-blind placebo trial in overweight/obese women, Brisbane. Full protocol and attrition reconciliation pending.",
+        "retraction_correction": "No independent correction/retraction clearance.",
+        "contradictory_outcomes": "GDM 38/207 probiotic vs 25/204 placebo (P=.10); preeclampsia 9.2% vs 4.9% (P=.09). Neither isolated comparison significant; review safety signal relevant.",
+        "clinical_safety": "No evidence to support blanket prevention claim; monitor potential hypertensive risk.",
+        "media_trace": "not applicable to research record; no media claim evaluated",
+        "visual_rights": "not applicable to text evidence appraisal; no figure reuse approved",
+        "article_applicability": "Pregnancy probiotics/GDM candidate; no release."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P5-13",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+        "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738"
+      ],
+      "dimensions": {
+        "identity_version": "SPRING results DOI 10.2337/dc18-2248; R001/P5-13 same paper; R017 registry companion ACTRN12611001208998 (prior batch).",
+        "cohort_overlap": "One randomized trial, registry is not another study.",
+        "funding_in_kind": "Prior registry notes NHMRC; original outcome paper funding/in-kind not independently retrieved this session.",
+        "commercial_interests": "Unresolved.",
+        "sponsor_role": "Registry sponsors not same as commercial funder; paper role unresolved.",
+        "methodological_bias": "Double-blind placebo trial in overweight/obese women, Brisbane. Full protocol and attrition reconciliation pending.",
+        "retraction_correction": "No independent correction/retraction clearance.",
+        "contradictory_outcomes": "GDM 38/207 probiotic vs 25/204 placebo (P=.10); preeclampsia 9.2% vs 4.9% (P=.09). Neither isolated comparison significant; review safety signal relevant.",
+        "clinical_safety": "No evidence to support blanket prevention claim; monitor potential hypertensive risk.",
+        "media_trace": "not applicable to research record; no media claim evaluated",
+        "visual_rights": "not applicable to text evidence appraisal; no figure reuse approved",
+        "article_applicability": "Pregnancy probiotics/GDM candidate; no release."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "R017",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/30659070/",
+        "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=347738"
+      ],
+      "dimensions": {
+        "identity_version": "SPRING results DOI 10.2337/dc18-2248; R001/P5-13 same paper; R017 registry companion ACTRN12611001208998 (prior batch).",
+        "cohort_overlap": "One randomized trial, registry is not another study.",
+        "funding_in_kind": "Prior registry notes NHMRC; original outcome paper funding/in-kind not independently retrieved this session.",
+        "commercial_interests": "Unresolved.",
+        "sponsor_role": "Registry sponsors not same as commercial funder; paper role unresolved.",
+        "methodological_bias": "Double-blind placebo trial in overweight/obese women, Brisbane. Full protocol and attrition reconciliation pending.",
+        "retraction_correction": "No independent correction/retraction clearance.",
+        "contradictory_outcomes": "GDM 38/207 probiotic vs 25/204 placebo (P=.10); preeclampsia 9.2% vs 4.9% (P=.09). Neither isolated comparison significant; review safety signal relevant.",
+        "clinical_safety": "No evidence to support blanket prevention claim; monitor potential hypertensive risk.",
+        "media_trace": "not applicable to research record; no media claim evaluated",
+        "visual_rights": "not applicable to text evidence appraisal; no figure reuse approved",
+        "article_applicability": "Pregnancy probiotics/GDM candidate; no release."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P5-09",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38197817/",
+        "https://link.springer.com/article/10.1186/s13063-021-05811-7",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10921922/",
+        "https://doi.org/10.1002/14651858.CD001059.pub6",
+        "https://pubmed.ncbi.nlm.nih.gov/42374462/",
+        "https://www.who.int/news-room/articles-detail/guideline-development-group-calcium-supplementation-for-the-prevention-of-pre-eclampsia",
+        "https://pubmed.ncbi.nlm.nih.gov/42067065/"
+      ],
+      "dimensions": {
+        "identity_version": "Dwarkanath et al. NEJM 2024 DOI 10.1056/NEJMoa2307212. Two distinct randomized cohorts, India and Tanzania, 11,000 each; 2021 protocol and 2026 anemia analysis are companions.",
+        "cohort_overlap": "Two cohorts only; NCT03350516/CTRI/2018/02/012119 and Tanzanian registry TFDA0018/CTR/0010/5. Review and later anemia report not additional populations.",
+        "funding_in_kind": "Gates Foundation OPP1172660; prior ledger indexed NIH support not confirmed as primary trial grant; commercial tablet supplier paid full price per article.",
+        "commercial_interests": "Author disclosure forms identified but not individually read.",
+        "sponsor_role": "Protocol states funder had no study design/analysis/publication role; tablet company had no design, collection, interpretation or writing role per article; independent verification and complete funder role pending.",
+        "methodological_bias": "Double-blind active-comparator noninferiority, no placebo; preeclampsia margin RR 1.54, preterm birth 1.16. Assess margin justification, adherence and both analysis populations; median dietary calcium roughly 400 mg/day; not generalizability to high-intake populations.",
+        "retraction_correction": "Publisher version updated Jan 11 2024; exact change and all correction notices unresolved.",
+        "contradictory_outcomes": "Preeclampsia low vs high: India RR .84 (.68–1.03), Tanzania 1.10 (.88–1.36); preterm India .89 (.80–.98), Tanzania 1.07 (.95–1.21) fails noninferiority margin. 2025 Cochrane review excluded 9 previously included trials pending trustworthiness and 11 due to changed eligibility; 2026 critique challenges exclusions; WHO began guideline review July 2026. Dose equivalence does not establish efficacy vs no supplementation.",
+        "clinical_safety": "No individualized dose recommendation; distinguish dietary adequacy and clinician-directed prophylaxis.",
+        "media_trace": "not applicable to research record; no media claim evaluated",
+        "visual_rights": "not applicable to text evidence appraisal; no figure reuse approved",
+        "article_applicability": "Calcium/preeclampsia article family; do not imply all outcomes equivalent."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-20",
+      "source_urls": [
+        "https://jamanetwork.com/journals/jama/fullarticle/2681194",
+        "https://pubmed.ncbi.nlm.nih.gov/29800212/",
+        "https://pubmed.ncbi.nlm.nih.gov/33040570/"
+      ],
+      "dimensions": {
+        "identity_version": "Smith et al. JAMA 2018, fresh IVF sham-controlled RCT ACTRN12611000226909.",
+        "cohort_overlap": "848 randomized, 824 after consent withdrawal, 809 with live-birth data; review overlap candidate, not independent replication.",
+        "funding_in_kind": "Australian NHMRC APP1003661.",
+        "commercial_interests": "Author Norman reported Fertility SA shares; Smith reported collaboration with acupuncture clinic director who received no compensation. Other disclosures require full extraction.",
+        "sponsor_role": "Article states public funder had no design, conduct, data or publication role.",
+        "methodological_bias": "Single-blind; practitioners not blinded; sham may have nonspecific effects; eligibility expanded after DSMC review; 24 consent withdrawals; outcome objective, 98.2% of remaining had data. Independent protocol and selective reporting comparison pending.",
+        "retraction_correction": "No formal correction/retraction clearance.",
+        "contradictory_outcomes": "Live births 74/405 vs 72/404, RR 1.02 (.76–1.38); clinical pregnancy distinct, not proxy for live birth. 2020 sham comparison review also nonsignificant.",
+        "clinical_safety": "Minor discomfort/bruising more frequent; no proof of general fertility benefit or rare-harm safety.",
+        "media_trace": "not applicable to research record; no media claim evaluated",
+        "visual_rights": "not applicable to text evidence appraisal; no figure reuse approved",
+        "article_applicability": "EV-ART-004; adjunct discussion only."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-21",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/33040570/",
+        "https://jamanetwork.com/journals/jama/fullarticle/2681194"
+      ],
+      "dimensions": {
+        "identity_version": "2020 systematic review of placebo-controlled IVF acupuncture PMID 33040570.",
+        "cohort_overlap": "4 RCTs, 1835 women for live birth; exact membership and overlap with P7-20 pending.",
+        "funding_in_kind": "Unresolved.",
+        "commercial_interests": "Unresolved.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "Sham comparator; separate clinical pregnancy, miscarriage and live birth; review certainty not independent reassessment.",
+        "retraction_correction": "Included study integrity checks pending.",
+        "contradictory_outcomes": "Live birth RR .87 (.75–1.01), I2 0%; compatible with no benefit, not definitive equivalence.",
+        "clinical_safety": "Do not extrapolate to natural conception or all acupuncture approaches.",
+        "media_trace": "not applicable to research record; no media claim evaluated",
+        "visual_rights": "not applicable to text evidence appraisal; no figure reuse approved",
+        "article_applicability": "EV-ART-004; no clinical release."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-40",
+      "source_urls": [
+        "https://www.bmj.com/content/348/bmj.g2107",
+        "https://pubmed.ncbi.nlm.nih.gov/24690625/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3972414/",
+        "https://pubmed.ncbi.nlm.nih.gov/29279326/"
+      ],
+      "dimensions": {
+        "identity_version": "Sung et al. BMJ 2014 g2107; ISRCTN95287767.",
+        "cohort_overlap": "167 randomized, 127 primary outcome retained; part of colic IPD family; confirm membership before pooling.",
+        "funding_in_kind": "Georgina Menzies Maconachie Charitable Trust; BioGaia/Calpro product-related involvement; NHMRC author support.",
+        "commercial_interests": "Authors MT/RH disclosed Nestlé Nutrition Institute and Nutricia advisory roles/honoraria; MT unrelated research products from Nestlé and Dicofarm.",
+        "sponsor_role": "Authors state BioGaia, Calpro and trustee had no design, analysis, interpretation or publication role.",
+        "methodological_bias": "Double-blind RCT; 24% missing primary outcome; parent-recorded crying/fussing; subgroup analysis feeding type requires interaction and power scrutiny.",
+        "retraction_correction": "Correction/retraction and protocol reconciliation pending.",
+        "contradictory_outcomes": "At one month probiotic group cried/fussed 49 minutes/day more (CI 8–90); subsequent IPD suggests breastfed subgroup may benefit; distinguish strain, age and feeding.",
+        "clinical_safety": "No universal probiotic recommendation; no extrapolation to premature or ill infants.",
+        "media_trace": "not applicable to research record; no media claim evaluated",
+        "visual_rights": "not applicable to text evidence appraisal; no figure reuse approved",
+        "article_applicability": "EV-ART-040; preserve clinical hold."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P7-41",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/29279326/",
+        "https://www.bmj.com/content/348/bmj.g2107",
+        "https://publications.aap.org/pediatrics/article-abstract/141/1/e20171811/37745"
+      ],
+      "dimensions": {
+        "identity_version": "2018 IPD meta-analysis e20171811, four double-blind trials, 345 infants.",
+        "cohort_overlap": "Dependent primary trials; do not add participants to P7-40; exact overlap table pending.",
+        "funding_in_kind": "Review funding and product contributions unresolved.",
+        "commercial_interests": "Declared outside-work ties: Sung Mead Johnson, Tancredi Pfizer, Cabana/Szajewska BioGaia, Dupont Nutricia/Nestlé/Sodilac/Novalac.",
+        "sponsor_role": "Unresolved.",
+        "methodological_bias": "IPD permits feeding subgroup; small formula-fed subgroup and limited trials; no independent RoB assessment.",
+        "retraction_correction": "Specific existing source/outcome hold retained; PubMed abstract has DSM17398 vs DSM17938 inconsistency, exact strain confirmed from original full methods still required.",
+        "contradictory_outcomes": "Breastfed day-21 response NNT 2.6 (2.0–3.6); no significant formula-fed benefit; not evidence for any probiotic.",
+        "clinical_safety": "No release or generalization; check contraindications and red flags.",
+        "media_trace": "not applicable to research record; no media claim evaluated",
+        "visual_rights": "not applicable to text evidence appraisal; no figure reuse approved",
+        "article_applicability": "EV-ART-040; existing hold retained."
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    }
+  ],
+  "integrity_rechecks": [
+    {
+      "original": "37073619",
+      "notice": "37553823",
+      "status": "retracted",
+      "reason": "Exposure data collection flaws undermine validity; https://pmc.ncbi.nlm.nih.gov/articles/PMC10577615/",
+      "original_url": "https://pubmed.ncbi.nlm.nih.gov/37073619/",
+      "notice_url": "https://pubmed.ncbi.nlm.nih.gov/37553823/",
+      "publish": false
+    },
+    {
+      "original": "24132976",
+      "notice": "33966084",
+      "status": "retracted",
+      "reason": "PubMed links retraction; exclude quantitative effects; prior concern 33094821.",
+      "original_url": "https://pubmed.ncbi.nlm.nih.gov/24132976/",
+      "notice_url": "https://pubmed.ncbi.nlm.nih.gov/33966084/",
+      "publish": false
+    },
+    {
+      "original": "30459099",
+      "notice": "40849194",
+      "status": "retracted",
+      "reason": "PubMed original and retraction notice link each other; exclude trial effects.",
+      "original_url": "https://pubmed.ncbi.nlm.nih.gov/30459099/",
+      "notice_url": "https://pubmed.ncbi.nlm.nih.gov/40849194/",
+      "publish": false
+    },
+    {
+      "original": "25372774",
+      "notice": "40648094",
+      "status": "expression_of_concern",
+      "reason": "PubMed original identifies concern; not classified retracted; hold pending resolution.",
+      "original_url": "https://pubmed.ncbi.nlm.nih.gov/25372774/",
+      "notice_url": "https://pubmed.ncbi.nlm.nih.gov/40648094/",
+      "publish": false
+    }
+  ],
+  "dependent_review_leads": [
+    {
+      "pmid": "41756807",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41756807/",
+      "relationship": "PubMed reference listing contains retracted PMID 30459099; citation does not establish pooled membership. Check tables, outcomes and exclusions; no quantitative use without sensitivity reanalysis.",
+      "inventory_status": "external discovery lead; not counted as a new audited inventory record"
+    },
+    {
+      "pmid": "36713951",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36713951/",
+      "relationship": "PubMed reference listing contains retracted PMID 30459099; citation does not establish pooled membership. Check tables, outcomes and exclusions; no quantitative use without sensitivity reanalysis.",
+      "inventory_status": "external discovery lead; not counted as a new audited inventory record"
+    },
+    {
+      "pmid": "32517428",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32517428/",
+      "relationship": "PubMed reference listing contains retracted PMID 30459099; citation does not establish pooled membership. Check tables, outcomes and exclusions; no quantitative use without sensitivity reanalysis.",
+      "inventory_status": "external discovery lead; not counted as a new audited inventory record"
+    },
+    {
+      "pmid": "34578921",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34578921/",
+      "relationship": "PubMed reference listing contains retracted PMID 30459099; citation does not establish pooled membership. Check tables, outcomes and exclusions; no quantitative use without sensitivity reanalysis.",
+      "inventory_status": "external discovery lead; not counted as a new audited inventory record"
+    },
+    {
+      "pmid": "32952500",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32952500/",
+      "relationship": "PubMed reference listing contains retracted PMID 30459099; citation does not establish pooled membership. Check tables, outcomes and exclusions; no quantitative use without sensitivity reanalysis.",
+      "inventory_status": "external discovery lead; not counted as a new audited inventory record"
+    },
+    {
+      "pmid": "36986107",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36986107/",
+      "relationship": "PubMed reference listing contains retracted PMID 30459099; citation does not establish pooled membership. Check tables, outcomes and exclusions; no quantitative use without sensitivity reanalysis.",
+      "inventory_status": "external discovery lead; not counted as a new audited inventory record"
+    },
+    {
+      "pmid": "33663196",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33663196/",
+      "relationship": "PubMed reference listing contains retracted PMID 30459099; citation does not establish pooled membership. Check tables, outcomes and exclusions; no quantitative use without sensitivity reanalysis.",
+      "inventory_status": "external discovery lead; not counted as a new audited inventory record"
+    },
+    {
+      "pmid": "34030674",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34030674/",
+      "relationship": "References retracted PMID 24132976; inclusion and sensitivity analysis pending.",
+      "inventory_status": "external discovery lead"
+    }
+  ]
+}
