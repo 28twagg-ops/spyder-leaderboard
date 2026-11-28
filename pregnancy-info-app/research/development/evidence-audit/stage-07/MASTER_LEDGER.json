@@ -19,7 +19,7 @@
     "collision_ids": 154,
     "hold_entries": 18,
     "exceptions": [],
-    "full_external_appraisals": 0,
+    "full_external_appraisals": 2,
     "partial_external_audit_records": 1432,
     "pending_without_new_external_audit": 5,
     "uncounted_integrity_holds_rechecked": 4,
@@ -9742,8 +9742,8 @@
       "identity_group": null,
       "cohort_family_candidates": [],
       "audit_batch": "35",
-      "deep_appraisal_batch": "67",
-      "deep_appraisal_status": "in_progress"
+      "deep_appraisal_batch": "70",
+      "deep_appraisal_status": "complete"
     },
     {
       "id": "PED-AUDITORY",
@@ -19131,8 +19131,8 @@
       "identity_group": null,
       "cohort_family_candidates": [],
       "audit_batch": "41",
-      "deep_appraisal_batch": "67",
-      "deep_appraisal_status": "in_progress"
+      "deep_appraisal_batch": "70",
+      "deep_appraisal_status": "complete"
     },
     {
       "id": "P7-45",
@@ -33767,15 +33767,20 @@
       "scope": "Antioxidant prevention, acupuncture for nausea and pelvic pain, Iranian zinc trial, and crossover infant colic trial.",
       "commit": "b7d4e1a3a39c66faa1fcb44ad662c6891c41ac3a",
       "file": "BATCH_69_ANTIOXIDANT_PELVIC_PAIN_AND_COLIC_APPRAISAL.json"
+    },
+    {
+      "batch": "70",
+      "scope": "Completion-first: two original FDA regulatory communications appraised in all applicable dimensions; no clinical release.",
+      "commit": "d1ee19db15064517881b5e6e8944776794a57441",
+      "file": "BATCH_70_REGULATORY_SOURCE_CLOSURE.json"
     }
   ],
   "next_batches": {
     "order": [
-      "integrity and clinical safety: remaining explicit holds and downstream dependent reviews",
-      "identity candidates and overlapping cohorts",
-      "high-risk pregnancy/newborn claims and their contradictory evidence",
-      "remaining study-specific disclosures and design/outcome review, international and independent evidence prioritized within risk tiers",
-      "media claim traces and translation; visual asset-level science and rights; article applicability and human clinical review"
+      "Finish already-started appraisals by source type and exact missing dimension; prioritize high-risk and integrity holds; use existing retrieval groups to avoid repeated retrieval",
+      "Resolve explicit retractions and affected pooled results; preserve exclusion and clinical holds",
+      "Then remaining records by source type and risk; independently verify all applicable dimensions; document genuine access limitations",
+      "Media claim traces and asset-level visual accuracy and rights; human clinical approval separately"
     ],
     "batch_size": "10–25 records per original-source appraisal batch, smaller for high-risk or inaccessible full text",
     "completion_rule": "Record each dimension as verified, not applicable with rationale, or unresolved; unresolved safety, provenance and licensing cannot be promoted. Partial audits do not count as completed full appraisals."
