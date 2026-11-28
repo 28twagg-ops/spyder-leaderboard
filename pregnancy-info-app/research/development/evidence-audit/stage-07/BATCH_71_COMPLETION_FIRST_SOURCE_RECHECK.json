@@ -1,0 +1,266 @@
+{
+  "batch": "71",
+  "date": "2026-11-28",
+  "scope": "Completion-first gap work: CDC source version and reference reconciliation; FDA closure verification and five unresolved access retries.",
+  "records": [
+    {
+      "id": "DR027",
+      "source_urls": [
+        "https://www.cdc.gov/folic-acid/hcp/clinical-overview/index.html",
+        "https://www.cdc.gov/folic-acid/data-research/mthfr/index.html",
+        "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication"
+      ],
+      "source_type": "public agency educational guidance",
+      "dimensions": {
+        "identity_version": {
+          "status": "verified",
+          "finding": "CDC clinician education page, July 15 2026, full HTML read after original path timed out.",
+          "locators": [
+            "https://www.cdc.gov/folic-acid/hcp/clinical-overview/index.html#top"
+          ]
+        },
+        "cohort_overlap": {
+          "status": "verified",
+          "finding": "These are educational pages, not independent study populations. Shared references include Tsang 2015, Crider 2011 and Crider 2014; references are contextual, not independently countable.",
+          "locators": [
+            "https://www.cdc.gov/folic-acid/hcp/clinical-overview/index.html",
+            "https://www.cdc.gov/folic-acid/data-research/mthfr/index.html"
+          ]
+        },
+        "funding_in_kind": {
+          "status": "unresolved",
+          "finding": "Agency content source identified; no funding or in-kind disclosure for page creation found in retrieved page. Underlying study funding requires separate source appraisal.",
+          "locators": [
+            "https://www.cdc.gov/folic-acid/hcp/clinical-overview/index.html"
+          ]
+        },
+        "commercial_interests": {
+          "status": "unresolved",
+          "finding": "No product-specific endorsement or commercial disclosure on retrieved text; individual author/editor or institutional conflicts not established.",
+          "locators": [
+            "https://www.cdc.gov/folic-acid/hcp/clinical-overview/index.html"
+          ]
+        },
+        "sponsor_role": {
+          "status": "unresolved",
+          "finding": "CDC is the issuer; individual authorship, commissioning and editorial review process not identified in page. No study sponsor inferred.",
+          "locators": [
+            "https://www.cdc.gov/folic-acid/hcp/clinical-overview/index.html"
+          ]
+        },
+        "methodological_bias": {
+          "status": "verified",
+          "finding": "Narrative educational summary with selected citations, not a documented systematic review; no search strategy or grading in page. Do not assign trial risk-of-bias to agency webpage; underlying research requires separate appraisal.",
+          "locators": [
+            "https://www.cdc.gov/folic-acid/hcp/clinical-overview/index.html"
+          ]
+        },
+        "retraction_correction": {
+          "status": "unresolved",
+          "finding": "Current revised page version and references read; no exhaustive integrity search of cited primary studies, or archived version comparison performed.",
+          "locators": [
+            "https://www.cdc.gov/folic-acid/hcp/clinical-overview/index.html"
+          ]
+        },
+        "contradictory_outcomes": {
+          "status": "verified",
+          "finding": "USPSTF 2023 reaffirmation discusses null Japanese cohort and US/Canada case-control findings alongside favorable Norwegian period-specific results; prevention evidence must not be conflated with folate biomarkers or proof of clinical equivalence for alternative folate formulations. USPSTF explicitly calls for more genotype-specific research.",
+          "locators": [
+            "https://www.cdc.gov/folic-acid/hcp/clinical-overview/index.html",
+            "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication#tab"
+          ]
+        },
+        "clinical_safety": {
+          "status": "verified",
+          "finding": "Scope average-risk prevention; clinician page separates recurrence prevention. Public page distinguishes common variants from rare metabolic variants. No genotype-driven automatic dosing or blanket statements about all variants. Higher-risk patients require clinician assessment; all holds remain.",
+          "locators": [
+            "https://www.cdc.gov/folic-acid/hcp/clinical-overview/index.html",
+            "https://www.cdc.gov/folic-acid/data-research/mthfr/index.html",
+            "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication"
+          ]
+        },
+        "media_trace": {
+          "status": "not_applicable",
+          "finding": "Text-only institutional guidance; no external video or podcast selected."
+        },
+        "visual_rights": {
+          "status": "not_applicable",
+          "finding": "No diagrams, photos or other visual assets selected or licensed in this text appraisal."
+        },
+        "article_applicability": {
+          "status": "verified",
+          "finding": "Ledger candidate EV-ART-002; use only as guidance context after clinical review.",
+          "locators": [
+            "MASTER_LEDGER.json",
+            "https://www.cdc.gov/folic-acid/hcp/clinical-overview/index.html"
+          ]
+        }
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "P5-04",
+      "source_urls": [
+        "https://www.cdc.gov/folic-acid/data-research/mthfr/index.html",
+        "https://www.cdc.gov/folic-acid/hcp/clinical-overview/index.html",
+        "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication"
+      ],
+      "source_type": "public agency educational guidance",
+      "dimensions": {
+        "identity_version": {
+          "status": "verified",
+          "finding": "CDC public education page, July 16 2026, full HTML read via index.html.",
+          "locators": [
+            "https://www.cdc.gov/folic-acid/data-research/mthfr/index.html#top"
+          ]
+        },
+        "cohort_overlap": {
+          "status": "verified",
+          "finding": "These are educational pages, not independent study populations. Shared references include Tsang 2015, Crider 2011 and Crider 2014; references are contextual, not independently countable.",
+          "locators": [
+            "https://www.cdc.gov/folic-acid/hcp/clinical-overview/index.html",
+            "https://www.cdc.gov/folic-acid/data-research/mthfr/index.html"
+          ]
+        },
+        "funding_in_kind": {
+          "status": "unresolved",
+          "finding": "Agency content source identified; no funding or in-kind disclosure for page creation found in retrieved page. Underlying study funding requires separate source appraisal.",
+          "locators": [
+            "https://www.cdc.gov/folic-acid/data-research/mthfr/index.html"
+          ]
+        },
+        "commercial_interests": {
+          "status": "unresolved",
+          "finding": "No product-specific endorsement or commercial disclosure on retrieved text; individual author/editor or institutional conflicts not established.",
+          "locators": [
+            "https://www.cdc.gov/folic-acid/data-research/mthfr/index.html"
+          ]
+        },
+        "sponsor_role": {
+          "status": "unresolved",
+          "finding": "CDC is the issuer; individual authorship, commissioning and editorial review process not identified in page. No study sponsor inferred.",
+          "locators": [
+            "https://www.cdc.gov/folic-acid/data-research/mthfr/index.html"
+          ]
+        },
+        "methodological_bias": {
+          "status": "verified",
+          "finding": "Narrative educational summary with selected citations, not a documented systematic review; no search strategy or grading in page. Do not assign trial risk-of-bias to agency webpage; underlying research requires separate appraisal.",
+          "locators": [
+            "https://www.cdc.gov/folic-acid/data-research/mthfr/index.html"
+          ]
+        },
+        "retraction_correction": {
+          "status": "unresolved",
+          "finding": "Current revised page version and references read; no exhaustive integrity search of cited primary studies, or archived version comparison performed.",
+          "locators": [
+            "https://www.cdc.gov/folic-acid/data-research/mthfr/index.html"
+          ]
+        },
+        "contradictory_outcomes": {
+          "status": "verified",
+          "finding": "USPSTF 2023 reaffirmation discusses null Japanese cohort and US/Canada case-control findings alongside favorable Norwegian period-specific results; prevention evidence must not be conflated with folate biomarkers or proof of clinical equivalence for alternative folate formulations. USPSTF explicitly calls for more genotype-specific research.",
+          "locators": [
+            "https://www.cdc.gov/folic-acid/data-research/mthfr/index.html",
+            "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication#tab"
+          ]
+        },
+        "clinical_safety": {
+          "status": "verified",
+          "finding": "Scope average-risk prevention; clinician page separates recurrence prevention. Public page distinguishes common variants from rare metabolic variants. No genotype-driven automatic dosing or blanket statements about all variants. Higher-risk patients require clinician assessment; all holds remain.",
+          "locators": [
+            "https://www.cdc.gov/folic-acid/hcp/clinical-overview/index.html",
+            "https://www.cdc.gov/folic-acid/data-research/mthfr/index.html",
+            "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication"
+          ]
+        },
+        "media_trace": {
+          "status": "not_applicable",
+          "finding": "Text-only institutional guidance; no external video or podcast selected."
+        },
+        "visual_rights": {
+          "status": "not_applicable",
+          "finding": "No diagrams, photos or other visual assets selected or licensed in this text appraisal."
+        },
+        "article_applicability": {
+          "status": "verified",
+          "finding": "Ledger existing and candidate EV-ART-002; use only as guidance context after clinical review.",
+          "locators": [
+            "MASTER_LEDGER.json",
+            "https://www.cdc.gov/folic-acid/data-research/mthfr/index.html"
+          ]
+        }
+      },
+      "appraisal_status": "deep_appraisal_in_progress",
+      "full_appraisal": false,
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    }
+  ],
+  "closure_rechecks": [
+    {
+      "ids": [
+        "PED-PROBIO",
+        "P7-44"
+      ],
+      "source_urls": [
+        "https://www.fda.gov/safety/medical-product-safety-information/risk-invasive-disease-preterm-infants-given-probiotics-formulated-contain-live-bacteria-or-yeast",
+        "https://www.fda.gov/news-events/press-announcements/fda-raises-concerns-about-probiotic-products-sold-use-hospitalized-preterm-infants"
+      ],
+      "finding": "Both FDA original HTML documents successfully read. Confirmed the shared fatal-infection safety signal, historical setting, lack of exposure denominators, original press-release date (October 26 2023), and regulatory actions. FDA MedWatch references four published case reports and a 2021 AAP statement; do not count them as independent new events without cohort check. This recheck corroborates central batch 70 findings, not every contextual citation or current regulatory status. No changes to approval or release."
+    }
+  ],
+  "access_retries": [
+    {
+      "id": "M02",
+      "url": "https://www.youtube.com/watch?v=APCdcePoMik",
+      "attempt": "Exact YouTube video-ID public search returned no matching identifiable result in retrieved search output; direct playback/transcript not tested in this pass.",
+      "status": "unresolved",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "M10",
+      "url": "https://www.youtube.com/watch?v=pozcaggYIWk",
+      "attempt": "Exact YouTube video-ID public search returned no matching identifiable result in retrieved search output; direct playback/transcript not tested in this pass.",
+      "status": "unresolved",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "G003",
+      "url": "https://www.youtube.com/watch?v=bSmPmsgcq80",
+      "attempt": "Exact YouTube video-ID public search returned no matching identifiable result in retrieved search output; direct playback/transcript not tested in this pass.",
+      "status": "unresolved",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "DR028",
+      "url": "https://www.acog.org/womens-health/experts-and-stories/the-latest/planning-to-get-pregnant-plan-to-see-your-obgyn",
+      "attempt": "Direct ACOG page returned HTTP 402; exact-title public search returned third-party references only. No original text verified.",
+      "status": "unresolved",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    },
+    {
+      "id": "MED3-B02-033",
+      "url": "https://www.youtube.com/watch?v=9iUv1CcE6Og",
+      "attempt": "Exact YouTube video-ID public search returned no matching identifiable result in retrieved search output; direct playback/transcript not tested in this pass.",
+      "status": "unresolved",
+      "publish": false,
+      "clinical_review": false,
+      "automation_allowed": false
+    }
+  ],
+  "limitations": "CDC records not promoted: unresolved commercial disclosures, source production funding/roles and integrity checks. No media source resolution. No additional clinical or reuse approvals."
+}
