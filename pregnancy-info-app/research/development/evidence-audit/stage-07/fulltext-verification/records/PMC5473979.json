@@ -1,0 +1,74 @@
+{
+  "pmcid": "PMC5473979",
+  "reference_count": 42,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "ceb7207a8c82cb2947f86f3639f608f4b9ac8c9f4ff5717f962feda0283d101a",
+      "characters": 863
+    },
+    {
+      "id": "sec5",
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "50e1d5165409470fb7c56bd2025af9c7374b99d1f2fdd83486cf9aae1f578672",
+      "characters": 116
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "2e1ec329e914572e1c8e6d709b58738d3d8ef7b96672b5e6c900aba9229cc878",
+      "characters": 8692
+    },
+    {
+      "id": "Sec5",
+      "tag": "sec",
+      "heading": "Randomization and blinding",
+      "sha256": "194c9eb67635a1efa6de710a8cd8b8e93e1421ff47150c87fa693a78707432b4",
+      "characters": 1247
+    },
+    {
+      "id": "Sec10",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "56839be1a515ea65df1d8e49242b24ebbe7392527c080fc85ce3e353e01eead2",
+      "characters": 835
+    },
+    {
+      "id": "FPar1",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "efd10cd33652d4d2bffb36d30dfb6d7f70be2284b26e730762708c3df80cb4dc",
+      "characters": 320
+    },
+    {
+      "id": "FPar5",
+      "tag": "sec",
+      "heading": "Competing interests",
+      "sha256": "db841426be7568073302310fed29f924a20f4d7f8d92c9a85dff4e5902e1b0ed",
+      "characters": 429
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT01665378"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B02-020"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5473979/fullTextXML",
+    "retrieved_at": "2026-11-29T17:41:38.735505+00:00",
+    "sha256": "ef0cb6d196f2f0a48f0dc36ee0530b06b4fb91295a4fd37cc0e3564ac9d1d506"
+  },
+  "status": "parsed_exact_pmcid"
+}

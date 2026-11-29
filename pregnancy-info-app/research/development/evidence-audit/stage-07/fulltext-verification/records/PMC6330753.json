@@ -1,0 +1,116 @@
+{
+  "pmcid": "PMC6330753",
+  "reference_count": 49,
+  "references_with_identifiers": 44,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "AOK Bayern",
+    "Bavarian State Ministry of Food, Agriculture and Forestry",
+    "Bavarian State Ministry of Health and Care (Health Initiative „Gesund.Leben.Bayern.“)",
+    "Competence Centre for Nutrition (KErn) in Bavaria",
+    "DEDIPAC consortium by the Joint Programming Initiative (JPI) “A Healthy Diet for a Healthy Life”",
+    "Else Kröner-Fresenius Centre for Nutritional Medicine at the Technical University of Munich"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "d3ed4f48ca27a0aebbf932d14f2d573259ce03c04c6054c296c556963016b3b5",
+      "characters": 658
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "5b2af9cac47b4ac3c8a49db58b99e1e1fe7654db3e29e9a01f028b6d322c70ff",
+      "characters": 96
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "cd165709e115223719ddb6bbfe12d694cf67ba9ecff4eec2c1a612765b1b7f27",
+      "characters": 91
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "3d15d698572fe2d971cf3e937d0ea092f93976dc0206c6643b985da872e125f3",
+      "characters": 49
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "0f7d00d60face47fd97d9e7a1fb2bf5afcdc8a52db01e88caaf14411e050adeb",
+      "characters": 57
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "2a2badcd759ae3eb0819e50d2ee33d1690de46c0738737a02d338c3ecb8534d7",
+      "characters": 85
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "fb9c39933027fac7c7bed2b0b8ec218be5bfb5facd1f642109393b1dd3172fa6",
+      "characters": 10
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "172f94abb13d19f40c86fd8013aefa099185c857f170c2bc97a6c6109538840a",
+      "characters": 96
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "7f7723fb98fd9eb809bf3a6c2d7eb8c7f613ec93bd7ce3a9bc52083717c22288",
+      "characters": 9623
+    },
+    {
+      "id": "Sec7",
+      "tag": "sec",
+      "heading": "Power calculation and statistical analysis",
+      "sha256": "75828ff7934d90f809e762125c9f47e7f116ea84f2d2b1840a78f6faf31a2914",
+      "characters": 2498
+    },
+    {
+      "id": "FPar1",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "b96a8c0c5278a5e7c6b47d6b3658b193d7d5fde50ea9818c09a97fa35e63b926",
+      "characters": 620
+    },
+    {
+      "id": "FPar5",
+      "tag": "sec",
+      "heading": "Competing interests",
+      "sha256": "30cd63b78282a682b30ef1ba0dc482eff3d6d45ee5eca5f8f3cb1d124bf6e7bc",
+      "characters": 78
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT01958307"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B04-019"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6330753/fullTextXML",
+    "retrieved_at": "2026-11-29T17:47:36.235069+00:00",
+    "sha256": "4970f4a71b2de48e8a2a2e35203425d59e9d67eca6ae1c1cc720c66dd640da4c"
+  },
+  "status": "parsed_exact_pmcid"
+}

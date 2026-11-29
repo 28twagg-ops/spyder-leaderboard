@@ -1,0 +1,88 @@
+{
+  "pmcid": "PMC5963302",
+  "reference_count": 33,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec4_pmc",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "4f4cbe12b52525a9a8a70121428c9fc5295ea15cac5388f3ca290a61b99c7003",
+      "characters": 815
+    },
+    {
+      "id": "sec6_pmc",
+      "tag": "sec",
+      "heading": "Limitations",
+      "sha256": "a816f322d31f17bd7a42592c52d33fe976a5d50ffd296677e092e4ce03f7478a",
+      "characters": 127
+    },
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "0fca02bf96ec671b7594759b8865adc10a164d19e89aca4432cccf7c4ac8eaef",
+      "characters": 8108
+    },
+    {
+      "id": "sec2-6",
+      "tag": "sec",
+      "heading": "Randomization",
+      "sha256": "972cbef663957376f7bc86717c36468efb6b4b42169e2537f8636a2d1f2267cb",
+      "characters": 389
+    },
+    {
+      "id": "sec2-9",
+      "tag": "sec",
+      "heading": "Role of the Funding Source",
+      "sha256": "b00a555e37733e96b67e48409c91747e9ca37fcf57b1877d276104e45ed20971",
+      "characters": 130
+    },
+    {
+      "id": "sec4-3",
+      "tag": "sec",
+      "heading": "Strengths and Limitations",
+      "sha256": "d3d60adea4c46404c8b8fd5de06feda2f53d2e56ff5ac9b5755bbc6011f62243",
+      "characters": 2077
+    },
+    {
+      "id": "sec8",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "090857c087cafa9ffe0ccfbe2822f21638b1bc4de18afe3c7e46975416a55a30",
+      "characters": 71
+    },
+    {
+      "id": "sec9",
+      "tag": "sec",
+      "heading": "Clinical Trial Registration",
+      "sha256": "dca7614cd5453add33d5e8e5f4ec76c6c31be48acce024dde954a036959d2560",
+      "characters": 170
+    },
+    {
+      "id": "sec10",
+      "tag": "sec",
+      "heading": "Disclosures",
+      "sha256": "dbca86b202239fd79512dd52e212e71143812b73914883ea14e60b10650bc446",
+      "characters": 139
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT01069484"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "S033"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5963302/fullTextXML",
+    "retrieved_at": "2026-11-29T17:44:46.642783+00:00",
+    "sha256": "e620680f6ee50a58366e88d13292054f13a4260408aef4f24e71586f3bed973c"
+  },
+  "status": "parsed_exact_pmcid"
+}

@@ -1,0 +1,44 @@
+{
+  "pmcid": "PMC11216966",
+  "reference_count": 20,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Materials and Methods",
+      "sha256": "ff0514b68753b92bd1b335040e1ce408218e53577d5f72e13e8bb3d599ad0d00",
+      "characters": 865
+    },
+    {
+      "id": "sec6",
+      "tag": "sec",
+      "heading": "MATERIALS AND METHODS",
+      "sha256": "55f24f20ac0437bb20176e7b05ae38cfffb87658b3ed12c3e41aacd43271d0bd",
+      "characters": 4128
+    },
+    {
+      "id": "sec9",
+      "tag": "sec",
+      "heading": "3. Risk of bias assessment",
+      "sha256": "8afbd40ae330066b96231969b0f8beaebbf3e3dcdb670ef5bcfddc01c5eb6cea",
+      "characters": 601
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "PED-FERTILITY-HOLD"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11216966/fullTextXML",
+    "retrieved_at": "2026-11-29T16:56:01.895361+00:00",
+    "sha256": "7b3f8b9f340e40809e0b42e4c95d7a5520a4dac0bbc12bceff304bb3cf780774"
+  },
+  "status": "parsed_exact_pmcid"
+}

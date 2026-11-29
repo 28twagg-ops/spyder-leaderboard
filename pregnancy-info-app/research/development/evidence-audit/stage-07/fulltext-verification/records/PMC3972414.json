@@ -1,0 +1,52 @@
+{
+  "pmcid": "PMC3972414",
+  "reference_count": 55,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "a05aec9ed1ff569f3aeaedea0b00272a9fafc26567b8860e5e38a741ae14f374",
+      "characters": 9019
+    },
+    {
+      "id": "sec6",
+      "tag": "sec",
+      "heading": "Randomisation, allocation concealment, blinding",
+      "sha256": "a9140d77398491f53418b7d070c054f2f09c932f61ad7048dccccf925b2467d5",
+      "characters": 1298
+    },
+    {
+      "id": "sec8",
+      "tag": "sec",
+      "heading": "Statistical analyses",
+      "sha256": "cab457642f05ce3385c51e52d58cd1bf2dbe79885e4b7802c5cd5a415d706639",
+      "characters": 2128
+    },
+    {
+      "id": "sec18",
+      "tag": "sec",
+      "heading": "Strengths and limitations of this study",
+      "sha256": "a60ef181011ec5d18f1097f0c6d547e6e9f8209a210c8f5fe31d401631952523",
+      "characters": 1864
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "CS5-024",
+    "P7-40"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3972414/fullTextXML",
+    "retrieved_at": "2026-11-29T17:33:09.225309+00:00",
+    "sha256": "6d3f6d160f6368aa8c88d5ab91dd75860d415b8e1658bcc1c85e44c178d542c8"
+  },
+  "status": "parsed_exact_pmcid"
+}

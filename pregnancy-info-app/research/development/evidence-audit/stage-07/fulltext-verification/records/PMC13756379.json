@@ -1,0 +1,60 @@
+{
+  "pmcid": "PMC13756379",
+  "reference_count": 31,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "9ae088580a78c9c02e0d27b8b6271bd24e097856d4c9eee237b7dee992bdcecb",
+      "characters": 756
+    },
+    {
+      "id": "sec5",
+      "tag": "sec",
+      "heading": "Trial registration number",
+      "sha256": "f7d65aa803347bcadbe0bb508baa14b3524bf5eabfab7be5134e4fc7f12329f6",
+      "characters": 39
+    },
+    {
+      "id": "s2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "39434c0a24fc59476d9789f2b3295f191aa0cb52828eb47af0ee5b74f4ef9c46",
+      "characters": 13544
+    },
+    {
+      "id": "s2-6",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "450dc0fecc1d36571dd6a263cbd2c171e9b60f0c59938d43380205cc4d8cbdc1",
+      "characters": 3552
+    },
+    {
+      "id": "s4-1",
+      "tag": "sec",
+      "heading": "Strengths and limitations",
+      "sha256": "6de3abacf54438d4b4cf28d3e14bd33b0e2a1b182497aaec4add1c36c0bc226d",
+      "characters": 2378
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT04083560"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B01-055"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13756379/fullTextXML",
+    "retrieved_at": "2026-11-29T17:25:04.504201+00:00",
+    "sha256": "8c806df5efe9b94325cb12a24a6b75ab19dd4cd7a1f7ab63f7d6514fe7a49054"
+  },
+  "status": "parsed_exact_pmcid"
+}

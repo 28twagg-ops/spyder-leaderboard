@@ -1,0 +1,74 @@
+{
+  "pmcid": "PMC8489520",
+  "reference_count": 34,
+  "references_with_identifiers": 27,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "AMOSO 10.13039/100010564",
+    "Academic Medical Organization of Southwestern Ontario 10.13039/100010564",
+    "Canadian Institutes of Health Research 10.13039/501100000024",
+    "Lawson Health Research Institute 10.13039/100008958",
+    "MOHLTC 10.13039/501100000226",
+    "Ontario Ministry of Health and Long-Term Care 10.13039/501100000226",
+    "Schulich School of Medicine and Dentistry 10.13039/501100008093",
+    "Western University 10.13039/501100004381"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "s0102",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "af8b7af77c47df4eab0d77df88acdddf92c8cc80801b06d201ddf338fd98e25e",
+      "characters": 533
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "a280a119bdb492608b1d984049d0f9a0134d2d4c80ada7edde92ef4079c20404",
+      "characters": 412
+    },
+    {
+      "id": "s2",
+      "tag": "sec",
+      "heading": "METHODS",
+      "sha256": "547b8ae97139ac6cc95150b08e51503dd02f58db5f8023a5dd10fe55db4b2f05",
+      "characters": 7640
+    },
+    {
+      "id": "s7",
+      "tag": "sec",
+      "heading": "Statistical Analysis",
+      "sha256": "09b8bbabdc4cd8b592e667262c36fcfce1baeec5a69916cfaaf1a0555265eeeb",
+      "characters": 2119
+    },
+    {
+      "id": "s0105",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "ed89189b9211f4a3078cda8f1927e076dd250467acfa64854d5f12b6c28a0c5d",
+      "characters": 1201
+    },
+    {
+      "id": "s0106",
+      "tag": "sec",
+      "heading": "Conflict of Interest",
+      "sha256": "56eb62fadb6ecacef9b86ec28eb9cd6fe7125b824d81819b9ffa99942f75b76c",
+      "characters": 49
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "CS5-067"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8489520/fullTextXML",
+    "retrieved_at": "2026-11-29T18:00:01.127056+00:00",
+    "sha256": "61678f0e3a120085ffc18748eaceacc92d84d1ef7eb2931b2fea8509d02ad3a3"
+  },
+  "status": "parsed_exact_pmcid"
+}

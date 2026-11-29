@@ -1,0 +1,58 @@
+{
+  "pmcid": "PMC11216248",
+  "reference_count": 67,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Method",
+      "sha256": "f0bee0f7830cd3461c679024bd78899777fe01e97e8265bd9eada4a9a57abf63",
+      "characters": 388
+    },
+    {
+      "id": "s0002",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "912da8d12b4457e4f64dadf2c0fdd64e3fbd7cc50f0c5f7af85213e7f80c3f11",
+      "characters": 11449
+    },
+    {
+      "id": "s0004-s2001",
+      "tag": "sec",
+      "heading": "Limitations of the review process",
+      "sha256": "8005b7f943e05d7fac6eec9e0cd100c09a4c91875db35fe5e720ea44b9756113",
+      "characters": 710
+    },
+    {
+      "id": "funding-statement1",
+      "tag": "sec",
+      "heading": "Funding Statement",
+      "sha256": "36383d9463eb06ceb36975797bf36063b17835b48335e1bdddfeb876d3b2287c",
+      "characters": 141
+    },
+    {
+      "id": "s0006",
+      "tag": "sec",
+      "heading": "Disclosure statement",
+      "sha256": "afb51fd241fe6b295623463b09a373004747d10568a0e414be1217466e713a63",
+      "characters": 85
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "P7-47"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11216248/fullTextXML",
+    "retrieved_at": "2026-11-29T16:55:53.061439+00:00",
+    "sha256": "4265dd39f93050b952372c7d170ba0caaf2216d81c5e8f0f7a24c99a460faf04"
+  },
+  "status": "parsed_exact_pmcid"
+}

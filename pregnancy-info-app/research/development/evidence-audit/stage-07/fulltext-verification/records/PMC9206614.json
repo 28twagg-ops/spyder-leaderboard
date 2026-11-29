@@ -1,0 +1,55 @@
+{
+  "pmcid": "PMC9206614",
+  "reference_count": 24,
+  "references_with_identifiers": 19,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "NTNU Norwegian University of Science and Technology (incl St. Olavs Hospital - Trondheim University Hospital)"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "26879c3ed5a98dbc00a99be3191341c3fa7d23b8ee7bac447396a74076496779",
+      "characters": 541
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "9fc21641bfa73a13351384ed126673092f850ec2b7c96a2293663a6617ef04a3",
+      "characters": 251
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Materials and methods",
+      "sha256": "35dbcafb70ea5fbebe49a3e58365ad7eb6546cd8141b9c29794347f520d23756",
+      "characters": 5246
+    },
+    {
+      "id": "Sec5",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "c414a771acf12c0e19ed1f186ecdacbcce5193de81f6cd8c0267ac74f2adb334",
+      "characters": 1239
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT00476567"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "S073"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9206614/fullTextXML",
+    "retrieved_at": "2026-11-29T18:02:34.620959+00:00",
+    "sha256": "b729a3afaeabbbc10433e968c6e788298df75fbc6fee0f8a781a15effaff8336"
+  },
+  "status": "parsed_exact_pmcid"
+}

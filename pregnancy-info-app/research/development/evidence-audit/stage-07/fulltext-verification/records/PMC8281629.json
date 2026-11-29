@@ -1,0 +1,58 @@
+{
+  "pmcid": "PMC8281629",
+  "reference_count": 34,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "3b410a24990befdc80a6c940949cc165072488edf535ebe04f6c2e64a738d9c5",
+      "characters": 387
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "c515178773811020a0ff365068b7d534b24f7981f926c72dd9049f75db927596",
+      "characters": 6869
+    },
+    {
+      "id": "Sec17",
+      "tag": "sec",
+      "heading": "Strengths and limitations of the study",
+      "sha256": "819e7bf25ecae918e6473b0d8b1c8cf7f428ca9a70eb14ad7092e7dd42c9cb7b",
+      "characters": 1314
+    },
+    {
+      "id": "notes2",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "226d5052f76b4d9e2a91f56fa6b626d53a83039cca9c13a6571665f7bddb55e0",
+      "characters": 593
+    },
+    {
+      "id": "FPar3",
+      "tag": "sec",
+      "heading": "Competing interests",
+      "sha256": "036b2ccc3cf8f330551b83ff09ab42cb51d2090f4e7a59cfebd59e3c2515d2b5",
+      "characters": 78
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "TH2-056"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8281629/fullTextXML",
+    "retrieved_at": "2026-11-29T17:58:59.299595+00:00",
+    "sha256": "fb94de552be39688c048081039ed9f97f35068d4e91d873910a84b1db6bfb180"
+  },
+  "status": "parsed_exact_pmcid"
+}

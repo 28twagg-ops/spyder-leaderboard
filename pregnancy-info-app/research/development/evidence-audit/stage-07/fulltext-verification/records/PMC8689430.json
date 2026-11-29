@@ -1,0 +1,44 @@
+{
+  "pmcid": "PMC8689430",
+  "reference_count": 61,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "H1-2-IOI210064",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "6dded4f745442714fbf9a5e3ebfcfe6d9aa408d3cbe07d7e153017731d27371d",
+      "characters": 6759
+    },
+    {
+      "id": "H2-2-IOI210064",
+      "tag": "sec",
+      "heading": "Statistical Analysis",
+      "sha256": "7f0213f85c2d7ae7e5da164e5a9b62fb2736f23974c64869f57f392502b36eb4",
+      "characters": 2192
+    },
+    {
+      "id": "H2-3-IOI210064",
+      "tag": "sec",
+      "heading": "Strengths and Limitations",
+      "sha256": "0c78ed1e9f14c074ed82c4e7e36a93edd55ebceb8af4437532753972d6affca7",
+      "characters": 1509
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "S058"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8689430/fullTextXML",
+    "retrieved_at": "2026-11-29T18:00:11.889745+00:00",
+    "sha256": "23c1cafd2320dd90ccc3fc764b6d9eb1eb16581b48f89e1f90fd07d520eef075"
+  },
+  "status": "parsed_exact_pmcid"
+}

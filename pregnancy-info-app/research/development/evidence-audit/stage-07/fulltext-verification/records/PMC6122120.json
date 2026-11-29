@@ -1,0 +1,53 @@
+{
+  "pmcid": "PMC6122120",
+  "reference_count": 31,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec9",
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "e9f8d97011e13e91be2dff01700b91e4e90bf3992325b0d97edd3643be0108b1",
+      "characters": 49
+    },
+    {
+      "id": "sec11",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "3219fb7283508bb6253f2a2d7498fa7f1de023b6c8e8f43d68ccaceb3c54b5c8",
+      "characters": 7068
+    },
+    {
+      "id": "sec19",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "5a97ae2dee6587e73416923aab7e67661cad681bc9235ef70b922fc8f81406c6",
+      "characters": 2275
+    },
+    {
+      "id": "sec29",
+      "tag": "sec",
+      "heading": "Strengths and limitations of study",
+      "sha256": "fb83b93bce11f81d07ccb161c3a28b3ca1ad8d757b8154f4381f3339a71f611e",
+      "characters": 1958
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT00798226"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B01-089"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6122120/fullTextXML",
+    "retrieved_at": "2026-11-29T17:47:01.849685+00:00",
+    "sha256": "c694665dd1d8b4bca96a1e7294f941af6410ece944c84b8ffd1cd048945b845e"
+  },
+  "status": "parsed_exact_pmcid"
+}

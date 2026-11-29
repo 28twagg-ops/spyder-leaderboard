@@ -1,0 +1,66 @@
+{
+  "pmcid": "PMC8513520",
+  "reference_count": 31,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec4",
+      "tag": "sec",
+      "heading": "Review methods",
+      "sha256": "78d3bfc48069615c89d00e679a2c333d9bf35e157ea068b4e7f5c8f27d5c20f4",
+      "characters": 667
+    },
+    {
+      "id": "sec9",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "0a5c327f0f49b901cf7374ce733a9b0d0f55649d95a14751deb937a1039c099f",
+      "characters": 5098
+    },
+    {
+      "id": "sec15",
+      "tag": "sec",
+      "heading": "Cochrane risk of bias assessment of recently published formula trials",
+      "sha256": "e1ca0cbefee1262f9b715bde844b7234baf69137c9a9be9cfd22048853e5e366",
+      "characters": 2456
+    },
+    {
+      "id": "sec16",
+      "tag": "sec",
+      "heading": "Conflict of interest in recently published formula trials",
+      "sha256": "3fb2152fe53d33af7de520cd5e6644a25db58d27c7fdc3531fe16be26566e4f8",
+      "characters": 2205
+    },
+    {
+      "id": "sec18",
+      "tag": "sec",
+      "heading": "Trial features associated with risk of bias and favourability of outcomes",
+      "sha256": "c7c1006b36885176c348a1eaaca8383b1c6b1179afdb2dbbfceb1a014c860b32",
+      "characters": 1313
+    },
+    {
+      "id": "sec22",
+      "tag": "sec",
+      "heading": "Limitations",
+      "sha256": "543c332f57ddfd512d6ca2d044cca38e10222845e8a33d2762849b5884c9e537",
+      "characters": 2807
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "P1-03",
+    "P2-07"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8513520/fullTextXML",
+    "retrieved_at": "2026-11-29T18:00:06.798646+00:00",
+    "sha256": "e95446009d4a58487057ea794eb46219c4e2d690ec1c0253fe261e8d7f9f502b"
+  },
+  "status": "parsed_exact_pmcid"
+}

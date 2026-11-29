@@ -1,0 +1,72 @@
+{
+  "pmcid": "PMC9364454",
+  "reference_count": 88,
+  "references_with_identifiers": 77,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "st2",
+      "tag": "sec",
+      "heading": "Materials and Methods:",
+      "sha256": "08d6f66e965473506fc9c9d68fac6b655c9e4d5d7abfbc8bd1733036cb0ddffe",
+      "characters": 438
+    },
+    {
+      "id": "sec1-2",
+      "tag": "sec",
+      "heading": "M ATERIALS AND M ETHODS",
+      "sha256": "3998102e7d0340765f874a9223303097a993fbd356410d733119010ae315178c",
+      "characters": 1148
+    },
+    {
+      "id": "sec1-5",
+      "tag": "sec",
+      "heading": "P ROCEDURES FOR D ERMATOLOGIC C ONDITIONS",
+      "sha256": "a22df8476fb080530b7fda4b6928ec092c800aabe26bf5f889a5d00339f749c1",
+      "characters": 3711
+    },
+    {
+      "id": "sec1-6",
+      "tag": "sec",
+      "heading": "P ROCEDURES FOR A ESTHETIC I NDICATIONS",
+      "sha256": "49dd37253dfbccbaad78afd882d094971b71cd13b9dbca8cd110d006f01710ce",
+      "characters": 10650
+    },
+    {
+      "id": "sec1-8",
+      "tag": "sec",
+      "heading": "D ERMATOSURGICAL P ROCEDURES IN P REGNANCY",
+      "sha256": "9eaa5712386c3ade5f02aa279818c8a299c2fa60b62f618d2e90ed3abe5d6e63",
+      "characters": 4562
+    },
+    {
+      "id": "sec2-22",
+      "tag": "sec",
+      "heading": "Financial support and sponsorship",
+      "sha256": "de3ea0bbcc4192adea733a07b159c65df7bed947eddfcf4ab5f400a6c6edd81f",
+      "characters": 38
+    },
+    {
+      "id": "sec2-23",
+      "tag": "sec",
+      "heading": "Conflicts of interest",
+      "sha256": "2059f0ada5a329842fa63a3485854df28367613c1638e2ce9a305a4af198573b",
+      "characters": 57
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "S164"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9364454/fullTextXML",
+    "retrieved_at": "2026-11-29T18:03:59.075381+00:00",
+    "sha256": "60b262bece25927060cfb5d02a647a7a25aeba95c41b2f4c6429d2b13eb58196"
+  },
+  "status": "parsed_exact_pmcid"
+}

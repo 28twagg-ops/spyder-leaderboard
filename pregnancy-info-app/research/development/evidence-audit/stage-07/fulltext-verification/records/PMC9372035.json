@@ -1,0 +1,61 @@
+{
+  "pmcid": "PMC9372035",
+  "reference_count": 83,
+  "references_with_identifiers": 40,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Cowles Foundation",
+    "European Research Council 10.13039/100010663",
+    "Fundación Éxito",
+    "Grand Challenges Canada 10.13039/501100004828",
+    "Institution for Social and Policy Studies, Yale University 10.13039/100006699",
+    "Jacobs Foundation 10.13039/501100003986",
+    "National Institutes of Health 10.13039/100000002",
+    "Universidad de los Andes 10.13039/501100006070",
+    "University College London 10.13039/501100000765"
+  ],
+  "structured_award_ids": [
+    "0462-03-10",
+    "2168/011",
+    "287/2014",
+    "695300",
+    "ISRCTN93757590",
+    "R01HD7210"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "e29c86223e6e2b175635e74a7c624dae6f83dfc26c2991e76a586bbd476d44ff",
+      "characters": 447
+    },
+    {
+      "id": "sec3",
+      "tag": "sec",
+      "heading": "Sampling Design, Descriptive Statistics, and Implementation",
+      "sha256": "33e015376e70b5d343547d27abf17aab1205bb17b492ae4f144d69d4d97f5dea",
+      "characters": 21998
+    },
+    {
+      "id": "sec3-2",
+      "tag": "sec",
+      "heading": "Descriptive Statistics",
+      "sha256": "d87010b426ce21a986b021809d215e0240fa4795f7c4d5fb6fc8ca5a675f2f43",
+      "characters": 9858
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B01-041"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9372035/fullTextXML",
+    "retrieved_at": "2026-11-29T18:04:05.915138+00:00",
+    "sha256": "964abab70212d81bc75245d6797fe750cb779452e9ccc28453f98dd845e706c5"
+  },
+  "status": "parsed_exact_pmcid"
+}

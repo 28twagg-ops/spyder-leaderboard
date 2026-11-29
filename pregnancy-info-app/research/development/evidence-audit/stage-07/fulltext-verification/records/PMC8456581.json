@@ -1,0 +1,53 @@
+{
+  "pmcid": "PMC8456581",
+  "reference_count": 42,
+  "references_with_identifiers": 33,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "4e0f5ecde7e350ab1628ef07c3dfb7750131753da32f587c6806e7859962d3e9",
+      "characters": 823
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "b4b2d327adc0e76d35d3cfdbbe535f4643e9258c66afd0125567f8d7500484ad",
+      "characters": 82
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "eb7d289b2b35620593b1084f4f87e5e7cbed38acf7623139ada8436922b59678",
+      "characters": 10268
+    },
+    {
+      "id": "Sec7",
+      "tag": "sec",
+      "heading": "Statistical analyses",
+      "sha256": "230fc83ad115908fd4696890b1199ada74845fe6ea011a5a3dd8d2f083152ef2",
+      "characters": 1544
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT03136393"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B05-005"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8456581/fullTextXML",
+    "retrieved_at": "2026-11-29T17:59:43.971315+00:00",
+    "sha256": "c080dcb3efa22d437c2d189e4dfeb0554a8f912d40f493ed4a3760a6cf3f15c4"
+  },
+  "status": "parsed_exact_pmcid"
+}

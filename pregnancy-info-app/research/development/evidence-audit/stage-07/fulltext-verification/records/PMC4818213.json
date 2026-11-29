@@ -1,0 +1,30 @@
+{
+  "pmcid": "PMC4818213",
+  "reference_count": 20,
+  "references_with_identifiers": 18,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "fn",
+      "heading": "",
+      "sha256": "99a28a3750ec34d17882f597c43b957fcf73c9cfcf292edc7ad39e0e8d125ac4",
+      "characters": 35
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "S213"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4818213/fullTextXML",
+    "retrieved_at": "2026-11-29T17:37:17.244546+00:00",
+    "sha256": "3ea400580f4347c87f245ae867e682b7e16a3d4601134fa6ae2168a7ac884ae9"
+  },
+  "status": "parsed_exact_pmcid"
+}

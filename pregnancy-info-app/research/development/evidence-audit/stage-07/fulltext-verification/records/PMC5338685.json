@@ -1,0 +1,54 @@
+{
+  "pmcid": "PMC5338685",
+  "reference_count": 46,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "s0010",
+      "tag": "sec",
+      "heading": "Participants and methods",
+      "sha256": "cef76346362bbbdae7d84881fca5be574be474c4100ae983f28ce20cf94e5e02",
+      "characters": 15164
+    },
+    {
+      "id": "s0040",
+      "tag": "sec",
+      "heading": "Sample size and statistical analysis",
+      "sha256": "1b8caed08e74869aa6c7b79da22014e166c75f1c5d163c8da32a043ab806ead9",
+      "characters": 5269
+    },
+    {
+      "id": "s0065",
+      "tag": "sec",
+      "heading": "Conflicts of interest",
+      "sha256": "ec9cf3aa498a0413975f52b14ebefe013e827393163c7e585d20b634ff638087",
+      "characters": 220
+    },
+    {
+      "id": "s0075",
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "9674b799f10f6554bb7e669742df80b0263ea1110e5f44fcdbb69c157379faad",
+      "characters": 109
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT00970866",
+    "NCT01239693"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B01-084"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5338685/fullTextXML",
+    "retrieved_at": "2026-11-29T17:40:30.206695+00:00",
+    "sha256": "a6818045ded9ba77a91449b0b24a70bcafeba9d784b3fa915280a3e115e4c831"
+  },
+  "status": "parsed_exact_pmcid"
+}

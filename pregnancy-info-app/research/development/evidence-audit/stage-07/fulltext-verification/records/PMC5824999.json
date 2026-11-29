@@ -1,0 +1,80 @@
+{
+  "pmcid": "PMC5824999",
+  "reference_count": 41,
+  "references_with_identifiers": 34,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Grand Challenges Canada (CA): Saving Brains Program",
+    "Research Council of Norway"
+  ],
+  "structured_award_ids": [
+    "0064-03",
+    "See the Child"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec002",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "ff53fb78a40100d1ae66ace67df00c208e07c98a2c095e94df35d907548b83bb",
+      "characters": 802
+    },
+    {
+      "id": "sec005",
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "710cc017863f4823930d37b23631a6a8ced65aa1799a817fe366e8ee6c2b0747",
+      "characters": 49
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "446cc6b9e96b29ea17673d5563d31719cbc974ac5fb8d46456ed4490ceebe1dd",
+      "characters": 890
+    },
+    {
+      "id": "sec007",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "c6ffcbc6248573a2e6ea3d493a23ae577603f6641512241beff6b379aba04c4b",
+      "characters": 14493
+    },
+    {
+      "id": "sec008",
+      "tag": "sec",
+      "heading": "Site, population, randomisation and sampling",
+      "sha256": "9b061db14efcf8ab156981be618525eda4d42125db5f2d2cf33f3e2b738b2118",
+      "characters": 4973
+    },
+    {
+      "id": "sec016",
+      "tag": "sec",
+      "heading": "Data management and statistical analyses",
+      "sha256": "7bbbeb1b392f1d920ac783d7053f2dda5a263bca0c05f1b3546cd98ac0921078",
+      "characters": 2300
+    },
+    {
+      "id": "sec017",
+      "tag": "sec",
+      "heading": "Role of the funding source",
+      "sha256": "7cc12d599a4644267e9b47e448f4232f2ac1a2a8b976eb64e61b6be58a37aaa8",
+      "characters": 791
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT01882335"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B01-069"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5824999/fullTextXML",
+    "retrieved_at": "2026-11-29T17:43:54.415505+00:00",
+    "sha256": "a1aac5c71a6ad8e174b6f298a38fcc231beee583636aac7ec0152ee5666e9e95"
+  },
+  "status": "parsed_exact_pmcid"
+}

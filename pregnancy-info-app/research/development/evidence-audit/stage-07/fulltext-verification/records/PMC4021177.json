@@ -1,0 +1,51 @@
+{
+  "pmcid": "PMC4021177",
+  "reference_count": 20,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "c9e43663f63751aea8672b296fbd756035409b368ba38ca4d59dab804207df46",
+      "characters": 648
+    },
+    {
+      "id": "sec6",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "11913de8faefe6d7f8c2525befaa0d3a61c64cf6c9862b31fa6a609a6293afc6",
+      "characters": 7372
+    },
+    {
+      "id": "sec18",
+      "tag": "sec",
+      "heading": "Limitations of the study",
+      "sha256": "704e3ef777bb5597df53c99ef6d81ccedc3fa240799b85bfb9b3e06c0f24058c",
+      "characters": 442
+    },
+    {
+      "id": "sec20",
+      "tag": "sec",
+      "heading": "Competing interests",
+      "sha256": "fe1fedc9a465a7003c25ea7e2d2afe9d462f56af88f47aed06139479cd6461c4",
+      "characters": 75
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "TH2-024"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4021177/fullTextXML",
+    "retrieved_at": "2026-11-29T17:33:44.047917+00:00",
+    "sha256": "5c0d62e451ab598e36586aec95033819dac88184c0e888ee3100f2e621e4d445"
+  },
+  "status": "parsed_exact_pmcid"
+}

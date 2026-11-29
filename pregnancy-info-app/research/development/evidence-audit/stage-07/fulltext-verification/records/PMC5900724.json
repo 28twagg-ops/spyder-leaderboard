@@ -1,0 +1,39 @@
+{
+  "pmcid": "PMC5900724",
+  "reference_count": 63,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "mcn12570-sec-0002",
+      "tag": "sec",
+      "heading": "METHODS",
+      "sha256": "025a12e1f54a24c31beaad58071fff1e72b4b221940dae2f62e60247453e64f0",
+      "characters": 11784
+    },
+    {
+      "id": "mcn12570-sec-0011",
+      "tag": "sec",
+      "heading": "CONFLICTS OF INTEREST",
+      "sha256": "5e7478b01e1893a095f405c3ac83178a22462a0917ad803df66da0cb6710b63c",
+      "characters": 411
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT00970866"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B01-079"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5900724/fullTextXML",
+    "retrieved_at": "2026-11-29T17:44:14.793980+00:00",
+    "sha256": "533cf7011347801966f610eb0b04223a1aa6981eda6a090910fa7ac4e652e763"
+  },
+  "status": "parsed_exact_pmcid"
+}

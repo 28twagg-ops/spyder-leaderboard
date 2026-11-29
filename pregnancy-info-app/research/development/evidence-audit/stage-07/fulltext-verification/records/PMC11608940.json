@@ -1,0 +1,72 @@
+{
+  "pmcid": "PMC11608940",
+  "reference_count": 44,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "ijn13251-sec-0002",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "e8da420c4d68851484c664bd915f293ebbe5bdec6a2c999afc717ee80663e22b",
+      "characters": 626
+    },
+    {
+      "id": "ijn13251-sec-0006",
+      "tag": "sec",
+      "heading": "METHODS",
+      "sha256": "1866f9048b0f4a4e0919a85360e3b27cfdd41d78ffb1d7f77260cb87f92088c1",
+      "characters": 8202
+    },
+    {
+      "id": "ijn13251-sec-0007",
+      "tag": "sec",
+      "heading": "Synthesis methodology",
+      "sha256": "6766c907668cf9d654faa0fdac31fde73e5cff91a9ddd3b675f284821336a5ff",
+      "characters": 366
+    },
+    {
+      "id": "ijn13251-sec-0010",
+      "tag": "sec",
+      "heading": "Study screening methods",
+      "sha256": "4026bcda9ab71cb668d66e87ba26f75e95d97efe4d4b6713f1fbb426faff64da",
+      "characters": 1902
+    },
+    {
+      "id": "ijn13251-sec-0016",
+      "tag": "sec",
+      "heading": "Quality appraisal of included studies",
+      "sha256": "7afad6c1fd9388b305a2ab4432b623cc465b16c5f9e68a8c519157cfa08cd412",
+      "characters": 847
+    },
+    {
+      "id": "ijn13251-sec-0023",
+      "tag": "sec",
+      "heading": "Strengths and limitations",
+      "sha256": "65c836f9040453d63eac1f98a5cccdaed5dd1e56e5b89c0d27b4ff67b8cfe7b5",
+      "characters": 867
+    },
+    {
+      "id": "ijn13251-sec-0028",
+      "tag": "sec",
+      "heading": "CONFLICT OF INTEREST STATEMENT",
+      "sha256": "32484fa51dcebb4ee8c24af7cd9544877061c8d20bfee14535de4c58c99b6384",
+      "characters": 88
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "TH2-029"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11608940/fullTextXML",
+    "retrieved_at": "2026-11-29T17:00:53.426136+00:00",
+    "sha256": "5069c52a26bfd41cb52f24af6a17261db293e815009b7bd9c0ed9f38ff627c3e"
+  },
+  "status": "parsed_exact_pmcid"
+}

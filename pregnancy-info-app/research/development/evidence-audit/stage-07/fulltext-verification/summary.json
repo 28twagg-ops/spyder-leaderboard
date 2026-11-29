@@ -1,0 +1,49 @@
+{
+  "generated_at": "2026-11-29T18:06:09.285358+00:00",
+  "target_pmcids": 432,
+  "target_record_ids": 472,
+  "parsed_pmcids": 103,
+  "parsed_record_ids": 114,
+  "unavailable_pmcids": 329,
+  "record_ids_with_structured_funding": 18,
+  "record_ids_with_method_or_disclosure_locators": 114,
+  "retracted_citation_hit_articles": 1,
+  "retracted_citation_hits": [
+    {
+      "pmcid": "PMC5053235",
+      "record_ids": [
+        "CS5-022"
+      ],
+      "matches": [
+        {
+          "reference_id": "uog15953-bib-0050",
+          "matched_identifiers": {
+            "doi:10.1007/s00404-009-1351-2": "CS5-023",
+            "pmid:20091317": "CS5-023"
+          },
+          "classification": "citation_only_inclusion_unverified"
+        }
+      ]
+    }
+  ],
+  "retraction_target_identifiers": {
+    "pmid:28092795": "DR023",
+    "pmid:31569012": "DR024",
+    "pmid:30913204": "DR025",
+    "pmid:20091317": "CS5-023",
+    "pmid:33006501": "I1-B03-004",
+    "pmid:29117764": "I1-B03-005",
+    "pmid:37073619": "TH2-095",
+    "doi:10.1111/aogs.14553": "TH2-095",
+    "pmid:24132976": "quarantined:24132976",
+    "pmid:30459099": "quarantined:30459099",
+    "doi:10.1016/j.cyto.2017.01.007": "DR023",
+    "doi:10.1519/jsc.0000000000002389": "DR025",
+    "doi:10.1016/j.cyto.2019.154861": "DR024",
+    "doi:10.1007/s00404-009-1351-2": "CS5-023",
+    "doi:10.1080/14767058.2017.1403580": "I1-B03-005",
+    "doi:10.1080/13625187.2020.1823366": "I1-B03-004"
+  },
+  "new_full_appraisals": 0,
+  "limitations": "Open JATS only; no reference match does not establish absence, especially for unstructured references. Citation matches do not demonstrate pooled inclusion, outcome dependency or need to overturn conclusions. Structured funding is not complete disclosure. No publication or clinical clearance."
+}

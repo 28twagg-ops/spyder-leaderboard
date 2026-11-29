@@ -1,0 +1,65 @@
+{
+  "pmcid": "PMC10828706",
+  "reference_count": 47,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2_pmc",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "a1e534a9f88468350f13a1d04046fe8bbb9416ed88aab7d9340260ab45fa8a75",
+      "characters": 420
+    },
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "b8e8f7ea591bbb4af82fcc357f895f26dbd7e671a5829e5f2eafff79640b4b9f",
+      "characters": 8103
+    },
+    {
+      "id": "sec2.2",
+      "tag": "sec",
+      "heading": "Search methods for identification of studies",
+      "sha256": "7f175e6867502e96be76a9729e472826ce4280ed65f0a619edaba0a0d9d333f4",
+      "characters": 727
+    },
+    {
+      "id": "sec2.6",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "632021f3581122d67b7c1fc1250195eb84b9c5e321b15ed2b33f3ab4325210ac",
+      "characters": 870
+    },
+    {
+      "id": "sec6",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "c620e6a52770ebabba32f42e6343e2b903057c38d877e4daa2a837d5eaf4ebc6",
+      "characters": 23
+    },
+    {
+      "id": "sec24",
+      "tag": "sec",
+      "heading": "Declaration of competing interest",
+      "sha256": "ca4ac59b5f3ef098182189f4142439d7b1aa84a5982af9d10ecc98b4d8997e90",
+      "characters": 204
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "CS5-048"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10828706/fullTextXML",
+    "retrieved_at": "2026-11-29T16:53:18.498617+00:00",
+    "sha256": "5cab8e62568d2909717e3153aed8bc9fe22ffc5d3bd921f6ba078631a790c4e6"
+  },
+  "status": "parsed_exact_pmcid"
+}

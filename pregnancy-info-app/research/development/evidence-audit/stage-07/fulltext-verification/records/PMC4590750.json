@@ -1,0 +1,58 @@
+{
+  "pmcid": "PMC4590750",
+  "reference_count": 45,
+  "references_with_identifiers": 33,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "fda7fb04ca808d768c31847a5271ab9459a1b65f40181a84e60a3a007f49b5fa",
+      "characters": 460
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "9c3005dff6f1a84c6209d153f5a7182b0faad019a7de92c88d0803709ed7f4fd",
+      "characters": 17721
+    },
+    {
+      "id": null,
+      "tag": "fn",
+      "heading": "",
+      "sha256": "4160a680d7316d93cc02b220343171f21d3e0e0b4020152f113a000111c47be7",
+      "characters": 240
+    },
+    {
+      "id": null,
+      "tag": "fn",
+      "heading": "",
+      "sha256": "025e16718a291e288d70cc4108fb4159373d202499ba5f67fd088c3c4daf1d0b",
+      "characters": 134
+    },
+    {
+      "id": null,
+      "tag": "fn",
+      "heading": "",
+      "sha256": "e2d13d990ec26f5036d553f7526f5e0d41f9ebff342b58f7f837ae4c203ef710",
+      "characters": 370
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "P6-10"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4590750/fullTextXML",
+    "retrieved_at": "2026-11-29T17:36:24.623984+00:00",
+    "sha256": "73583e53be4c50eca2af4d342f70e2c7cbabaa50474e61cd83084926be5ae374"
+  },
+  "status": "parsed_exact_pmcid"
+}

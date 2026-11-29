@@ -1,0 +1,17 @@
+{
+  "pmcid": "PMC6988845",
+  "record_ids": [
+    "IA006",
+    "P4-08"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6988845/fullTextXML",
+    "retrieved_at": "2026-11-29T17:51:31.361757+00:00",
+    "error": "HTTPError: HTTP Error 500: "
+  },
+  "status": "unavailable_or_identity_not_confirmed",
+  "error": "HTTPError: HTTP Error 500: ",
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false
+}

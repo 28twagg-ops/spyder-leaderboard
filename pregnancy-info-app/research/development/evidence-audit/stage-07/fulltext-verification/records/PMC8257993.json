@@ -1,0 +1,82 @@
+{
+  "pmcid": "PMC8257993",
+  "reference_count": 30,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "794fd0b9e0c0d290548de8755bc03441d26863313384a441750ec78f44ec9a5e",
+      "characters": 744
+    },
+    {
+      "id": "sec5",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "4942c1423f103b8335a5321fa8048bfa3c3c60316fc6274f2837eaa18b55c24d",
+      "characters": 186
+    },
+    {
+      "id": "sec0002",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "8b6dbae220534629f843086ffba4ff8025f84546d4c0ddb9e13ac7836f97fcf6",
+      "characters": 12192
+    },
+    {
+      "id": "sec0005",
+      "tag": "sec",
+      "heading": "Randomization and masking",
+      "sha256": "2928776ca57a04b5e63f5c5d7d9d6e80f2f067f6045615198b24e93bbde08572",
+      "characters": 1483
+    },
+    {
+      "id": "sec0009",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "b53a6877c95d4a9cbc02739b459fc019725a30a861d28f82b14a5c36936974d3",
+      "characters": 3642
+    },
+    {
+      "id": "sec0010",
+      "tag": "sec",
+      "heading": "Role of the funding source",
+      "sha256": "b92b9b5dd923a97caee9a37637a04428cbcccaba84f7dbb9f4d75275bf62241e",
+      "characters": 584
+    },
+    {
+      "id": "sec21",
+      "tag": "sec",
+      "heading": "Declaration of Competing Interest",
+      "sha256": "a93e6631d0e1ab85d3ca708cf13f24b1e1fc91e76a5d52011aab156c7b26526d",
+      "characters": 39
+    },
+    {
+      "id": "sec0015",
+      "tag": "sec",
+      "heading": "Declaration of Competing Interest",
+      "sha256": "867b078d16f02e66afedecfac180d8bb7b771c97963c04cebd66db1925f69419",
+      "characters": 957
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT02626299"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "P5-15",
+    "R007"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8257993/fullTextXML",
+    "retrieved_at": "2026-11-29T17:58:44.776909+00:00",
+    "sha256": "c83c23a7dcd8a0b0d9bb56a0d401c08de3828ddaa565ea3c8181c84183707209"
+  },
+  "status": "parsed_exact_pmcid"
+}

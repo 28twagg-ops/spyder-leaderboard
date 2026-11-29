@@ -1,0 +1,44 @@
+{
+  "pmcid": "PMC12153499",
+  "reference_count": 67,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "S2",
+      "tag": "sec",
+      "heading": "Methods and materials",
+      "sha256": "4cb341972ab5b7e6b9a19ac2f9be87f73e4a29903ced9cbaef1bfab5422733a6",
+      "characters": 13585
+    },
+    {
+      "id": "S3",
+      "tag": "sec",
+      "heading": "Systematic review methods",
+      "sha256": "05bb83a51d8364de7aa98ac0ad1ac0f6a7af0764b8595695d1fc6265e5770f17",
+      "characters": 535
+    },
+    {
+      "id": "S8",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "f973ec42feab7437712101dfaa84b607e9a20583f9e29a706b3128a59c73aa58",
+      "characters": 236
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "P6-14"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12153499/fullTextXML",
+    "retrieved_at": "2026-11-29T17:04:52.637193+00:00",
+    "sha256": "02ac9126aeb342330b9020d7a274348aaad31acddac729025125bb221786e8ab"
+  },
+  "status": "parsed_exact_pmcid"
+}

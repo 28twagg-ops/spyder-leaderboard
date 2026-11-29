@@ -1,0 +1,58 @@
+{
+  "pmcid": "PMC11587608",
+  "reference_count": 50,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "27c5b1de072008a6d56fcb76de3413ab5bb0c373b82418f34fbca93acf192f66",
+      "characters": 642
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "646c6941e369640abf84c8676bf2b5972c2cb8faa31d4f35b00ace464e8cbaf8",
+      "characters": 9255
+    },
+    {
+      "id": "Sec26",
+      "tag": "sec",
+      "heading": "Limitations",
+      "sha256": "29f6e91060ec61c19351d05bdfdc732e7670eb782c4b21dca0fd9f78eed523fa",
+      "characters": 2644
+    },
+    {
+      "id": "notes2",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "7dbb85e48233273b72ee914a687bd908eebc7adec8b10a6ff1c6667da7632c49",
+      "characters": 538
+    },
+    {
+      "id": "FPar3",
+      "tag": "sec",
+      "heading": "Competing interests",
+      "sha256": "13079032e104034409c32971cd48831f02da6ef91c16002d3596ef3c34629dab",
+      "characters": 63
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "UX16"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11587608/fullTextXML",
+    "retrieved_at": "2026-11-29T17:00:46.851291+00:00",
+    "sha256": "d94839d05fda21eca4c3c152bc02ba4f38b9aad27f614109b0db9ffd57aeed78"
+  },
+  "status": "parsed_exact_pmcid"
+}

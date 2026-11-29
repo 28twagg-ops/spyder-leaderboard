@@ -1,0 +1,51 @@
+{
+  "pmcid": "PMC10460962",
+  "reference_count": 45,
+  "references_with_identifiers": 33,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "S024",
+      "tag": "sec",
+      "heading": "Materials and Methods:",
+      "sha256": "2912aa0bb78e0c7cfb379c1c084d0cf9adec81eac3e8061e15a190960e7b43c3",
+      "characters": 582
+    },
+    {
+      "id": "s002",
+      "tag": "sec",
+      "heading": "Materials and Methods",
+      "sha256": "2feae50fc1461c483e76dd7840bfdf7f908185905adc3074be2744987f1b3b25",
+      "characters": 4258
+    },
+    {
+      "id": "s020",
+      "tag": "sec",
+      "heading": "Author Disclosure Statement",
+      "sha256": "8609c4d734fe01c9ac60b8558eecce7a4ea6ce868670297ea88d8f69c6765ef2",
+      "characters": 67
+    },
+    {
+      "id": "s021",
+      "tag": "sec",
+      "heading": "Funding Information",
+      "sha256": "789825179bbf49bfc11ed7ba659e95b0dc0b327eda0161caa1da97a71941843f",
+      "characters": 61
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "TH2-046"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10460962/fullTextXML",
+    "retrieved_at": "2026-11-29T16:50:36.743157+00:00",
+    "sha256": "083359b66359c9a9219fd9867f86fee6461790a1f50fdbdbf3531b8e4739ef70"
+  },
+  "status": "parsed_exact_pmcid"
+}

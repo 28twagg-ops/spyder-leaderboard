@@ -1,0 +1,83 @@
+{
+  "pmcid": "PMC8765626",
+  "reference_count": 27,
+  "references_with_identifiers": 27,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "http://dx.doi.org/10.13039/100009633 eunice kennedy shriver national institute of child health and human development"
+  ],
+  "structured_award_ids": [
+    "U10 HD27049",
+    "U10 HD38992",
+    "U10 HD39005",
+    "U10HD055925",
+    "U10HD077680",
+    "U10HD077844"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec002",
+      "tag": "sec",
+      "heading": "Methods and findings",
+      "sha256": "290226c7c4dcb701e1ea777d487e7615ae142e52065b75d4f9b9b0ec4c6a708d",
+      "characters": 2286
+    },
+    {
+      "id": "sec004",
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "d775c4d6525f8135e8b56a025680e4caa55045d94bae92f228036e08802fa295",
+      "characters": 51
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "eff2e89f4318f0c4183e0466d87d947bb42ac9ac77166570f7ada3c2ac5a9007",
+      "characters": 2202
+    },
+    {
+      "id": "sec009",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "f9ad2b681143351166cdf0b32eae7500a624f552722a0c3e43a809447e26f3a6",
+      "characters": 10188
+    },
+    {
+      "id": "sec011",
+      "tag": "sec",
+      "heading": "Randomization and masking",
+      "sha256": "66ce07ef4322aa833b5320e5cb60a8df0ec29cf1308b3c53ace37d52647d1d85",
+      "characters": 640
+    },
+    {
+      "id": "sec012",
+      "tag": "sec",
+      "heading": "Procedures",
+      "sha256": "05c1c8cb0b32b75b09ea127da040040b14dc57000becb9fe06cdd2cfe4b423ca",
+      "characters": 5028
+    },
+    {
+      "id": "sec014",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "ed786e4e4e84ad7262b49eb78abbca2d0e207b8fe272938e2e743fca7bba4538",
+      "characters": 2043
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT02432209"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "S050"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8765626/fullTextXML",
+    "retrieved_at": "2026-11-29T18:01:03.141230+00:00",
+    "sha256": "1257c6e8bdbe7e5aa55baaba118621237aeff36459f6ced8315fd9e5e25febce"
+  },
+  "status": "parsed_exact_pmcid"
+}

@@ -1,0 +1,51 @@
+{
+  "pmcid": "PMC12612259",
+  "reference_count": 60,
+  "references_with_identifiers": 46,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "f107f746d651907b99ecb968ab5b6dff2757f9e37c9cb1b79d249229fc19f4d1",
+      "characters": 18763
+    },
+    {
+      "id": "Sec10",
+      "tag": "sec",
+      "heading": "Data extraction and risk of bias assessment",
+      "sha256": "8d155d9233e9e0b0b05821717d28d90de8fba9f52a893a456b07c1821423359c",
+      "characters": 3606
+    },
+    {
+      "id": "Sec18",
+      "tag": "sec",
+      "heading": "Risk of bias assessment",
+      "sha256": "155cbb46663752f1397b19f55b11e8d4d228e5e84dd2c1d6dfa92163444894c6",
+      "characters": 711
+    },
+    {
+      "id": "Sec31",
+      "tag": "sec",
+      "heading": "Strengths and limitations",
+      "sha256": "627cac3f34242fbc65efda79ac0011cf91354b1acb5b68565ad1af85fcf3d27a",
+      "characters": 2539
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "R016"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12612259/fullTextXML",
+    "retrieved_at": "2026-11-29T17:10:31.716212+00:00",
+    "sha256": "cccd5c989b3540e38c7c7d589c90a29bbb86d104128622a966044e4f4d83adad"
+  },
+  "status": "parsed_exact_pmcid"
+}

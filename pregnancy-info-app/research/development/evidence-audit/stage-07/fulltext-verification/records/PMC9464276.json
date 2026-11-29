@@ -1,0 +1,37 @@
+{
+  "pmcid": "PMC9464276",
+  "reference_count": 130,
+  "references_with_identifiers": 128,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "FPar01",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "df07c5ad46cbc37e2ac32018f9d8726d4a983c4b59d2b3ea17794fbf99123308",
+      "characters": 93
+    },
+    {
+      "id": "FPar02",
+      "tag": "sec",
+      "heading": "Disclosures",
+      "sha256": "0542aa4ba907a899074ca2897a647982640f35ab5bbe3b2220de79724d122dca",
+      "characters": 206
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "H020"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9464276/fullTextXML",
+    "retrieved_at": "2026-11-29T18:04:14.086222+00:00",
+    "sha256": "a68d8c52cedd84867476bc66c7f9084349a05a1a59beed429d7d27fda8b3a625"
+  },
+  "status": "parsed_exact_pmcid"
+}

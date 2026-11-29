@@ -1,0 +1,65 @@
+{
+  "pmcid": "PMC8472059",
+  "reference_count": 89,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2-nutrients-13-02996",
+      "tag": "sec",
+      "heading": "2. Materials and Methods",
+      "sha256": "d45cb976abf7266032e7475d8be7caaf39ea6207c114ce219db7c511f253a29d",
+      "characters": 12723
+    },
+    {
+      "id": "sec2dot3-nutrients-13-02996",
+      "tag": "sec",
+      "heading": "2.3. Conners 3rd Edition ADHD (Diagnostic and Statistical Manual of Mental Disorders Version IV) Index (Conners 3 TM AI-Parent)",
+      "sha256": "19607f5b774ada69faac1a884dbe08aaecbdfe65048e619d771e6471701b6d3f",
+      "characters": 695
+    },
+    {
+      "id": "sec2dot5-nutrients-13-02996",
+      "tag": "sec",
+      "heading": "2.5. Statistical Methods",
+      "sha256": "d963e35f869fa459de70449e31d83b1383c81b950fced6f2999e582172314fd6",
+      "characters": 3197
+    },
+    {
+      "id": "sec3dot2-nutrients-13-02996",
+      "tag": "sec",
+      "heading": "3.2. Conners 3rd Edition ADHD Diagnostic and Statistical Manual of Mental Disorders Version IV Index (Conners 3 TM AI-Parent)",
+      "sha256": "6e3768d5b4950e5752744125aa793e2157f26a3e7f2d08ff30779cd29d3e4dfc",
+      "characters": 1018
+    },
+    {
+      "id": "notes2",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "a08c93250f7db85edcfa9da79e8d502c07c532a1ebcca320e4d6b7e49a51195f",
+      "characters": 530
+    },
+    {
+      "id": "notes6",
+      "tag": "sec",
+      "heading": "Conflicts of Interest",
+      "sha256": "43e7b43edf604ac3c69765a466b4589b2c509f85a8917a106bb43228f536ae50",
+      "characters": 505
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "CS5-077"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8472059/fullTextXML",
+    "retrieved_at": "2026-11-29T17:59:54.519079+00:00",
+    "sha256": "6affd08b563874699430142e987d8ff8b533ef28e1a9ff40c4780cf5df674873"
+  },
+  "status": "parsed_exact_pmcid"
+}

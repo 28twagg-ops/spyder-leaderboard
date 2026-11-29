@@ -1,0 +1,56 @@
+{
+  "pmcid": "PMC9684698",
+  "reference_count": 15,
+  "references_with_identifiers": 9,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "10.13039/501100002873 Chulalongkorn University"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "2b47f3b74e0c549f3438439799bfd5fc4b35cde14419fcc5dfed6ef6d22d7553",
+      "characters": 247
+    },
+    {
+      "id": "sec0010",
+      "tag": "sec",
+      "heading": "Materials and methods",
+      "sha256": "4fad72c5b989e46030f971556974da8a3429285a85e0e727fab1bf6d32d9e080",
+      "characters": 8646
+    },
+    {
+      "id": "sec0015",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "1a251218f116d88505e4919bc2a5cef170b319aa3731698cc31618144c8fd284",
+      "characters": 684
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Declaration of Competing Interest",
+      "sha256": "2349bb3a689bc34394e4c45a358d3cacc3e0ef3b31edaa2f59b0a62b3aba8ac5",
+      "characters": 204
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT04487613"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "CS5-032",
+    "P7-24"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9684698/fullTextXML",
+    "retrieved_at": "2026-11-29T18:04:36.887494+00:00",
+    "sha256": "5752c77f739ee00e859bdd353940b068c9846dda74046f31bb443cfed38bc955"
+  },
+  "status": "parsed_exact_pmcid"
+}

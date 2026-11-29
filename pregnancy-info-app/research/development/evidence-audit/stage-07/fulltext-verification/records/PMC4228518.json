@@ -1,0 +1,44 @@
+{
+  "pmcid": "PMC4228518",
+  "reference_count": 28,
+  "references_with_identifiers": 21,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Patients and Methods:",
+      "sha256": "d516dc7e374eab07257a4717866dc1e232175ca3f7b153abf347a77bfef5b6a1",
+      "characters": 671
+    },
+    {
+      "id": "sec44296",
+      "tag": "sec",
+      "heading": "3. Patients and Methods",
+      "sha256": "5a9648c448caf28a654d84f7737c1ccdd35ec097eec3b6115a308bee8327dc94",
+      "characters": 5698
+    },
+    {
+      "id": "afn24593",
+      "tag": "fn",
+      "heading": "",
+      "sha256": "eb1aa57a375dfccbabbbe392c9419cde021c72744b851e40ae31a3e837c3da47",
+      "characters": 55
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "S101"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4228518/fullTextXML",
+    "retrieved_at": "2026-11-29T17:35:11.562254+00:00",
+    "sha256": "23f4835fbe5ced480e7644afe227d9dc7ae7d4125cb40ce9450a82e49882bcdb"
+  },
+  "status": "parsed_exact_pmcid"
+}

@@ -1,0 +1,66 @@
+{
+  "pmcid": "PMC13034390",
+  "reference_count": 37,
+  "references_with_identifiers": 33,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Department of International Development (DFID)",
+    "Economic and Social Research Council (ESRC)",
+    "Medical Research Council (MRC)",
+    "Newton Fund: The Department of Biotechnology (DBT) India"
+  ],
+  "structured_award_ids": [
+    "BTIINIDBT-MRCIDIFD/JN/18/2018-19",
+    "MR/R020396/1"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "bffe5ccb118eba1f32b86688e8632e2171e0b479d91acde4e34ab30d2526f9ef",
+      "characters": 579
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "692ea02200ee7f9265f6ff8d9c2b965205d39123e453820e668aead2f20a2df8",
+      "characters": 224
+    },
+    {
+      "id": "s2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "9daa1e702e7bce931b775071b7fd6089298c85cedf53860ec69e9c214347033b",
+      "characters": 16352
+    },
+    {
+      "id": "s2-4",
+      "tag": "sec",
+      "heading": "Randomisation and masking",
+      "sha256": "de8928a4d81fb7cfd7af34a147eb6869cadffd00837cfc90ef6d113a41943ec5",
+      "characters": 1112
+    },
+    {
+      "id": null,
+      "tag": "fn",
+      "heading": "",
+      "sha256": "ae5a662ca8782ef1fc79f826f16f98d58eecb8f4e4ea51c9fcff87b181905ae8",
+      "characters": 325
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B01-054"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13034390/fullTextXML",
+    "retrieved_at": "2026-11-29T17:15:15.639158+00:00",
+    "sha256": "b1d1000d67c32d85b619162f51165eed5a1ce3715fb662b70843235d51859988"
+  },
+  "status": "parsed_exact_pmcid"
+}

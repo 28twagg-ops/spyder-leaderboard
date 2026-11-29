@@ -1,0 +1,51 @@
+{
+  "pmcid": "PMC10718423",
+  "reference_count": 94,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec002",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "700e87a96268fb17d19231aa44801eab8cef3096328b9df48e317a46756d5466",
+      "characters": 489
+    },
+    {
+      "id": "sec006",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "eaaf49ea243c2347dbdb14548bf1b4d2f9ff51163ea4f849a88f19e7ed649391",
+      "characters": 5832
+    },
+    {
+      "id": "sec025",
+      "tag": "sec",
+      "heading": "Limitations",
+      "sha256": "bd71cba69c8bb3fb0787ad934c8450c90ad100ae1734571959dead2d28d24c55",
+      "characters": 700
+    },
+    {
+      "id": "funding-statement1",
+      "tag": "sec",
+      "heading": "Funding Statement",
+      "sha256": "eb7175e070f2633476ca15443a7c585a4221861070f3e62895ed2207d1326a56",
+      "characters": 75
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "P7-49"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10718423/fullTextXML",
+    "retrieved_at": "2026-11-29T16:52:31.487015+00:00",
+    "sha256": "f796bbc47bb26e8b7f40fe10e686f0df9e5f77fab944a956403534e7e7c5c6dc"
+  },
+  "status": "parsed_exact_pmcid"
+}

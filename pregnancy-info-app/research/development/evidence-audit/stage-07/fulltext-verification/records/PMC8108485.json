@@ -1,0 +1,52 @@
+{
+  "pmcid": "PMC8108485",
+  "reference_count": 21,
+  "references_with_identifiers": 17,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "S2",
+      "tag": "sec",
+      "heading": "Methods:",
+      "sha256": "312f2a30234e6117ca5dd383b429fcb8c53fc9f57475f78e6c40b8cb2fda687e",
+      "characters": 567
+    },
+    {
+      "id": "S6",
+      "tag": "sec",
+      "heading": "METHODS",
+      "sha256": "73639564c1065240f8836f5d37b22b254c0424be228a02d3e75454db358dfe54",
+      "characters": 7523
+    },
+    {
+      "id": "S10",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "24e1f2f88aba6151bf501944cfc1cf3576b5476e7bda9ef4c29fb9a7c8bf037d",
+      "characters": 2445
+    },
+    {
+      "id": "S14",
+      "tag": "sec",
+      "heading": "Funding:",
+      "sha256": "e80d5913b26060f4e9a2cc785385f0d6d8bc5d709495784a339bd9cdcd8a1674",
+      "characters": 385
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "P7-58",
+    "PED-iKMC"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8108485/fullTextXML",
+    "retrieved_at": "2026-11-29T17:57:01.018780+00:00",
+    "sha256": "696e98287374c61191c31c889b7b22dc74848dfc3bb628be3cd9a858b250bae9"
+  },
+  "status": "parsed_exact_pmcid"
+}

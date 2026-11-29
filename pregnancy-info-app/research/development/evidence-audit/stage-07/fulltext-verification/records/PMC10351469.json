@@ -1,0 +1,72 @@
+{
+  "pmcid": "PMC10351469",
+  "reference_count": 76,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec3",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "acac95f9ba0adb7412d8ece4f83dee15979293c0fa3acb991a8b2397e32f6b8c",
+      "characters": 409
+    },
+    {
+      "id": "S0002",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "1d4838223a2e75fcbf72f7fa204e0a145df7816670028363a0bf5ce70d919e80",
+      "characters": 4506
+    },
+    {
+      "id": "S0002-S2005",
+      "tag": "sec",
+      "heading": "Study risk of bias assessment",
+      "sha256": "a095900be23a7d0ced8a9f5c2e49dd9cd223fe6e903f4bac8b9a6c57b59b425b",
+      "characters": 1425
+    },
+    {
+      "id": "S0003-S2003",
+      "tag": "sec",
+      "heading": "Risk of bias in studies",
+      "sha256": "82f31b362222c1b4767d46c4294cccd35dfa17f29f8a1c9dcc682b61d184902c",
+      "characters": 804
+    },
+    {
+      "id": "S0004-S2001",
+      "tag": "sec",
+      "heading": "Limitations of the studies",
+      "sha256": "cc39e0e37bd5fe3f483871af6df3df025594ec78e9772c91d00e9e5c685a8bf3",
+      "characters": 290
+    },
+    {
+      "id": "funding-statement1",
+      "tag": "sec",
+      "heading": "Funding Statement",
+      "sha256": "8a4274dfb95dadce456813712f222674d0f17e93c0abba90829bca13ec2e3f46",
+      "characters": 111
+    },
+    {
+      "id": "S0007",
+      "tag": "sec",
+      "heading": "Disclosure statement",
+      "sha256": "afb51fd241fe6b295623463b09a373004747d10568a0e414be1217466e713a63",
+      "characters": 85
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "TH2-112"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10351469/fullTextXML",
+    "retrieved_at": "2026-11-29T16:49:37.013446+00:00",
+    "sha256": "594d0ca2ebba4a4013efa1d37bd5b1c5e37525f5a218471cd24337a313e9effc"
+  },
+  "status": "parsed_exact_pmcid"
+}

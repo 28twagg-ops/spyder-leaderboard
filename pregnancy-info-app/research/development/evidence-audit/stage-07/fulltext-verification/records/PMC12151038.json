@@ -1,0 +1,72 @@
+{
+  "pmcid": "PMC12151038",
+  "reference_count": 55,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods:",
+      "sha256": "8753533cff8ed070c7354e6bcdc13df22a4d156d134bfeaa023692251821c0e2",
+      "characters": 336
+    },
+    {
+      "id": "sec6",
+      "tag": "sec",
+      "heading": "2. Methods",
+      "sha256": "1d99975ab4df93779e31acc8fb2676519c101a626a1c8405c86faf04069d080b",
+      "characters": 6210
+    },
+    {
+      "id": "sec11",
+      "tag": "sec",
+      "heading": "2.5. Assessment of the methodological quality of studies",
+      "sha256": "db047cd8ee58cbf7cf73ffd209d00d491ce3c5b24bd0d4b7e1f2e4c3bce9dcd5",
+      "characters": 717
+    },
+    {
+      "id": "sec12",
+      "tag": "sec",
+      "heading": "2.6. Statistical analysis",
+      "sha256": "a63572f34819102d34e6418c6388bdf03c604b77fa60f76c64c2882148635aac",
+      "characters": 843
+    },
+    {
+      "id": "sec16",
+      "tag": "sec",
+      "heading": "3.1. Included studies and participants",
+      "sha256": "5a043973e5d42cca67523ab73190b9b5c3031a160b526acbfeeaf01301d3798d",
+      "characters": 3259
+    },
+    {
+      "id": "sec18",
+      "tag": "sec",
+      "heading": "3.3. Methodological quality of studies",
+      "sha256": "a5f20d03ba3292d33b827c99d65eb763fa370692a93a509d2bd5440cea1c84a4",
+      "characters": 3294
+    },
+    {
+      "id": "sec23",
+      "tag": "sec",
+      "heading": "4.2. Strengths and limitations",
+      "sha256": "c1098474c08ded4e1db3ecbd6c48d425153af2f9458e32f53beec24f3c48ed68",
+      "characters": 746
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "S029"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12151038/fullTextXML",
+    "retrieved_at": "2026-11-29T17:04:44.509120+00:00",
+    "sha256": "cb82fd4cfb3e4ce437e9be9fb0ec46b3eda67a247e78ec3aed65036bb69d7c25"
+  },
+  "status": "parsed_exact_pmcid"
+}

@@ -1,0 +1,74 @@
+{
+  "pmcid": "PMC5306527",
+  "reference_count": 44,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec5",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "33b4b3474632b1743b9950f15912a0bbd753e88ba66c16bdc9fe6a2c2889e4b8",
+      "characters": 234
+    },
+    {
+      "id": "sec9",
+      "tag": "sec",
+      "heading": "Trial registration number",
+      "sha256": "39fda5c5f294ebe13de23b2a2487a0a01069d672f7a1e3cbb50dfab6e6d3b537",
+      "characters": 41
+    },
+    {
+      "id": "s3",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "cc1ed34b970dc8024f5bbe33fa653e8b813effb8a790de6c4ae69b85ccf1ed4d",
+      "characters": 6954
+    },
+    {
+      "id": "s3h",
+      "tag": "sec",
+      "heading": "Consent and randomisation",
+      "sha256": "26243247dfdb3fd68244ba957b4c2486540049fc74b92f3af18b0d4579eac1e4",
+      "characters": 453
+    },
+    {
+      "id": "s3i",
+      "tag": "sec",
+      "heading": "Blinding",
+      "sha256": "aa0d19aefd18cfb4972a04688d2a14de9ad97615e74c1b97d49a04d52dbd11c4",
+      "characters": 255
+    },
+    {
+      "id": "s3j",
+      "tag": "sec",
+      "heading": "Statistical methods of analysis",
+      "sha256": "ebe4faf9d7cb18ecb44e6ca5c0c825d6fe801119a81d1ce6d568af164201e48d",
+      "characters": 1382
+    },
+    {
+      "id": "s5c",
+      "tag": "sec",
+      "heading": "Strengths and limitations of the study",
+      "sha256": "a47ae567258d723ae626007a748e1b92a5b0925d22e9367dbbc3c29d45ebd3d0",
+      "characters": 1225
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "ISRCTN05754020"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "S124"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5306527/fullTextXML",
+    "retrieved_at": "2026-11-29T17:40:10.484577+00:00",
+    "sha256": "c6e6c1e7437bea216dacf6191a81b6cc8d2fdbdff0f678d1fb17f1b2c21a03d3"
+  },
+  "status": "parsed_exact_pmcid"
+}

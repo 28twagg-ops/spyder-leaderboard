@@ -1,0 +1,60 @@
+{
+  "pmcid": "PMC9221428",
+  "reference_count": 45,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec3",
+      "tag": "sec",
+      "heading": "Methods:",
+      "sha256": "1614b6df1b9a13e97d2aaacb56f1852533ada1adf098cc40d913c4d277f32e75",
+      "characters": 720
+    },
+    {
+      "id": "s2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "962e2ff3f283c145aeee84808e1c9cc7b14f884b6f1e7bdd35b3d5efb13318bf",
+      "characters": 12861
+    },
+    {
+      "id": "s2.3",
+      "tag": "sec",
+      "heading": "Randomization and Blinding",
+      "sha256": "1a1bf521f824febeeae6cd15683bbacd78115747f9827f6c477dc4cfd137f9ef",
+      "characters": 702
+    },
+    {
+      "id": "s2.9",
+      "tag": "sec",
+      "heading": "Statistical Analyses",
+      "sha256": "7f4eeef950536d94fdccd1b69c07f823e8286d4001ececf4e63de201c5b333d9",
+      "characters": 3997
+    },
+    {
+      "id": "s2.10",
+      "tag": "sec",
+      "heading": "Role of the Funding Source",
+      "sha256": "c4a6a7f1fab7de7454af28e027b3f66908c534490619552d1fecf1d5c7dafa3e",
+      "characters": 293
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT01741051"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "P6-37"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9221428/fullTextXML",
+    "retrieved_at": "2026-11-29T18:02:41.837394+00:00",
+    "sha256": "00b63ddd037e77d9af56faff936fd283016dfa0445f6216bab8191f28f993fc9"
+  },
+  "status": "parsed_exact_pmcid"
+}

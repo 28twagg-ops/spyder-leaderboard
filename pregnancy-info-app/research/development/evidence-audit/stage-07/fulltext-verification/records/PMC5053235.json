@@ -1,0 +1,99 @@
+{
+  "pmcid": "PMC5053235",
+  "reference_count": 74,
+  "references_with_identifiers": 66,
+  "retracted_citation_matches": [
+    {
+      "reference_id": "uog15953-bib-0050",
+      "matched_identifiers": {
+        "doi:10.1007/s00404-009-1351-2": "CS5-023",
+        "pmid:20091317": "CS5-023"
+      },
+      "classification": "citation_only_inclusion_unverified"
+    }
+  ],
+  "structured_funding_sources": [
+    "Department of Health and Human Services",
+    "Intramural Research Program of the Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+    "National Institutes of Health"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "uog15953-sec-0002",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "12a2f9413430c958f8820b797a7ad1510b92576d3e8d3d969b0ef22c9ee1d7b8",
+      "characters": 620
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "eda2d5f61a1c91b2a9b2537db3e82878a303b79aaebf32009bd43d42afc8cb6c",
+      "characters": 114
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "de7d5a3bf89e34b5683ae2631ff3d7b16957d7de0e836696a78ddd533918219b",
+      "characters": 29
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "77f4c161d1fbca7d0bcdd63c1f525bb916be7251a54ad5ef2355f4405a844c1d",
+      "characters": 39
+    },
+    {
+      "id": "uog15953-sec-0006",
+      "tag": "sec",
+      "heading": "METHODS",
+      "sha256": "501b3787f16c90a651214d22b8bb27de1af9c15cd63aec68275b853df1cf5d30",
+      "characters": 7626
+    },
+    {
+      "id": "uog15953-sec-0010",
+      "tag": "sec",
+      "heading": "Assessment of risk of bias",
+      "sha256": "67c3e36805d5b3c6268e181f1abc323cc6a7581839fe225b4848644d21ef03ea",
+      "characters": 572
+    },
+    {
+      "id": "uog15953-sec-0014",
+      "tag": "sec",
+      "heading": "Selection, characteristics and risk of bias of studies",
+      "sha256": "e57e6b94c53cedf72c0b4bc62d8cf25d879a1d3457931e60e1cbfcaa6cbf0722",
+      "characters": 9924
+    },
+    {
+      "id": "uog15953-sec-0019",
+      "tag": "sec",
+      "heading": "Strengths and limitations",
+      "sha256": "075561f04ff09d9895c6f3bf5548eb4db325ea17be27b62d50aba4ceefe4e48b",
+      "characters": 1220
+    },
+    {
+      "id": "uog15953-sec-0022",
+      "tag": "sec",
+      "heading": "Disclosures",
+      "sha256": "fc028fb2a5ba334eda8e2242b0f073f58cad7269fbe0a932c470b57295776e78",
+      "characters": 629
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "CS5-022"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5053235/fullTextXML",
+    "retrieved_at": "2026-11-29T17:38:53.229225+00:00",
+    "sha256": "220efe38749f8e4244175828866558da6f4b001c6828b3497abbc00771510156"
+  },
+  "status": "parsed_exact_pmcid"
+}

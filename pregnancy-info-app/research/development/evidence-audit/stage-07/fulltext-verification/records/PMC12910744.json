@@ -1,0 +1,74 @@
+{
+  "pmcid": "PMC12910744",
+  "reference_count": 33,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "e25daf0c2f0400d6f197728bc955f67da4a8ff2f0eb4414f4d27d9b63c4a360a",
+      "characters": 718
+    },
+    {
+      "id": "sec5",
+      "tag": "sec",
+      "heading": "Clinical trial registration",
+      "sha256": "f13b8b266857f1b03b10ed15f7caaa08da556d71cf6ec27fb7b9c53917fa91d1",
+      "characters": 141
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Materials and methods",
+      "sha256": "93c18c93289e2e02f1c3fa85d9f3700d39fa7ab5f4cd15567c1ad43201bc4df0",
+      "characters": 9734
+    },
+    {
+      "id": "Sec8",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "29e61fc8944152abd47f8fcb875713dd9e47f84f7db5fb29a5f77ba23e871a7f",
+      "characters": 2623
+    },
+    {
+      "id": "Sec13",
+      "tag": "sec",
+      "heading": "Strengths and limitations",
+      "sha256": "10de9d0103ea5f117f29028a499d99e40b4223cbc37f0213f2937c4410c6c579",
+      "characters": 2517
+    },
+    {
+      "id": "notes2",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "eb9a45cb80fcce0f547b0061dbf94628b0b42c1c624953160dfb74f159e60ab9",
+      "characters": 2025
+    },
+    {
+      "id": "FPar3",
+      "tag": "sec",
+      "heading": "Competing interests",
+      "sha256": "7a4c9d8b3a7be2b04cdf36145dd4c957e1ccbfa28481b898f084b7c930e2c972",
+      "characters": 599
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT02509988"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B04-028"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12910744/fullTextXML",
+    "retrieved_at": "2026-11-29T17:13:51.454848+00:00",
+    "sha256": "7e60a1104e3707142b394e523f5127d4e4b9645917f9c013122b111457e968f9"
+  },
+  "status": "parsed_exact_pmcid"
+}

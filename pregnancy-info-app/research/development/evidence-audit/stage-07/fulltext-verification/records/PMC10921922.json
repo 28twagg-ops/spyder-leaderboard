@@ -1,0 +1,52 @@
+{
+  "pmcid": "PMC10921922",
+  "reference_count": 24,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "S2",
+      "tag": "sec",
+      "heading": "METHODS",
+      "sha256": "cd6fecfe80048322a2aacf25ddaad48cc111c4f1a572d55410228bc861eb0c30",
+      "characters": 374
+    },
+    {
+      "id": "S5",
+      "tag": "sec",
+      "heading": "METHODS",
+      "sha256": "2a2d3ed32cf558bf1e3ac206bf6caa678e9d96c6005e851cf987c61aaefa3947",
+      "characters": 10861
+    },
+    {
+      "id": "S8",
+      "tag": "sec",
+      "heading": "RANDOMIZATION AND BLINDING",
+      "sha256": "301ca806447f008ab1ffe1133bb74ff9af89007a85ea1db8be8546568ace2860",
+      "characters": 830
+    },
+    {
+      "id": "S11",
+      "tag": "sec",
+      "heading": "STATISTICAL ANALYSIS",
+      "sha256": "6770c276faa042e007a9749caba691003fab88b91be9e0cb4c540d80e5652803",
+      "characters": 3287
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "GE005",
+    "P5-09"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10921922/fullTextXML",
+    "retrieved_at": "2026-11-29T16:53:48.832649+00:00",
+    "sha256": "c746117dfe50933fbce66d7de56a582f56cba3e69ae40268dad95d2fa05df816"
+  },
+  "status": "parsed_exact_pmcid"
+}

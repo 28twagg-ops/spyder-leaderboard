@@ -1,0 +1,79 @@
+{
+  "pmcid": "PMC13011772",
+  "reference_count": 92,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "4821c94462d4df8e1db5d605682393b800af49fcfc808669df69f798a1fb225b",
+      "characters": 502
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "81c8c8bbabd10f08c0074b8847afea4efcab6dbc44a9ad3f578da1b048dd2f9f",
+      "characters": 22495
+    },
+    {
+      "id": "Sec12",
+      "tag": "sec",
+      "heading": "Study risk of bias and reporting bias assessments",
+      "sha256": "951c5601be740a333c33e9b0e51ef5ea86bd0c2ea6c1a75939a3c7105e630222",
+      "characters": 1142
+    },
+    {
+      "id": "Sec13",
+      "tag": "sec",
+      "heading": "Effect measurements and synthesis methods",
+      "sha256": "138492c9c0e3d4fdc472a46e82a14e87a3f68d7a479c0915f998c032be00c9bb",
+      "characters": 2686
+    },
+    {
+      "id": "Sec23",
+      "tag": "sec",
+      "heading": "Risk of bias in studies, reporting biases, and certainty of evidence",
+      "sha256": "91441ffbb8637f03a26fe1dc3e78fd468b78e50bd515475af34a5ae7930f7fb9",
+      "characters": 1079
+    },
+    {
+      "id": "Sec25",
+      "tag": "sec",
+      "heading": "Strengths and limitations",
+      "sha256": "70fefa460bdaa6787eae9976db9a90ad02f38d1feb42a99d9ae575d9abf5167d",
+      "characters": 3116
+    },
+    {
+      "id": "notes2",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "4fadd28b4eb41330192c07b6dbe2a3440e9d30fdb595dbbeec1a01fa17519e46",
+      "characters": 213
+    },
+    {
+      "id": "FPar3",
+      "tag": "sec",
+      "heading": "Competing interests",
+      "sha256": "13079032e104034409c32971cd48831f02da6ef91c16002d3596ef3c34629dab",
+      "characters": 63
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "S060"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13011772/fullTextXML",
+    "retrieved_at": "2026-11-29T17:14:54.507417+00:00",
+    "sha256": "188562833caa168aa74d912d0a0429520a963a208caa980d3857fca33b81569f"
+  },
+  "status": "parsed_exact_pmcid"
+}

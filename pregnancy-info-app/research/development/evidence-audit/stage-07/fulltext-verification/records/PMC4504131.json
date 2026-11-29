@@ -1,0 +1,37 @@
+{
+  "pmcid": "PMC4504131",
+  "reference_count": 34,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "e71265d61509355e32b8d569c7e9f1ea754ae159022fc9e30258059737dfe43a",
+      "characters": 335
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "a5c6caa92133e856b65d67b8baa09fabb2259f02e5a8df3d1df729e06f829274",
+      "characters": 4968
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "TH2-055"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4504131/fullTextXML",
+    "retrieved_at": "2026-11-29T17:35:52.731601+00:00",
+    "sha256": "bc83763ef31b53ba2013c9a5c78c66d26ef000a3e2f21865d288888953b9f817"
+  },
+  "status": "parsed_exact_pmcid"
+}

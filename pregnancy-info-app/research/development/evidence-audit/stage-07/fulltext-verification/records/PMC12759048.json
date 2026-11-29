@@ -1,0 +1,100 @@
+{
+  "pmcid": "PMC12759048",
+  "reference_count": 37,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "16df84f2639d91f033748918b5169bc4e5b3e7640e84cb37dd61e62a94fe3381",
+      "characters": 1009
+    },
+    {
+      "id": "sec11",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "ba4fbe7d56cb105b359c4e0c9479b031592ee1af1c06cea4ff6f6ef8b9795001",
+      "characters": 106
+    },
+    {
+      "id": "sec33",
+      "tag": "sec",
+      "heading": "Assignment of interventions: blinding",
+      "sha256": "e64d08f010e767a44698f1446facf76d67cb567afbb7fa97c30ddec907b082a6",
+      "characters": 477
+    },
+    {
+      "id": "sec34",
+      "tag": "sec",
+      "heading": "Who will be blinded",
+      "sha256": "39fe253f00815c723bf6b8d85c26f912ddad244144cf6c02e1c6b3cebfdfd4d9",
+      "characters": 388
+    },
+    {
+      "id": "sec35",
+      "tag": "sec",
+      "heading": "Procedure for unblinding if needed",
+      "sha256": "43911aa57fac6f1dd2da27729426d66beeeb4e049932c7af5a27f6448c835445",
+      "characters": 50
+    },
+    {
+      "id": "sec42",
+      "tag": "sec",
+      "heading": "Statistical methods",
+      "sha256": "5f0956f7bd197061fccb4d71a372b71ac54f1685af5a8892d286b965df5710ed",
+      "characters": 5642
+    },
+    {
+      "id": "sec43",
+      "tag": "sec",
+      "heading": "Statistical methods for primary and secondary outcomes",
+      "sha256": "9eea53c8c4a20198b742289eb8f56d53568f9c6781e3e86dd4556fc2a24eae79",
+      "characters": 4386
+    },
+    {
+      "id": "sec45",
+      "tag": "sec",
+      "heading": "Methods for additional analyses (e.g. subgroup analyses)",
+      "sha256": "0d4e527a4d445f6ff8d91983e0881e4a51dc0130904647839ae954a4572a9651",
+      "characters": 72
+    },
+    {
+      "id": "sec46",
+      "tag": "sec",
+      "heading": "Methods in analysis to handle protocol non-adherence and any statistical methods to handle missing data",
+      "sha256": "7b00f8a892d6e25e489d9e6768fee9864cb5d40ec3aac3d4501867c2c4fd8d99",
+      "characters": 753
+    },
+    {
+      "id": "sec47",
+      "tag": "sec",
+      "heading": "Plans to give access to the full protocol, participant level-data and statistical code",
+      "sha256": "5e8d4d246b711965a8281158625eb3f374100b666ca8c450bb75543496e47413",
+      "characters": 256
+    },
+    {
+      "id": "funding-statement1",
+      "tag": "sec",
+      "heading": "Funding Statement",
+      "sha256": "f9814374a98f23d2bb68ca3fe6bf28f1b4c08d4820394f086b7f2a73e960dea5",
+      "characters": 339
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B02-011"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12759048/fullTextXML",
+    "retrieved_at": "2026-11-29T17:11:34.332927+00:00",
+    "sha256": "5b64077719cb3d38aa07606dafc6d33dcc7821127afe7f2534a651666ff42333"
+  },
+  "status": "parsed_exact_pmcid"
+}

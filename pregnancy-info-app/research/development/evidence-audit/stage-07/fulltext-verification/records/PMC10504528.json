@@ -1,0 +1,39 @@
+{
+  "pmcid": "PMC10504528",
+  "reference_count": 14,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec9",
+      "tag": "sec",
+      "heading": "Clinical Trial Registration Number",
+      "sha256": "03615c95bd47f212ee5e7301697384e1647f44bea888b2d60eccd7f334315f85",
+      "characters": 97
+    },
+    {
+      "id": "sec1",
+      "tag": "sec",
+      "heading": "Materials and methods",
+      "sha256": "9ac9aca64a1237ebc5684c5e57588ada2f77cb333b5f1199a3abeb76d55df6c9",
+      "characters": 3927
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT02432209"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "S055"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10504528/fullTextXML",
+    "retrieved_at": "2026-11-29T16:51:07.705607+00:00",
+    "sha256": "5c4420142620d728828213f594c975352f52df868c8e3e2e5dda6a5882293c6d"
+  },
+  "status": "parsed_exact_pmcid"
+}

@@ -1,0 +1,37 @@
+{
+  "pmcid": "PMC8710897",
+  "reference_count": 88,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "s2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "6f1e7210717753ec18921327fa5f67cf0561591752a5b8a70f9cca442e5fcbd5",
+      "characters": 11176
+    },
+    {
+      "id": "s4-1",
+      "tag": "sec",
+      "heading": "Strengths and limitations",
+      "sha256": "0390c15fbe03bd86c41f7411755c6764a777ee7f5a48426221a243f91ab29ce2",
+      "characters": 873
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "TH2-081"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8710897/fullTextXML",
+    "retrieved_at": "2026-11-29T18:00:17.029611+00:00",
+    "sha256": "ca79134788a321f606100ca50d54164cbcdcf876b3f5852fccba6bec63207c78"
+  },
+  "status": "parsed_exact_pmcid"
+}

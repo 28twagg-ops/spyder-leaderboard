@@ -1,0 +1,53 @@
+{
+  "pmcid": "PMC7573140",
+  "reference_count": 42,
+  "references_with_identifiers": 39,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "s2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "2e0d6018283612d966b0fbd50c0082811e30dd81c0a7491a9c08fc03479eff28",
+      "characters": 6167
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Data and Statistical Analysis",
+      "sha256": "0e50a9d79fc0e889da090a7fcf84641bbc921945600f722ef527e36bcf229467",
+      "characters": 2448
+    },
+    {
+      "id": "s8",
+      "tag": "sec",
+      "heading": "Conflict of Interest",
+      "sha256": "8d281862903f5d536b888477483adf314a32f1842d4993bbff8b36abd2175690",
+      "characters": 193
+    },
+    {
+      "id": null,
+      "tag": "fn",
+      "heading": "",
+      "sha256": "b1b223aadbe2496c864ab2d7791cc3fef0592fac73cd36cd0c94c0c907fa3a1a",
+      "characters": 266
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT00791466"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B01-025"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7573140/fullTextXML",
+    "retrieved_at": "2026-11-29T17:54:32.279953+00:00",
+    "sha256": "42bb106e04b69a2e3220b588dd66ee187d6c529b5289df333e7ae8542e4db9c6"
+  },
+  "status": "parsed_exact_pmcid"
+}

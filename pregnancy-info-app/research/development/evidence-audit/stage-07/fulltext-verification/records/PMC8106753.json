@@ -1,0 +1,53 @@
+{
+  "pmcid": "PMC8106753",
+  "reference_count": 50,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "abs3",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "34dfd90db13c76f495f77f0d475e44ab7d14e2ae365212af19e10246db1fb7a1",
+      "characters": 842
+    },
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "0607e42ac04ae447b72e1b642f523d384554a26ca57cfcb2950cc64d4485dde4",
+      "characters": 10438
+    },
+    {
+      "id": "sec2-4",
+      "tag": "sec",
+      "heading": "Randomization and blinding",
+      "sha256": "aa35bf445f121a7cb94fc032982be355e9d712bd56589a272a5962db34be7538",
+      "characters": 353
+    },
+    {
+      "id": "sec2-7",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "ceca252759569d0d9824de0365761d9d10efc80f37b9099f518242e8a595cfb1",
+      "characters": 1941
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT01665378"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B02-017"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8106753/fullTextXML",
+    "retrieved_at": "2026-11-29T17:56:53.643012+00:00",
+    "sha256": "532375ca069e5aed0448606c5bdf049d0e0475e6451b3e77a52cdc24bb070499"
+  },
+  "status": "parsed_exact_pmcid"
+}

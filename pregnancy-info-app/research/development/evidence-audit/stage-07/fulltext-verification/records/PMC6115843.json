@@ -1,0 +1,37 @@
+{
+  "pmcid": "PMC6115843",
+  "reference_count": 44,
+  "references_with_identifiers": 34,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2-nutrients-10-01092",
+      "tag": "sec",
+      "heading": "2. Materials and Methods",
+      "sha256": "b9226053c374acf286b8851631975098791c77526349e903e54e2d12d9fa15f6",
+      "characters": 9062
+    },
+    {
+      "id": "sec2dot1-nutrients-10-01092",
+      "tag": "sec",
+      "heading": "Statistics",
+      "sha256": "8ae201d9791ecc19ab0e20e259ecea6b0cdc775f9834479d107d50752e410530",
+      "characters": 1625
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B03-017"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6115843/fullTextXML",
+    "retrieved_at": "2026-11-29T17:46:44.314750+00:00",
+    "sha256": "ee1adb3f5aa8b9ff2c48f85d6e15090216bc2e1af79f868e9718d1b9e4b4f4e5"
+  },
+  "status": "parsed_exact_pmcid"
+}

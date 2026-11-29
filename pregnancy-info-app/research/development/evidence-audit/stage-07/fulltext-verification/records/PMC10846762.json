@@ -1,0 +1,66 @@
+{
+  "pmcid": "PMC10846762",
+  "reference_count": 20,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec3",
+      "tag": "sec",
+      "heading": "Methods:",
+      "sha256": "c2000802ed462333b7e297bb84f5a69b1a902ce6ffc96ec51d15706bca6f87fe",
+      "characters": 469
+    },
+    {
+      "id": "sec5",
+      "tag": "sec",
+      "heading": "Limitations:",
+      "sha256": "28b1f8d5b70361329d934f23c35ce1254431f58ddf0b6e184c9429cfe1fd1c82",
+      "characters": 280
+    },
+    {
+      "id": "sec10",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "73768fdbc08299d2fe9d7d27383f8e3dc666bff476f7a940b3107ee3f05944fd",
+      "characters": 4785
+    },
+    {
+      "id": "sec14",
+      "tag": "sec",
+      "heading": "Statistical analyses",
+      "sha256": "38ba5f652cc6ef38001723110881a92253ae66e2ecdd75e96da7cbe6ab9b9f70",
+      "characters": 1073
+    },
+    {
+      "id": "sec18",
+      "tag": "sec",
+      "heading": "Conflicts of interest",
+      "sha256": "4e6449a5f516196d268437124ed5f9fa7e3068328b00c60d6a9388e92e8e7031",
+      "characters": 27
+    },
+    {
+      "id": "sec19",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "cdb9c3e8932e1a17e135bef5f0789bcc3c4395f3afd20bf447fe0c9ae569cc51",
+      "characters": 13
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "P3-29",
+    "S114"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10846762/fullTextXML",
+    "retrieved_at": "2026-11-29T16:53:25.489978+00:00",
+    "sha256": "c8d14132490975ed198439285b194b8c7463eea844007212883ea7720f9ca063"
+  },
+  "status": "parsed_exact_pmcid"
+}

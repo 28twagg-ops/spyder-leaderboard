@@ -1,0 +1,55 @@
+{
+  "pmcid": "PMC9141141",
+  "reference_count": 65,
+  "references_with_identifiers": 60,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Innovation Fund of the German Federal Joint Committee (G-BA)"
+  ],
+  "structured_award_ids": [
+    "01NVF17014"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "4f00dfedc4b64e0adc5812054314373c1e824940683d8c03532bb8bbb85a4635",
+      "characters": 265
+    },
+    {
+      "id": "sec2-ijerph-19-05863",
+      "tag": "sec",
+      "heading": "2. Materials and Methods",
+      "sha256": "6f59fc5dceb1d3aa0743a1952becb4d122ddc11a57b4ab0fd84fd3398f2bd6f4",
+      "characters": 10463
+    },
+    {
+      "id": "sec2dot6-ijerph-19-05863",
+      "tag": "sec",
+      "heading": "2.6. Statistical Analyses",
+      "sha256": "bc49782b639cd5d47997e626b3bf2713645acc386c082fa74417dc9600955d73",
+      "characters": 2110
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Strengths and Limitations",
+      "sha256": "319a34c5343f679faee590352c639134105238dc58e854c9e0464fc0b7b4a720",
+      "characters": 4234
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B04-018"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9141141/fullTextXML",
+    "retrieved_at": "2026-11-29T18:02:31.318720+00:00",
+    "sha256": "286c31613271f6d338e6c5112e5a9f07308190d4ea6898e9d8a4f64a8ee72b3a"
+  },
+  "status": "parsed_exact_pmcid"
+}

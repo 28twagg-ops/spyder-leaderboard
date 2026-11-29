@@ -1,0 +1,58 @@
+{
+  "pmcid": "PMC13084433",
+  "reference_count": 29,
+  "references_with_identifiers": 29,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "ab-zoi260234-11",
+      "tag": "sec",
+      "heading": "Trial Registration",
+      "sha256": "69d122cc4bc72416aadfc28987606eb60194a02769aab24e7966aa225ee051c3",
+      "characters": 79
+    },
+    {
+      "id": "H1-2-ZOI260234",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "29117a6f7e65790d1d063ea2647648b1e851c24b7ac320b6166a93ad3c6bd357",
+      "characters": 11488
+    },
+    {
+      "id": "H2-3-ZOI260234",
+      "tag": "sec",
+      "heading": "Randomization",
+      "sha256": "ec6141c1d0c4d6b2e663630ad3f4e437a5a53cbafc5c551597310fa25e129d4f",
+      "characters": 1597
+    },
+    {
+      "id": "H2-6-ZOI260234",
+      "tag": "sec",
+      "heading": "Statistical Analysis",
+      "sha256": "c6620a46a6c7d94197ac1e9e98bb4c18d9a66319ef4b25cf1f80f8420da4c315",
+      "characters": 1764
+    },
+    {
+      "id": "H2-11-ZOI260234",
+      "tag": "sec",
+      "heading": "Limitations",
+      "sha256": "a0670d20e130aebc6d60a3a976db5bc0deccb179aeaf19b8f99128af71a7f90c",
+      "characters": 420
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "CL04"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13084433/fullTextXML",
+    "retrieved_at": "2026-11-29T17:16:28.734518+00:00",
+    "sha256": "c4d96eba77fe5a36efb329b613f2e8116d75747630135130570c07cc38e81f4c"
+  },
+  "status": "parsed_exact_pmcid"
+}

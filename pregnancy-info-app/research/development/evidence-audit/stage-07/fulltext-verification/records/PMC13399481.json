@@ -1,0 +1,79 @@
+{
+  "pmcid": "PMC13399481",
+  "reference_count": 39,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods:",
+      "sha256": "6c961386596683b689231eb8cbeddf9448b759418da74772a1af6cc5d564e6d4",
+      "characters": 578
+    },
+    {
+      "id": "sec6",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "085d79bec8aba7f6c083c5d423e26a04ba4cfd718ddf5fd1fc260fe2531fc4d2",
+      "characters": 4803
+    },
+    {
+      "id": "sec10",
+      "tag": "sec",
+      "heading": "Synthesis methods",
+      "sha256": "2f5a01db29fd8e8fcb2b2de21d001f06f4fece3240c7d7c985056d3983cc1c86",
+      "characters": 1170
+    },
+    {
+      "id": "sec14",
+      "tag": "sec",
+      "heading": "Overall characteristics of the included studies",
+      "sha256": "963608ce78c806929fa2273749429332c5788fe20ee69442370b43c03bc8a095",
+      "characters": 2896
+    },
+    {
+      "id": "sec15",
+      "tag": "sec",
+      "heading": "Pooled Analysis of Included Studies",
+      "sha256": "1bd15654451cf1c7e034774a5246461b140489d07e797999a658e120b42ea263",
+      "characters": 1342
+    },
+    {
+      "id": "sec17",
+      "tag": "sec",
+      "heading": "Other neurodevelopment findings in the included studies",
+      "sha256": "4e984d51753a614af612cc0c6ac23fc8e1890458ba185aaced638295110826b6",
+      "characters": 2682
+    },
+    {
+      "id": "sec18",
+      "tag": "sec",
+      "heading": "Risk of bias in studies",
+      "sha256": "4ab193964b269d363681cd1b10b7e2d19065c2610555fe5925542c7ec930a2ca",
+      "characters": 2226
+    },
+    {
+      "id": "funding-statement1",
+      "tag": "sec",
+      "heading": "Funding Statement",
+      "sha256": "f15768c148cd5fe0acedbb00b10d6f7b82f915f74ce003c5f18a7d4ef12c93be",
+      "characters": 281
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "CS5-047"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13399481/fullTextXML",
+    "retrieved_at": "2026-11-29T17:22:14.582882+00:00",
+    "sha256": "4d26d86c4b925f23095814a0dfd086774c7f45047f574addbafe71ebae94bc88"
+  },
+  "status": "parsed_exact_pmcid"
+}

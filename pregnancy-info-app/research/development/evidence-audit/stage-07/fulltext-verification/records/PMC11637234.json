@@ -1,0 +1,54 @@
+{
+  "pmcid": "PMC11637234",
+  "reference_count": 57,
+  "references_with_identifiers": 56,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec003",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "bba590a0778d4182f4302589fbe95e0baa2b7fe55f155386571207c523391302",
+      "characters": 364
+    },
+    {
+      "id": "sec006",
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "b0fbde08749587b3b5d11680fe66ad56916ffeb0e20183b9855015490b54d739",
+      "characters": 62
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "79d05381f1155fcc0c89aa1a267f2a18af277c85b2df6879c40eeeaddde5d911",
+      "characters": 57
+    },
+    {
+      "id": "sec008",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "cfd468efc822f160deb707ca341c7e9d44ef98ba622d324d55fa277c0698112e",
+      "characters": 9888
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT05439668"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "P3-35",
+    "S031"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11637234/fullTextXML",
+    "retrieved_at": "2026-11-29T17:01:17.366418+00:00",
+    "sha256": "c9f2cd11d0787f9139d5d0cec094a28a31cdcffb517991bd173b9b84e3a6be43"
+  },
+  "status": "parsed_exact_pmcid"
+}

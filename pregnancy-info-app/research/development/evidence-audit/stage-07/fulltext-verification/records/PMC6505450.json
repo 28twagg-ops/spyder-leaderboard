@@ -1,0 +1,16 @@
+{
+  "pmcid": "PMC6505450",
+  "record_ids": [
+    "P6-46"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6505450/fullTextXML",
+    "retrieved_at": "2026-11-29T17:49:33.322507+00:00",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  "status": "unavailable_or_identity_not_confirmed",
+  "error": "TimeoutError: The read operation timed out",
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false
+}

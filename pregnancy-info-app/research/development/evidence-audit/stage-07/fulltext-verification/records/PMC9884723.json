@@ -1,0 +1,88 @@
+{
+  "pmcid": "PMC9884723",
+  "reference_count": 38,
+  "references_with_identifiers": 38,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "http://dx.doi.org/10.13039/100018217 Universidade Federal de São Paulo"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "5f6a01a22abba9aa47dd65e9f2286204bfc7f058f29d94dec770c315e8db11dd",
+      "characters": 281
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Limitations",
+      "sha256": "771d503bbade44a4cb3bdbe79b9fcbfefdab58d4063b5b5b1cf15587c85076b7",
+      "characters": 65
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "46487a5d87f05df9354cf8a4392d248d8e89e2aaafb1a5e101cc17090ffce4d8",
+      "characters": 70
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "bc7f3be7ecbaea5958d3ab29d3b8d638ca04eaa8b44957d9369b6c81e63046dc",
+      "characters": 5147
+    },
+    {
+      "id": "Sec3",
+      "tag": "sec",
+      "heading": "Randomization and Blinding",
+      "sha256": "4ef8558d19a4679de8e9b9fc8df3252d76d78a6d8d86ac76edb9a7af9a979632",
+      "characters": 257
+    },
+    {
+      "id": "Sec6",
+      "tag": "sec",
+      "heading": "Statistical Analysis",
+      "sha256": "d9133842556db2cf0673abedd8a64a99497f4e8c450fa2eb9881d080719436d7",
+      "characters": 1234
+    },
+    {
+      "id": "d32e1583",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "df07c5ad46cbc37e2ac32018f9d8726d4a983c4b59d2b3ea17794fbf99123308",
+      "characters": 93
+    },
+    {
+      "id": "d32e1593",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "35c17153b69f1939a2ec03558b51caecb7148c8d49695362ab7407834971775b",
+      "characters": 171
+    },
+    {
+      "id": "d32e1603",
+      "tag": "sec",
+      "heading": "Disclosures",
+      "sha256": "7a499f793f2156a77b07acac12824c16724de61211ae7925c262e99632f1af28",
+      "characters": 196
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "S017"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9884723/fullTextXML",
+    "retrieved_at": "2026-11-29T18:05:53.315674+00:00",
+    "sha256": "1c355bdc961ae75c769e4790af70831cf69578a9bd6f4e15420b5e9006bbbea8"
+  },
+  "status": "parsed_exact_pmcid"
+}

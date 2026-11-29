@@ -1,0 +1,67 @@
+{
+  "pmcid": "PMC4532364",
+  "reference_count": 57,
+  "references_with_identifiers": 48,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec004",
+      "tag": "sec",
+      "heading": "Participants and Methods",
+      "sha256": "dbeb87ddc04ef2395ac732a6a9ffaf544cefa78d3e015b8599b470972617e7bf",
+      "characters": 355
+    },
+    {
+      "id": "sec009",
+      "tag": "sec",
+      "heading": "Trial Registration",
+      "sha256": "baecdd4638a50be6917acc950741b75e3634f46c7ae3952ed4cc3093ebd51ddd",
+      "characters": 49
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "3645ec832b6b7f69725f30a7e5315aac1aad3ea01ef27b87e1db6a85ecf0639b",
+      "characters": 228
+    },
+    {
+      "id": "sec011",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "b5790c3eff449c494930bdfc8fb1888d377334798388c12ba3e4871da7e0a8eb",
+      "characters": 10118
+    },
+    {
+      "id": "sec015",
+      "tag": "sec",
+      "heading": "Randomization and Blinding",
+      "sha256": "11e38a067d861faa2f44244936648250c1953fae361940fa2fe93f7cae11f859",
+      "characters": 538
+    },
+    {
+      "id": "sec018",
+      "tag": "sec",
+      "heading": "Statistical Analysis",
+      "sha256": "9dacea89291e491605af3973b48f829bd2d55419c3d7cff2366744e553d79f9f",
+      "characters": 1694
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT00646360"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B02-029"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4532364/fullTextXML",
+    "retrieved_at": "2026-11-29T17:36:05.656761+00:00",
+    "sha256": "6632a327e2f7c7fc59263146890e0e4793775e37f4133574758a341a061ee9f2"
+  },
+  "status": "parsed_exact_pmcid"
+}

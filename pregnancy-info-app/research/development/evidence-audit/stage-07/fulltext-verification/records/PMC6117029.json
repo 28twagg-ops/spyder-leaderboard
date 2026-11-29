@@ -1,0 +1,46 @@
+{
+  "pmcid": "PMC6117029",
+  "reference_count": 42,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec002",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "60f55d37108acf77ef15878c5f3f5db119836796a35ca83e5aade46b78755d21",
+      "characters": 6733
+    },
+    {
+      "id": "sec007",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "60fc3ab1974193f35288a362c9ae3b10beef2522a709524975f33f520affd3da",
+      "characters": 1513
+    },
+    {
+      "id": "funding-statement1",
+      "tag": "sec",
+      "heading": "Funding Statement",
+      "sha256": "98b3e607c988d74a321cedf703f4b5a1bf06cb573834f056eff5714b9d99e0cc",
+      "characters": 474
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT01665378"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B02-019"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6117029/fullTextXML",
+    "retrieved_at": "2026-11-29T17:46:52.354345+00:00",
+    "sha256": "6631d8c2d43e4bb699b0b062cc73374f7cd3648f21cb3d10947b85670302c1a8"
+  },
+  "status": "parsed_exact_pmcid"
+}

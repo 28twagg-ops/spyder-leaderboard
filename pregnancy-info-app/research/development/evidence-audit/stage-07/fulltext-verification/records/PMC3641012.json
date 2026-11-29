@@ -1,0 +1,67 @@
+{
+  "pmcid": "PMC3641012",
+  "reference_count": 37,
+  "references_with_identifiers": 34,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "5b509a77402b69cacfec82ca0874c6ab4c8f047dc56dfd9a6a5adad4b19e4463",
+      "characters": 735
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "22894fdf6a5c4f4a2425b0cbe85e3274fd1c5ee1744f16e7523808fc3b10610a",
+      "characters": 83
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Subjects and methods",
+      "sha256": "ea6881aad567036d36faf758db93ab6e531b49dd9bd2ef59544a3eb1b5b4f876",
+      "characters": 15094
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "a22043568ed465ffa93a208b6302b99b79d7549ff6a4e77b6458d65e998ca61d",
+      "characters": 3991
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Competing interests",
+      "sha256": "30cd63b78282a682b30ef1ba0dc482eff3d6d45ee5eca5f8f3cb1d124bf6e7bc",
+      "characters": 78
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "92e9ac0927b26fc4ca7374c2d7942a928e73ead5d94278c16ced127bb3158c31",
+      "characters": 78
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT01126528"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B01-056"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3641012/fullTextXML",
+    "retrieved_at": "2026-11-29T17:32:02.196228+00:00",
+    "sha256": "f3af634482098f760c8285f7aa5773fd929793d10f74d9f2f0b92f8c015098d6"
+  },
+  "status": "parsed_exact_pmcid"
+}

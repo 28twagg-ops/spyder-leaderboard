@@ -1,0 +1,37 @@
+{
+  "pmcid": "PMC7296102",
+  "reference_count": 118,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "s8",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "1bfe3930e20e0c7a1d2dccab3c9c65a55d09c9042c25d7afee2449d186071b2e",
+      "characters": 98
+    },
+    {
+      "id": "s9",
+      "tag": "sec",
+      "heading": "Conflict of Interest",
+      "sha256": "efa303e89be4fbf63afa2594d9fb7fb290738d9d833215089875f2e432a489dc",
+      "characters": 238
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "TH2-063"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7296102/fullTextXML",
+    "retrieved_at": "2026-11-29T17:53:47.762963+00:00",
+    "sha256": "0922bf89d93ab63d46fad097e05cb55b42109e1d9de8ac80e4ab95403a71a993"
+  },
+  "status": "parsed_exact_pmcid"
+}

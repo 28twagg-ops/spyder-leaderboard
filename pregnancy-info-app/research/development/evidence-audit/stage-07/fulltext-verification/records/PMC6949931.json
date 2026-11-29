@@ -1,0 +1,44 @@
+{
+  "pmcid": "PMC6949931",
+  "reference_count": 63,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2-nutrients-11-02911",
+      "tag": "sec",
+      "heading": "2. Materials and Methods",
+      "sha256": "2cbebfd718bfd53e8e20ee2edb90822806e124e35eaafd2c06222149c4c8d8e8",
+      "characters": 11425
+    },
+    {
+      "id": "notes2",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "e4b03e99ebb010151d8a529528285cddc5865d9a73a0f0a4c2a892fb49ea57e9",
+      "characters": 345
+    },
+    {
+      "id": "notes3",
+      "tag": "sec",
+      "heading": "Conflicts of Interest",
+      "sha256": "a8432df9ae70345a35e75a8d566872253ebfa2fe10ab23fb909001500cdf0d20",
+      "characters": 251
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B05-009"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6949931/fullTextXML",
+    "retrieved_at": "2026-11-29T17:51:28.160890+00:00",
+    "sha256": "3721371a697d1fc2bc65c01ffa209be7e4a0b6cdf91e12a554250f8ca4c250f5"
+  },
+  "status": "parsed_exact_pmcid"
+}

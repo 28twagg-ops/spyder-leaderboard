@@ -1,0 +1,59 @@
+{
+  "pmcid": "PMC10111924",
+  "reference_count": 18,
+  "references_with_identifiers": 17,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Société des Produits Nestlé SA",
+    "http://dx.doi.org/10.13039/501100000925 National Health and Medical Research Council"
+  ],
+  "structured_award_ids": [
+    "APP1135155",
+    "N/A"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial registration number",
+      "sha256": "85b0608a935398954aa0d0cad3b63b9db42dbd5887f52981950f6965d49386ef",
+      "characters": 46
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "a207afd33fac972c7dc02708ba15255a9a44e2df8976a65cced087de1c1bb4de",
+      "characters": 130
+    },
+    {
+      "id": "s2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "67d207040dfe55775acaf9af368d00122682aee1eeff222242359d62fb0ecfcd",
+      "characters": 6331
+    },
+    {
+      "id": "s2-2",
+      "tag": "sec",
+      "heading": "Statistical methods",
+      "sha256": "59affdb5106be2770f00cc18a20509de65c3f5c0a653ef83363acdd9e842fd8d",
+      "characters": 2577
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "ACTRN12613001142729"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "R006"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10111924/fullTextXML",
+    "retrieved_at": "2026-11-29T16:47:49.659033+00:00",
+    "sha256": "10762885887cee6a291650de7d239be7574d18c194e5a28f1dd2a82a632c2a46"
+  },
+  "status": "parsed_exact_pmcid"
+}

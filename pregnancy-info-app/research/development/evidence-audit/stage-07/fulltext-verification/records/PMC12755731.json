@@ -1,0 +1,53 @@
+{
+  "pmcid": "PMC12755731",
+  "reference_count": 48,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec003",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "e03477a6fbfdc53841340b0e8c06951db7bf881aff84ac4d533f32d1bbc1b851",
+      "characters": 13033
+    },
+    {
+      "id": "sec006",
+      "tag": "sec",
+      "heading": "Randomization and masking",
+      "sha256": "48face0060a190411e42fc2f5097c477164580c674d1f9504eec45504b61348c",
+      "characters": 1269
+    },
+    {
+      "id": "sec012",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "d2d1d6652dad30fb5ae5a8dbb61bceb8042edc7051cc203e8e67bf27075efbea",
+      "characters": 3683
+    },
+    {
+      "id": "funding-statement1",
+      "tag": "sec",
+      "heading": "Funding Statement",
+      "sha256": "7e07275bf2328b6048b081b2db025732483650d81f706053980e76ab2d4249c5",
+      "characters": 382
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT02944682"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B04-015"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12755731/fullTextXML",
+    "retrieved_at": "2026-11-29T17:11:22.176837+00:00",
+    "sha256": "8ac031ac9513b69b7aaf36f7b0351bd7abef7166dcf5789037c58ebc11f386b1"
+  },
+  "status": "parsed_exact_pmcid"
+}

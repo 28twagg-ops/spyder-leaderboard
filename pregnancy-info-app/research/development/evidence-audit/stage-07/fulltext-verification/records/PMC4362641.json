@@ -1,0 +1,53 @@
+{
+  "pmcid": "PMC4362641",
+  "reference_count": 45,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "8db5b2884b352d18f8a10908f3d534dd90a6efe8ac8add276fc5c1f6e5e60481",
+      "characters": 681
+    },
+    {
+      "id": "sec5",
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "16a4ee7273119e3ed81fd831c832ce8e5193044e0eaa0388b8ec8b890c641e13",
+      "characters": 32
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "0f1ccc4d20f35c58a1e96b793f597cedbba0ad7ba6d992d371218762dd9949ba",
+      "characters": 10106
+    },
+    {
+      "id": "Sec16",
+      "tag": "sec",
+      "heading": "Strengths and limitations",
+      "sha256": "a7493b9bd6884d4c80b5874a1cd15682ee74148b3e06792ce736a979949b9dfc",
+      "characters": 1352
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT00397150"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B01-068"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4362641/fullTextXML",
+    "retrieved_at": "2026-11-29T17:35:14.485687+00:00",
+    "sha256": "d6aa59e58e56d188d8bb965bafb95c451b5ec911c324bdc7ff1a579c1af11cb3"
+  },
+  "status": "parsed_exact_pmcid"
+}

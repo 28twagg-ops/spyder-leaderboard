@@ -1,0 +1,16 @@
+{
+  "pmcid": "PMC12287936",
+  "record_ids": [
+    "PED-CASCADE"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12287936/fullTextXML",
+    "retrieved_at": "2026-11-29T17:05:56.915386+00:00",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  "status": "unavailable_or_identity_not_confirmed",
+  "error": "TimeoutError: The read operation timed out",
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false
+}

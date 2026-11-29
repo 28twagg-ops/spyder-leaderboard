@@ -1,0 +1,39 @@
+{
+  "pmcid": "PMC6627921",
+  "reference_count": 29,
+  "references_with_identifiers": 29,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2-nutrients-11-01210",
+      "tag": "sec",
+      "heading": "2. Methods and Materials",
+      "sha256": "a56b67e258e0673e6478d558a60177a5bc6be2a6ca44fd72ec70d0cd9d31fc39",
+      "characters": 12434
+    },
+    {
+      "id": "sec2dot13-nutrients-11-01210",
+      "tag": "sec",
+      "heading": "2.13. Statistical Analysis",
+      "sha256": "a1e298e99bf28e414a05ef68cdf78529ef2956bc282b65f5368c790a881b71d9",
+      "characters": 1020
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "ISRCTN13389832"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B01-032"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6627921/fullTextXML",
+    "retrieved_at": "2026-11-29T17:50:26.110913+00:00",
+    "sha256": "9acffef59d319a12a32b5abc955e32109356daa1e7bea48f7bf899be05eaebfb"
+  },
+  "status": "parsed_exact_pmcid"
+}

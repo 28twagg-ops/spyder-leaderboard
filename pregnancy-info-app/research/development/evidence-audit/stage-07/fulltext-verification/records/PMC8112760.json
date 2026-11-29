@@ -1,0 +1,57 @@
+{
+  "pmcid": "PMC8112760",
+  "reference_count": 57,
+  "references_with_identifiers": 46,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Mathile Institute for the Advancement of Human Nutrition",
+    "Micronutrient Initiative",
+    "Nestle Foundation"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "abs3",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "7a25ad84ee241ded395717f4d4889c49db40fefa8629003254a175485957d830",
+      "characters": 530
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "7798f2b625334584e663b6175587735982a013eed592e89bd89bea3a0c7c157d",
+      "characters": 99
+    },
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "a639c31a1a73413453fd310c9b3e8bfa2c95e514a2539436fc0b821059713698",
+      "characters": 8583
+    },
+    {
+      "id": "sec2-5",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "12619b83187edba5e0dacde790cc11b3acc552026d4a5c3826397c76fe2a4ff7",
+      "characters": 1539
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT01665378"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "I1-B02-021"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8112760/fullTextXML",
+    "retrieved_at": "2026-11-29T17:57:18.951370+00:00",
+    "sha256": "a9fc0094a45245ad2f3d30dc9272b4c03f220d0c4de05579f0b2411fc00432a1"
+  },
+  "status": "parsed_exact_pmcid"
+}

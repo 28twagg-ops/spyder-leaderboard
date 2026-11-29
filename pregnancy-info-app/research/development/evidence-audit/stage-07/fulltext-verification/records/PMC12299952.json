@@ -1,0 +1,60 @@
+{
+  "pmcid": "PMC12299952",
+  "reference_count": 36,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec3",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "9b96626f5b992b4b1662becffc6a284e7e94de633a1c9139c090b987ae385080",
+      "characters": 786
+    },
+    {
+      "id": "sec6",
+      "tag": "sec",
+      "heading": "Trial Registration",
+      "sha256": "867308362c5294863691a36b5d27f0cf49bf3f4a58a6474070ddbf59546b7406",
+      "characters": 98
+    },
+    {
+      "id": "sec9",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "77b35d74ba894456798f6dcaa4a2b36700c882768e901fb892647e66d8f78b2e",
+      "characters": 22950
+    },
+    {
+      "id": "sec26",
+      "tag": "sec",
+      "heading": "Descriptive Statistics for Sample Characteristics",
+      "sha256": "666dbfebbc0f4ef850011b9c6a7029371b955b2751f2839e95a5e458284f04c0",
+      "characters": 539
+    },
+    {
+      "id": "sec27",
+      "tag": "sec",
+      "heading": "Inferential Statistical Analysis",
+      "sha256": "701f00d1c30f5a92fdb87aa443289d541af6047c17bdf902c43d797008ab9070",
+      "characters": 1838
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT05859126"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "P4-11"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12299952/fullTextXML",
+    "retrieved_at": "2026-11-29T17:06:22.603311+00:00",
+    "sha256": "da82daf060a3170c34ede1cd111b9ff18c6d594bdb17f990c41460e16374577b"
+  },
+  "status": "parsed_exact_pmcid"
+}

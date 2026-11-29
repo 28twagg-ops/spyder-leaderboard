@@ -1,0 +1,16 @@
+{
+  "pmcid": "PMC11521561",
+  "record_ids": [
+    "TH2-088"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11521561/fullTextXML",
+    "retrieved_at": "2026-11-29T16:59:45.543443+00:00",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  "status": "unavailable_or_identity_not_confirmed",
+  "error": "TimeoutError: The read operation timed out",
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false
+}

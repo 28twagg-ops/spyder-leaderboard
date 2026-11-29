@@ -1,0 +1,53 @@
+{
+  "pmcid": "PMC9848211",
+  "reference_count": 50,
+  "references_with_identifiers": 48,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods:",
+      "sha256": "64fc50446a6922e37ffaa98681623a018f612159f7a724962f0e8724649b1e76",
+      "characters": 794
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "METHODS",
+      "sha256": "112c41e2e181e1f86d1140a4b621af9c1ec86aaf63ac802b6c7f76ce77dbd3ed",
+      "characters": 7050
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Statistical Analysis",
+      "sha256": "4e4dc9a14f163104b93084e5f72518b053fad7ecbbc2c581069e062d1618b124",
+      "characters": 1778
+    },
+    {
+      "id": null,
+      "tag": "fn",
+      "heading": "",
+      "sha256": "ebefd4baa45b0dd1d06dc6cb38979c25c25af2d3499590976616a4b55a3c8cd2",
+      "characters": 429
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT01922791"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "H005"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9848211/fullTextXML",
+    "retrieved_at": "2026-11-29T18:05:38.236324+00:00",
+    "sha256": "843a85df108c12a528df75c52565948f29ef7b4e863ba965fbff89257290460b"
+  },
+  "status": "parsed_exact_pmcid"
+}

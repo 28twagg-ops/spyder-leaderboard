@@ -1,0 +1,67 @@
+{
+  "pmcid": "PMC6215771",
+  "reference_count": 25,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "77825e3453ced8d592692feeb5a6ecae96f96c553b0e3989cdcc004315817190",
+      "characters": 1172
+    },
+    {
+      "id": "sec5",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "a83d8c8f4ff435b2363d70bcd6751252b47502a90924a5aa3af6a8233e313428",
+      "characters": 117
+    },
+    {
+      "id": "cesec20",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "f0cda1ce8e111d7caecbc77165a9eb085dce612839b58effe7b3eb294cef7de1",
+      "characters": 9823
+    },
+    {
+      "id": "cesec40",
+      "tag": "sec",
+      "heading": "Randomisation and masking",
+      "sha256": "13750d2dd215c74d571c283bc608d774ddd12c946789071d7b0f4f5bc011573f",
+      "characters": 645
+    },
+    {
+      "id": "cesec70",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "a439c9b767782ff0f8e16667001071de776552b8a1f776af21cc08d1cede689c",
+      "characters": 2737
+    },
+    {
+      "id": "cesec80",
+      "tag": "sec",
+      "heading": "Role of the funding source",
+      "sha256": "8e4ea7b8d97cd8beb66b88a16bb4bf624506a619e4e35cd01ce2f07b6a17e25a",
+      "characters": 302
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT01777022"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "CS5-027"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6215771/fullTextXML",
+    "retrieved_at": "2026-11-29T17:47:27.047068+00:00",
+    "sha256": "2547d2fbfb4c6a1d14aa09fa9fab5db62addf7c9f9370378d37b3736b6b7bd00"
+  },
+  "status": "parsed_exact_pmcid"
+}

@@ -1,0 +1,44 @@
+{
+  "pmcid": "PMC12838471",
+  "reference_count": 57,
+  "references_with_identifiers": 48,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "67c2bfc0f5e705a9f3b8492c4dbfd0e4567ac7f81181925cc68f84c00d10b22f",
+      "characters": 5828
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Strengths and limitations of this review",
+      "sha256": "dcd7088b9290bfce4435acce6e4e1b4d5ae12ef9a9ab9f583e085e7a4aff64de",
+      "characters": 2184
+    },
+    {
+      "id": null,
+      "tag": "fn",
+      "heading": "",
+      "sha256": "5ea55dbf5612bde5cd40b24bf202b12fb03e6ddf526d1571d3582006df3f53fe",
+      "characters": 442
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "CS5-041"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12838471/fullTextXML",
+    "retrieved_at": "2026-11-29T17:12:48.783931+00:00",
+    "sha256": "9d256da4e895ca385584d81fd48860c18957d6ef81e23f0c55ade20a11b57408"
+  },
+  "status": "parsed_exact_pmcid"
+}

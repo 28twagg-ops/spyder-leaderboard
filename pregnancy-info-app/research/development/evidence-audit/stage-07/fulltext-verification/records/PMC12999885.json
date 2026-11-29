@@ -1,0 +1,72 @@
+{
+  "pmcid": "PMC12999885",
+  "reference_count": 69,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "f7750e21ce6871596e699e786f1d9d54394f7c100a18fbd94eb085c6936f4bff",
+      "characters": 700
+    },
+    {
+      "id": "Sec1",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "658d0c23cd1eb0f4f69bbbaefffce392f10f84855e7aaf352f3057409636885f",
+      "characters": 4664
+    },
+    {
+      "id": "Sec7",
+      "tag": "sec",
+      "heading": "Risk of Bias Assessment",
+      "sha256": "45f35879975b55dccae2c5ea1241ebad0904e3a039dc4789f8f80b287978329b",
+      "characters": 730
+    },
+    {
+      "id": "Sec12",
+      "tag": "sec",
+      "heading": "Risk of Bias",
+      "sha256": "fb12ddb68ee8b080007b161407604736407a80aa3b0c10e90f44529eccffa833",
+      "characters": 641
+    },
+    {
+      "id": "Sec18",
+      "tag": "sec",
+      "heading": "Strengths and Limitations",
+      "sha256": "ff78822b133495b31449fde9554b43db6d1e2dded049623a5300d46fd68ac468",
+      "characters": 1402
+    },
+    {
+      "id": "notes2",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "4a9bc8b1b5a69ad4e7e0d548ebe9383eeec296e5e9a5f6d969997ee38dacaa2b",
+      "characters": 214
+    },
+    {
+      "id": "FPar4",
+      "tag": "sec",
+      "heading": "Conflict of interest",
+      "sha256": "d404afa3202184f4d011dac04482ec1f61413d4c8155ec35894f916b9abc0045",
+      "characters": 65
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "DR002"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12999885/fullTextXML",
+    "retrieved_at": "2026-11-29T17:14:49.736367+00:00",
+    "sha256": "1087943c86a149eec241586c4432cdbbdacf3eabd34414187e7206ae1c8dc20a"
+  },
+  "status": "parsed_exact_pmcid"
+}

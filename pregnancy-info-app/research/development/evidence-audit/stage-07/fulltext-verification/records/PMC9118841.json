@@ -1,0 +1,104 @@
+{
+  "pmcid": "PMC9118841",
+  "reference_count": 43,
+  "references_with_identifiers": 39,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Center for Clinical Research Dalarna",
+    "Region Dalarna",
+    "Region Research Council of Uppsala-Örebro",
+    "Uppsala University"
+  ],
+  "structured_award_ids": [
+    "CKFUU-897311",
+    "CKFUU-961469",
+    "RFR-930114"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "2e68e1a39b42d3861e5a1d552d835cc78a09cbce33e4e10d0d509ac6e29d7813",
+      "characters": 1210
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "b1387d29444f9c0b366ca204e4965b29a39941cc48a54c9b4c233a58c675a7ce",
+      "characters": 141
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "10969eb33dde05b6f9b98a8f84a6a9eacfe75ae4d4d22e9121b15dce00d66a96",
+      "characters": 74
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "9e289e3e4f0fea44cfd106873809e738e6f6502d8354ca6760167b9b0f3c9662",
+      "characters": 14
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "6509aa7262fa551c9d611377084a3ceefb43a8d5520d49d80c29ba72ca2bcad8",
+      "characters": 52
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "8e8dddd30c002ff374f29106e8270dd04c4c1b1e9d560af3a65947d5ea975b7c",
+      "characters": 70
+    },
+    {
+      "id": "Sec3",
+      "tag": "sec",
+      "heading": "Methods/design",
+      "sha256": "89ce3f1d418c7bcdad45b8d187bcef9bebc1ba77843b3066c5f871a234956c93",
+      "characters": 19526
+    },
+    {
+      "id": "Sec15",
+      "tag": "sec",
+      "heading": "Allocation/randomization",
+      "sha256": "7a7e91ff28f4c17ed86c1482c3296876336aa3e45d2ae3330e714d51fedfffbf",
+      "characters": 346
+    },
+    {
+      "id": "Sec16",
+      "tag": "sec",
+      "heading": "Blinding",
+      "sha256": "66126349bd308dd7211598f8417cd71c45ca9dcf1583cdd3c0610300031b55c2",
+      "characters": 314
+    },
+    {
+      "id": "Sec19",
+      "tag": "sec",
+      "heading": "Statistical methods",
+      "sha256": "d790c44f2e5db7f48aa30d5f0659eb8ae49b4a9f647cf68eba1fcbd4f41be313",
+      "characters": 823
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT04082689"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "P2-18"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9118841/fullTextXML",
+    "retrieved_at": "2026-11-29T18:02:19.995959+00:00",
+    "sha256": "9a7241992d5bc32321f49121a4cc2c89c84246b230ca2debef743a3f2cc382fe"
+  },
+  "status": "parsed_exact_pmcid"
+}

@@ -1,0 +1,52 @@
+{
+  "pmcid": "PMC9930154",
+  "reference_count": 44,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec8",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "f7ec7a6a82766754dee8a71f0faba9aaf50a507106fcd2d0f8ba4f8c09d20a50",
+      "characters": 6639
+    },
+    {
+      "id": "sec13",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "124b71918ff657cdfa31178aa5dbe0e1bdfd757b4bd41bdbb9217703b273d2da",
+      "characters": 522
+    },
+    {
+      "id": "sec18",
+      "tag": "sec",
+      "heading": "Risk of bias assessment of clinical trials and systematic reviews",
+      "sha256": "f3ae4419fb1777bff49a450d87444cc86efb473a21050ce417462de8f1cf14a2",
+      "characters": 1883
+    },
+    {
+      "id": "sec20",
+      "tag": "sec",
+      "heading": "Strengths and limitations of this study",
+      "sha256": "ea71ffc1a41fa4c6a98b8875c55c138bab4a5ddfbbb6addc68700cb8c08e41dd",
+      "characters": 3188
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "P1-05",
+    "P2-08"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9930154/fullTextXML",
+    "retrieved_at": "2026-11-29T18:05:55.121973+00:00",
+    "sha256": "0cb65699dc4614c3eaf2e0169180a4777e998e48bf6ddad7c8c344c7c0732402"
+  },
+  "status": "parsed_exact_pmcid"
+}

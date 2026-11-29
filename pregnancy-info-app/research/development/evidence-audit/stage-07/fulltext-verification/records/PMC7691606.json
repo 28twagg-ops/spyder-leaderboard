@@ -1,0 +1,58 @@
+{
+  "pmcid": "PMC7691606",
+  "reference_count": 45,
+  "references_with_identifiers": 43,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "29335fc39b15bac8bb6ec2fe074bd2f6d833aef2fd3bf27fb93be805ff679e9e",
+      "characters": 315
+    },
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "5c34f07358aa65b92d02c8b0001f4044ccb5c94dfec55a2f2d4aa63b6eb4532d",
+      "characters": 3813
+    },
+    {
+      "id": "sec2.4",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "9a0497208db3457625ecf14858689e29c50ed6afaf454c820925ddaef356117e",
+      "characters": 693
+    },
+    {
+      "id": "sec6",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "f4293d9b456fd28e514a7b202f04d0474a6e50f9d9e8b219b570a5606c27748f",
+      "characters": 79
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Declaration of competing interest",
+      "sha256": "e2cd7381f76e427fe8e6bb9376dfc5375c00ff417e66d8608bac0cfabd1f8117",
+      "characters": 98
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "CS5-029"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7691606/fullTextXML",
+    "retrieved_at": "2026-11-29T17:54:47.077468+00:00",
+    "sha256": "466fda7c7f93b2bc167d0c340f8bae8be81ecac94406325e1d5efd79a19042ba"
+  },
+  "status": "parsed_exact_pmcid"
+}

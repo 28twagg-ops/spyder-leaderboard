@@ -1,0 +1,89 @@
+{
+  "pmcid": "PMC6033215",
+  "reference_count": 80,
+  "references_with_identifiers": 55,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "McGill University (CA)",
+    "The National Council of Science and Technology of Mexico",
+    "The Quebec Population Health Research Network"
+  ],
+  "structured_award_ids": [
+    "FRQ-S fund 246806",
+    "PDCPN-2013-214858",
+    "T244294C0G"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "35a84d3d83316ade25ebb68c0cd293bdb8d00da606f8e6fdbe47893c857f5479",
+      "characters": 1162
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "a17698d71f4c117f13ed6a5c162ab990adafb2ba8d235f77f79b65544e65f622",
+      "characters": 82
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "faed3cf6a73da7480169aadf6f454deff76f1ef5e98471f0186696efce527cd7",
+      "characters": 74
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "54bdcb46ae6fbfb285891a2b25bddd2c11ed6189f969901db81cd5f8bd67ac8a",
+      "characters": 48
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "ea45bd2334bc8eb46733e42a4107c306ab526896c1a3997ba45c6ed474489328",
+      "characters": 78
+    },
+    {
+      "id": "Sec5",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "7eefccc264f91500497297b0bc9132eb5b14d42f7beace096ee3684e0647b488",
+      "characters": 30112
+    },
+    {
+      "id": "FPar1",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "088e6ba1c769cc667781fdcbc71e206a3e436c53397ba1f1136a0ca0071836d0",
+      "characters": 466
+    },
+    {
+      "id": "FPar3",
+      "tag": "sec",
+      "heading": "Competing interests",
+      "sha256": "30cd63b78282a682b30ef1ba0dc482eff3d6d45ee5eca5f8f3cb1d124bf6e7bc",
+      "characters": 78
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "ISRCTN12397283"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "TH2-087"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6033215/fullTextXML",
+    "retrieved_at": "2026-11-29T17:46:06.796210+00:00",
+    "sha256": "7b2d79d60fa220cd90d07589e2c675266e9fd9743038239a0b15f8783d3ab1af"
+  },
+  "status": "parsed_exact_pmcid"
+}

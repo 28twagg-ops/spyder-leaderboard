@@ -1,0 +1,99 @@
+{
+  "pmcid": "PMC5123375",
+  "reference_count": 74,
+  "references_with_identifiers": 64,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Counties Manukau Health",
+    "Gravida National Centre for Growth and Development,",
+    "Lottery Health Research",
+    "RANZCOG Mercia Barnes Trust",
+    "University of Auckland Faculty Development Research Fund and Reinvestment Fund",
+    "http://dx.doi.org/10.13039/501100001515 Cure Kids"
+  ],
+  "structured_award_ids": [
+    "353084",
+    "3556"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods and design",
+      "sha256": "f85b1cda6de0ee9216d3c2b7a56353ce36fb93baede194736c6a119bb9a0e56f",
+      "characters": 1349
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "584a717a4d1e125fc3c0bc17fb0d2d8ff4db8447f562fa9561d79a5fb13a6f61",
+      "characters": 185
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "136050ab0ac5be115022a6e9b884e8be41117eea785c9c7f36854528c17edee9",
+      "characters": 268
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods and design",
+      "sha256": "07ee59c4bff16ea2fa7baed4af86decb48ef03092fad92915a94eaa22d88e344",
+      "characters": 23944
+    },
+    {
+      "id": "Sec6",
+      "tag": "sec",
+      "heading": "Randomisation",
+      "sha256": "0dbbd82d57f5e8bddc71806319981d7e9dbc19914a5aab3f45ff65b8f86247f3",
+      "characters": 674
+    },
+    {
+      "id": "Sec18",
+      "tag": "sec",
+      "heading": "Allocation concealment and blinding",
+      "sha256": "1f2a9f4254d64b93a393c2997a7e5f7da4d7fcc4097bf4552fe3091783771a29",
+      "characters": 838
+    },
+    {
+      "id": "Sec30",
+      "tag": "sec",
+      "heading": "Statistical analysis plan",
+      "sha256": "7dbf261cd08b2d29d913c8015cb04cb002dc9f9c60bcd2e6e0715ae443430cac",
+      "characters": 2375
+    },
+    {
+      "id": "FPar1",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "a16082a27e7c1401cb74b78782038d418f559788354c0286ef76478225db9f39",
+      "characters": 433
+    },
+    {
+      "id": "FPar4",
+      "tag": "sec",
+      "heading": "Competing interests",
+      "sha256": "30cd63b78282a682b30ef1ba0dc482eff3d6d45ee5eca5f8f3cb1d124bf6e7bc",
+      "characters": 78
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "ACTRN12615000400561"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "H031",
+    "R015"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5123375/fullTextXML",
+    "retrieved_at": "2026-11-29T17:39:38.145977+00:00",
+    "sha256": "dda4aafd2b0f24eeccfe71d418286c84c5f1b5859c62447ec2e7dee9bbce2201"
+  },
+  "status": "parsed_exact_pmcid"
+}

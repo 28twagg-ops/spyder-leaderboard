@@ -1,0 +1,44 @@
+{
+  "pmcid": "PMC7202698",
+  "reference_count": 59,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "32ad753e02e0772d6bf039533841e977df7ca4ff49f59aea716e515a15b3bbd1",
+      "characters": 556
+    },
+    {
+      "id": "s3",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "8083196bb7d252f3c3a84667b9d28f2af1cfbbf8b31ea51a8c33ae07baa8a20f",
+      "characters": 8989
+    },
+    {
+      "id": "s5-2",
+      "tag": "sec",
+      "heading": "Strengths, limitations and challenges",
+      "sha256": "3e8b2524ebab8561e09fda6666be938f0d5458b07955c8923f7e3d126a3492e8",
+      "characters": 4345
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "CS5-026"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7202698/fullTextXML",
+    "retrieved_at": "2026-11-29T17:53:04.651027+00:00",
+    "sha256": "877e7eb94b59faa4d1e031d87f33860d23a6c51a6f229b33aa22244b30d0f003"
+  },
+  "status": "parsed_exact_pmcid"
+}

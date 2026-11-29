@@ -1,0 +1,44 @@
+{
+  "pmcid": "PMC11984416",
+  "reference_count": 43,
+  "references_with_identifiers": 0,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "S2",
+      "tag": "sec",
+      "heading": "2 Methods",
+      "sha256": "31a55b405bd48d7ec142887351f9e524199d9acb84d219750ed2bb3b6bda7110",
+      "characters": 653
+    },
+    {
+      "id": "funding-statement1",
+      "tag": "sec",
+      "heading": "Funding Statement",
+      "sha256": "e0822760204c05b86c81767a193b1c4a32a28f19e3509def34db75a2af6e3da8",
+      "characters": 339
+    },
+    {
+      "id": "S7",
+      "tag": "sec",
+      "heading": "Conflict of interest",
+      "sha256": "4f41514a8a9fc09b9243bbee1b23ff222f35a3ad219b736242cbea4493c57b2b",
+      "characters": 364
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
+  "record_ids": [
+    "S104"
+  ],
+  "provenance": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11984416/fullTextXML",
+    "retrieved_at": "2026-11-29T17:03:14.490832+00:00",
+    "sha256": "7cf8d5e9846466f84cccd1440a04cf94821d1640b9a79366dd44979c3d83af75"
+  },
+  "status": "parsed_exact_pmcid"
+}
