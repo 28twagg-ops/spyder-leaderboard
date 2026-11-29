@@ -17,7 +17,7 @@
     "unique_ids": 1437,
     "collision_keys": 136,
     "collision_ids": 154,
-    "hold_entries": 18,
+    "hold_entries": 22,
     "exceptions": [],
     "full_external_appraisals": 2,
     "partial_external_audit_records": 1432,
@@ -96,7 +96,9 @@
     "downstream_review_leads_batch_61": 8,
     "downstream_dependency_leads_batch_66": 10,
     "bulk_archive_extracted_records": 1437,
-    "bulk_archive_retrieval_groups": 1356
+    "bulk_archive_retrieval_groups": 1356,
+    "retraction_notices_rechecked_batch_79": 6,
+    "pooled_dependency_confirmed_batch_80": 1
   },
   "manifest": [
     {
@@ -11754,7 +11756,10 @@
       "cohort_family_candidates": [
         "Fertility retraction chain"
       ],
-      "audit_batch": "40"
+      "audit_batch": "40",
+      "retraction_notice_recheck_batch": "79",
+      "retraction_status": "retracted",
+      "integrity_use": "exclude original effects from synthesis and recommendations; provenance only"
     },
     {
       "id": "DR024",
@@ -11789,7 +11794,10 @@
       ],
       "audit_batch": "44",
       "integrity_flag": "retracted per PubMed; exclude from evidence synthesis",
-      "audit_exclusion": true
+      "audit_exclusion": true,
+      "retraction_notice_recheck_batch": "79",
+      "retraction_status": "retracted",
+      "integrity_use": "exclude original effects from synthesis and recommendations; provenance only"
     },
     {
       "id": "DR025",
@@ -11822,7 +11830,10 @@
       "cohort_family_candidates": [
         "Fertility retraction chain"
       ],
-      "audit_batch": "44"
+      "audit_batch": "44",
+      "retraction_notice_recheck_batch": "79",
+      "retraction_status": "retracted",
+      "integrity_use": "exclude original effects from synthesis and recommendations; provenance only"
     },
     {
       "id": "DR026",
@@ -22639,7 +22650,11 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "21"
+      "audit_batch": "21",
+      "retraction_notice_recheck_batch": "79",
+      "retraction_status": "retracted",
+      "integrity_use": "exclude original effects from synthesis and recommendations; provenance only",
+      "hold": "retracted publication; exclude quantitative and recommendation use"
     },
     {
       "id": "I1-B03-005",
@@ -22656,7 +22671,11 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "21"
+      "audit_batch": "21",
+      "retraction_notice_recheck_batch": "79",
+      "retraction_status": "retracted",
+      "integrity_use": "exclude original effects from synthesis and recommendations; provenance only",
+      "hold": "retracted publication; exclude quantitative and recommendation use"
     },
     {
       "id": "I1-B03-006",
@@ -30004,7 +30023,10 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "09"
+      "audit_batch": "09",
+      "retraction_dependency_batch": "80",
+      "retraction_dependency_confirmed": "CS5-023 contributed eight participants; primary and secondary pooled estimates include this trial",
+      "hold": "retracted trial pooled dependency; hold affected estimates and recommendations pending sensitivity analysis and clinical review"
     },
     {
       "id": "CS5-023",
@@ -30021,7 +30043,11 @@
       "disposition_batch": "03",
       "identity_group": null,
       "cohort_family_candidates": [],
-      "audit_batch": "09"
+      "audit_batch": "09",
+      "retraction_notice_recheck_batch": "79",
+      "retraction_status": "retracted",
+      "integrity_use": "exclude original effects from synthesis and recommendations; provenance only",
+      "hold": "retracted publication; exclude quantitative and recommendation use"
     },
     {
       "id": "CS5-024",
@@ -33344,6 +33370,22 @@
         "publish": false,
         "automation_allowed": false
       }
+    },
+    {
+      "id": "CS5-023",
+      "hold": "retracted publication; exclude quantitative and recommendation use"
+    },
+    {
+      "id": "I1-B03-004",
+      "hold": "retracted publication; exclude quantitative and recommendation use"
+    },
+    {
+      "id": "I1-B03-005",
+      "hold": "retracted publication; exclude quantitative and recommendation use"
+    },
+    {
+      "id": "CS5-022",
+      "hold": "retracted trial pooled dependency; hold affected estimates and recommendations pending sensitivity analysis and clinical review"
     }
   ],
   "completed_batches": [
@@ -33805,6 +33847,18 @@
       "scope": "External PubMed pilot: 20 targeted records, 11 usable results, nine retrieval failures; funding and commercial disclosure checks where available.",
       "commit": "7798697d47cc59195eff978f26d03d4646e4b86b",
       "file": "BATCH_78_EXTERNAL_RETRIEVAL_PILOT.json"
+    },
+    {
+      "batch": "79",
+      "scope": "Six indexed original publications with retraction notices rechecked; preserve exclusions.",
+      "commit": "3a585c0897a0d9927d9d1cdbe84d83fc8beb2e97",
+      "file": "BATCH_79_RETRACTION_NOTICE_VERIFICATION.json"
+    },
+    {
+      "batch": "80",
+      "scope": "Verified pooled inclusion of retracted Cetingoz trial in 2016 progesterone review; affected estimates held.",
+      "commit": "0fbaa3e39f868394562f563b3fd03a357b7da869",
+      "file": "BATCH_80_PROGESTERONE_POOLED_DEPENDENCY.json"
     }
   ],
   "next_batches": {
