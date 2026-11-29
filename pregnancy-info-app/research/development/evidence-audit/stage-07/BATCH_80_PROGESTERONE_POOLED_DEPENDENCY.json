@@ -1,0 +1,27 @@
+{
+  "batch": "80",
+  "date": "2026-11-29",
+  "records": [
+    {
+      "id": "CS5-022",
+      "pmid": "27444208",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5053235/",
+      "dependent_record": "CS5-023",
+      "dependent_pmid": "20091317",
+      "retraction_notice": "https://pubmed.ncbi.nlm.nih.gov/39046470/",
+      "finding": "Verified actual pooled inclusion, not merely citation. Table 1 lists the 2011 Cetingoz trial as reference 50, contributing eight short-cervix singleton participants. Table 2 explicitly includes reference 50 in the primary pooled outcome and every listed secondary outcome. Figure 3 is the primary forest plot. Therefore the pooled estimates depend on a subsequently retracted publication.",
+      "disposition": "Hold all affected quantitative estimates, charts and recommendation use until retraction-excluded sensitivity analysis and independent clinical review; do not infer that the intervention is ineffective or unsafe solely from this dependency.",
+      "full_appraisal": false,
+      "clinical_review": false,
+      "publish": false,
+      "automation_allowed": false
+    }
+  ],
+  "related_external_lead": {
+    "pmid": "29157866",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5987201/",
+    "finding": "2018 individual-participant meta-analysis Table 1 likewise includes eight Cetingoz participants, reference 71. Not linked to a matching indexed inventory record in the automated screen; check archive aliases before assigning a record ID. Do not treat as independent replication of the 2016 review."
+  },
+  "new_full_appraisals": 0,
+  "limitations": "One downstream dependency resolved. No reanalysis of pooled data or full appraisal. Existing ledger holds preserved."
+}
