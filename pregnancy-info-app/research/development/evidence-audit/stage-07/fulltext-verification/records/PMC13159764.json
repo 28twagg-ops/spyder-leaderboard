@@ -1,16 +1,85 @@
 {
   "pmcid": "PMC13159764",
+  "reference_count": 21,
+  "references_with_identifiers": 21,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Research and Development Fund of Peking University People’s Hospital"
+  ],
+  "structured_award_ids": [
+    "RDN2022‐12",
+    "RDN2024‐22"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": "apa70478-sec-0002",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "98e6275c51dc87b334e06e1788b19027e12b46db3258c0e8ff629ae48075ccf8",
+      "characters": 408
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "124ff0177b5959bf0dd79c518229f048ce25f3b8611304d0e7999b7fc72e92b5",
+      "characters": 90
+    },
+    {
+      "id": "apa70478-sec-0013",
+      "tag": "sec",
+      "heading": "Statistical Analysis",
+      "sha256": "e00c8b749f7ae68fe9757cf896bbbf4fcdd275c011065511bcf71207b99cdc3a",
+      "characters": 723
+    },
+    {
+      "id": "apa70478-sec-0019",
+      "tag": "sec",
+      "heading": "Strengths and Limitations",
+      "sha256": "2b24319c1016551c4a6f0aafb90ed8009aa04974958e24ff94fd8b6c0542596d",
+      "characters": 1269
+    },
+    {
+      "id": "apa70478-sec-0022",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "a449007525bd6df03d8ca160bff303cc73fbf3e0cf9d8b9b3d6bd4ee06fece34",
+      "characters": 117
+    },
+    {
+      "id": "apa70478-sec-0023",
+      "tag": "sec",
+      "heading": "Conflicts of Interest",
+      "sha256": "f956df4ac14700146c90265921a96782a3576c624a6785c73c582cc5e70251d9",
+      "characters": 67
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B02-033"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13159764/fullTextXML",
-    "retrieved_at": "2026-11-29T17:17:59.256758+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13159764&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:57:22.518638+00:00",
+    "sha256": "3f2155bfa156fc4116d6fc250d2eee03c1d680af6b4b873b6a1113157f584951"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13159764/fullTextXML",
+      "retrieved_at": "2026-11-29T17:17:59.256758+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13159764&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:57:22.518638+00:00",
+      "sha256": "3f2155bfa156fc4116d6fc250d2eee03c1d680af6b4b873b6a1113157f584951",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

@@ -1,16 +1,111 @@
 {
   "pmcid": "PMC6505450",
+  "reference_count": 53,
+  "references_with_identifiers": 47,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Dutch Ministry of Health, Welfare and Sports",
+    "Graduate School of Medical Sciences"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "dez033s5",
+      "tag": "sec",
+      "heading": "PARTICIPANTS/MATERIALS, SETTING, METHODS",
+      "sha256": "5cf0b43817015eef121643eddc01e59f58bb4d869600270cbdc534139f1c13f7",
+      "characters": 674
+    },
+    {
+      "id": "dez033s7",
+      "tag": "sec",
+      "heading": "LIMITATIONS, REASONS FOR CAUTION",
+      "sha256": "0caff2d3aac3aa62562a8aa6c16c7c38dac6c03f3f50e9ddb110877fd9029958",
+      "characters": 342
+    },
+    {
+      "id": "dez033s9",
+      "tag": "sec",
+      "heading": "STUDY FUNDING/COMPETING INTEREST(S)",
+      "sha256": "f998b3edca4f21676b643cf12dadccad419354e434992f0a3f52396ef6c27f3e",
+      "characters": 269
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "6d12b6762d95d4222809de6aef4e33ce4982ee99afa5aee48f6d4f2c72ce3428",
+      "characters": 80
+    },
+    {
+      "id": "dez033s12",
+      "tag": "sec",
+      "heading": "Materials and Methods",
+      "sha256": "4a78bd559479895b446ab2b391268d38506b8fcc14a077e07906e4cf79f2d33e",
+      "characters": 6475
+    },
+    {
+      "id": "dez033s16",
+      "tag": "sec",
+      "heading": "Methodological quality",
+      "sha256": "22706e233368fc669324930cdc86fc14c9b17bd988af65efa2a0338818a5caff",
+      "characters": 906
+    },
+    {
+      "id": "dez033s21",
+      "tag": "sec",
+      "heading": "Risk of bias of included studies",
+      "sha256": "7273cb1830899770b0ff3829093b97991720e3002d6a967ae2214243b47f4c87",
+      "characters": 1851
+    },
+    {
+      "id": "dez033s29",
+      "tag": "sec",
+      "heading": "Strengths and limitations",
+      "sha256": "e452e46b6c95ffb23cf4e0a9362ad5d6f1e082b6b63943b2d28cfc94078edb25",
+      "characters": 7756
+    },
+    {
+      "id": "dez033s34",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "7fcd38ce6053d492503c15a557d34a529b52aabc5ee8c381c4caf2e897d2371f",
+      "characters": 307
+    },
+    {
+      "id": "dez033s35",
+      "tag": "sec",
+      "heading": "Conflict of interest",
+      "sha256": "896864ef7e41ea3a37583b423f447d494551841d6045a089ad1540bd534fca78",
+      "characters": 64
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "P6-46"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6505450/fullTextXML",
-    "retrieved_at": "2026-11-29T17:49:33.322507+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6505450&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:06:48.802423+00:00",
+    "sha256": "3452049800f510b73d4b43be288ee125849c9264781778bae461b5782adc713d"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6505450/fullTextXML",
+      "retrieved_at": "2026-11-29T17:49:33.322507+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6505450&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:06:48.802423+00:00",
+      "sha256": "3452049800f510b73d4b43be288ee125849c9264781778bae461b5782adc713d",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

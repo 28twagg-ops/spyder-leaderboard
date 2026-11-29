@@ -1,16 +1,59 @@
 {
   "pmcid": "PMC9690511",
+  "reference_count": 112,
+  "references_with_identifiers": 79,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "386f722201a7a0af2913958232ed192d0cea76e38ee25aadd8112d2db2d17240",
+      "characters": 33
+    },
+    {
+      "id": "sec2-healthcare-10-02327",
+      "tag": "sec",
+      "heading": "2. Materials and Methods",
+      "sha256": "5717d4509bc468a484b26d0fa140532d091b7e99722790d83e217dc30aa98e1c",
+      "characters": 5856
+    },
+    {
+      "id": "sec2dot6-healthcare-10-02327",
+      "tag": "sec",
+      "heading": "2.6. Statistical Analysis",
+      "sha256": "73f49a839067879a1570190e58033c33d36537c0090f7a1c363dc6982de0beb8",
+      "characters": 1515
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "TH2-007"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9690511/fullTextXML",
-    "retrieved_at": "2026-11-29T18:04:49.779410+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9690511&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:12:58.888316+00:00",
+    "sha256": "677c76b72704af07d1b74bb6d79f51aaff5c37d8c537fb4108f91c0308dd39ef"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9690511/fullTextXML",
+      "retrieved_at": "2026-11-29T18:04:49.779410+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9690511&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:12:58.888316+00:00",
+      "sha256": "677c76b72704af07d1b74bb6d79f51aaff5c37d8c537fb4108f91c0308dd39ef",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

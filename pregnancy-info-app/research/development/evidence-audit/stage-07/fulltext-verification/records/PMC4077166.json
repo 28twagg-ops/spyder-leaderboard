@@ -1,16 +1,59 @@
 {
   "pmcid": "PMC4077166",
+  "reference_count": 59,
+  "references_with_identifiers": 36,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "S3",
+      "tag": "sec",
+      "heading": "Data and Methods",
+      "sha256": "a9693055def3383068edd3d7f362c48b6c7c8147979569e94c961d656e817ec3",
+      "characters": 15522
+    },
+    {
+      "id": "S6",
+      "tag": "sec",
+      "heading": "Statistical Modeling Strategy",
+      "sha256": "e6950c22d2136bedd5784689aec3700d84dfa4712953ea3623f86735d714dd74",
+      "characters": 8930
+    },
+    {
+      "id": "S9",
+      "tag": "sec",
+      "heading": "Study Limitations",
+      "sha256": "8a189d6faaefe82995420d88200029b34e081ad5732e665b1d7fa5a2788ba699",
+      "characters": 3978
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "P2-04"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4077166/fullTextXML",
-    "retrieved_at": "2026-11-29T17:34:03.979116+00:00",
-    "error": "HTTPError: HTTP Error 500: "
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4077166&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:02:28.593276+00:00",
+    "sha256": "570270dd31c4a27fa4f01721840e4aff84ddae0865301b2c867456df79014fc5"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "HTTPError: HTTP Error 500: ",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4077166/fullTextXML",
+      "retrieved_at": "2026-11-29T17:34:03.979116+00:00",
+      "error": "HTTPError: HTTP Error 500: ",
+      "parse_error": "HTTPError: HTTP Error 500: "
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4077166&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:02:28.593276+00:00",
+      "sha256": "570270dd31c4a27fa4f01721840e4aff84ddae0865301b2c867456df79014fc5",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

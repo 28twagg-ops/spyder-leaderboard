@@ -5,11 +5,33 @@
   ],
   "provenance": {
     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4908443/fullTextXML",
-    "retrieved_at": "2026-11-29T17:37:30.066458+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "retrieved_at": "2026-11-29T22:02:58.902509+00:00",
+    "error": "HTTPError: HTTP Error 500: "
   },
   "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
+  "error": "HTTPError: HTTP Error 500: ",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4908443/fullTextXML",
+      "retrieved_at": "2026-11-29T17:37:30.066458+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4908443&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:02:52.204552+00:00",
+      "sha256": "c36cc803cebeeedd347a4b56eee8ee2cabd2e528ffd6955b4a7028b371a0421c",
+      "provider": "ncbi",
+      "parse_error": "front matter only, no full text body"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4908443/fullTextXML",
+      "retrieved_at": "2026-11-29T22:02:58.902509+00:00",
+      "error": "HTTPError: HTTP Error 500: ",
+      "provider": "europe",
+      "parse_error": "HTTPError: HTTP Error 500: "
+    }
+  ],
   "clinical_review": false,
   "full_appraisal": false,
   "publish": false

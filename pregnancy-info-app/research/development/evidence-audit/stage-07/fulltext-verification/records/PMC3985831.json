@@ -5,11 +5,33 @@
   ],
   "provenance": {
     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3985831/fullTextXML",
-    "retrieved_at": "2026-11-29T17:33:21.573238+00:00",
+    "retrieved_at": "2026-11-29T22:02:26.171764+00:00",
     "error": "HTTPError: HTTP Error 500: "
   },
   "status": "unavailable_or_identity_not_confirmed",
   "error": "HTTPError: HTTP Error 500: ",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3985831/fullTextXML",
+      "retrieved_at": "2026-11-29T17:33:21.573238+00:00",
+      "error": "HTTPError: HTTP Error 500: ",
+      "parse_error": "HTTPError: HTTP Error 500: "
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3985831&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:02:14.791927+00:00",
+      "sha256": "97cea2e57cc61c740353a628769ab3d814d2585336228772cd466b8099e221c3",
+      "provider": "ncbi",
+      "parse_error": "front matter only, no full text body"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3985831/fullTextXML",
+      "retrieved_at": "2026-11-29T22:02:26.171764+00:00",
+      "error": "HTTPError: HTTP Error 500: ",
+      "provider": "europe",
+      "parse_error": "HTTPError: HTTP Error 500: "
+    }
+  ],
   "clinical_review": false,
   "full_appraisal": false,
   "publish": false

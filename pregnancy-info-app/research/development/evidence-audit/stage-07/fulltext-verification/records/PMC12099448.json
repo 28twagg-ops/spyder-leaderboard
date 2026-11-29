@@ -1,16 +1,94 @@
 {
   "pmcid": "PMC12099448",
+  "reference_count": 61,
+  "references_with_identifiers": 45,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "c27d8b86ef9895b24a8a9d91416d0700a9b853977b58287a4ffd2557bb8dca72",
+      "characters": 333
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "c02b7555ea19cf3a9f9aee6f1ed61902d0a03e329837da559666f4d03f9381fe",
+      "characters": 113
+    },
+    {
+      "id": "s2",
+      "tag": "sec",
+      "heading": "Material and methods",
+      "sha256": "79033bceee7ae1e321eb8fa80514f3c1356746e67071d72c2cb5d24446e4c5c9",
+      "characters": 9166
+    },
+    {
+      "id": "s2-4",
+      "tag": "sec",
+      "heading": "Sample size determination and sampling method",
+      "sha256": "033c360eb11dee99a6b4eb2e1efe5dfc1391eae5ff6094e1346ba9bafa3dd0b9",
+      "characters": 1139
+    },
+    {
+      "id": "s2-9",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "ec9595c2e4cb831eac1db94e6ae2ef85bfd39b614290c13b07b945a7d566f4b6",
+      "characters": 488
+    },
+    {
+      "id": "s3-5",
+      "tag": "sec",
+      "heading": "Method of preparation and administration",
+      "sha256": "8c3dd59a508a9997b2ba7b8a4308ba3e1097bf482b7ac46418b4e737928983ec",
+      "characters": 2035
+    },
+    {
+      "id": "s3-7",
+      "tag": "sec",
+      "heading": "Disclosure, satisfaction, and side effects of herbal medicine use in pregnancy",
+      "sha256": "67c50444a2e3139643d03a3d8ac28cd492b4404e95c4ad2520619181edd71345",
+      "characters": 504
+    },
+    {
+      "id": "s10",
+      "tag": "sec",
+      "heading": "Conflict of interest",
+      "sha256": "8e01777856f4ba64689519786d2cdedf2b9ce249d6db339e48ccba14ca29efed",
+      "characters": 193
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "TH2-006"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12099448/fullTextXML",
-    "retrieved_at": "2026-11-29T17:04:19.105986+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12099448&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:54:31.769460+00:00",
+    "sha256": "a344674bda4ff04bd7707a39acda9650fd2fd91b50517f1e4fc064d54f491f45"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12099448/fullTextXML",
+      "retrieved_at": "2026-11-29T17:04:19.105986+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12099448&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:54:31.769460+00:00",
+      "sha256": "a344674bda4ff04bd7707a39acda9650fd2fd91b50517f1e4fc064d54f491f45",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

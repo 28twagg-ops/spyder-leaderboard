@@ -1,16 +1,73 @@
 {
   "pmcid": "PMC7941775",
+  "reference_count": 64,
+  "references_with_identifiers": 59,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods:",
+      "sha256": "3a49dbb4d0c19a986dd7eadb39a91f5d27f5e069239541a2ca43f719490d18c4",
+      "characters": 281
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "b534477e1db6dc809cb6180a93b5c0cb2cd17d47fa4dcbcc949a8cb367a4b1f7",
+      "characters": 8947
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Risk of bias in individual studies",
+      "sha256": "8286151a20fb70eb629b2241b592deec1a78a69ba9d4a624ecb82379ed1a5e64",
+      "characters": 612
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Conflict of interest statement",
+      "sha256": "35ec5d3a2d3a4a50294e575b39071faccff9c7d316e6453323588be79a9f7af4",
+      "characters": 644
+    },
+    {
+      "id": null,
+      "tag": "fn",
+      "heading": "",
+      "sha256": "677be95dc8afc5641a0d1a0a84134d8137517ca8a69ba22663c12630b44b75b9",
+      "characters": 27
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "P6-12"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7941775/fullTextXML",
-    "retrieved_at": "2026-11-29T17:55:27.354461+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7941775&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:09:39.923039+00:00",
+    "sha256": "30d6bb89236ab4c6677a3b6edccfdab1e2ead7d10cc8b155d5f855ef59aa5ed7"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7941775/fullTextXML",
+      "retrieved_at": "2026-11-29T17:55:27.354461+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7941775&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:09:39.923039+00:00",
+      "sha256": "30d6bb89236ab4c6677a3b6edccfdab1e2ead7d10cc8b155d5f855ef59aa5ed7",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

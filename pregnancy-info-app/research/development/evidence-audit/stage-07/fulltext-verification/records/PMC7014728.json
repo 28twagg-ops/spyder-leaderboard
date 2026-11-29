@@ -1,16 +1,77 @@
 {
   "pmcid": "PMC7014728",
+  "reference_count": 29,
+  "references_with_identifiers": 20,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Child Health Foundation"
+  ],
+  "structured_award_ids": [
+    "n/a"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "c125ec97576ed4ad2bae87fb6d528d31c6a3c7bada081f25e2fd2316956f2c3e",
+      "characters": 349
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "9570cff3ee560840baa65e47fd5b2a0d9dced5a5e06dfef78e93c7b1958a8d1f",
+      "characters": 27
+    },
+    {
+      "id": "Sec3",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "0f8713bcc142a9a5db0ccc1fdd44c0285a8c9d39f42ab67855e5a05915f33e5c",
+      "characters": 8018
+    },
+    {
+      "id": "Sec7",
+      "tag": "sec",
+      "heading": "Data collection methods",
+      "sha256": "f289a8cde0a7fb5d896238f3208f6c5edce30c243f02b35c9450449613c9c453",
+      "characters": 3372
+    },
+    {
+      "id": "Sec29",
+      "tag": "sec",
+      "heading": "Study limitations and caveats",
+      "sha256": "69f1f852c1666c1c62f6ed69f224c6f152d339f7031e900027cc771329e8eb1a",
+      "characters": 1814
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "TH2-008"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7014728/fullTextXML",
-    "retrieved_at": "2026-11-29T17:51:58.830538+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7014728&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:08:03.732082+00:00",
+    "sha256": "7785de3bee8d46b4c0e914b83e4780f1bf4070a4a19296b7ad08325da8d9eec3"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7014728/fullTextXML",
+      "retrieved_at": "2026-11-29T17:51:58.830538+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7014728&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:08:03.732082+00:00",
+      "sha256": "7785de3bee8d46b4c0e914b83e4780f1bf4070a4a19296b7ad08325da8d9eec3",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

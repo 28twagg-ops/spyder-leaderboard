@@ -1,16 +1,85 @@
 {
   "pmcid": "PMC5406617",
+  "reference_count": 26,
+  "references_with_identifiers": 23,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Medicines and Healthcare products Regulatory Agency",
+    "Scotland A Research Ethics Committee"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "7d4461524877dda9a2d9942967a67efdb3181b0373f2e36a044a6b83ba89edc3",
+      "characters": 1393
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "a57b5db1136e4a52e6c4e25abfe8231dddbf91691353b9bbb73acd677ec9a9c8",
+      "characters": 328
+    },
+    {
+      "id": "cesec20",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "63cb662af5f6df4806050c07f1154199caffa2fd016f769347b0136f69fa495f",
+      "characters": 10842
+    },
+    {
+      "id": "cesec40",
+      "tag": "sec",
+      "heading": "Randomisation and masking",
+      "sha256": "53176da08f5f0d9a734ea48588ba9fb68dc545fc375ce0cf4328072762a827f5",
+      "characters": 1308
+    },
+    {
+      "id": "cesec70",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "95dc5a148468b768a4783c362f8a98320f8becbd144442fa592bbd707df41750",
+      "characters": 2328
+    },
+    {
+      "id": "cesec80",
+      "tag": "sec",
+      "heading": "Role of the funding source",
+      "sha256": "91db82a03b3fea59a6b0b7637dcc60931d85d0d99ededc6111619d06b7319128",
+      "characters": 352
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "ISRCTN14568373"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "CS5-007"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5406617/fullTextXML",
-    "retrieved_at": "2026-11-29T17:41:21.808594+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5406617&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:03:26.936209+00:00",
+    "sha256": "4749f123604c3fb70336dba86bc0d1772b7ceb9b5bf44bba9f8e5c15303b65ae"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5406617/fullTextXML",
+      "retrieved_at": "2026-11-29T17:41:21.808594+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5406617&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:03:26.936209+00:00",
+      "sha256": "4749f123604c3fb70336dba86bc0d1772b7ceb9b5bf44bba9f8e5c15303b65ae",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

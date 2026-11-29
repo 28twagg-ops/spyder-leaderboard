@@ -1,16 +1,91 @@
 {
   "pmcid": "PMC11380436",
+  "reference_count": 50,
+  "references_with_identifiers": 44,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Department of Gastrointestinal, Colorectal and Anal Surgery",
+    "Department of Plastic and reconstructive Microsurgery",
+    "School of Nursing"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "eed0ca6378fd2e542b3d6092a877ac9b7abd416c42b467ff945eac2069f751ed",
+      "characters": 385
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "69d5fbfb3f287e55b20c13bbee9f72f4142efe8e75959b6c66b2b97c20c5811d",
+      "characters": 53
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "a07e2e60393da7dcb335f60b879fe0fe07f70e5466a6a7d366f8d02ac3b424f5",
+      "characters": 17
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "0891828f6fd4df5eb1b261bcc92b73fed08aa8e8785f260cceb511fafc7743e1",
+      "characters": 53
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "5fd015102edbc9c06c531d2c8f3bc70c6d5407b1a469d5ca048979320892f566",
+      "characters": 59
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "b25d7f01dfe549434ab1a1a2d55e61ec8cb2e25d7896c5b77ea4ebb6c28cac3a",
+      "characters": 3774
+    },
+    {
+      "id": "Sec11",
+      "tag": "sec",
+      "heading": "Risk of bias assessment",
+      "sha256": "7e5e59f84d5b72287d3fb55a145ca1f88ba7b1f0ab4f31029d127c3bc97f8b36",
+      "characters": 1071
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "S183"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11380436/fullTextXML",
-    "retrieved_at": "2026-11-29T16:58:18.290574+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11380436&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:53:18.612230+00:00",
+    "sha256": "81521d52178dfb01a8e6ebf0ffe9d426af022ea6d3219eca3d233ef88b6b3c52"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11380436/fullTextXML",
+      "retrieved_at": "2026-11-29T16:58:18.290574+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11380436&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:53:18.612230+00:00",
+      "sha256": "81521d52178dfb01a8e6ebf0ffe9d426af022ea6d3219eca3d233ef88b6b3c52",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

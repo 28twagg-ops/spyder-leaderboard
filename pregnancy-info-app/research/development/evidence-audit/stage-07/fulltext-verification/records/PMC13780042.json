@@ -1,16 +1,98 @@
 {
   "pmcid": "PMC13780042",
+  "reference_count": 34,
+  "references_with_identifiers": 33,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "China-Japan Friendship Hospital’s Project"
+  ],
+  "structured_award_ids": [
+    "2019-2-HL-3"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "e9c87683522ce14992cbb46ae2cf8b11724c8632c7c4caf8edd668c1e5619474",
+      "characters": 393
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "a10396721deddf1057554c5ae4bd5ab0bbc2aed035f833792ac26bd895a5057c",
+      "characters": 169
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "d5192ffe8f9d2c7710916fff928a922df6f1cd2fbff17edc7477a26a8d1f714a",
+      "characters": 62
+    },
+    {
+      "id": "Sec5",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "6b6ffc63061d473e9d9f9aee3bb7f5656e3e003e330a9172d2305558b8154f8f",
+      "characters": 7719
+    },
+    {
+      "id": "Sec9",
+      "tag": "sec",
+      "heading": "Randomization and allocation",
+      "sha256": "6c6956c62279b6a8ff9af058c81714d7d8b280261423e0a871fe63fad14d20f7",
+      "characters": 948
+    },
+    {
+      "id": "Sec12",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "2ee7efcee179b34ae2017e83b20db4ffeb2c143d0c22e48dfee56e2714ed17a9",
+      "characters": 1534
+    },
+    {
+      "id": "Sec21",
+      "tag": "sec",
+      "heading": "Limitations",
+      "sha256": "2428345a49fd6160084d021855c8b3ac1647cab9cfda5e1d69e553e7f4796b14",
+      "characters": 1011
+    },
+    {
+      "id": "FPar4",
+      "tag": "sec",
+      "heading": "Competing interests",
+      "sha256": "13079032e104034409c32971cd48831f02da6ef91c16002d3596ef3c34629dab",
+      "characters": 63
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B05-006"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13780042/fullTextXML",
-    "retrieved_at": "2026-11-29T17:25:31.142468+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13780042&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:59:21.614385+00:00",
+    "sha256": "b6b66a80093f61b0a3bb95a337a7fcd86ac8c3f54c9ec2ffdb478cc34a3c40c7"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13780042/fullTextXML",
+      "retrieved_at": "2026-11-29T17:25:31.142468+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13780042&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:59:21.614385+00:00",
+      "sha256": "b6b66a80093f61b0a3bb95a337a7fcd86ac8c3f54c9ec2ffdb478cc34a3c40c7",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

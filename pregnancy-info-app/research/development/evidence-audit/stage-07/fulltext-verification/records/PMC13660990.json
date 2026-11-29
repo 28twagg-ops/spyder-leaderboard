@@ -1,17 +1,87 @@
 {
   "pmcid": "PMC13660990",
+  "reference_count": 36,
+  "references_with_identifiers": 33,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "http://dx.doi.org/10.13039/100000071 National Institute of Child Health and Human Development"
+  ],
+  "structured_award_ids": [
+    "R01HD083292"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec002",
+      "tag": "sec",
+      "heading": "Methods and findings",
+      "sha256": "791246901bf9cff05bb7dbbe97b8fe9686e6288876076a4aa4e1e3823ac7757a",
+      "characters": 2306
+    },
+    {
+      "id": "sec004",
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "0de7fed5e482d9d2436279f8bbaa7a3133e561fbe85b6efc2b7cbe2610d3d64f",
+      "characters": 208
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "797154a767ffe39b450307bb4f5166a25aeac7273f95a82c921dd9881da35fb6",
+      "characters": 296
+    },
+    {
+      "id": "sec009",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "90dab7ab810214f7333bfa098e4837d4b8385879ff661ae506490721d1ca0527",
+      "characters": 11482
+    },
+    {
+      "id": "sec013",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "0162d24e921bc921ec98a96469f33118c9643a32cc218ef7c0e0e0d39719b2c8",
+      "characters": 6092
+    },
+    {
+      "id": "sec014",
+      "tag": "sec",
+      "heading": "Use of AI disclosure",
+      "sha256": "87cfd2ed59c4584b38c5e751d02a60aa67fc05601438480b501d31435afbbd6d",
+      "characters": 501
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT02626299"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "GE001",
     "P5-16"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13660990/fullTextXML",
-    "retrieved_at": "2026-11-29T17:24:22.673797+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13660990&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:58:49.001585+00:00",
+    "sha256": "2ed97ede174b01db74b519a60cee8abce0e39b61c551304840f32cb21cf435c4"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13660990/fullTextXML",
+      "retrieved_at": "2026-11-29T17:24:22.673797+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13660990&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:58:49.001585+00:00",
+      "sha256": "2ed97ede174b01db74b519a60cee8abce0e39b61c551304840f32cb21cf435c4",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

@@ -1,16 +1,87 @@
 {
   "pmcid": "PMC11835737",
+  "reference_count": 93,
+  "references_with_identifiers": 84,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "European Union's Horizon Framework Programme under Grant Agreement No 101057843",
+    "https://doi.org/10.13039/100000066 U.S. Department of Health & Human Services | NIH | National Institute of Environmental Health Sciences (NIEHS)",
+    "https://doi.org/10.13039/100004440 Wellcome Trust (Wellcome)"
+  ],
+  "structured_award_ids": [
+    "227204/Z/23/Z",
+    "U54TW012083"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "f6b33b4ec45293c2302df5f9f676fbd42129157293e08563bd00ddc27224642e",
+      "characters": 209
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "8a429a4e467868530fa7d72671c04f70bbf694da02a8ddfbed0f58d217b94659",
+      "characters": 292
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "19be511393892d810a8a3e38dd6f88ec0e77645562160fac25b00dc0ef4a3dc4",
+      "characters": 79
+    },
+    {
+      "id": "Sec10",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "a8bcca88253575107c1ce7b4195cbf27968c299902d79a093ff2c1c43e73f842",
+      "characters": 6176
+    },
+    {
+      "id": "Sec14",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "c23c7bdb1b6d49e70e38a98e18ad51aa74376a1a1a2b5389e6e3e01566d973d3",
+      "characters": 2067
+    },
+    {
+      "id": "Sec17",
+      "tag": "sec",
+      "heading": "Online content",
+      "sha256": "f64c4c0fab8e4ea2b69b6206965a3bc3d0d71dd82a5b963f6c12f307d3a2694b",
+      "characters": 333
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "P6-41"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11835737/fullTextXML",
-    "retrieved_at": "2026-11-29T17:02:35.506463+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11835737&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:54:25.951855+00:00",
+    "sha256": "8b51011020f2a74304053bfdff2a4d4b714743a5c63223967eeefc65d2dd972d"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11835737/fullTextXML",
+      "retrieved_at": "2026-11-29T17:02:35.506463+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11835737&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:54:25.951855+00:00",
+      "sha256": "8b51011020f2a74304053bfdff2a4d4b714743a5c63223967eeefc65d2dd972d",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

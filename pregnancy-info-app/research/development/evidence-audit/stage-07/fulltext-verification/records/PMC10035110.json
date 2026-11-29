@@ -1,16 +1,52 @@
 {
   "pmcid": "PMC10035110",
+  "reference_count": 26,
+  "references_with_identifiers": 16,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "29481774ebb957f67737ae1c65af169ec607138cf3f000290f8e97fb37a146b4",
+      "characters": 364
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "c00de62a72f39b991eb2973d50ea080e5bbbcda9757e739e5f723f091cc87c30",
+      "characters": 4358
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "TH2-002"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10035110/fullTextXML",
-    "retrieved_at": "2026-11-29T16:47:37.998927+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10035110&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:49:34.851077+00:00",
+    "sha256": "6a9d3f4e7bb255dca54ffb941f4a599d0e9642ce1d8cc34ef51d223d546ecd64"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10035110/fullTextXML",
+      "retrieved_at": "2026-11-29T16:47:37.998927+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10035110&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:49:34.851077+00:00",
+      "sha256": "6a9d3f4e7bb255dca54ffb941f4a599d0e9642ce1d8cc34ef51d223d546ecd64",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

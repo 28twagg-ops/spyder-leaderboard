@@ -1,16 +1,52 @@
 {
   "pmcid": "PMC6697540",
+  "reference_count": 36,
+  "references_with_identifiers": 36,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "S9",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "d47641d1b9ff97685e6a9b65752276ae5c7a67aeb81148b15a22edc4e9362c2d",
+      "characters": 25095
+    },
+    {
+      "id": "S23",
+      "tag": "sec",
+      "heading": "Statistics",
+      "sha256": "a033feed96bf01b540451a8277203d759b20977c7330ff155b44fc63dbe75bfd",
+      "characters": 1196
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "PED-PLACENTA"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6697540/fullTextXML",
-    "retrieved_at": "2026-11-29T17:50:51.777713+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6697540&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:07:35.605793+00:00",
+    "sha256": "130ea232ce7d324177f332d879fc21cc15fed7dc72911669c75955fb8b83cfb5"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6697540/fullTextXML",
+      "retrieved_at": "2026-11-29T17:50:51.777713+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6697540&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:07:35.605793+00:00",
+      "sha256": "130ea232ce7d324177f332d879fc21cc15fed7dc72911669c75955fb8b83cfb5",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

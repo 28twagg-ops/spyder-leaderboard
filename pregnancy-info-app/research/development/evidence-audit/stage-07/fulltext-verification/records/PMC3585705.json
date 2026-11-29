@@ -1,16 +1,87 @@
 {
   "pmcid": "PMC3585705",
+  "reference_count": 39,
+  "references_with_identifiers": 35,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods/design",
+      "sha256": "ed989859223d11d51f871aa633cc167b388a430545364391987c560f59f66819",
+      "characters": 900
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods/design",
+      "sha256": "6b9254d797475581791fa9826a90646d7ed239634184e84d2c78febf8631b827",
+      "characters": 14194
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Randomization procedure",
+      "sha256": "d04f20aac596bd3916ae03dac9a3fbe693db9c248ce8548e2e5ac08f3a639a76",
+      "characters": 240
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Allocation concealment and blinding",
+      "sha256": "4fa8baaff9207c6ab864215d7a910794cada67107c86424a2caec6302a99a63d",
+      "characters": 232
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Analysis methods",
+      "sha256": "8590a4b666a64cdbd0e8930127a24fb7e22c69b2836691cacd5c86ad724b6135",
+      "characters": 645
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Anticipated limitations",
+      "sha256": "27e518cc7301f52ed57e99b928cc7f7c026c4cf3efb42c8bb9fce63b3a035848",
+      "characters": 1533
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Competing interests",
+      "sha256": "1f178fa6175fbdebdad14e7ad9c4ea9d9e6d2fb6f0e49262ba437878b51380fa",
+      "characters": 142
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "H001"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3585705/fullTextXML",
-    "retrieved_at": "2026-11-29T17:31:14.959157+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3585705&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:01:28.672183+00:00",
+    "sha256": "c9a76446055534894b452a697bb229de00bf179a4c5e9ef3a96a079a5897626d"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3585705/fullTextXML",
+      "retrieved_at": "2026-11-29T17:31:14.959157+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3585705&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:01:28.672183+00:00",
+      "sha256": "c9a76446055534894b452a697bb229de00bf179a4c5e9ef3a96a079a5897626d",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

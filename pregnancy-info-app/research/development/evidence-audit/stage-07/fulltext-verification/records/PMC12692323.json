@@ -1,16 +1,72 @@
 {
   "pmcid": "PMC12692323",
+  "reference_count": 53,
+  "references_with_identifiers": 48,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Princess Nourah bint Abdulrahman University"
+  ],
+  "structured_award_ids": [
+    "PNURSP2025R785"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "82f35527bb2bc8397752410a9069a561254c318ce553bec384224bb90e531f39",
+      "characters": 254
+    },
+    {
+      "id": "sec2-healthcare-13-03103",
+      "tag": "sec",
+      "heading": "2. Materials and Methods",
+      "sha256": "89e111105ac1ccc96e0a3a6a9949a84020fccf5b93324a8e4ec94fb3bacddbb4",
+      "characters": 13517
+    },
+    {
+      "id": "sec2dot3-healthcare-13-03103",
+      "tag": "sec",
+      "heading": "2.3. Randomization Procedure",
+      "sha256": "06f06b2b003ed36f6c29f8b447cc8ed8053d4b07785cd5cefb47ad028f77c0ed",
+      "characters": 937
+    },
+    {
+      "id": "sec2dot7-healthcare-13-03103",
+      "tag": "sec",
+      "heading": "2.7. Data Collection and Statistical Analysis",
+      "sha256": "074d50b6046864792f73b5600f2cc3d5d07b8104d3b1d9dead071dd66d1b6d4c",
+      "characters": 3130
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT07001046"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "DR011"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12692323/fullTextXML",
-    "retrieved_at": "2026-11-29T17:10:44.967087+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12692323&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:56:22.083855+00:00",
+    "sha256": "fa0b48ee3ad15ea9512382ecff10010416e29062c5a6f82d5e2a937f5af904a5"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12692323/fullTextXML",
+      "retrieved_at": "2026-11-29T17:10:44.967087+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12692323&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:56:22.083855+00:00",
+      "sha256": "fa0b48ee3ad15ea9512382ecff10010416e29062c5a6f82d5e2a937f5af904a5",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

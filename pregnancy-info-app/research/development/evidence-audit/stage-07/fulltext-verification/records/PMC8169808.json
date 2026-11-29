@@ -1,16 +1,71 @@
 {
   "pmcid": "PMC8169808",
+  "reference_count": 44,
+  "references_with_identifiers": 41,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Bill & Melinda Gates Foundation 10.13039/100000865",
+    "University of California, Davis 10.13039/100007707"
+  ],
+  "structured_award_ids": [
+    "OPP49817"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": "abs3",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "c73b0ee32f1530854845248800e397b08a5f11d78d69edfb7b1c45ccecde2271",
+      "characters": 465
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "1111effb7ba02e64519f63292912f88fc85f8abe74a3f8fd5b66830d162fda7c",
+      "characters": 110
+    },
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "82ed8497b8ee10ed1ab92002d303f4eb01f0810a68db312d2da200ce96e7bbbe",
+      "characters": 11955
+    },
+    {
+      "id": "sec2-4",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "32cc015cee16ef7340c801e608bc655fff45844d55e8e470c69ab3711079cb18",
+      "characters": 4718
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B01-077"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8169808/fullTextXML",
-    "retrieved_at": "2026-11-29T17:58:11.593951+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8169808&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:10:48.085051+00:00",
+    "sha256": "169b6d78f7b7fa800db25c58124f83153f1217532a8e878fb809717cacec40fb"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8169808/fullTextXML",
+      "retrieved_at": "2026-11-29T17:58:11.593951+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8169808&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:10:48.085051+00:00",
+      "sha256": "169b6d78f7b7fa800db25c58124f83153f1217532a8e878fb809717cacec40fb",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

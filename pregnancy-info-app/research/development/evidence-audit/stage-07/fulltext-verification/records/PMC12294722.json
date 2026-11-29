@@ -1,16 +1,73 @@
 {
   "pmcid": "PMC12294722",
+  "reference_count": 44,
+  "references_with_identifiers": 38,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "1cd68a91ab9ded6c245656872d678c6f107f0e3fb9fb10ec2113e74127ff6e08",
+      "characters": 43
+    },
+    {
+      "id": "sec2-foods-14-02487",
+      "tag": "sec",
+      "heading": "2. Materials and Methods",
+      "sha256": "7897b5bdb4292223bd9787ce10d57a06ab5573a4e44a70178ed14a98ea34e01b",
+      "characters": 4569
+    },
+    {
+      "id": "sec2dot5-foods-14-02487",
+      "tag": "sec",
+      "heading": "2.5. Risk of Bias",
+      "sha256": "f3d7b4c948068d7a819935b2a50ea3266d02e7f7cf345932133f48e4fe8bff67",
+      "characters": 658
+    },
+    {
+      "id": "sec3dot4-foods-14-02487",
+      "tag": "sec",
+      "heading": "3.4. Risk of Bias Results",
+      "sha256": "f60017ade904cc60768f47a23790f581c0ac1d4feba881706cc918c497a6fdf3",
+      "characters": 1957
+    },
+    {
+      "id": "sec7-foods-14-02487",
+      "tag": "sec",
+      "heading": "7. Limitations",
+      "sha256": "7026f791591a77bef7298e6ac6446a81d68556e4e078633aa93abda0b32f6d99",
+      "characters": 1299
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "P7-25"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12294722/fullTextXML",
-    "retrieved_at": "2026-11-29T17:06:09.912669+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12294722&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:55:03.509932+00:00",
+    "sha256": "df6165a484189ba57166af8c01958df4b79a5a87460d7da04919cab696a305fa"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12294722/fullTextXML",
+      "retrieved_at": "2026-11-29T17:06:09.912669+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12294722&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:55:03.509932+00:00",
+      "sha256": "df6165a484189ba57166af8c01958df4b79a5a87460d7da04919cab696a305fa",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

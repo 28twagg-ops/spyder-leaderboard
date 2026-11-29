@@ -1,17 +1,80 @@
 {
   "pmcid": "PMC12013572",
+  "reference_count": 135,
+  "references_with_identifiers": 123,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Alberta Innovates – Health Solutions Summer Studentship",
+    "Christenson Professorship in Active Healthy Living",
+    "Université du Québec à Trois-Rivières research chair in physical activity and maternal and neonatal health"
+  ],
+  "structured_award_ids": [
+    "none"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "26d18706e281bc94ae3fd6469f6b68074f66617af37d901dd9eca453677ce5a5",
+      "characters": 228
+    },
+    {
+      "id": "s2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "e3e62f2a71e82c1d262373170a5f14ecb2c568b90d8cfcb317051db422b58a16",
+      "characters": 16270
+    },
+    {
+      "id": "s2-13",
+      "tag": "sec",
+      "heading": "Evidence synthesis: statistical analysis and narrative synthesis",
+      "sha256": "34a139fc34375f1ae00c20d282f56aafcec97f51235ab1dcab3a28b4b3d68d57",
+      "characters": 4473
+    },
+    {
+      "id": "s4-1",
+      "tag": "sec",
+      "heading": "Strengths and limitations",
+      "sha256": "9cd57150323a441d28f84f0c932d77cf2008eacf70ddc45cab4c2eac0d799254",
+      "characters": 2647
+    },
+    {
+      "id": null,
+      "tag": "fn",
+      "heading": "",
+      "sha256": "fcbef657f684c39e80a8a511007a030b27db56aea477104f2a7d4df2431f5ac0",
+      "characters": 284
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "P3-11",
     "S032"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12013572/fullTextXML",
-    "retrieved_at": "2026-11-29T17:03:27.489444+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12013572&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:54:28.426255+00:00",
+    "sha256": "e51bcc6317433e1b1eaffadf27c4d076dd4d12bf8ec6865e9ab17692d2bbe826"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12013572/fullTextXML",
+      "retrieved_at": "2026-11-29T17:03:27.489444+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12013572&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:54:28.426255+00:00",
+      "sha256": "e51bcc6317433e1b1eaffadf27c4d076dd4d12bf8ec6865e9ab17692d2bbe826",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

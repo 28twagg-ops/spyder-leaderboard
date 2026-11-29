@@ -1,16 +1,114 @@
 {
   "pmcid": "PMC12766448",
+  "reference_count": 78,
+  "references_with_identifiers": 77,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Centre of Research Excellence Health in Preconception & Pregnancy",
+    "NHMRC 10.13039/501100000925"
+  ],
+  "structured_award_ids": [
+    "2009767",
+    "GNT1176437"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": "s3",
+      "tag": "sec",
+      "heading": "SEARCH METHODS",
+      "sha256": "ec5c584ee3e71cb93f96079411c294b67d3a1a49be819d5762d95382f1570aa5",
+      "characters": 915
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "8950a18242af2086a23e60d43bb505a6445802fb47831fd354eb40e891304bcb",
+      "characters": 112
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "e65af03a6bc89e5082f371f21603f0a18790af9db2068972472f9a2ee2e58872",
+      "characters": 11354
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Risk of bias and trustworthiness assessment",
+      "sha256": "3dcb6039b1cb99c36d52c9174760536b1e24622f19c1f9ff93d61aeacc24ad16",
+      "characters": 1485
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Synthesis methods",
+      "sha256": "1929bf3cbeb39e6fdfcb469efb0e60bbb4a9a30f5d08c22f372d7d70515efefc",
+      "characters": 1832
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Characteristics of included studies",
+      "sha256": "2bce8d7817080b548c8f22eafb56af1e21c1f830dd0eaec207972fb9eec17861",
+      "characters": 9633
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Risk of bias of included studies",
+      "sha256": "625cdcf68557d5737e79e70002943f48c0cb41fd629d430b597845b01a2c9a0b",
+      "characters": 616
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Strengths and limitations",
+      "sha256": "7dc707e920c7599585a1095e8f060973909c084e566a94280ba5e74369100778",
+      "characters": 2470
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "4ce550b37ab3a44f46d0666c03169a3ccab6abc2d82262209d29038c0caac8bf",
+      "characters": 324
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Conflict of interest",
+      "sha256": "2b9f58362b9f61650987545481685724ed278d72cf570663d90d97245a47b807",
+      "characters": 198
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "DR001"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12766448/fullTextXML",
-    "retrieved_at": "2026-11-29T17:11:47.176245+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12766448&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:56:23.801138+00:00",
+    "sha256": "cad1712f8d0683ed62dd9b0360c3da7c27f25f62a578c81ddebb467e17eee0d6"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12766448/fullTextXML",
+      "retrieved_at": "2026-11-29T17:11:47.176245+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12766448&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:56:23.801138+00:00",
+      "sha256": "cad1712f8d0683ed62dd9b0360c3da7c27f25f62a578c81ddebb467e17eee0d6",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

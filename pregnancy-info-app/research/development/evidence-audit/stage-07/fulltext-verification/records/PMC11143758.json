@@ -1,16 +1,79 @@
 {
   "pmcid": "PMC11143758",
+  "reference_count": 62,
+  "references_with_identifiers": 29,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Center of Intercultural Medical Studies",
+    "Consejo Nacional de Ciencia y Tecnología https://doi.org/10.13039/501100003141",
+    "Faculty of Medicine and Health Sciences of McGill University",
+    "Fonds de Recherche du Québec - Santé https://doi.org/10.13039/501100000156",
+    "Fundación CeiBA https://doi.org/10.13039/100017703",
+    "Institute of Aboriginal Peoples Health https://doi.org/10.13039/501100000025",
+    "The Quebec Population Health Research Network"
+  ],
+  "structured_award_ids": [
+    "201804HI9-406583-290461",
+    "IVASA1701",
+    "NA",
+    "PDCPN-2013-214858"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "3a3329d563dba197ae8f36f732ec9c23793c8091ac8009f1832a32e7850ba2b0",
+      "characters": 492
+    },
+    {
+      "id": "sec2-0272684X221120481",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "4bd06abe4b47e3b12f54cce034270c458e474a36e7a81a57ba6c568796fff6ad",
+      "characters": 8242
+    },
+    {
+      "id": "sec16-0272684X221120481",
+      "tag": "sec",
+      "heading": "Strengths and Limitations",
+      "sha256": "067f7846ecbdeddc892c44bc7267b2384db61911c9c79a50584c1b02cd0cf60c",
+      "characters": 2266
+    },
+    {
+      "id": null,
+      "tag": "fn",
+      "heading": "",
+      "sha256": "af11e6d0bc0d3c0ace6bea3d1c9aa859e0347f65120c9ef9e127d95c71564edf",
+      "characters": 785
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "TH2-079"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11143758/fullTextXML",
-    "retrieved_at": "2026-11-29T16:55:19.883582+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11143758&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:51:47.408000+00:00",
+    "sha256": "b2b8dca55ba084eb1a2195203b661efd03c04d27ad02442b69a951260655f31d"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11143758/fullTextXML",
+      "retrieved_at": "2026-11-29T16:55:19.883582+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11143758&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:51:47.408000+00:00",
+      "sha256": "b2b8dca55ba084eb1a2195203b661efd03c04d27ad02442b69a951260655f31d",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

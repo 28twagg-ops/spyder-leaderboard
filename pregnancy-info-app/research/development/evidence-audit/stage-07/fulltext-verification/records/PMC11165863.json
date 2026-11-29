@@ -1,16 +1,98 @@
 {
   "pmcid": "PMC11165863",
+  "reference_count": 61,
+  "references_with_identifiers": 54,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Swiss National Science Foundation"
+  ],
+  "structured_award_ids": [
+    "P500PS_202974"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "4d0c0bce6d067addb856eb29c0ecdc66f234fbe036a9f6c6064f387a83c7212c",
+      "characters": 686
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "34c750dcff5fb3182a505004284cadb3da3f0b0dcb3b331da62a0a7a89681903",
+      "characters": 62
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "f9d7181701d9c494c066ed14aad94d1cff8279dc88313706562ad779778077fb",
+      "characters": 4460
+    },
+    {
+      "id": "Sec5",
+      "tag": "sec",
+      "heading": "Risk of bias assessment",
+      "sha256": "33987b7e5b83ae88c12f3d571d1739f557cdf110a3047c93fad62d8cfe6c1953",
+      "characters": 603
+    },
+    {
+      "id": "Sec8",
+      "tag": "sec",
+      "heading": "Characteristics of included studies",
+      "sha256": "aa9332d4049701aec0406372d151a59bd792c2027f996486c14e8a32c1d18d15",
+      "characters": 1143
+    },
+    {
+      "id": "Sec9",
+      "tag": "sec",
+      "heading": "Description and design of included studies",
+      "sha256": "1b499b60eafd1c80ed2dfb3846404e79cf8698def01701b102693e21beadf01d",
+      "characters": 2445
+    },
+    {
+      "id": "Sec14",
+      "tag": "sec",
+      "heading": "Risk of bias",
+      "sha256": "e868461ed00d490a2aa784ec715e3957daa01ec54d8f00dc8c9bfadbf531e30f",
+      "characters": 766
+    },
+    {
+      "id": "Sec16",
+      "tag": "sec",
+      "heading": "Limitations",
+      "sha256": "6d91b1629bb400b6301e2538c46ed227f9dd7c66cbf21137a6abf84a01859403",
+      "characters": 3139
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "UX03"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11165863/fullTextXML",
-    "retrieved_at": "2026-11-29T16:55:33.000600+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11165863&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:51:48.180761+00:00",
+    "sha256": "3634f641c6d3ecfadda42140f73dcd480a525ff3c6e625956e712fd70b43a6c7"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11165863/fullTextXML",
+      "retrieved_at": "2026-11-29T16:55:33.000600+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11165863&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:51:48.180761+00:00",
+      "sha256": "3634f641c6d3ecfadda42140f73dcd480a525ff3c6e625956e712fd70b43a6c7",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

@@ -1,16 +1,66 @@
 {
   "pmcid": "PMC5305059",
+  "reference_count": 20,
+  "references_with_identifiers": 19,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec002",
+      "tag": "sec",
+      "heading": "Materials and methods",
+      "sha256": "e1c372e5e07da1d7b90257c94dbeb3f6304f55fbfd653f76fd81f6e651aa9972",
+      "characters": 249
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "29ab1c76e96dfea9116976ced8566b0e46f3fc32343a7f1cf9b77cb289605514",
+      "characters": 55
+    },
+    {
+      "id": "sec006",
+      "tag": "sec",
+      "heading": "Materials and methods",
+      "sha256": "3128b3017e16987ae6b7ab72c7e58db8b8d31f5df2ff9fe4debcb986892c5f45",
+      "characters": 3266
+    },
+    {
+      "id": "sec009",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "83408e21bd245f9caa0dcf0f5b59fb57edac02a6fef55174132470541c170d27",
+      "characters": 686
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "DR007"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5305059/fullTextXML",
-    "retrieved_at": "2026-11-29T17:40:04.466737+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5305059&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:03:14.170440+00:00",
+    "sha256": "29d5686a2cbc8a09a7ea71e194363d6fc1b27213671038b48888e4bdda895daf"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5305059/fullTextXML",
+      "retrieved_at": "2026-11-29T17:40:04.466737+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5305059&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:03:14.170440+00:00",
+      "sha256": "29d5686a2cbc8a09a7ea71e194363d6fc1b27213671038b48888e4bdda895daf",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

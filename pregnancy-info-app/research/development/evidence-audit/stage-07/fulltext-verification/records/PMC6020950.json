@@ -1,16 +1,75 @@
 {
   "pmcid": "PMC6020950",
+  "reference_count": 44,
+  "references_with_identifiers": 31,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Karitane Products Society",
+    "Meat & Livestock Australia",
+    "New Zealand Federation of Women’s Institutes",
+    "New Zealand Lottery Health Research",
+    "Perpetual Trustees",
+    "http://dx.doi.org/10.13039/100008247 University of Otago"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial registration number",
+      "sha256": "d1e0f773647eb0e38d87c6d79bb7fb998efec811d4bdcb0061c7a3013e06093c",
+      "characters": 59
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "b308ef6bdb6aef5cbd53d7cee25ac9f11040a13e9fe73269c1e31130d310de88",
+      "characters": 209
+    },
+    {
+      "id": "s2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "14eb8018a4a889810b2a8f0d3c4c4e5f0b0639ec52ddf38128484c2edeb7091b",
+      "characters": 10402
+    },
+    {
+      "id": "s2e",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "4389035ec96580b1edb5b7ece73d9f8bc3bc940c3b2b217bcda3aba92ce2e571",
+      "characters": 1595
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "ACTRN12612001133820"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B03-014"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6020950/fullTextXML",
-    "retrieved_at": "2026-11-29T17:45:46.957524+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6020950&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:05:06.969310+00:00",
+    "sha256": "c8937af23f6d38a5428df0f90725ca847beea483b9d62e3cd7b4563b557a985d"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6020950/fullTextXML",
+      "retrieved_at": "2026-11-29T17:45:46.957524+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6020950&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:05:06.969310+00:00",
+      "sha256": "c8937af23f6d38a5428df0f90725ca847beea483b9d62e3cd7b4563b557a985d",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

@@ -1,16 +1,91 @@
 {
   "pmcid": "PMC12016341",
+  "reference_count": 54,
+  "references_with_identifiers": 49,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Public Health Research Foundation"
+  ],
+  "structured_award_ids": [
+    "(grant ID number: 231009)"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Materials and methods",
+      "sha256": "ed75a2ce784f0afd87d26447bfb5c597438bf53450966f24fcd44009020e4cf0",
+      "characters": 612
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "3b993495eb0399f5e11cd32c542bfda079fd0984e62431bd4a7c42a8442998aa",
+      "characters": 251
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "69c53a111f9408798e933eac6338f94b579ee22c37f26621b40a3d811507b854",
+      "characters": 59
+    },
+    {
+      "id": "Sec5",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "7b6ef2688488fd2939a55718d049ddd7a867915e8447e5308d793d4d5827a378",
+      "characters": 20820
+    },
+    {
+      "id": "Sec8",
+      "tag": "sec",
+      "heading": "Sample size and sampling method",
+      "sha256": "cf2a5a4de6f2392c57e348daa84e57f8007287af1c1b3e054f736cd34fa8abd3",
+      "characters": 1375
+    },
+    {
+      "id": "Sec10",
+      "tag": "sec",
+      "heading": "Allocation, randomization, and blinding",
+      "sha256": "1bbdb3923e1e73f4c04afd64169f1094ef18a8c7d932a3adaa45c5fbfdc3a47d",
+      "characters": 1891
+    },
+    {
+      "id": "Sec33",
+      "tag": "sec",
+      "heading": "Strengths and limitations of the study",
+      "sha256": "d718579c697331cd4a859d85815f4cdc5f77bb0a0630c553cdd7ff0617f20981",
+      "characters": 2744
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B05-010"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12016341/fullTextXML",
-    "retrieved_at": "2026-11-29T17:03:40.312401+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12016341&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:54:29.243643+00:00",
+    "sha256": "623bfa1eb7de1c7fd96e3623268cdb182619b1aefd5a5d572a20f4072c923865"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12016341/fullTextXML",
+      "retrieved_at": "2026-11-29T17:03:40.312401+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12016341&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:54:29.243643+00:00",
+      "sha256": "623bfa1eb7de1c7fd96e3623268cdb182619b1aefd5a5d572a20f4072c923865",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

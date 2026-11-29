@@ -1,16 +1,66 @@
 {
   "pmcid": "PMC9710426",
+  "reference_count": 33,
+  "references_with_identifiers": 26,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "S2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "228c247aabf0e157118ca6b8bce282859f907ebacd73271959bc624607bfbd5b",
+      "characters": 775
+    },
+    {
+      "id": "S5",
+      "tag": "sec",
+      "heading": "METHODS",
+      "sha256": "c23cb23a3f2b6a4e7033a677e6e871bb8a9306f25dd8d1e96390563246e09638",
+      "characters": 8795
+    },
+    {
+      "id": "S8",
+      "tag": "sec",
+      "heading": "RANDOMIZATION",
+      "sha256": "dffc9bb1c1be6101cf167344ceb09b7f593aa8c2773b287d51d13e576b4862f8",
+      "characters": 1128
+    },
+    {
+      "id": "S11",
+      "tag": "sec",
+      "heading": "STATISTICAL ANALYSIS",
+      "sha256": "acd7efd770f70206f0f4fb0cb8363e6b87158c79de92dc667dce194676107477",
+      "characters": 2590
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "P6-39"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9710426/fullTextXML",
-    "retrieved_at": "2026-11-29T18:04:57.798499+00:00",
-    "error": "HTTPError: HTTP Error 500: "
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9710426&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:12:59.668899+00:00",
+    "sha256": "3e3439e41ea1e6e9d7efdf780d82825bdf2e4d690ebd64751aa364a22ea938b6"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "HTTPError: HTTP Error 500: ",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9710426/fullTextXML",
+      "retrieved_at": "2026-11-29T18:04:57.798499+00:00",
+      "error": "HTTPError: HTTP Error 500: ",
+      "parse_error": "HTTPError: HTTP Error 500: "
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9710426&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:12:59.668899+00:00",
+      "sha256": "3e3439e41ea1e6e9d7efdf780d82825bdf2e4d690ebd64751aa364a22ea938b6",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

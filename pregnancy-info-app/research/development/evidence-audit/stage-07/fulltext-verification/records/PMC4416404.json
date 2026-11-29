@@ -1,16 +1,66 @@
 {
   "pmcid": "PMC4416404",
+  "reference_count": 31,
+  "references_with_identifiers": 30,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "S2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "056abd296b128b2282f25df2565f6788aa7fe2c5673bcac5a0732396144dba10",
+      "characters": 678
+    },
+    {
+      "id": "S5",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "7d81f996a172cb1c4a1d2525a7ccd5fd6fc4042110ef11691aa4538f41d6da5a",
+      "characters": 7354
+    },
+    {
+      "id": "S10",
+      "tag": "sec",
+      "heading": "Statistical Analysis",
+      "sha256": "dda69d248784eaa8d32afb23acb46114b0f0e20941398c90be55a2e3f2b61922",
+      "characters": 1589
+    },
+    {
+      "id": "FN2",
+      "tag": "fn",
+      "heading": "",
+      "sha256": "502c5bfa1a5aa60a165149ba460a791669be03ba633404ec025a3e592221d7f6",
+      "characters": 182
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "PED-LEAP"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4416404/fullTextXML",
-    "retrieved_at": "2026-11-29T17:35:17.910848+00:00",
-    "error": "HTTPError: HTTP Error 500: "
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4416404&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:02:33.404030+00:00",
+    "sha256": "7e2eea12898da626395aa6bc3f5f2da3567b6b815c4a554d99e3c5c42d999b8a"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "HTTPError: HTTP Error 500: ",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4416404/fullTextXML",
+      "retrieved_at": "2026-11-29T17:35:17.910848+00:00",
+      "error": "HTTPError: HTTP Error 500: ",
+      "parse_error": "HTTPError: HTTP Error 500: "
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4416404&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:02:33.404030+00:00",
+      "sha256": "7e2eea12898da626395aa6bc3f5f2da3567b6b815c4a554d99e3c5c42d999b8a",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

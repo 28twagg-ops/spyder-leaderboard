@@ -1,16 +1,59 @@
 {
   "pmcid": "PMC1367841",
+  "reference_count": 19,
+  "references_with_identifiers": 17,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Materials and Methods",
+      "sha256": "ff112cf1861cf09e9bf8f0e5ae33821762ea803cd71a58416517320c7feac1a1",
+      "characters": 4592
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Urine sample collection and analysis.",
+      "sha256": "50ed68c6d7520aacdd936cc830d5feda8d035f72a83b3f7833329bb9da46c4e3",
+      "characters": 679
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Data management.",
+      "sha256": "70533d64309cf230d63f47ae5b4eb131f068d1f94d5b708f3ff1af696c41b347",
+      "characters": 1014
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "P6-09"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1367841/fullTextXML",
-    "retrieved_at": "2026-11-29T17:24:35.556308+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=1367841&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:58:49.759645+00:00",
+    "sha256": "9f59cfbf4bccf763c57404c59f970e61cfd686ee51ba688db529d37aaf6c05c7"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1367841/fullTextXML",
+      "retrieved_at": "2026-11-29T17:24:35.556308+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=1367841&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:58:49.759645+00:00",
+      "sha256": "9f59cfbf4bccf763c57404c59f970e61cfd686ee51ba688db529d37aaf6c05c7",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

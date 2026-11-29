@@ -1,16 +1,68 @@
 {
   "pmcid": "PMC11279464",
+  "reference_count": 45,
+  "references_with_identifiers": 45,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "European Regional Development Fund (FEDER) ‘‘A way to build Europe",
+    "Instituto de Salud Carlos III/MICINN of Spain"
+  ],
+  "structured_award_ids": [
+    "PI20/01758"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "978b47747d25e41598fcaa0fd5bc19053c7cc671c3ad909879f1fbf559436d72",
+      "characters": 667
+    },
+    {
+      "id": "sec2-nutrients-16-02206",
+      "tag": "sec",
+      "heading": "2. Materials and Methods",
+      "sha256": "e036d7c3049275928308d81f4ae75e9a37f97e94882ce0affeb9db915a5c44ef",
+      "characters": 10772
+    },
+    {
+      "id": "sec2dot4-nutrients-16-02206",
+      "tag": "sec",
+      "heading": "2.4. Statistical Analysis",
+      "sha256": "e5cca279fb1a83c5cd522f9510a6b82ff861bdcdaf5e8ad195f8132c7a2eabb2",
+      "characters": 825
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "ISRCTN13389832",
+    "ISRCTN16896947",
+    "ISRCTN84389045"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B01-030"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11279464/fullTextXML",
-    "retrieved_at": "2026-11-29T16:56:21.164757+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11279464&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:52:03.144473+00:00",
+    "sha256": "ee66855d9454382eefde25b737b6c62dc3fe8378039238239db3753cbde36003"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11279464/fullTextXML",
+      "retrieved_at": "2026-11-29T16:56:21.164757+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11279464&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:52:03.144473+00:00",
+      "sha256": "ee66855d9454382eefde25b737b6c62dc3fe8378039238239db3753cbde36003",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

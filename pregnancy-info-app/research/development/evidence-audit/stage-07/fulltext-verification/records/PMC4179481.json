@@ -1,16 +1,87 @@
 {
   "pmcid": "PMC4179481",
+  "reference_count": 40,
+  "references_with_identifiers": 30,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "ab3fa565e3bd62931051edaff762400c655654a780f674e02f0ac436d42b6b70",
+      "characters": 13979
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Randomisation",
+      "sha256": "0eca49730efe056680202117bb638a179e0ffe71974f07dd704a5d29365d7c62",
+      "characters": 309
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Blinding",
+      "sha256": "793143a28223c7651494a849a7baf934540647bc7ce81791f3da88eee9551059",
+      "characters": 248
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Statistical analyses",
+      "sha256": "9266152d5f03f46235979ccad25ae6d9dd50cd2147c8fe4521e44299e14f8996",
+      "characters": 2790
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Limitations and possible improvements",
+      "sha256": "07d65f167bab0eb23757e2f6d886cd46b32b59930b1f2dce2d3338518115b2e6",
+      "characters": 1399
+    },
+    {
+      "id": null,
+      "tag": "fn",
+      "heading": "",
+      "sha256": "34ac2db4586b5540a15a4da8776cd6350a5fee4e3f6ccb5d2369567b60d125ba",
+      "characters": 177
+    },
+    {
+      "id": null,
+      "tag": "fn",
+      "heading": "",
+      "sha256": "353b27656eda1efe6b61e23df4dcdaee55706a249a6b56e0347d121258be0b0e",
+      "characters": 539
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B01-040"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4179481/fullTextXML",
-    "retrieved_at": "2026-11-29T17:34:30.195844+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4179481&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:02:30.217591+00:00",
+    "sha256": "65bcf69168117b13f0bf6775fc297803c7e239a4127b16b73e2f09edbd1b8ea3"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4179481/fullTextXML",
+      "retrieved_at": "2026-11-29T17:34:30.195844+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4179481&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:02:30.217591+00:00",
+      "sha256": "65bcf69168117b13f0bf6775fc297803c7e239a4127b16b73e2f09edbd1b8ea3",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

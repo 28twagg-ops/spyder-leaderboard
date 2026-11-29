@@ -1,17 +1,84 @@
 {
   "pmcid": "PMC9303951",
+  "reference_count": 92,
+  "references_with_identifiers": 87,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Balchem Corp.",
+    "Egg Nutrition Center 10.13039/100009319",
+    "NICHD Traineeship 10.13039/100000071",
+    "NIFA/USDA 10.13039/100000199"
+  ],
+  "structured_award_ids": [
+    "1007195",
+    "1T32HD087137‐01"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "fbe34e00110247fbfad406e67ba0cce56d42c29bdf63d65b0614a709c2ea0c5b",
+      "characters": 143
+    },
+    {
+      "id": "fsb222054-sec-0002",
+      "tag": "sec",
+      "heading": "MATERIALS AND METHODS",
+      "sha256": "08ba5f6213232b38b2b16e47696072f4ae722d1f5eeec6f4d9711cc884cdceca",
+      "characters": 16308
+    },
+    {
+      "id": "fsb222054-sec-0005",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "8f5ca13565fa5306434bc4d9a43c2163a1719c7f97627af4c438c80f689cf326",
+      "characters": 3886
+    },
+    {
+      "id": "fsb222054-sec-0015",
+      "tag": "sec",
+      "heading": "Strengths and limitations",
+      "sha256": "7ad17ff1e1a2ab6e7decca239b6441c269ad92fbdd7f22aa9b6b4a2dc8ef19c5",
+      "characters": 3578
+    },
+    {
+      "id": "fsb222054-sec-0019",
+      "tag": "sec",
+      "heading": "DISCLOSURES",
+      "sha256": "94c161d87f6af1af9977e39665b3a3f50964ec406cd4bcbd028e4b63fd60279e",
+      "characters": 162
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT01127022"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "IA007",
     "P4-09"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9303951/fullTextXML",
-    "retrieved_at": "2026-11-29T18:03:33.506668+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9303951&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:12:56.376415+00:00",
+    "sha256": "57c37f4d810ed9011b66bf41192045fdd20fabf341f516641dfb434fd3650f4b"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9303951/fullTextXML",
+      "retrieved_at": "2026-11-29T18:03:33.506668+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9303951&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:12:56.376415+00:00",
+      "sha256": "57c37f4d810ed9011b66bf41192045fdd20fabf341f516641dfb434fd3650f4b",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

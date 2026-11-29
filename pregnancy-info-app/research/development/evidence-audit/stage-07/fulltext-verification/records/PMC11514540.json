@@ -1,16 +1,150 @@
 {
   "pmcid": "PMC11514540",
+  "reference_count": 67,
+  "references_with_identifiers": 51,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "CD016148-sec-0003",
+      "tag": "sec",
+      "heading": "Search methods",
+      "sha256": "4a9fcd61350bce9a2dc8dca1923493a8c80ec92e7e0df02eb87b7d85cd6ba8e3",
+      "characters": 188
+    },
+    {
+      "id": "CD016148-sec-0006",
+      "tag": "sec",
+      "heading": "Risk of bias",
+      "sha256": "674cd33481fd3934f2a3bd920e124ba82a6c41112fd73e40974f560677b8acfb",
+      "characters": 90
+    },
+    {
+      "id": "CD016148-sec-0007",
+      "tag": "sec",
+      "heading": "Synthesis methods",
+      "sha256": "e5e2542ec2ce99a1f0b52e10d557e6f5eb1cce785b00cb0549ceef4093266a74",
+      "characters": 279
+    },
+    {
+      "id": "CD016148-sec-0008",
+      "tag": "sec",
+      "heading": "Included studies",
+      "sha256": "5cce48ab25a64f55d3580bed0674ea538bb4f2faad0638080ad0bed347c1bfc6",
+      "characters": 76
+    },
+    {
+      "id": "CD016148-sec-0011",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "78b7c9549603c33943bca927c0eeeab4277fd8defb51a42c9785cc6b09dc53f3",
+      "characters": 322
+    },
+    {
+      "id": "CD016148-sec-0019",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "09f674e9ff44b2ca2bb78e3d95cf0a2dd1150b2285713449bf0d5b6eed2e098e",
+      "characters": 20712
+    },
+    {
+      "id": "CD016148-sec-0029",
+      "tag": "sec",
+      "heading": "Search methods for identification of studies",
+      "sha256": "a17e0c96ccc63e5245630bdc9ac2d63fcf98b607d7aea4367e73d1bee9ec8d78",
+      "characters": 1644
+    },
+    {
+      "id": "CD016148-sec-0038",
+      "tag": "sec",
+      "heading": "Risk of bias assessment in included studies",
+      "sha256": "674d92ce7d9c33b600c48a02fc39b092a50f95d64a4cd2afecacf459ea3a5ddd",
+      "characters": 4057
+    },
+    {
+      "id": "CD016148-sec-0048",
+      "tag": "sec",
+      "heading": "Cluster‐randomised trials",
+      "sha256": "abfc94d96f4ad0ff47cfd0bfe21c030ac744328cf463d0ef408aebb484e2c6c0",
+      "characters": 1120
+    },
+    {
+      "id": "CD016148-sec-0051",
+      "tag": "sec",
+      "heading": "Synthesis methods",
+      "sha256": "006f1780cfcddaedada2c04d1d476de52dd48ed0c7764ea7e62ca8305b5ca8ef",
+      "characters": 601
+    },
+    {
+      "id": "CD016148-sec-0060",
+      "tag": "sec",
+      "heading": "Included studies",
+      "sha256": "fdce413a80ac856801be7721419bb17c4857e5ebfb137b2d3c3cfd8b906748b1",
+      "characters": 12572
+    },
+    {
+      "id": "CD016148-sec-0079",
+      "tag": "sec",
+      "heading": "Risk of bias in included studies",
+      "sha256": "2864a2b563ea52ed15f388adad66ddc4dbf34cf35ab1d3969ef88c4b493336b0",
+      "characters": 5065
+    },
+    {
+      "id": "CD016148-sec-0080",
+      "tag": "sec",
+      "heading": "Overall risk of bias",
+      "sha256": "55d615aa076a996c44f7576daec81983c082f6fa815d0cea8a9b0d17da6f8323",
+      "characters": 588
+    },
+    {
+      "id": "CD016148-sec-0081",
+      "tag": "sec",
+      "heading": "Overall risk of bias by outcome",
+      "sha256": "186a00de83b0cc8da1885de0437274fa1f7ebc0a21dd4336b4c79426d2289f86",
+      "characters": 4443
+    },
+    {
+      "id": "CD016148-sec-0137",
+      "tag": "sec",
+      "heading": "Limitations of the evidence included in the review",
+      "sha256": "026d83c047c0decb9f090ae780c6c8f19a21fcf5cd83b816737b032b4d8249b6",
+      "characters": 4227
+    },
+    {
+      "id": "CD016148-sec-0138",
+      "tag": "sec",
+      "heading": "Limitations of the review processes",
+      "sha256": "873e6c911a04f1e4819ed53e9830fd4eb5e345131513cf7ce1d703cf817b8062",
+      "characters": 1001
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "S074"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11514540/fullTextXML",
-    "retrieved_at": "2026-11-29T16:59:32.546467+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11514540&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:53:41.389290+00:00",
+    "sha256": "26b395bfccf5277c23ea27b1fbe33b0d591b0e73b3dd815e13b427cf757ce7cc"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11514540/fullTextXML",
+      "retrieved_at": "2026-11-29T16:59:32.546467+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11514540&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:53:41.389290+00:00",
+      "sha256": "26b395bfccf5277c23ea27b1fbe33b0d591b0e73b3dd815e13b427cf757ce7cc",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

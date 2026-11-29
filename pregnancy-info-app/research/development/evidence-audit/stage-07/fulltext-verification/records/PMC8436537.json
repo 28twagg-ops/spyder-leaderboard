@@ -1,16 +1,89 @@
 {
   "pmcid": "PMC8436537",
+  "reference_count": 66,
+  "references_with_identifiers": 63,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "University of Gothenburg"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "7af48dc7beaebde6ace18e124627d240b92c11b89e8851f12d999661d929dd05",
+      "characters": 278
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "996e0b1ca2b3e951bfbcfeb7e67ad70f25f74baf21602f6b53db61d24656bfd4",
+      "characters": 82
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "3bf01ddfd0c0ac36f8eb1488c8bbfbd321bbe4a4549375fe53e7bdd49aef04df",
+      "characters": 24534
+    },
+    {
+      "id": "Sec7",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "c0f2a39a8de4047596da62218962c4bdbd67c173181486453119d01b2456436a",
+      "characters": 20181
+    },
+    {
+      "id": "Sec8",
+      "tag": "sec",
+      "heading": "Risk of bias in individual studies and across studies",
+      "sha256": "983c469dfba9eaae9e3c82fc3598adc43bf944fa9950a28a81b83df4be1abeed",
+      "characters": 1077
+    },
+    {
+      "id": "Sec12",
+      "tag": "sec",
+      "heading": "Risk of bias within and across studies",
+      "sha256": "d47c45069456f3460c9a335599205adf3c5fa78a011b3e7cc59a5903229972c0",
+      "characters": 676
+    },
+    {
+      "id": "Sec23",
+      "tag": "sec",
+      "heading": "Methodological limitations of the included studies",
+      "sha256": "18c5d8d4d1f6037ac0bec0ccc13c4614c42c8b380e58e2f93a50d581ec0297d8",
+      "characters": 5473
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "S048"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8436537/fullTextXML",
-    "retrieved_at": "2026-11-29T17:59:35.937514+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8436537&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:10:52.329714+00:00",
+    "sha256": "2ba26a0166ae4b5f41590aebb36371937d21c609c61265428ef63b2261908d46"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8436537/fullTextXML",
+      "retrieved_at": "2026-11-29T17:59:35.937514+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8436537&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:10:52.329714+00:00",
+      "sha256": "2ba26a0166ae4b5f41590aebb36371937d21c609c61265428ef63b2261908d46",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

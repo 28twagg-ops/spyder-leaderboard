@@ -1,16 +1,105 @@
 {
   "pmcid": "PMC5984298",
+  "reference_count": 40,
+  "references_with_identifiers": 38,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Nestec Ltd."
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "d8d19dc36d7c115e2e20ff4ded2c58d5f7846edf7dd43d43f94d0e4bae6be32c",
+      "characters": 607
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "dfacd34dba8e1c97077af3fa6a0c962abe72ed5f045bc922e5866ad03393aa5c",
+      "characters": 74
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "fd5d5d714cb01183c118161ef7a8bdddd3ebd30378412c9964c8a3cb2377c5ad",
+      "characters": 11
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "ba27c0ec6e95b3b2485a9207b27e07da5cc03867c9b165b3738e0e5c24a9a960",
+      "characters": 10449
+    },
+    {
+      "id": "Sec5",
+      "tag": "sec",
+      "heading": "Study supplements and blinding",
+      "sha256": "e7b20d31e30ccedca447ddfecc4f64e6569390da1d30111bba27992d16dd44a5",
+      "characters": 1700
+    },
+    {
+      "id": "Sec6",
+      "tag": "sec",
+      "heading": "Randomization",
+      "sha256": "2e72895b65cb34121ab98e293d6be8cced4ea176cf10a69726e2a58275a6d319",
+      "characters": 494
+    },
+    {
+      "id": "Sec10",
+      "tag": "sec",
+      "heading": "Statistical methods",
+      "sha256": "eeaa9ebd25f756bbcd04364de1d9670f56a6f1aba266dd54224eae3e777d770a",
+      "characters": 1608
+    },
+    {
+      "id": "FPar6",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "42c5ac5140861f18b3582cff0e416aa67dd7652e6ba069b576bdf515a758c221",
+      "characters": 40
+    },
+    {
+      "id": "FPar9",
+      "tag": "sec",
+      "heading": "Competing interests",
+      "sha256": "f1fcc4cb6ee8cc7b2d87d5695a38981218e0db11e6389a997bb05b1bb9e19858",
+      "characters": 130
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT01073033"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B03-023"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5984298/fullTextXML",
-    "retrieved_at": "2026-11-29T17:45:12.590929+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5984298&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:04:51.308303+00:00",
+    "sha256": "2ed14095a90a2ef5ed10ebc3dbfb9e5c253d2c163ab9f8b695acfa2effdf0e13"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5984298/fullTextXML",
+      "retrieved_at": "2026-11-29T17:45:12.590929+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5984298&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:04:51.308303+00:00",
+      "sha256": "2ed14095a90a2ef5ed10ebc3dbfb9e5c253d2c163ab9f8b695acfa2effdf0e13",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

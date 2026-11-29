@@ -1,16 +1,143 @@
 {
   "pmcid": "PMC4996667",
+  "reference_count": 29,
+  "references_with_identifiers": 24,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "S3",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "e2530aa2df7cef53f2c8a2749f0ce767d23a37b12594d02b8379edb098160167",
+      "characters": 478
+    },
+    {
+      "id": "S7",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "700ca45101dc4168cacbbbb76a6d6e470b632b52d05de0517f1cdb62907babc6",
+      "characters": 17481
+    },
+    {
+      "id": "S16",
+      "tag": "sec",
+      "heading": "Coding of Study Design Criteria to Assess Risk of Bias and other Methodological Criteria",
+      "sha256": "f7a6a31d23e4c7a0de8657f52002893537cb5d99525c0f1b7714080409a6e23d",
+      "characters": 4407
+    },
+    {
+      "id": "S19",
+      "tag": "sec",
+      "heading": "Randomization",
+      "sha256": "5a318fd8e4b3997e130ed3cd4aa1ad89c6122209f0873888e9815f5a82819af3",
+      "characters": 200
+    },
+    {
+      "id": "S21",
+      "tag": "sec",
+      "heading": "Blinded outcome assessment",
+      "sha256": "7adb42a9a11dec7de2ab7e8945b7e6667d7f58112a8b8f65fa965356c0879e20",
+      "characters": 261
+    },
+    {
+      "id": "S31",
+      "tag": "sec",
+      "heading": "Sponsorship Source",
+      "sha256": "717a561e88ee3f33312cf3ff2142868b3357ba593e7a7b324659aafdcf632140",
+      "characters": 179
+    },
+    {
+      "id": "S33",
+      "tag": "sec",
+      "heading": "Role of the Financial Sponsor",
+      "sha256": "fc3a1e191e2e5caff45ded4c409ab6cb4f9b20e70127aa85ba967af0b2368baa",
+      "characters": 347
+    },
+    {
+      "id": "S34",
+      "tag": "sec",
+      "heading": "Coding of Conclusions of Included Studies",
+      "sha256": "51ed149a86306743d400798ce2d97f5079040fe84688c6e72664e4b173bec73c",
+      "characters": 1111
+    },
+    {
+      "id": "S35",
+      "tag": "sec",
+      "heading": "Coding of Results of Included Studies",
+      "sha256": "b765471fc76e829e78261c84c3ea9c318757810b518539b64d8356f5060fe3a8",
+      "characters": 2663
+    },
+    {
+      "id": "S38",
+      "tag": "sec",
+      "heading": "Coding of results at the level of the study",
+      "sha256": "fe54c58b8b9f62c80836d7873ea5f785fdc3b53e9971210c0ff7578296864780",
+      "characters": 443
+    },
+    {
+      "id": "S39",
+      "tag": "sec",
+      "heading": "Magnitude of Effect Estimates of Included Studies",
+      "sha256": "0bc10cbb9a3b5efcbcd7845256099bb98d8a6ae2a8191c6d47f83c63b03e7798",
+      "characters": 4083
+    },
+    {
+      "id": "S43",
+      "tag": "sec",
+      "heading": "Additional Statistical Analysis",
+      "sha256": "b9eb63ddf194fb8f662c1d657d48c509da5094153d8e4d9c1b37c1137251df33",
+      "characters": 240
+    },
+    {
+      "id": "S45",
+      "tag": "sec",
+      "heading": "Methodological risks of bias and study characteristics",
+      "sha256": "939ae4a9baf48aef62dac9ec0ab67156186d31124bada84b048fdfe75cd17b1c",
+      "characters": 1040
+    },
+    {
+      "id": "S47",
+      "tag": "sec",
+      "heading": "Statistical significance of study results",
+      "sha256": "84a9dc58558218923612fce962794fe9bec631d30ce50414011eaa3eab93d8eb",
+      "characters": 327
+    },
+    {
+      "id": "S48",
+      "tag": "sec",
+      "heading": "Magnitude of study results: Meta-analyses of effect estimates",
+      "sha256": "855ef390ac3508ebdf91ac1b4c139d6a71726586b7779d13c6582003a08c1865",
+      "characters": 1537
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "P6-11"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4996667/fullTextXML",
-    "retrieved_at": "2026-11-29T17:38:09.135872+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4996667&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:03:01.260437+00:00",
+    "sha256": "ddf80cd65b4997b5c10210776bcf8b8c4b99437229a7f2dd2cba62c7af21ce64"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4996667/fullTextXML",
+      "retrieved_at": "2026-11-29T17:38:09.135872+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4996667&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:03:01.260437+00:00",
+      "sha256": "ddf80cd65b4997b5c10210776bcf8b8c4b99437229a7f2dd2cba62c7af21ce64",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

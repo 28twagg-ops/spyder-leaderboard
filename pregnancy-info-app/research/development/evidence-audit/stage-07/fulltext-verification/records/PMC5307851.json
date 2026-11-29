@@ -1,16 +1,114 @@
 {
   "pmcid": "PMC5307851",
+  "reference_count": 94,
+  "references_with_identifiers": 88,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "http://dx.doi.org/10.13039/100000071 National Institute of Child Health and Human Development"
+  ],
+  "structured_award_ids": [
+    "R01HD083292"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "df3351e9c233a807494c85495a5cc431494b9b9663a9df09591201fdc7cc5015",
+      "characters": 928
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "f128e0301aa81f7510a44a5c8aed7673758197d4e82390e284f709571aaad8bd",
+      "characters": 168
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "dd8ab11ba3e67cdde86e488b5c7ef53e5e1142e7c6c66d17547b72b6b0d81708",
+      "characters": 122
+    },
+    {
+      "id": "Sec9",
+      "tag": "sec",
+      "heading": "Methods/Design",
+      "sha256": "ef87a94ff3296a4fab6baf159f6c1d74b8c6d5e1ff659ff8c58d27e64f0e84c4",
+      "characters": 19600
+    },
+    {
+      "id": "Sec12",
+      "tag": "sec",
+      "heading": "Randomization and implementation",
+      "sha256": "e3ae15addb827b460a08ebfcbe9dac8d9eda8a911b4e47e4952e3556ab165e8b",
+      "characters": 1895
+    },
+    {
+      "id": "Sec24",
+      "tag": "sec",
+      "heading": "Statistical issues",
+      "sha256": "6f74f33527238913c82cbafd1482383164405e8d623b00c7df1e361094062e69",
+      "characters": 18840
+    },
+    {
+      "id": "Sec27",
+      "tag": "sec",
+      "heading": "Statistical model",
+      "sha256": "f4993a0b613cbdfe7820681abb3c4266fb5348dd43f312fba7eff7064d64b449",
+      "characters": 951
+    },
+    {
+      "id": "Sec28",
+      "tag": "sec",
+      "heading": "Response adaptive randomization",
+      "sha256": "67d13d987335010659bc112315043ee2c5c554e8594bd9e779bf917feb5e9bec",
+      "characters": 973
+    },
+    {
+      "id": "FPar1",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "d9a48c89f664d84576e68b7901e1d8dbe5753f51f7e35a735a553bcf7f14a7c1",
+      "characters": 175
+    },
+    {
+      "id": "FPar4",
+      "tag": "sec",
+      "heading": "Competing interests",
+      "sha256": "c39137a43be231617c1364c1af54317fe355530d55f465c9512ba10f2ee7a479",
+      "characters": 247
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT02626299"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "H028"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5307851/fullTextXML",
-    "retrieved_at": "2026-11-29T17:40:23.310979+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5307851&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:03:14.980685+00:00",
+    "sha256": "2962266eb446aa1cbe93fc9924facd6a810305b77ad6f0ef1580903732272a4e"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5307851/fullTextXML",
+      "retrieved_at": "2026-11-29T17:40:23.310979+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5307851&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:03:14.980685+00:00",
+      "sha256": "2962266eb446aa1cbe93fc9924facd6a810305b77ad6f0ef1580903732272a4e",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

@@ -1,16 +1,66 @@
 {
   "pmcid": "PMC12583133",
+  "reference_count": 77,
+  "references_with_identifiers": 68,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "5899620be56ab3eb7a5acbbf4dc7c127a40c40c7430218a71d9c3476a4b0c664",
+      "characters": 333
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "c3137a255da8558a7134ee31930c33d067663d5a94d5e8f53736b135d4f14b13",
+      "characters": 20692
+    },
+    {
+      "id": "Sec7",
+      "tag": "sec",
+      "heading": "Study evaluation-risk of bias in individual studies",
+      "sha256": "203525af3937ed247b538516e6ed4e6dc4541fd9b1f2766a1f72c6addd3e9605",
+      "characters": 1106
+    },
+    {
+      "id": "Sec8",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "e3b75c1d44d6dbfbe49a3685a5a8b880d0f11400cb6624a7c0a1d533b6536f65",
+      "characters": 1421
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "P6-13"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12583133/fullTextXML",
-    "retrieved_at": "2026-11-29T17:10:14.209439+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12583133&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:56:20.385229+00:00",
+    "sha256": "2c1dfdf7c3f2b22df2a42284a9a2c6d809aff60c32efafb7667789f067e7f519"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12583133/fullTextXML",
+      "retrieved_at": "2026-11-29T17:10:14.209439+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12583133&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:56:20.385229+00:00",
+      "sha256": "2c1dfdf7c3f2b22df2a42284a9a2c6d809aff60c32efafb7667789f067e7f519",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

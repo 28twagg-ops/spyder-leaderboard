@@ -1,16 +1,96 @@
 {
   "pmcid": "PMC13064658",
+  "reference_count": 33,
+  "references_with_identifiers": 33,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Revance Therapeutics, Inc. 10.13039/100015516"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "s3",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "cfe2498da20bc82b928ab775324ce85de768613d8ce4dfd9a064a07adcb06935",
+      "characters": 584
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "6ff3c9087f75ad98871444aab08d501d5b2e97fa8ef176e0b66da5c2acbb3fc5",
+      "characters": 45
+    },
+    {
+      "id": "sjaf261-s1",
+      "tag": "sec",
+      "heading": "METHODS",
+      "sha256": "0ecbf1322fb56c7fc0ec9b31be3352e8fcf691f82db89ffbb3847b2dc33aa8bd",
+      "characters": 9004
+    },
+    {
+      "id": "sjaf261-s1.5",
+      "tag": "sec",
+      "heading": "Photographic Assessments and Blinded Grading",
+      "sha256": "9ac36f3731a5cb132e987813584d48d7f7ffbea5c764ab8be80a304f4d6e6590",
+      "characters": 1425
+    },
+    {
+      "id": "sjaf261-s1.6",
+      "tag": "sec",
+      "heading": "Statistical Analysis",
+      "sha256": "8bc81773946aa82d1059052b2605dfe8c73691afa92b7e0066650c21f16a680a",
+      "characters": 1256
+    },
+    {
+      "id": "sjaf261-s3.1",
+      "tag": "sec",
+      "heading": "Limitations and Future Directions",
+      "sha256": "433703b5da3fee73c859f1b98661afbf90f4eff70ae88cf117db546733b0ac77",
+      "characters": 2059
+    },
+    {
+      "id": "sjaf261-s6",
+      "tag": "sec",
+      "heading": "Disclosures",
+      "sha256": "6c43174d6216acf78a49446259e903654b34572df7cb7e62570a890f1e5958e1",
+      "characters": 358
+    },
+    {
+      "id": "sjaf261-s7",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "f6d8c45cfae1b122a8f688553bc6d7422f39acc6226321d0f9f00ddc73d1d220",
+      "characters": 116
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "H037"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13064658/fullTextXML",
-    "retrieved_at": "2026-11-29T17:16:05.042465+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13064658&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:56:55.199487+00:00",
+    "sha256": "b30fb0a123b0f8a1cbd0b945a54f34c5d2b56662ca8180fd224a202c3774320e"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13064658/fullTextXML",
+      "retrieved_at": "2026-11-29T17:16:05.042465+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13064658&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:56:55.199487+00:00",
+      "sha256": "b30fb0a123b0f8a1cbd0b945a54f34c5d2b56662ca8180fd224a202c3774320e",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

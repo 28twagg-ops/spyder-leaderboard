@@ -1,16 +1,82 @@
 {
   "pmcid": "PMC7086156",
+  "reference_count": 35,
+  "references_with_identifiers": 35,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "aa949ff7957222adb4aa69df9a9d4e6a449330b163f04a5864a703bcf7fd8cbd",
+      "characters": 1337
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "ecba9190a36e441563cd20bda542f33edd263f7cd59dbf713d8365f6284b7c04",
+      "characters": 76
+    },
+    {
+      "id": "cesec20",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "01bf7ad4b5570df280ec22e828153148c837b7818655194bef17b1ee87fad686",
+      "characters": 12403
+    },
+    {
+      "id": "cesec40",
+      "tag": "sec",
+      "heading": "Randomisation and masking",
+      "sha256": "aa1d76c9fe4423638eea3bea6ed71e83e99b01c57abb73d0df8b16da30fbd307",
+      "characters": 1182
+    },
+    {
+      "id": "cesec70",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "ee3dd35fea33d61b27a0dbf659e29210c442d03e9cd6cf20e8add2e67f091f3c",
+      "characters": 2249
+    },
+    {
+      "id": "cesec80",
+      "tag": "sec",
+      "heading": "Role of the funding source",
+      "sha256": "fd957b69d98a82e10afe6a634157da63be1d2895ad737a6502d0c13588da78ad",
+      "characters": 648
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "ISRCTN21528841"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "PED-BEEP"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7086156/fullTextXML",
-    "retrieved_at": "2026-11-29T17:52:37.336939+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7086156&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:08:22.588269+00:00",
+    "sha256": "5182d188b7707a1872220ddcfc909821a2af0d4c61eee81b0ffbe2c8707cf1cd"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7086156/fullTextXML",
+      "retrieved_at": "2026-11-29T17:52:37.336939+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7086156&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:08:22.588269+00:00",
+      "sha256": "5182d188b7707a1872220ddcfc909821a2af0d4c61eee81b0ffbe2c8707cf1cd",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

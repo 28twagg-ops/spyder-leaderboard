@@ -1,16 +1,84 @@
 {
   "pmcid": "PMC10759543",
+  "reference_count": 111,
+  "references_with_identifiers": 84,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Abadan University of Medical Sciences, Abadan, Iran"
+  ],
+  "structured_award_ids": [
+    "1538"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "4b9c478bbfc08468cab638391d67e001d29ce50b634ca67a13f6cd42894c214a",
+      "characters": 769
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "f430c1ae70f43c036431e713e876b1b7270be784bb92b16a2f6da685ea7f2df5",
+      "characters": 59
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "02271d38ea649da5c1a9ff5ee64d5a441aaa3c10076f7c1ae07f3850f58d8265",
+      "characters": 71
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "6fc2221e8c1993caaddb4b327f11e2e1540b81d1ecdb7748cfa00e968a3d3a0e",
+      "characters": 8318
+    },
+    {
+      "id": "Sec26",
+      "tag": "sec",
+      "heading": "The evidence quality and risk of bias",
+      "sha256": "6c05c39e24c57589c2a5ee667b9a45893b43bbb301cc074c38f91a856228ab81",
+      "characters": 879
+    },
+    {
+      "id": "Sec30",
+      "tag": "sec",
+      "heading": "Limitations",
+      "sha256": "b3d0890f6a328f9302af1bd8435487bd4ce97ec8e9080e57d844b70680518df0",
+      "characters": 1147
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "P7-05"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10759543/fullTextXML",
-    "retrieved_at": "2026-11-29T16:52:44.370464+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10759543&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:51:31.633312+00:00",
+    "sha256": "9d2273aba31234ff187836d553b16d696aa4763bf7832e138ef13b697d1e9049"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10759543/fullTextXML",
+      "retrieved_at": "2026-11-29T16:52:44.370464+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10759543&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:51:31.633312+00:00",
+      "sha256": "9d2273aba31234ff187836d553b16d696aa4763bf7832e138ef13b697d1e9049",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

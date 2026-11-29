@@ -1,16 +1,100 @@
 {
   "pmcid": "PMC5735795",
+  "reference_count": 38,
+  "references_with_identifiers": 30,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "http://dx.doi.org/10.13039/100004440 Wellcome Trust"
+  ],
+  "structured_award_ids": [
+    "097146/Z/11/Z"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "ecbe4769de23a1f3d84a4cacfe7d708264b1ce78ce0c1133abf0d4c57bef4073",
+      "characters": 948
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "dea7f8c9757c9fddddfde3cdd1cb973f718dcb9bc022bd08bfba5db47a6fab69",
+      "characters": 99
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "c0ee9ae6f55ddddef8d1854f1a3e090ecb0a27e182be4ee8f78a6443499551b0",
+      "characters": 65
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "f88d3fe9437a2c3a4de74bfe831b4c885bc20406549d6018b078fdb70bf77db7",
+      "characters": 18809
+    },
+    {
+      "id": "Sec4",
+      "tag": "sec",
+      "heading": "Study design and randomization",
+      "sha256": "fc7e4601cc8f4d5192741b1ef026580548e0af2f05e5c7c7ef5dd15dd6d1a4d2",
+      "characters": 1342
+    },
+    {
+      "id": "Sec11",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "3f1c287d81688f7f3b014e46b3d0e0981a211fef5f0190c047306a66ee48c50b",
+      "characters": 1328
+    },
+    {
+      "id": "FPar1",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "822bd7eda7d4a15de4b7b089c8ea0717e13b1bf494cdcd343a4b8f8ff9c7e5e5",
+      "characters": 292
+    },
+    {
+      "id": "FPar5",
+      "tag": "sec",
+      "heading": "Competing interests",
+      "sha256": "60d99fb580e3efea8f1416325faa0262c794d1bcec5f6a0406a6b35fea41b85e",
+      "characters": 71
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "ISRCTN83692672"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B03-029"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5735795/fullTextXML",
-    "retrieved_at": "2026-11-29T17:43:10.251623+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5735795&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:04:28.014503+00:00",
+    "sha256": "d6cf06e10643f50de163395560468956d605a652289609276c308f47709e0a91"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5735795/fullTextXML",
+      "retrieved_at": "2026-11-29T17:43:10.251623+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5735795&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:04:28.014503+00:00",
+      "sha256": "d6cf06e10643f50de163395560468956d605a652289609276c308f47709e0a91",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

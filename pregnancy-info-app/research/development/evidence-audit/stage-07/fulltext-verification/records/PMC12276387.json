@@ -1,16 +1,71 @@
 {
   "pmcid": "PMC12276387",
+  "reference_count": 79,
+  "references_with_identifiers": 77,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Diputació de Tarragona",
+    "European Union",
+    "ICREA",
+    "Instituto de Salud Carlos III"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "d7a3d6a77b3eea9182c4edffdb6681c20654c71339e2b203b292db4b9e7363a4",
+      "characters": 7670
+    },
+    {
+      "id": "sec2.6",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "5ddb441ef6306633af52f79d27d1ae1dd1cd395aa0be817a873f8e57456b6d70",
+      "characters": 2646
+    },
+    {
+      "id": "sec7",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "f7f243487d87fe82c3f053a996945a19caeb43e272aa24259472cc1912e4c915",
+      "characters": 795
+    },
+    {
+      "id": "coi0010",
+      "tag": "sec",
+      "heading": "Conflict of interest",
+      "sha256": "dcb55c3870b4042f54ab59e1ccb5e6db8eb9004eb5b4a56013f61ee1a80958fe",
+      "characters": 66
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "DR020"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12276387/fullTextXML",
-    "retrieved_at": "2026-11-29T17:05:44.083369+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12276387&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:54:43.702090+00:00",
+    "sha256": "e9e20beda5ed1c8a045d1cae045fc5621edfb3b96b8d67371d8dd1919a1a4e22"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12276387/fullTextXML",
+      "retrieved_at": "2026-11-29T17:05:44.083369+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12276387&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:54:43.702090+00:00",
+      "sha256": "e9e20beda5ed1c8a045d1cae045fc5621edfb3b96b8d67371d8dd1919a1a4e22",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

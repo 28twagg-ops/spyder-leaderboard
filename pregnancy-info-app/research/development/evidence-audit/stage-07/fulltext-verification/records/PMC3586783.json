@@ -1,16 +1,49 @@
 {
   "pmcid": "PMC3586783",
+  "reference_count": 166,
+  "references_with_identifiers": 158,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "National Institute of Child Health & Human Development : NICHD"
+  ],
+  "structured_award_ids": [
+    "P01 HD013021 || HD"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "ae8276b07cb463056d21e23463162d42e295f602a1dbb175b9fdc616d069f8ee",
+      "characters": 81
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "P2-06"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3586783/fullTextXML",
-    "retrieved_at": "2026-11-29T17:31:27.991444+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3586783&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:01:29.490705+00:00",
+    "sha256": "4fbb4317d3aedecee3fb24a84b580533b54a4b71b68cde404e446e5f744bc295"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3586783/fullTextXML",
+      "retrieved_at": "2026-11-29T17:31:27.991444+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3586783&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:01:29.490705+00:00",
+      "sha256": "4fbb4317d3aedecee3fb24a84b580533b54a4b71b68cde404e446e5f744bc295",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

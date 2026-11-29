@@ -1,16 +1,56 @@
 {
   "pmcid": "PMC9639088",
+  "reference_count": 31,
+  "references_with_identifiers": 29,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Mizan-Tepi University"
+  ],
+  "structured_award_ids": [
+    "N/A"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "608383eda5190b38d6c82d8238a217d47293f45931b63961b5e941e33ca6fff2",
+      "characters": 25
+    },
+    {
+      "id": "s2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "384657ceb0134f236f9c84545eb7b3a2a9ee507f075ddcdeaf1705e78c54f00f",
+      "characters": 4469
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "TH2-045"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9639088/fullTextXML",
-    "retrieved_at": "2026-11-29T18:04:27.015531+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9639088&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:12:58.008252+00:00",
+    "sha256": "255788ddcd067d5d25e3040d087a27ee2ccf19dd774de459b5ee8f33e3adff04"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9639088/fullTextXML",
+      "retrieved_at": "2026-11-29T18:04:27.015531+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9639088&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:12:58.008252+00:00",
+      "sha256": "255788ddcd067d5d25e3040d087a27ee2ccf19dd774de459b5ee8f33e3adff04",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

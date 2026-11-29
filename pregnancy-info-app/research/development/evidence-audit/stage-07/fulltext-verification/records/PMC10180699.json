@@ -1,16 +1,70 @@
 {
   "pmcid": "PMC10180699",
+  "reference_count": 76,
+  "references_with_identifiers": 72,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Taipei Municipal Wanfang Hospital (managed by Taipei Medical University)"
+  ],
+  "structured_award_ids": [
+    "111TMU-WFH-06"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "511b80cf097ab9b86ac7b40475d9480f35eb7d549eb23f5dfe0085178983dc05",
+      "characters": 216
+    },
+    {
+      "id": "sec2-nutrients-15-02080",
+      "tag": "sec",
+      "heading": "2. Materials and Methods",
+      "sha256": "cacecfd5b32b40e4b607917168b52ff3727e6c45cd8d855279d4178dd19d9af9",
+      "characters": 2568
+    },
+    {
+      "id": "sec2dot3-nutrients-15-02080",
+      "tag": "sec",
+      "heading": "2.3. Statistical Analysis, Sensitivity Analysis and Bias Assessment",
+      "sha256": "11c6c02b766b96f11419a948d32ab779710d24e76cbb74e00a859610aae7ecf8",
+      "characters": 1061
+    },
+    {
+      "id": "sec4dot5-nutrients-15-02080",
+      "tag": "sec",
+      "heading": "4.5. Limitations",
+      "sha256": "257908c611372253c51047cee576d41ba0a5840af29199e2376ec49aa2789769",
+      "characters": 674
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "S013"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10180699/fullTextXML",
-    "retrieved_at": "2026-11-29T16:48:26.762792+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10180699&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:49:53.470922+00:00",
+    "sha256": "2a7a4988d81750fb343cf1127bac37939a3447a5511a6785d94289938d974741"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10180699/fullTextXML",
+      "retrieved_at": "2026-11-29T16:48:26.762792+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10180699&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:49:53.470922+00:00",
+      "sha256": "2a7a4988d81750fb343cf1127bac37939a3447a5511a6785d94289938d974741",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

@@ -1,16 +1,73 @@
 {
   "pmcid": "PMC11478456",
+  "reference_count": 46,
+  "references_with_identifiers": 37,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "1cd68a91ab9ded6c245656872d678c6f107f0e3fb9fb10ec2113e74127ff6e08",
+      "characters": 43
+    },
+    {
+      "id": "sec2-nutrients-16-03329",
+      "tag": "sec",
+      "heading": "2. Materials and Methods",
+      "sha256": "97d1ac188a534c23ee925ab8b12a2bc6b1950334cd0b9113ed34f5f31b8d5070",
+      "characters": 4102
+    },
+    {
+      "id": "sec2dot5-nutrients-16-03329",
+      "tag": "sec",
+      "heading": "2.5. Risk of Bias",
+      "sha256": "a2a16e107b2088484548468bddc88ee14639b70df6110ff73f40eba828543b77",
+      "characters": 872
+    },
+    {
+      "id": "sec3dot3-nutrients-16-03329",
+      "tag": "sec",
+      "heading": "3.3. Risk of Bias within Studies",
+      "sha256": "d3486a5b5dd271695e39d05b3d492fa07ec87757787fd1369ceb297d316d24b6",
+      "characters": 1564
+    },
+    {
+      "id": "sec4dot1-nutrients-16-03329",
+      "tag": "sec",
+      "heading": "4.1. Strengths and Limitations",
+      "sha256": "6924d29a26a1d08aee951094379d19ebf00afad85103df063ee3c197d3864ef0",
+      "characters": 1288
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "H012"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11478456/fullTextXML",
-    "retrieved_at": "2026-11-29T16:59:06.654167+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11478456&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:53:39.732258+00:00",
+    "sha256": "3b04645b807494292f53eae0bda895bb562eaaf998c84c10e239331694cce953"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11478456/fullTextXML",
+      "retrieved_at": "2026-11-29T16:59:06.654167+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11478456&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:53:39.732258+00:00",
+      "sha256": "3b04645b807494292f53eae0bda895bb562eaaf998c84c10e239331694cce953",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

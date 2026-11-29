@@ -1,16 +1,107 @@
 {
   "pmcid": "PMC8132330",
+  "reference_count": 40,
+  "references_with_identifiers": 39,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Agency of Science, Technology and Research (SG)",
+    "Gravida, a New Zealand Government Centre of Research Excellence",
+    "Medical Research Council (U.K.)",
+    "National Medical Research Council (SG)",
+    "Société Des Produits Nestlé S.A."
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "s2",
+      "tag": "sec",
+      "heading": "RESEARCH DESIGN AND METHODS",
+      "sha256": "cd4d27062b68da5dab2e4544e17b3d91131f29e3fafdfb1d3d8b7c450f7773d3",
+      "characters": 580
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "bb66934f7573b1e4f38d0ec73aba53e94879d1556ae93f8752f4162c594ae502",
+      "characters": 31
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "ba600bf356139aac68c88a6280a8ab88926eed7425a75f7e6040a7621c659d52",
+      "characters": 38
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "fc3b1b6a455164b47cd5c35884fcd32e756d576e8a648cf3c32e1dd571feb76b",
+      "characters": 47
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "2cb163e74573fcf96d744ac425515600bb378708165ad87ab0b088e1043cc817",
+      "characters": 63
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "f9ef62291143b7d5970182f9d1afc5239136aff1b7afd537d1acdd67da11fdb3",
+      "characters": 32
+    },
+    {
+      "id": "s6",
+      "tag": "sec",
+      "heading": "Research Design and Methods",
+      "sha256": "0a047ec6311ab493f805430b84bf64eef8cec731dbea1fcced888d36389d2ccd",
+      "characters": 11740
+    },
+    {
+      "id": "s9",
+      "tag": "sec",
+      "heading": "Randomization and Procedures",
+      "sha256": "c50a514ba66e536ec70a61b9796e5abaa53dfe24141630a95fc5dbbe8e86122a",
+      "characters": 2162
+    },
+    {
+      "id": "s11",
+      "tag": "sec",
+      "heading": "Statistical Analysis",
+      "sha256": "76d6b8256c28fc347e0b2537e00c151f41e3c1e806c858de8b222347a36d408a",
+      "characters": 2946
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B04-026"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8132330/fullTextXML",
-    "retrieved_at": "2026-11-29T17:57:31.781610+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8132330&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:10:33.891359+00:00",
+    "sha256": "c6810bdf020cb6e0ee188b8df412a04fd1fc895e40c42f38a78ba4b8bdf8e338"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8132330/fullTextXML",
+      "retrieved_at": "2026-11-29T17:57:31.781610+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8132330&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:10:33.891359+00:00",
+      "sha256": "c6810bdf020cb6e0ee188b8df412a04fd1fc895e40c42f38a78ba4b8bdf8e338",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

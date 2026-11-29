@@ -1,16 +1,75 @@
 {
   "pmcid": "PMC4207699",
+  "reference_count": 38,
+  "references_with_identifiers": 30,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "d42e6209ac125a2d5bb842180f75d61176a13fd12ae713a3eabc798eecfd205d",
+      "characters": 944
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial Registration",
+      "sha256": "d18e258e776fdfa3764401926e014502fa85f1c5d6d2240b2763b9ad64c9f29d",
+      "characters": 49
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "5b70e13767655748c2ecbeb51e82f6bac941ee97df932fa5ad8a932c3a76614e",
+      "characters": 559
+    },
+    {
+      "id": "s2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "c32ffcdd2f7855de816813c35d15bf9ffa17b1717e3ba0f72b7ad129cc389838",
+      "characters": 12625
+    },
+    {
+      "id": "s2b1",
+      "tag": "sec",
+      "heading": "Neighbourhood matching, randomisation, power, and recruitment",
+      "sha256": "cf7d61a99c9794815f903f0d3aa27ab8cd3a349c1455804a1252c15b881154ea",
+      "characters": 3972
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT00996528"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B01-072"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4207699/fullTextXML",
-    "retrieved_at": "2026-11-29T17:34:56.065672+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4207699&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:02:31.809493+00:00",
+    "sha256": "5affa377e44fafdfbca9f722714e1dc233efc120f1dfb307a57e338b58b40f91"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4207699/fullTextXML",
+      "retrieved_at": "2026-11-29T17:34:56.065672+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4207699&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:02:31.809493+00:00",
+      "sha256": "5affa377e44fafdfbca9f722714e1dc233efc120f1dfb307a57e338b58b40f91",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

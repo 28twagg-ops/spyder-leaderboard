@@ -1,16 +1,61 @@
 {
   "pmcid": "PMC6602890",
+  "reference_count": 59,
+  "references_with_identifiers": 53,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Bill and Melinda Gates Foundation 10.13039/100000865"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "abs3",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "132b2887822af81e36f16cb5cf24e33136041744fe9d48198c8fff265092b26c",
+      "characters": 499
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "a8e1bc6143996196df7dab6db3ea787a85e071b4460725d5aa3e19835affd6fd",
+      "characters": 52
+    },
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "5e1809ee4642405522d2afe4b4d6f73e05a515212333587e90ec35add1a28784",
+      "characters": 12163
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B01-011"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6602890/fullTextXML",
-    "retrieved_at": "2026-11-29T17:50:24.347730+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6602890&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:07:33.987165+00:00",
+    "sha256": "1f152d9cba96ff67428ca8e4b4731e001ebe1630f8e26f0c5d5f9ee90c5b34f5"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6602890/fullTextXML",
+      "retrieved_at": "2026-11-29T17:50:24.347730+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6602890&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:07:33.987165+00:00",
+      "sha256": "1f152d9cba96ff67428ca8e4b4731e001ebe1630f8e26f0c5d5f9ee90c5b34f5",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

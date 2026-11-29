@@ -1,16 +1,72 @@
 {
   "pmcid": "PMC6398380",
+  "reference_count": 49,
+  "references_with_identifiers": 49,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Bill and Melinda Gates Foundation 10.13039/100000865"
+  ],
+  "structured_award_ids": [
+    "OPP49817"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": "abs3",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "31fc064f4ff4bac3f97fb382e923a8de222eed660865a853d97779d0f00b72e6",
+      "characters": 660
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "3683f5bac63c4588a263cf109eca4903167fb955cf032e52b388ce43d85ddeaa",
+      "characters": 61
+    },
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "ca19c1dff211e070168e72ce5ef068ba3301206ad075ff6796cc044348551b8c",
+      "characters": 11676
+    },
+    {
+      "id": "sec2-2-1",
+      "tag": "sec",
+      "heading": "Data collection procedures.",
+      "sha256": "08212429af03074d724dcb979f440a6e01d4dffa1316dc9c6315e16c88c91650",
+      "characters": 3086
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT00970866"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B01-081"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6398380/fullTextXML",
-    "retrieved_at": "2026-11-29T17:48:02.349606+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6398380&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:05:43.275154+00:00",
+    "sha256": "ede8481bf11f025ab63664a82d4e8be3556c50d17665594a6dac0758a5f6d0e1"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6398380/fullTextXML",
+      "retrieved_at": "2026-11-29T17:48:02.349606+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6398380&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:05:43.275154+00:00",
+      "sha256": "ede8481bf11f025ab63664a82d4e8be3556c50d17665594a6dac0758a5f6d0e1",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

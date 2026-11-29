@@ -1,16 +1,54 @@
 {
   "pmcid": "PMC6024590",
+  "reference_count": 36,
+  "references_with_identifiers": 26,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2-nutrients-10-00740",
+      "tag": "sec",
+      "heading": "2. Materials and Methods",
+      "sha256": "e2f5df42cb56fc4d6c1a7842560862e88236dd976bd4749d5e5d9a1baba106bd",
+      "characters": 9820
+    },
+    {
+      "id": "sec2dot4-nutrients-10-00740",
+      "tag": "sec",
+      "heading": "2.4. Statistics",
+      "sha256": "5c2b508c8b55ee189d32a3f9874b1209260df795e632bb4deb2a7cfb8bbe85e4",
+      "characters": 3536
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "ACTRN12612001133820"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B03-016"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6024590/fullTextXML",
-    "retrieved_at": "2026-11-29T17:45:59.767860+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6024590&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:05:07.732954+00:00",
+    "sha256": "1e5e99b6e1cb14d0e621ccac0623e65c23df97386932f2cb49bc7d574fbb4949"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6024590/fullTextXML",
+      "retrieved_at": "2026-11-29T17:45:59.767860+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6024590&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:05:07.732954+00:00",
+      "sha256": "1e5e99b6e1cb14d0e621ccac0623e65c23df97386932f2cb49bc7d574fbb4949",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

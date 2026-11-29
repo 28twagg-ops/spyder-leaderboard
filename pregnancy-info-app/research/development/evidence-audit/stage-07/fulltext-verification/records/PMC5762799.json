@@ -1,16 +1,77 @@
 {
   "pmcid": "PMC5762799",
+  "reference_count": 32,
+  "references_with_identifiers": 32,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Bill and Melinda Gates Foundation (US)"
+  ],
+  "structured_award_ids": [
+    "OPP49817"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "1a97fbad33cea3dafa15bf8169cfaf5041aeedd5e4520ef21bdf7384e9848214",
+      "characters": 47
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "ffd1d774cf3edd5560bb00ce6471c1ca21ae92649d47fc8b2fd4b11929e03c05",
+      "characters": 8853
+    },
+    {
+      "id": "Sec7",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "16160d8295d2d620d1e7670db6387928c2c8a6c0c55c83e51fc6fd8335bec63a",
+      "characters": 3021
+    },
+    {
+      "id": "FPar1",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "20d5d0c677ee63311253ced03f588bb7934f0dcf9bc8d90b5fd28529ab65eea7",
+      "characters": 285
+    },
+    {
+      "id": "FPar2",
+      "tag": "sec",
+      "heading": "Conflict of interest",
+      "sha256": "5a600bc0a17e3602cddb006b31abb3c15590c4892868373933b4cd7ed8583cd6",
+      "characters": 80
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B01-080"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5762799/fullTextXML",
-    "retrieved_at": "2026-11-29T17:43:23.509488+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5762799&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:04:28.809795+00:00",
+    "sha256": "2ebb1168a2a081f8b567d88dbb4a31922cf1a54c4a05ef0fa3d9886508c665f0"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5762799/fullTextXML",
+      "retrieved_at": "2026-11-29T17:43:23.509488+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5762799&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:04:28.809795+00:00",
+      "sha256": "2ebb1168a2a081f8b567d88dbb4a31922cf1a54c4a05ef0fa3d9886508c665f0",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

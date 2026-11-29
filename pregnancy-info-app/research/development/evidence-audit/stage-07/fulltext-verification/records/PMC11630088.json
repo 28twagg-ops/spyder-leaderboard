@@ -1,16 +1,119 @@
 {
   "pmcid": "PMC11630088",
+  "reference_count": 66,
+  "references_with_identifiers": 63,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Netherlands Organization for Health Research and Development"
+  ],
+  "structured_award_ids": [
+    "843001605"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": "s5",
+      "tag": "sec",
+      "heading": "PARTICIPANTS/MATERIALS, SETTING, METHODS",
+      "sha256": "fe97c40b429ef78beaf5c59974484785f4cd30b13e66d4c973a2009837bcf199",
+      "characters": 972
+    },
+    {
+      "id": "s7",
+      "tag": "sec",
+      "heading": "LIMITATIONS, REASONS FOR CAUTION",
+      "sha256": "8ddedc1df19f11d28168f8b516f01679ea54594480b2d6db7cfa4afc71d11f93",
+      "characters": 256
+    },
+    {
+      "id": "s9",
+      "tag": "sec",
+      "heading": "STUDY FUNDING/COMPETING INTEREST(S)",
+      "sha256": "6e229af925f88b2bf35264548d9e56b7cee895ceef27c5717dcf067e8707880c",
+      "characters": 1215
+    },
+    {
+      "id": "s10",
+      "tag": "sec",
+      "heading": "TRIAL REGISTRATION NUMBER",
+      "sha256": "1a48b3a6826ca64408a8e8688510af284ecb3390e90d75cfdca98bada2ba4a86",
+      "characters": 34
+    },
+    {
+      "id": "s11",
+      "tag": "sec",
+      "heading": "TRIAL REGISTRATION DATE",
+      "sha256": "bf0e464013fef75c6140b976a9c2c9062c38e9166d539217f3426c2ebf4fe830",
+      "characters": 40
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "93ed3793cda8fbe30d79748a031ee461a5646302ba413470f6a239e2a5521e4f",
+      "characters": 70
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Materials and methods",
+      "sha256": "b06d7a99afcf39f182191834d388d85516bb58ace9b295e2bc4aee8bb0a25211",
+      "characters": 11906
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Procedures, randomization, and blinding",
+      "sha256": "8c596ba82558089056e0075022c7d8cdb3807fb95d88b631385817b325926652",
+      "characters": 1654
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "3c2b61b7d8db83396a2d486f925238ba1a855193cf55080a22b2a99e47032301",
+      "characters": 1973
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "41d1e35eca64f85db60c91ce4be2b37b0107cc2f09fc874a61aa9e562acae7e4",
+      "characters": 276
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Conflict of interest",
+      "sha256": "f90df9fecec12a3549f1db70c1084ae1073116804929da584c56577a0d9791e8",
+      "characters": 1125
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B04-024"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11630088/fullTextXML",
-    "retrieved_at": "2026-11-29T17:01:06.246520+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11630088&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:54:13.499416+00:00",
+    "sha256": "c93a4f408254d95bfd3e012ac0d29a7742195f79c07c85f2bc19a4901ea0c6a3"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11630088/fullTextXML",
+      "retrieved_at": "2026-11-29T17:01:06.246520+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11630088&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:54:13.499416+00:00",
+      "sha256": "c93a4f408254d95bfd3e012ac0d29a7742195f79c07c85f2bc19a4901ea0c6a3",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

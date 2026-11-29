@@ -1,16 +1,115 @@
 {
   "pmcid": "PMC13244959",
+  "reference_count": 67,
+  "references_with_identifiers": 63,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "1d6d4a52a31e5c0308e2a950a21b8f2143abd44b1fba12b1ec54c3390d6172be",
+      "characters": 520
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "47d8f05f6bc865cfe57981b68c17c52d2297cb54b6ef529d53283eb948565413",
+      "characters": 45
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "2b663ad6e7f064d11326a20b3a6f2f8970d8ddf97d06a0ce742774ce4a3baa01",
+      "characters": 18885
+    },
+    {
+      "id": "Sec21",
+      "tag": "sec",
+      "heading": "Risk of bias and quality assessment",
+      "sha256": "70b184437029c2cb423b774c5230fa2fcb9946e5df613ada17d91a2745a24a81",
+      "characters": 691
+    },
+    {
+      "id": "Sec29",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "2eb6047fbe06f161d7994e1d6a012b305c8b621a62efb2879525f36f310f9775",
+      "characters": 4208
+    },
+    {
+      "id": "Sec38",
+      "tag": "sec",
+      "heading": "Characteristics of included studies",
+      "sha256": "730bb4d22c723285cf1d7443ce30e2af7cf8eee2f52c71bc307d1d80fe8fb717",
+      "characters": 6113
+    },
+    {
+      "id": "Sec56",
+      "tag": "sec",
+      "heading": "Risk of bias",
+      "sha256": "4e5bd9a2590d064fd5cf8ea30f106739b1769683169380ec08add4c9262bbb9a",
+      "characters": 993
+    },
+    {
+      "id": "Sec64",
+      "tag": "sec",
+      "heading": "Blinding of participants and intervention personnel",
+      "sha256": "be29673ecefdeb8e4475933476b596c05793d92eed41f5813edc3ce408ca7663",
+      "characters": 341
+    },
+    {
+      "id": "Sec66",
+      "tag": "sec",
+      "heading": "Blinding of outcome assessors",
+      "sha256": "9991939fd48f11c3f330116bd06c1128363391f82b0167e769e69b7c40d46da6",
+      "characters": 597
+    },
+    {
+      "id": "Sec121",
+      "tag": "sec",
+      "heading": "Methodological considerations",
+      "sha256": "b72d562d8942b20efaef2bd7980f6303ef0875325912d07faae7c6023d45cc59",
+      "characters": 1964
+    },
+    {
+      "id": "Sec128",
+      "tag": "sec",
+      "heading": "Limitations, cautions, and future directions",
+      "sha256": "2df92a4c64d8ff812c949abd666c4a4a18646c6763ace88ae58ce3ee877bdc21",
+      "characters": 4150
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "P7-62"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13244959/fullTextXML",
-    "retrieved_at": "2026-11-29T17:18:51.074850+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13244959&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:57:27.403542+00:00",
+    "sha256": "466e7d79979bf533c62f7ae3696011b71b8d8a3562a34d1fb7551afa64e152e1"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13244959/fullTextXML",
+      "retrieved_at": "2026-11-29T17:18:51.074850+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13244959&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:57:27.403542+00:00",
+      "sha256": "466e7d79979bf533c62f7ae3696011b71b8d8a3562a34d1fb7551afa64e152e1",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

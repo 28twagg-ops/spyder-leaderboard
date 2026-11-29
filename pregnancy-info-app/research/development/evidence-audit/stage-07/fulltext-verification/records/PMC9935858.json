@@ -1,16 +1,54 @@
 {
   "pmcid": "PMC9935858",
+  "reference_count": 84,
+  "references_with_identifiers": 70,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "UIC-TEC Seed Fund for International Research Collaboration"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "1be696ff190c466886272e6b0b13170e3cb0c337e3cabf9bfb051ebe51890c87",
+      "characters": 58
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "49c0f16b63f3015499eb95b663ef7601a17d91ece09e2db2f5053cecee85c09c",
+      "characters": 2059
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "TH2-036"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9935858/fullTextXML",
-    "retrieved_at": "2026-11-29T18:06:07.946790+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9935858&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:13:17.852379+00:00",
+    "sha256": "9ed06897d69ffdea718dfdfaf5e4d95681a28a405847cbcb10326602adcefefe"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9935858/fullTextXML",
+      "retrieved_at": "2026-11-29T18:06:07.946790+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9935858&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:13:17.852379+00:00",
+      "sha256": "9ed06897d69ffdea718dfdfaf5e4d95681a28a405847cbcb10326602adcefefe",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

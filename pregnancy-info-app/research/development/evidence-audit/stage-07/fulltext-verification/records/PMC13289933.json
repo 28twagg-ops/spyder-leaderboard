@@ -1,16 +1,90 @@
 {
   "pmcid": "PMC13289933",
+  "reference_count": 47,
+  "references_with_identifiers": 45,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "European Research Council",
+    "Svenska ForskningsrÃ¥det",
+    "http://dx.doi.org/10.13039/100010269 Wellcome Trust",
+    "http://dx.doi.org/10.13039/501100000265 Medical Research Council",
+    "http://dx.doi.org/10.13039/501100000274 British Heart Foundation",
+    "http://dx.doi.org/10.13039/501100000737 University of Exeter",
+    "http://dx.doi.org/10.13039/501100000781 European Research Council",
+    "http://dx.doi.org/10.13039/501100000925 National Health and Medical Research Council",
+    "http://dx.doi.org/10.13039/501100001794 University of Queensland",
+    "http://dx.doi.org/10.13039/501100003506 Helse- og Omsorgsdepartementet",
+    "http://dx.doi.org/10.13039/501100005416 Norges ForskningsrÃ¥d",
+    "http://dx.doi.org/10.13039/501100006095 Helse SÃ¸r-Ã˜st RHF",
+    "http://dx.doi.org/10.13039/501100017488 Utdannings- og forskningsdepartementet"
+  ],
+  "structured_award_ids": [
+    "101021566",
+    "2018058, 2019097",
+    "2018059, 2026069, 2019097, 2020022",
+    "2024-06499_VR",
+    "220382/Z/20/Z",
+    "262177",
+    "262700",
+    "274611, 3006668",
+    "336078, 288083, 331640",
+    "894675",
+    "APP2008723",
+    "APP2017942, GNT1157714, GNT1183074",
+    "CH/F/20/90003, AA/18/1/34219",
+    "GeoGen 101045526",
+    "GeoGen 101045526, ESSGN 101073237",
+    "MC_UU_00032/1, MC_UU_00032/5 & MC_UU_00032/6"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec002",
+      "tag": "sec",
+      "heading": "Methods and findings",
+      "sha256": "e8e63d6d08bfc22a75d24a8ed72f3d90214fe588f7c44ec55a861fca28d3040f",
+      "characters": 1855
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "e4f354a6b4e406f73e0cb1aed8ef5e754d63f27a5e8f9b3c32635ecf354858d9",
+      "characters": 4574
+    },
+    {
+      "id": "sec008",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "283266090acf5b8aa8f1214297cf746c1141465d03cc037d58ee8f50e46f4394",
+      "characters": 9375
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B01-023"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13289933/fullTextXML",
-    "retrieved_at": "2026-11-29T17:19:04.177531+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13289933&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:57:28.192334+00:00",
+    "sha256": "74b060ed30329dc062e47aa43628df6310dd00e9add2e3e3a43f31dc92fe5866"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13289933/fullTextXML",
+      "retrieved_at": "2026-11-29T17:19:04.177531+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13289933&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:57:28.192334+00:00",
+      "sha256": "74b060ed30329dc062e47aa43628df6310dd00e9add2e3e3a43f31dc92fe5866",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

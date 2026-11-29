@@ -1,16 +1,59 @@
 {
   "pmcid": "PMC13387768",
+  "reference_count": 45,
+  "references_with_identifiers": 40,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "1. Guideline development methodology",
+      "sha256": "c5f7ed1025f09365f90fb69b07c0c3e1433880cda1bc568981854c2c8888ca29",
+      "characters": 5018
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "4514367766f607f8381ea548417e91397f02469c1d8b385e97f87ea695db8ad9",
+      "characters": 107
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Conflicts of Interest",
+      "sha256": "e6731272644583fd955f10b8ae0ca44232f906dd3278bbc5d4c9899e1c9a155d",
+      "characters": 27
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "S065"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13387768/fullTextXML",
-    "retrieved_at": "2026-11-29T17:21:39.890044+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13387768&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:58:07.292469+00:00",
+    "sha256": "3eeb0061b2662129bae7980e822f0bb0a2b83f6a7e5cb80c9da347a718f16b5e"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13387768/fullTextXML",
+      "retrieved_at": "2026-11-29T17:21:39.890044+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13387768&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:58:07.292469+00:00",
+      "sha256": "3eeb0061b2662129bae7980e822f0bb0a2b83f6a7e5cb80c9da347a718f16b5e",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

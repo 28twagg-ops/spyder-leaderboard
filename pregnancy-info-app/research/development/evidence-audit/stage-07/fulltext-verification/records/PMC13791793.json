@@ -1,16 +1,75 @@
 {
   "pmcid": "PMC13791793",
+  "reference_count": 30,
+  "references_with_identifiers": 25,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "https://doi.org/10.13039/501100013885 Kementerian Kesihatan Malaysia"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methodology",
+      "sha256": "727ce3f9c5a30e5ace8f1cd2be8d67a517880c67064585613ae75f51fe39983f",
+      "characters": 867
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "7ce1193249be0b9cef08719bd3a10a57fcfc21b6897e2b411fd46529c740b4b3",
+      "characters": 68
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methodology",
+      "sha256": "62a7c33e3959e4b1e2a36d73e8e55f6ce5a2c53a5447643b74e204d9e8702d39",
+      "characters": 7994
+    },
+    {
+      "id": "Sec17",
+      "tag": "sec",
+      "heading": "Strengths and limitations",
+      "sha256": "b4761b4ef9bd0f35346b180c4f6cad9f1ad10e1ef8cd55c24c4358491cdf8ac9",
+      "characters": 1482
+    },
+    {
+      "id": "FPar4",
+      "tag": "sec",
+      "heading": "Competing interests",
+      "sha256": "13079032e104034409c32971cd48831f02da6ef91c16002d3596ef3c34629dab",
+      "characters": 63
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "TH2-062"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13791793/fullTextXML",
-    "retrieved_at": "2026-11-29T17:26:09.809204+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13791793&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:59:24.024125+00:00",
+    "sha256": "18b8159175f657e55184fbbafcf03a6f1f53202e5b334c225e1bc873134d7dac"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13791793/fullTextXML",
+      "retrieved_at": "2026-11-29T17:26:09.809204+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13791793&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:59:24.024125+00:00",
+      "sha256": "18b8159175f657e55184fbbafcf03a6f1f53202e5b334c225e1bc873134d7dac",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

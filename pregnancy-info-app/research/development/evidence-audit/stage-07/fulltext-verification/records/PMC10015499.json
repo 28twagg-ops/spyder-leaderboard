@@ -1,16 +1,110 @@
 {
   "pmcid": "PMC10015499",
+  "reference_count": 141,
+  "references_with_identifiers": 135,
+  "retracted_citation_matches": [
+    {
+      "reference_id": "ref1",
+      "matched_identifiers": {
+        "doi:10.1007/s00404-009-1351-2": "CS5-023",
+        "pmid:20091317": "CS5-023"
+      },
+      "classification": "citation_only_inclusion_unverified"
+    }
+  ],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "760f1d5ba0595af80f36d02e280189cabf186e69ea2ce02024e839f88921c5a3",
+      "characters": 690
+    },
+    {
+      "id": "sec6",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "11492121fae7f9e6bd56695545496ff0bb94d1e79d39089d57dfb592c95916b4",
+      "characters": 16975
+    },
+    {
+      "id": "sec20",
+      "tag": "sec",
+      "heading": "Included studies",
+      "sha256": "76bf0a36f09a06a0430050ad3659f6abd96b5810db0d9f5a1821db0f189b7fec",
+      "characters": 4446
+    },
+    {
+      "id": "sec40",
+      "tag": "sec",
+      "heading": "Directness, study limitations, and precision",
+      "sha256": "685d2a54a9f339cc5cf1cca8a0b4df68e08b6ce0b1116f0abb6c8fda4e8142a8",
+      "characters": 3185
+    },
+    {
+      "id": "sec58",
+      "tag": "sec",
+      "heading": "Included studies",
+      "sha256": "f59c94c55f6027f248183cd5102c01fd5da36e52db92ad41dc6360e337d19c78",
+      "characters": 2301
+    },
+    {
+      "id": "sec74",
+      "tag": "sec",
+      "heading": "Directness, study limitations, and precision",
+      "sha256": "a57eb7a7ca347e116c3e3f144db71c89c8da0cd49df78b142cc83ffee85ed8d3",
+      "characters": 2022
+    },
+    {
+      "id": "sec94",
+      "tag": "sec",
+      "heading": "Strengths and limitations",
+      "sha256": "e3097a19670c20e780b94b3993e5bdcaf095644f4eda92a66ffdfe53f7081022",
+      "characters": 1910
+    },
+    {
+      "id": "sec98",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "74f8c109c781038285b57db4ce1d79a5e921b48e0feebaeebe7c62eaca76b95a",
+      "characters": 715
+    },
+    {
+      "id": "conf1",
+      "tag": "sec",
+      "heading": "Conflict of interest",
+      "sha256": "a7c8e05e9848f00becc950e3a8c960ab4332f44d9ddbfd59603443273dd8bdde",
+      "characters": 2502
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "CS5-015"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10015499/fullTextXML",
-    "retrieved_at": "2026-11-29T16:47:12.234621+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10015499&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:49:32.967318+00:00",
+    "sha256": "f1510724fb279a8eac8d8a91ec24d0d4885bdc3e8293aa947eda0263c4446b3b"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10015499/fullTextXML",
+      "retrieved_at": "2026-11-29T16:47:12.234621+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10015499&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:49:32.967318+00:00",
+      "sha256": "f1510724fb279a8eac8d8a91ec24d0d4885bdc3e8293aa947eda0263c4446b3b",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

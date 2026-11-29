@@ -5,11 +5,33 @@
   ],
   "provenance": {
     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC131178/fullTextXML",
-    "retrieved_at": "2026-11-29T17:17:33.375093+00:00",
+    "retrieved_at": "2026-11-29T21:57:20.864653+00:00",
     "error": "TimeoutError: The read operation timed out"
   },
   "status": "unavailable_or_identity_not_confirmed",
   "error": "TimeoutError: The read operation timed out",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC131178/fullTextXML",
+      "retrieved_at": "2026-11-29T17:17:33.375093+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=131178&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:57:00.017281+00:00",
+      "sha256": "7408578b4d038c59d87d96f5bf327cf497da66f2a02db627b085da20168b1114",
+      "provider": "ncbi",
+      "parse_error": "front matter only, no full text body"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC131178/fullTextXML",
+      "retrieved_at": "2026-11-29T21:57:20.864653+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "provider": "europe",
+      "parse_error": "TimeoutError: The read operation timed out"
+    }
+  ],
   "clinical_review": false,
   "full_appraisal": false,
   "publish": false

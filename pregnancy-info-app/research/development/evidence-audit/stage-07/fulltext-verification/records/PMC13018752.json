@@ -1,17 +1,103 @@
 {
   "pmcid": "PMC13018752",
+  "reference_count": 31,
+  "references_with_identifiers": 30,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Centre for Clinical Research",
+    "Regional Research Council of Uppsala",
+    "The Mayflower Association",
+    "The Samaritan Foundation for Paediatric Research",
+    "The Swedish Enuresis Academy"
+  ],
+  "structured_award_ids": [
+    "CKFUU-1010930",
+    "CKFUU-939634",
+    "CKFUU-96792",
+    "CKFUU-995137",
+    "RFR-930114",
+    "RFR-967829"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "c78198aabef844b8038c3af629b97d746a27a0941bdb9903d915909389e6fb94",
+      "characters": 527
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial registration number",
+      "sha256": "302fce9f72b868178f4ff3f60e23440edd74fbf5e24d9370b45e80b4360aaa97",
+      "characters": 39
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "b976a14a4105072e67179ccf98fb55fc85d1f0e8dced3732ffcce43c9348ec36",
+      "characters": 243
+    },
+    {
+      "id": "s2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "ac7ab79f835924edf35fe677f2ad572965e54a6783a45b8e0dde64e32e62ae4e",
+      "characters": 4792
+    },
+    {
+      "id": "s2-3",
+      "tag": "sec",
+      "heading": "Randomisation",
+      "sha256": "29fa24fbe7be5872b215f2407334e1bdf7f60ee918bd6fc692e6d0ae5d0ddb9f",
+      "characters": 314
+    },
+    {
+      "id": "s2-6",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "803321462b72a3e55cafd99c233d671fd41ccb2e68115ee77d423d300322f936",
+      "characters": 1543
+    },
+    {
+      "id": null,
+      "tag": "fn",
+      "heading": "",
+      "sha256": "39c94fd60de20e76f56ca3da47b5decb58d9d142bdfe3cddd7231bd6bc8361a0",
+      "characters": 494
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT04082689"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "P1-10",
     "P2-17"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13018752/fullTextXML",
-    "retrieved_at": "2026-11-29T17:15:07.595409+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13018752&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:56:52.755056+00:00",
+    "sha256": "b2d60ebafd0b70cfa0678b5f72947f1eb089329d38ca262160058f5b924c87ba"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13018752/fullTextXML",
+      "retrieved_at": "2026-11-29T17:15:07.595409+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13018752&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:56:52.755056+00:00",
+      "sha256": "b2d60ebafd0b70cfa0678b5f72947f1eb089329d38ca262160058f5b924c87ba",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

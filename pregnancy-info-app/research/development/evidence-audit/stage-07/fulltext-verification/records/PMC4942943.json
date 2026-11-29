@@ -1,16 +1,86 @@
 {
   "pmcid": "PMC4942943",
+  "reference_count": 30,
+  "references_with_identifiers": 25,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "http://dx.doi.org/10.13039/501100004966 Fifth Framework Programme (BE)"
+  ],
+  "structured_award_ids": [
+    "INCO-CT 2004-003660"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "c524dcd944fdedb5429467e010559243429169d089cfe8bbf0e4767ec4f6a35a",
+      "characters": 493
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "fc6152938bac2f139884beb32a5731266bbfdeb93eda9b72963ca1683e16fde3",
+      "characters": 88
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "50a24558e408772beb99ebeeb9c55a7f5630d9ec6f79cd6eeab687c67f4e3f1d",
+      "characters": 109
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "ef67f2af093e9c7f918d87e12dbbd4337c15e2a9ac9038a95d03f141d51a1960",
+      "characters": 9905
+    },
+    {
+      "id": "FPar1",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "a8c58e3c084f43cc479082cb6e0bed7e5cf1c717e3bc375c784c5b1c1ed558fe",
+      "characters": 594
+    },
+    {
+      "id": "FPar4",
+      "tag": "sec",
+      "heading": "Competing interests",
+      "sha256": "30cd63b78282a682b30ef1ba0dc482eff3d6d45ee5eca5f8f3cb1d124bf6e7bc",
+      "characters": 78
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT00397150"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B01-071"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4942943/fullTextXML",
-    "retrieved_at": "2026-11-29T17:37:43.499532+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4942943&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:02:59.641698+00:00",
+    "sha256": "29132a01ea4fc7441e7d2631c4e227bb5d03863f51e7336c3e96cfeb9bfadfd8"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4942943/fullTextXML",
+      "retrieved_at": "2026-11-29T17:37:43.499532+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4942943&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:02:59.641698+00:00",
+      "sha256": "29132a01ea4fc7441e7d2631c4e227bb5d03863f51e7336c3e96cfeb9bfadfd8",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

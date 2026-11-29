@@ -1,16 +1,87 @@
 {
   "pmcid": "PMC13308974",
+  "reference_count": 36,
+  "references_with_identifiers": 35,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Jan Hain's Foundation for Scientific Clinical Medical Research",
+    "Swedish Research Council for Health, Working Life and Welfare number"
+  ],
+  "structured_award_ids": [
+    "2018‐01192"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": "aogs70216-sec-0002",
+      "tag": "sec",
+      "heading": "Material and Methods",
+      "sha256": "f07202bacae453eae04e7ca4af82ae9da15d7583c3373ef1d81d676792f3c46d",
+      "characters": 827
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "8a7173c58a49f5ad7d37a72eb579275d8730b9f87d144fd93c64ed3d40776d9d",
+      "characters": 142
+    },
+    {
+      "id": "aogs70216-sec-0008",
+      "tag": "sec",
+      "heading": "MATERIAL AND METHODS",
+      "sha256": "efa5a5c60b0ab00b3d30428e0549bf471def76a5a85188ea4d2c87a13f04f1d0",
+      "characters": 8959
+    },
+    {
+      "id": "aogs70216-sec-0012",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "67910bb821e046b9ae79944352ac546583ca3b3fce8644f385ea7287f219e772",
+      "characters": 858
+    },
+    {
+      "id": "aogs70216-sec-0017",
+      "tag": "sec",
+      "heading": "FUNDING INFORMATION",
+      "sha256": "5079508020f1625746ba418972c0ffa168de66fba877b91411e0037952351e38",
+      "characters": 257
+    },
+    {
+      "id": "aogs70216-sec-0018",
+      "tag": "sec",
+      "heading": "CONFLICT OF INTEREST STATEMENT",
+      "sha256": "f3f029e3b262b12c086883ef5c7d17ed36b265de41e4774579cd1c75187ab0e5",
+      "characters": 132
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT03770962"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B04-022"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13308974/fullTextXML",
-    "retrieved_at": "2026-11-29T17:19:17.009219+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13308974&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:57:28.966503+00:00",
+    "sha256": "f8421d1e1108d7e8ff71ec4a510d96224680e5872c53c821eff42267aa8d02e8"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13308974/fullTextXML",
+      "retrieved_at": "2026-11-29T17:19:17.009219+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13308974&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:57:28.966503+00:00",
+      "sha256": "f8421d1e1108d7e8ff71ec4a510d96224680e5872c53c821eff42267aa8d02e8",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

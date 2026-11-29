@@ -1,17 +1,71 @@
 {
   "pmcid": "PMC8109838",
+  "reference_count": 174,
+  "references_with_identifiers": 152,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "http://dx.doi.org/10.13039/100004423 World Health Organization"
+  ],
+  "structured_award_ids": [
+    "APW-201931623"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec002",
+      "tag": "sec",
+      "heading": "Methods and findings",
+      "sha256": "8c5f61b0b68c8b9bf25310ecffd7fb02e0c8c0774a7daaca914c34f7ffbae4eb",
+      "characters": 3002
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "4d0e8b011896c372fc36cd1ddaa0936f5138b9a0dbdabbd3caa751860e6f1e77",
+      "characters": 352
+    },
+    {
+      "id": "sec008",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "aef5f2c62f022cf559e74f87a61144cafc54e74bfcb10947dfcb98fbcf2d3ec2",
+      "characters": 8414
+    },
+    {
+      "id": "sec015",
+      "tag": "sec",
+      "heading": "Risk of bias assessment",
+      "sha256": "12f825e48c24ad741a90c57f007004f5ecdd08e054b212f6f9027a778a73e08b",
+      "characters": 749
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "P4-01",
     "PED-PARENT"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8109838/fullTextXML",
-    "retrieved_at": "2026-11-29T17:57:13.866730+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8109838&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:10:33.087265+00:00",
+    "sha256": "40a756cbd82d0443a1a7bef35c2186e3e396898e66984d535f6fcaa251ad2595"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8109838/fullTextXML",
+      "retrieved_at": "2026-11-29T17:57:13.866730+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8109838&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:10:33.087265+00:00",
+      "sha256": "40a756cbd82d0443a1a7bef35c2186e3e396898e66984d535f6fcaa251ad2595",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

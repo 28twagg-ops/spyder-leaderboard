@@ -1,16 +1,112 @@
 {
   "pmcid": "PMC11757157",
+  "reference_count": 49,
+  "references_with_identifiers": 42,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "10.13039/100000050 NHLBI",
+    "10.13039/100000050 National Heart, Lung, and Blood Institute",
+    "10.13039/100000061 Fogarty International Center",
+    "10.13039/100000066 National Institute of Environmental Health Sciences",
+    "10.13039/100000865 Bill & Melinda Gates Foundation",
+    "10.13039/100004686 Thompson",
+    "10.13039/100006086 NIH Office of Strategic Coordination",
+    "10.13039/100009633 Eunice Kennedy Shriver National Institute of Child Health and Human Development"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "7725001cce8faa6ad9f0b4c73d7fa22aa20a3acf0fd395868c6bf322a779e169",
+      "characters": 906
+    },
+    {
+      "id": "s0010",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "84fbf26b92597625c532abb99a98bcac9b72088f86fcfdfdf0b57aedc2a5079b",
+      "characters": 8995
+    },
+    {
+      "id": "s0020",
+      "tag": "sec",
+      "heading": "Intervention, randomization and masking",
+      "sha256": "974562171f77e6e94e444a01a8913d0962bb5dafa981a5217541c333292ffba2",
+      "characters": 1070
+    },
+    {
+      "id": "s0025",
+      "tag": "sec",
+      "heading": "Ethics; trial registration; funding",
+      "sha256": "bffc6f39fc634a51a8bc691e65070f39232e01634b1ada63762d40617fa7d3bc",
+      "characters": 670
+    },
+    {
+      "id": "s0040",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "cdda74114e4580d1dcb72aa0f3660174652d6be441e51dac3fa6376b848edfa1",
+      "characters": 3103
+    },
+    {
+      "id": "s0045",
+      "tag": "sec",
+      "heading": "Role of funding source",
+      "sha256": "a5db819bede818d75badf7769cb984815a171c35ab480e292ae1d5a1ee4024f6",
+      "characters": 262
+    },
+    {
+      "id": "s0115",
+      "tag": "sec",
+      "heading": "Role of Funder/Sponsor (if any)",
+      "sha256": "4a0355120869ad78fa3e98c3ce68af13fca6b1e1bc402aadc0739ecf8f6ff5af",
+      "characters": 1019
+    },
+    {
+      "id": "s0120",
+      "tag": "sec",
+      "heading": "Funding Sources",
+      "sha256": "29ed60e880aaaa5a3eb99ef8c30f813fcdea598facb42df731067c349d0deed8",
+      "characters": 197
+    },
+    {
+      "id": "coi005",
+      "tag": "sec",
+      "heading": "Declaration of competing interest",
+      "sha256": "ca4ac59b5f3ef098182189f4142439d7b1aa84a5982af9d10ecc98b4d8997e90",
+      "characters": 204
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT02944682"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B04-016"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11757157/fullTextXML",
-    "retrieved_at": "2026-11-29T17:01:43.000848+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11757157&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:54:15.167106+00:00",
+    "sha256": "ef6049ad7015337f87eca4025bffbf16c7432d535953334a93b78f04f49e5f6a"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11757157/fullTextXML",
+      "retrieved_at": "2026-11-29T17:01:43.000848+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11757157&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:54:15.167106+00:00",
+      "sha256": "ef6049ad7015337f87eca4025bffbf16c7432d535953334a93b78f04f49e5f6a",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

@@ -1,16 +1,105 @@
 {
   "pmcid": "PMC12983831",
+  "reference_count": 42,
+  "references_with_identifiers": 36,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "RBC Centre for Research on Children and Families",
+    "http://dx.doi.org/10.13039/100023296 Hewitt Foundation",
+    "http://dx.doi.org/10.13039/501100000024 Canadian Institutes of Health Research",
+    "http://dx.doi.org/10.13039/501100004926 Canadian Medical Association",
+    "http://dx.doi.org/10.13039/501100022764 Rossy Foundation"
+  ],
+  "structured_award_ids": [
+    "177935",
+    "179899"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial registration number",
+      "sha256": "01b35b765b347b8567362aedad1aa935576823b676cdeb3fb9d2aec2535a1771",
+      "characters": 39
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "24f73b3313a8065fe56d1241400345c9cbfea1209ad7df8b16774c10ffe682f2",
+      "characters": 322
+    },
+    {
+      "id": "s2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "82ab28b4a1812203d309412a5a50bc2530415fe288bac33e91ceae8e4a5970a2",
+      "characters": 15938
+    },
+    {
+      "id": "s2-4",
+      "tag": "sec",
+      "heading": "Randomisation",
+      "sha256": "4df00fe8d76cca09b62a9e4668b9b6fc7ec0f6654ac65d47cf5d1b6e8d84d70e",
+      "characters": 376
+    },
+    {
+      "id": "s2-5",
+      "tag": "sec",
+      "heading": "Blinding",
+      "sha256": "f13eb13f296af52326d286c806845713c1c0f5cfa6358d1e0ca84ed56274cd6d",
+      "characters": 159
+    },
+    {
+      "id": "s2-9",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "9c86398932e5e94beaf0b2769a7da6ad316ee27663e807a235f5b3b1a8b90228",
+      "characters": 4186
+    },
+    {
+      "id": "s4-2",
+      "tag": "sec",
+      "heading": "Strengths and limitations of the study",
+      "sha256": "75c645ccfe36ac361a71eefab91814ed3c84e1bec1aacd755a1fc42f693c9a12",
+      "characters": 4377
+    },
+    {
+      "id": null,
+      "tag": "fn",
+      "heading": "",
+      "sha256": "b55d9022edf65df8f5fda13983dd05228e969d15f5ec026ba65ba52ef22aaa57",
+      "characters": 308
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT05110456"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B03-009"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12983831/fullTextXML",
-    "retrieved_at": "2026-11-29T17:14:30.440363+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12983831&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:56:51.176947+00:00",
+    "sha256": "6af9fe40840b4dd324a2c7f11c4525388434132711e205a10fae0aa605eea5b4"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12983831/fullTextXML",
+      "retrieved_at": "2026-11-29T17:14:30.440363+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12983831&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:56:51.176947+00:00",
+      "sha256": "6af9fe40840b4dd324a2c7f11c4525388434132711e205a10fae0aa605eea5b4",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

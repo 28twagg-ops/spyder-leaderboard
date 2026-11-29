@@ -1,16 +1,82 @@
 {
   "pmcid": "PMC10367189",
+  "reference_count": 67,
+  "references_with_identifiers": 59,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Nestle Foundation, Micronutrient Initiative, Mathile Institute for Advancement of Human Nutrition, NIH"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "1acb5f92c3dbd8028687d72e98eccc236927860e2a3c92eefa2ee6ec1193500f",
+      "characters": 536
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Clinical Trial Registration",
+      "sha256": "535f05e4096b9a806d5da3a9d506cdcaa8b6ff66e8a69ffd5b82b92cfe6fd1d7",
+      "characters": 61
+    },
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "e6253d10a31fc54897b621efb20a01657a1eaf8944d4cecd8b252713ff0813ce",
+      "characters": 7824
+    },
+    {
+      "id": "sec2.5",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "9a0281f19a88e14712f4e55429d8f8f8b6d09a32b27888cf2b64e5278719b526",
+      "characters": 1773
+    },
+    {
+      "id": "appsec4",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "28dd53fbad5bc9e67d8f574d81df3fed8d6b5f494ef0058d3bd7014726a628c3",
+      "characters": 230
+    },
+    {
+      "id": "appsec5",
+      "tag": "sec",
+      "heading": "Author disclosures",
+      "sha256": "87414e48723a8c0e414a32d95b58f654b557211eb18b87b67bccde9336520831",
+      "characters": 63
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B02-018"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10367189/fullTextXML",
-    "retrieved_at": "2026-11-29T16:50:02.930469+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10367189&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:50:35.157023+00:00",
+    "sha256": "c25a90257fe3fadd0558b9b7ccc1d77edb83ba9fa88b5487f96c6ff8d35263f4"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10367189/fullTextXML",
+      "retrieved_at": "2026-11-29T16:50:02.930469+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10367189&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:50:35.157023+00:00",
+      "sha256": "c25a90257fe3fadd0558b9b7ccc1d77edb83ba9fa88b5487f96c6ff8d35263f4",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

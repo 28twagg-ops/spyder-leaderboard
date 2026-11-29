@@ -1,16 +1,80 @@
 {
   "pmcid": "PMC8258951",
+  "reference_count": 40,
+  "references_with_identifiers": 37,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "http://dx.doi.org/10.13039/501100000024 Canadian Institutes of Health Research"
+  ],
+  "structured_award_ids": [
+    "123441",
+    "142380"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "c657a8f6768e0c24ecb0df23a210916d209848ab68ba03a272f38f943bc3394a",
+      "characters": 820
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "db5f1764c56d0d48dd697bff514157aa4a9a98382726b58de26f00137437f683",
+      "characters": 50
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "123be0e9f7bb6b2937cf2c7636baf5dc536578b17dca709909e923df073bb651",
+      "characters": 106
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Materials and methods",
+      "sha256": "1c5a9c458199819c68d9a40af75a7830b280ffefe7f6e4ab974f042ac9d21a01",
+      "characters": 12683
+    },
+    {
+      "id": "Sec4",
+      "tag": "sec",
+      "heading": "Randomization and blinding",
+      "sha256": "1353757870b05c3c7813d6369b3551876f58fc92a76255e98b144666d9b84063",
+      "characters": 599
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT01741051"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B04-005"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8258951/fullTextXML",
-    "retrieved_at": "2026-11-29T17:58:57.907653+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8258951&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:10:50.752483+00:00",
+    "sha256": "086b66aa54e49caecdc58b5e7700323baba0b10ba83b9eea2c6e1edc81792519"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8258951/fullTextXML",
+      "retrieved_at": "2026-11-29T17:58:57.907653+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8258951&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:10:50.752483+00:00",
+      "sha256": "086b66aa54e49caecdc58b5e7700323baba0b10ba83b9eea2c6e1edc81792519",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

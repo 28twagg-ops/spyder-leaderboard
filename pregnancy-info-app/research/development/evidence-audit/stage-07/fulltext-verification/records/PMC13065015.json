@@ -1,16 +1,73 @@
 {
   "pmcid": "PMC13065015",
+  "reference_count": 110,
+  "references_with_identifiers": 101,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "http://dx.doi.org/10.13039/100018694 HORIZON EUROPE Marie Sklodowska-Curie Actions",
+    "http://dx.doi.org/10.13039/501100006636 ForskningsrÃ¥det om HÃ¤lsa, Arbetsliv och VÃ¤lfÃ¤rd"
+  ],
+  "structured_award_ids": [
+    "101058697",
+    "2020-00112",
+    "2024-00748"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec002",
+      "tag": "sec",
+      "heading": "Methods and findings",
+      "sha256": "8247ab1c6ff912791c1216d07a361e5f2a7403ae6dfb958de5729a01c137b9cf",
+      "characters": 1723
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "ac918da60b78cb2620c34078117f3c516bc44fdf15031ca9d0af1a2054426972",
+      "characters": 825
+    },
+    {
+      "id": "sec005",
+      "tag": "sec",
+      "heading": "2. Materials and methods",
+      "sha256": "cee18e99b9276e20d67688ce51a64058d25b5ea31e56d535c288cc7bea45b4ed",
+      "characters": 18724
+    },
+    {
+      "id": "sec011",
+      "tag": "sec",
+      "heading": "2.6. Statistical analysis",
+      "sha256": "f949a9b2a4418239aed999de3cfeceb172feb382988cf4a62ba9b87fbb5c9568",
+      "characters": 5488
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B01-061"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13065015/fullTextXML",
-    "retrieved_at": "2026-11-29T17:16:18.192505+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13065015&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:56:55.988802+00:00",
+    "sha256": "0dc82620e97e54c3e9a3d495ddecbe437b2a7756c7108935ac7c3ddf7e58de78"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13065015/fullTextXML",
+      "retrieved_at": "2026-11-29T17:16:18.192505+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13065015&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:56:55.988802+00:00",
+      "sha256": "0dc82620e97e54c3e9a3d495ddecbe437b2a7756c7108935ac7c3ddf7e58de78",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

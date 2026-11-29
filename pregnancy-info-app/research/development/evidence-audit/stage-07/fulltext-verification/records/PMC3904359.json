@@ -1,16 +1,79 @@
 {
   "pmcid": "PMC3904359",
+  "reference_count": 36,
+  "references_with_identifiers": 24,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "National Institute of Mental Health : NIMH",
+    "National Institute on Alcohol Abuse and Alcoholism : NIAAA"
+  ],
+  "structured_award_ids": [
+    "P30 MH058107 || MH",
+    "R01 AA017104 || AA"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": "S2",
+      "tag": "sec",
+      "heading": "Design and Methods",
+      "sha256": "81121a9f5971182214ce9b6051e6feeb8a3bc1fc39274aaacc32d8cf8ebc0b8e",
+      "characters": 766
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "0ac4a2dab26daae2986bc28f44dfa353ee581fd681cd99379a505390cd57b6f4",
+      "characters": 139
+    },
+    {
+      "id": "S6",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "520d93e7592ffd428c1e3a1c74ad01c79801ebc62f5185d4d9d71503e39d8c38",
+      "characters": 12699
+    },
+    {
+      "id": "S11",
+      "tag": "sec",
+      "heading": "Neighbourhood matching and randomisation",
+      "sha256": "c7a87c8d1a2b38dc54a414433ffe41e96dc1ceefa178b11916b29b3a676cae16",
+      "characters": 1465
+    },
+    {
+      "id": "FN3",
+      "tag": "fn",
+      "heading": "",
+      "sha256": "75ab33933d500affe9f76da88dec36b6e8248eafb50cb4c250b556054eec3491",
+      "characters": 1467
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B01-073"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3904359/fullTextXML",
-    "retrieved_at": "2026-11-29T17:32:49.462267+00:00",
-    "error": "HTTPError: HTTP Error 500: "
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3904359&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:02:01.881404+00:00",
+    "sha256": "7246da1fbb78f3511d51bbf1676de4fd002e2a4cd485c5546ca18b61647d2f2c"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "HTTPError: HTTP Error 500: ",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3904359/fullTextXML",
+      "retrieved_at": "2026-11-29T17:32:49.462267+00:00",
+      "error": "HTTPError: HTTP Error 500: ",
+      "parse_error": "HTTPError: HTTP Error 500: "
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3904359&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:02:01.881404+00:00",
+      "sha256": "7246da1fbb78f3511d51bbf1676de4fd002e2a4cd485c5546ca18b61647d2f2c",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

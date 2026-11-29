@@ -1,16 +1,73 @@
 {
   "pmcid": "PMC12435513",
+  "reference_count": 38,
+  "references_with_identifiers": 36,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "NICHD Women's Reproductive Health Research",
+    "NIH T32"
+  ],
+  "structured_award_ids": [
+    "HD001259‐25",
+    "HD001259‐26",
+    "HD007203‐42"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": "pmf270063-sec-0020",
+      "tag": "sec",
+      "heading": "Materials and Methods",
+      "sha256": "938134174881e41f5f4cfb6f9de94346d71020c79f9e2b956d2c1a4ba5ff97d5",
+      "characters": 683
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "5a1177653fe74cc7ff507841a422341b21ec926cf08446d458cb3abbdf586180",
+      "characters": 86
+    },
+    {
+      "id": "pmf270063-sec-0060",
+      "tag": "sec",
+      "heading": "MATERIALS AND METHODS",
+      "sha256": "43b23d750d76423fab759416a00443a8060d23c848044648c59b4b3c6723029a",
+      "characters": 5753
+    },
+    {
+      "id": "pmf270063-sec-0110",
+      "tag": "sec",
+      "heading": "CONFLICT OF INTEREST STATEMENT",
+      "sha256": "11cad6ef78b89fb739c1a2cd30a3544afa9f10344ca808fc13246f0577ac994d",
+      "characters": 76
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "H041"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12435513/fullTextXML",
-    "retrieved_at": "2026-11-29T17:08:06.269616+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12435513&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:55:43.535804+00:00",
+    "sha256": "30cec4b865ccf862e726ce9db9374208159a7f24f683e12177ecf83a71daa30f"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12435513/fullTextXML",
+      "retrieved_at": "2026-11-29T17:08:06.269616+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12435513&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:55:43.535804+00:00",
+      "sha256": "30cec4b865ccf862e726ce9db9374208159a7f24f683e12177ecf83a71daa30f",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

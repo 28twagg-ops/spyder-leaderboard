@@ -1,16 +1,84 @@
 {
   "pmcid": "PMC5648128",
+  "reference_count": 36,
+  "references_with_identifiers": 35,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Fundación para Estudios Endocrinometabolicos",
+    "IdISSC Hospital Clinico San Carlos",
+    "http://dx.doi.org/10.13039/501100004587 Instituto de Salud Carlos III"
+  ],
+  "structured_award_ids": [
+    "3/2015/2016",
+    "4/2016",
+    "5/2016-6/2016",
+    "PI14/01563"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec002",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "e9c023d7edf19083cc8193d64f07b9d8d624ac549e2c501e0ac0ef4126b9b6ae",
+      "characters": 779
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "f8588d4944a4c76556fd9c0ad015c4ca1d76c872dc5e254f5eaeeed1166f6864",
+      "characters": 902
+    },
+    {
+      "id": "sec006",
+      "tag": "sec",
+      "heading": "Material and methods",
+      "sha256": "958c1d7eb01a060d83d8d43ab28284f881d2c5c75a35d1644547abdeef933884",
+      "characters": 12229
+    },
+    {
+      "id": "sec010",
+      "tag": "sec",
+      "heading": "Randomization and blinding",
+      "sha256": "1bedde42110d79aa535519a25f4a01173115ea8cca91f221c64d3988c8c1c5a0",
+      "characters": 582
+    },
+    {
+      "id": "sec022",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "6a1c8bf7db78bc2b352cf2aef36d8334bb4576501fab2974f45b264422a1a34f",
+      "characters": 1569
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "ISRCTN84389045"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B01-027"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5648128/fullTextXML",
-    "retrieved_at": "2026-11-29T17:42:31.503348+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5648128&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:04:07.518930+00:00",
+    "sha256": "28840c581acf244238cc50450968b60c72a09f1e293740da540bd2dc6a8057fa"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5648128/fullTextXML",
+      "retrieved_at": "2026-11-29T17:42:31.503348+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5648128&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:04:07.518930+00:00",
+      "sha256": "28840c581acf244238cc50450968b60c72a09f1e293740da540bd2dc6a8057fa",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

@@ -1,16 +1,86 @@
 {
   "pmcid": "PMC11697325",
+  "reference_count": 111,
+  "references_with_identifiers": 87,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "JPB Foundation 10.13039/100007457",
+    "Office of the President, University of California 10.13039/100014576"
+  ],
+  "structured_award_ids": [
+    "202110-21-AA",
+    "G-2022-3608"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "1b3b90458e4c854dccbd2b2d13c6905977f922aa503389d7e4f744eca476f138",
+      "characters": 45
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "4e437e8899a41a5423a5cd85c4601310948dc30f6ec65f48a0b0b1bba9623dfb",
+      "characters": 81
+    },
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Materials and Methods",
+      "sha256": "2e9f88c54adcc230f3130caf3a7fb72cd0449cfb8212eef0da348481362519b6",
+      "characters": 23729
+    },
+    {
+      "id": "sec2.7.1",
+      "tag": "sec",
+      "heading": "Assessing the Risk of Bias",
+      "sha256": "92f4d356ced754960e2f3f5dc52defa3dbcc65f4dccce53888e90a26d13aa92e",
+      "characters": 2299
+    },
+    {
+      "id": "sec4.1",
+      "tag": "sec",
+      "heading": "Characteristics of Included Studies",
+      "sha256": "24019140eb94609509310b51758e62ff83a9989ed86c4788c6b8c180e024a8ee",
+      "characters": 10161
+    },
+    {
+      "id": "sec4.2",
+      "tag": "sec",
+      "heading": "Risk of Bias",
+      "sha256": "8afb67eada92d2ef6c8c2e170dd7d7f152f91664197d2ead94f6795bff4b6e55",
+      "characters": 568
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "P6-34"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11697325/fullTextXML",
-    "retrieved_at": "2026-11-29T17:01:30.178344+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11697325&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:54:14.335515+00:00",
+    "sha256": "24280c6487f4b264b29e59cca2249c7f8ab469204d79bdb7b127ad5dd2ced67a"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11697325/fullTextXML",
+      "retrieved_at": "2026-11-29T17:01:30.178344+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11697325&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:54:14.335515+00:00",
+      "sha256": "24280c6487f4b264b29e59cca2249c7f8ab469204d79bdb7b127ad5dd2ced67a",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

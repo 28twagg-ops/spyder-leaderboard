@@ -1,16 +1,78 @@
 {
   "pmcid": "PMC3380625",
+  "reference_count": 46,
+  "references_with_identifiers": 42,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "National Institute of Child Health & Human Development : NICHD"
+  ],
+  "structured_award_ids": [
+    "Z99 HD999999 || HD",
+    "ZIA HD002400-18 || HD"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "5b369d44e9ad7ed5078f305e2f381f5c71353dd14e3b736ddcfa1aac75651cf9",
+      "characters": 166
+    },
+    {
+      "id": "S6",
+      "tag": "sec",
+      "heading": "MATERIAL AND METHODS",
+      "sha256": "31f405ce9bd658b5423c1b5379a445214005559b55f97f194e54200e2813b6fb",
+      "characters": 9088
+    },
+    {
+      "id": "S10",
+      "tag": "sec",
+      "heading": "Assessment of risk of bias in included studies",
+      "sha256": "c88d18f54ce2f06919fd11f0b677ebd47432d334c0b37ff0d46b9494a6a6fd33",
+      "characters": 1098
+    },
+    {
+      "id": "S12",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "4c31cd98975dbac8348e2844895b09924920494ca5c6d12d650b1a4d454c40fe",
+      "characters": 3180
+    },
+    {
+      "id": "S14",
+      "tag": "sec",
+      "heading": "Study selection, details, and quality",
+      "sha256": "343c3caa1be565eeeb955afd8e8294b11e6788db3a38c950475bac79fc9c217c",
+      "characters": 4323
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "CS5-050"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3380625/fullTextXML",
-    "retrieved_at": "2026-11-29T17:30:35.495985+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3380625&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:01:01.885521+00:00",
+    "sha256": "feca46f4f36ccad184da9ec4cca45faf0b4417ed216452af4f6eeafd97cf7ce3"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3380625/fullTextXML",
+      "retrieved_at": "2026-11-29T17:30:35.495985+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3380625&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:01:01.885521+00:00",
+      "sha256": "feca46f4f36ccad184da9ec4cca45faf0b4417ed216452af4f6eeafd97cf7ce3",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

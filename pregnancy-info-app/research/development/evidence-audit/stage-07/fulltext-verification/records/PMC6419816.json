@@ -1,16 +1,73 @@
 {
   "pmcid": "PMC6419816",
+  "reference_count": 73,
+  "references_with_identifiers": 58,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "8cc5ecaabe66ad3cc955fcf33705cdec92dbc57069df626b9b402ae150758e4a",
+      "characters": 267
+    },
+    {
+      "id": "Sec3",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "36d1649ff3790aceafc7493faa2900a819757917152789d939b1a6fdcf10d744",
+      "characters": 5819
+    },
+    {
+      "id": "Sec17",
+      "tag": "sec",
+      "heading": "Poor disclosure habit",
+      "sha256": "78e22053bd16075f2baea6823c46b5da4dbd43dc907706de17a1e52c33d85d11",
+      "characters": 1374
+    },
+    {
+      "id": "FPar1",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "4edf1d719a7cc7750c4bc5fd796a054e138a42258d670194596d080ec14e8ef8",
+      "characters": 132
+    },
+    {
+      "id": "FPar5",
+      "tag": "sec",
+      "heading": "Competing interests",
+      "sha256": "30cd63b78282a682b30ef1ba0dc482eff3d6d45ee5eca5f8f3cb1d124bf6e7bc",
+      "characters": 78
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "TH2-107"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6419816/fullTextXML",
-    "retrieved_at": "2026-11-29T17:48:15.182118+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6419816&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:05:44.073864+00:00",
+    "sha256": "00fedaa1fa2f1d306d2596b4ee9c93085ac3c842bcc75e6fa51d65c03930999c"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6419816/fullTextXML",
+      "retrieved_at": "2026-11-29T17:48:15.182118+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6419816&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:05:44.073864+00:00",
+      "sha256": "00fedaa1fa2f1d306d2596b4ee9c93085ac3c842bcc75e6fa51d65c03930999c",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

@@ -1,14 +1,32 @@
 {
-  "generated_at": "2026-11-29T18:06:09.285358+00:00",
+  "generated_at": "2026-11-29T22:13:17.859814+00:00",
   "target_pmcids": 432,
+  "attempted_this_run": 329,
+  "preserved_previous_parsed_pmcids": 103,
   "target_record_ids": 472,
-  "parsed_pmcids": 103,
-  "parsed_record_ids": 114,
-  "unavailable_pmcids": 329,
-  "record_ids_with_structured_funding": 18,
-  "record_ids_with_method_or_disclosure_locators": 114,
-  "retracted_citation_hit_articles": 1,
+  "parsed_pmcids": 334,
+  "parsed_record_ids": 363,
+  "unavailable_pmcids": 98,
+  "record_ids_with_structured_funding": 120,
+  "record_ids_with_method_or_disclosure_locators": 358,
+  "retracted_citation_hit_articles": 2,
   "retracted_citation_hits": [
+    {
+      "pmcid": "PMC10015499",
+      "record_ids": [
+        "CS5-015"
+      ],
+      "matches": [
+        {
+          "reference_id": "ref1",
+          "matched_identifiers": {
+            "doi:10.1007/s00404-009-1351-2": "CS5-023",
+            "pmid:20091317": "CS5-023"
+          },
+          "classification": "citation_only_inclusion_unverified"
+        }
+      ]
+    },
     {
       "pmcid": "PMC5053235",
       "record_ids": [

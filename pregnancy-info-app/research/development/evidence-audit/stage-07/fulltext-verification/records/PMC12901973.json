@@ -1,16 +1,79 @@
 {
   "pmcid": "PMC12901973",
+  "reference_count": 36,
+  "references_with_identifiers": 29,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "https://doi.org/10.13039/501100003498 Women's College Hospital"
+  ],
+  "structured_award_ids": [
+    "N/A"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "2e4c5c63d2fe5df8da62a9bfb60c024ee342b7d3669de64cc6ad2e397352ebaa",
+      "characters": 502
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "5f4e14a5c0c776ea5480bb3be98738695e1271d764b5f347d7de6e6509cf4aba",
+      "characters": 78
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "8b65249707f48fdf478d7b20c26801d98bc74b3a4bd1e87111bd0aaf9ea70805",
+      "characters": 17698
+    },
+    {
+      "id": "Sec8",
+      "tag": "sec",
+      "heading": "Randomization",
+      "sha256": "a4cb30f100f97c72a8702953b879c90ea51cc4f5799cf7d110e182abeb9ad917",
+      "characters": 434
+    },
+    {
+      "id": "Sec9",
+      "tag": "sec",
+      "heading": "Statistical analyses",
+      "sha256": "198f56ad1db2a66c401ec71ec05e11790cd6a13fa3dc706e272c1c981d1510f1",
+      "characters": 808
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT04680585"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B03-010"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12901973/fullTextXML",
-    "retrieved_at": "2026-11-29T17:13:27.339247+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12901973&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:56:29.728776+00:00",
+    "sha256": "a1ce9db9b7357b003583f722ec1255f5ed2a808fdc38d41e56c7ca82438fadaa"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12901973/fullTextXML",
+      "retrieved_at": "2026-11-29T17:13:27.339247+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12901973&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:56:29.728776+00:00",
+      "sha256": "a1ce9db9b7357b003583f722ec1255f5ed2a808fdc38d41e56c7ca82438fadaa",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

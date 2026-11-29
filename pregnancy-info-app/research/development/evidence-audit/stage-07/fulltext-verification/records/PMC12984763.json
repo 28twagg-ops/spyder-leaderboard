@@ -1,16 +1,66 @@
 {
   "pmcid": "PMC12984763",
+  "reference_count": 32,
+  "references_with_identifiers": 22,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "1cd68a91ab9ded6c245656872d678c6f107f0e3fb9fb10ec2113e74127ff6e08",
+      "characters": 43
+    },
+    {
+      "id": "sec2-healthcare-14-00573",
+      "tag": "sec",
+      "heading": "2. Materials and Methods",
+      "sha256": "a85e40a987d2dd5698e5d6aa65d7c4863a038611ff3d21993297fadbf40cbc59",
+      "characters": 3130
+    },
+    {
+      "id": "sec3dot1-healthcare-14-00573",
+      "tag": "sec",
+      "heading": "3.1. Characteristics of Included Studies",
+      "sha256": "1400ea0498f854fe27ced566f993e022c021ab4a22f3b7020b37efa605b483a6",
+      "characters": 4680
+    },
+    {
+      "id": "sec3dot1dot2-healthcare-14-00573",
+      "tag": "sec",
+      "heading": "3.1.2. Application Methods and Essential Oils",
+      "sha256": "a1a4d3b7137fc6ea7d9331071101658eb3722154dcba2b34139af327669df833",
+      "characters": 964
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "P7-16"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12984763/fullTextXML",
-    "retrieved_at": "2026-11-29T17:14:43.676432+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12984763&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:56:51.958916+00:00",
+    "sha256": "df2e2cd66c1ee9560432908ae4211e7494f6aad24fa6db70de9fca5a2399f607"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12984763/fullTextXML",
+      "retrieved_at": "2026-11-29T17:14:43.676432+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12984763&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:56:51.958916+00:00",
+      "sha256": "df2e2cd66c1ee9560432908ae4211e7494f6aad24fa6db70de9fca5a2399f607",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

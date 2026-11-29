@@ -1,16 +1,88 @@
 {
   "pmcid": "PMC13402313",
+  "reference_count": 51,
+  "references_with_identifiers": 46,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "https://doi.org/10.13039/100000002 U.S. Department of Health & Human Services | National Institutes of Health (NIH)",
+    "https://doi.org/10.13039/100000865 Bill and Melinda Gates Foundation (Bill & Melinda Gates Foundation)"
+  ],
+  "structured_award_ids": [
+    "1UM1HL134590",
+    "OPP1131279"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "0e09aeeae562f998c93cb4770df2ecf0829811c0c585e7f9a4fc8dac9d047713",
+      "characters": 205
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "d3ecd1db123f987cbd2c406acdf285b0e81d0a36f05442fcffeb47c273b52c79",
+      "characters": 186
+    },
+    {
+      "id": "Sec9",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "0ca4004870fd23c5a998887979a1b20fdd6384093547dc6f632be80337dd17a8",
+      "characters": 14737
+    },
+    {
+      "id": "Sec12",
+      "tag": "sec",
+      "heading": "Randomization and masking",
+      "sha256": "69ca881bac79e2da0fcbd63d3553356b06ba76f663db4a1fad8ec290044de2e6",
+      "characters": 1277
+    },
+    {
+      "id": "Sec14",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "f32876a9d65f777ebc038de356b64510faa16e48142d6f361ac26a1b71a340c3",
+      "characters": 5620
+    },
+    {
+      "id": "Sec15",
+      "tag": "sec",
+      "heading": "Role of the funding source",
+      "sha256": "3882e60f1140f80e0bdc482b0895ccd806869f4f93129f8391146adc855e5fc7",
+      "characters": 220
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT02944682"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B04-012"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13402313/fullTextXML",
-    "retrieved_at": "2026-11-29T17:22:27.434489+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13402313&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:58:25.822354+00:00",
+    "sha256": "4fdb6fc968eacba8af3c383f9fa8fc049d9e8cd5260e85d2a9c7300986dc89e2"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13402313/fullTextXML",
+      "retrieved_at": "2026-11-29T17:22:27.434489+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13402313&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:58:25.822354+00:00",
+      "sha256": "4fdb6fc968eacba8af3c383f9fa8fc049d9e8cd5260e85d2a9c7300986dc89e2",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

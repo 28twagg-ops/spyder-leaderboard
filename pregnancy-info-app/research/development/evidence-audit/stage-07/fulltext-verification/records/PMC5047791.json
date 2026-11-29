@@ -1,16 +1,73 @@
 {
   "pmcid": "PMC5047791",
+  "reference_count": 46,
+  "references_with_identifiers": 36,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods:",
+      "sha256": "a0e01b5c823de7b841c0e701fdfe1b6c19f4783ed46160f30ccd023752e77943",
+      "characters": 447
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "f64221678ac0d95c28a8d3b4cf212f9643f5783680c7ad3f59871c7dc5c08012",
+      "characters": 13803
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Laboratory Methods",
+      "sha256": "f418328cd81dbbf5ffb26e60ccfeee88da9c13d7e2d3fba7972daaf513dc5269",
+      "characters": 4351
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Statistical Analysis",
+      "sha256": "c8a4176260198a26546906071a22fa43a17bde3bef85f344274663abf028c809",
+      "characters": 2465
+    },
+    {
+      "id": null,
+      "tag": "fn",
+      "heading": "",
+      "sha256": "88eaef7c6db522ac73244072bb0d72973e791a4add034ae2d58e54086e8608fe",
+      "characters": 158
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "P6-27"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5047791/fullTextXML",
-    "retrieved_at": "2026-11-29T17:38:42.106383+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5047791&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:03:10.100418+00:00",
+    "sha256": "99fad30de467f4ceb517df5d435061818f7dac0665174d804f0da9af199426ef"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5047791/fullTextXML",
+      "retrieved_at": "2026-11-29T17:38:42.106383+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5047791&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:03:10.100418+00:00",
+      "sha256": "99fad30de467f4ceb517df5d435061818f7dac0665174d804f0da9af199426ef",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

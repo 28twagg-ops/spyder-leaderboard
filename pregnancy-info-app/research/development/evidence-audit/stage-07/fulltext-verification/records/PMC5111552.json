@@ -1,16 +1,48 @@
 {
   "pmcid": "PMC5111552",
+  "reference_count": 41,
+  "references_with_identifiers": 37,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "S4",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "d887473aab2c009af925ef45fd3641cba3e1d434679a89f71fee9edeba07c552",
+      "characters": 8513
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT00972699",
+    "NCT00996528"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B01-074"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5111552/fullTextXML",
-    "retrieved_at": "2026-11-29T17:39:25.796938+00:00",
-    "error": "HTTPError: HTTP Error 500: "
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5111552&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:03:12.598035+00:00",
+    "sha256": "0656528dd1672c6a95525529fade7c37c3132f76ec2853c06a24311a5b201a09"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "HTTPError: HTTP Error 500: ",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5111552/fullTextXML",
+      "retrieved_at": "2026-11-29T17:39:25.796938+00:00",
+      "error": "HTTPError: HTTP Error 500: ",
+      "parse_error": "HTTPError: HTTP Error 500: "
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5111552&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:03:12.598035+00:00",
+      "sha256": "0656528dd1672c6a95525529fade7c37c3132f76ec2853c06a24311a5b201a09",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

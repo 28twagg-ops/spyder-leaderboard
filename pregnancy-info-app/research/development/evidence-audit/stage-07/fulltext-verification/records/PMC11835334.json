@@ -1,16 +1,107 @@
 {
   "pmcid": "PMC11835334",
+  "reference_count": 57,
+  "references_with_identifiers": 46,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Jacaranda Health",
+    "http://dx.doi.org/10.13039/100000057 National Institute of General Medical Sciences",
+    "http://dx.doi.org/10.13039/100000200 United States Agency for International Development",
+    "http://dx.doi.org/10.13039/100000865 Bill and Melinda Gates Foundation"
+  ],
+  "structured_award_ids": [
+    "FAIN 7200AA20FA00025",
+    "INV-018440",
+    "INV-043251",
+    "T32GM007753",
+    "T32GM144273"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec002",
+      "tag": "sec",
+      "heading": "Methods and findings",
+      "sha256": "85c2b56d523cea74817ecf46c714dc33ba2075d5a522b7a2f30a4a3a1e906903",
+      "characters": 1894
+    },
+    {
+      "id": "sec004",
+      "tag": "sec",
+      "heading": "Trial Registration",
+      "sha256": "5c97c0520ca1599854d787332ba9ce641560d27feef95e41fd38ab7764bff597",
+      "characters": 86
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "b1f00a9635b89b3debc814715374a2a64ad5f88bc6dbf54f03fbcf39a53e866f",
+      "characters": 2336
+    },
+    {
+      "id": "sec009",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "9ed02e7c47625796173ce914676dd9a82b263279c102ddb5965b265109aabafd",
+      "characters": 24601
+    },
+    {
+      "id": "sec014",
+      "tag": "sec",
+      "heading": "Randomization and masking",
+      "sha256": "d3f735ffd0d32fd6d39159aa6321df03f94d112dbf8027f5aecfdb0fde031d89",
+      "characters": 2210
+    },
+    {
+      "id": "sec015",
+      "tag": "sec",
+      "heading": "Procedures",
+      "sha256": "e6b2a5182dbc4d639b76a440c5640ec944fefa30926b7e6a1e7a96983ef7a056",
+      "characters": 1955
+    },
+    {
+      "id": "sec019",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "df5ae7d12e8f88d9d9ceef4796d1bd62a206b0efeba2b0ecc5b9ce2a624a0a63",
+      "characters": 3517
+    },
+    {
+      "id": "sec029",
+      "tag": "sec",
+      "heading": "Strengths and limitations",
+      "sha256": "9a18a9c5b9157df474d0af856e381ce0b15b1136db8a8f11b967427a53ed68d3",
+      "characters": 2089
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT05110521"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B03-025"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11835334/fullTextXML",
-    "retrieved_at": "2026-11-29T17:02:22.328460+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11835334&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:54:25.152060+00:00",
+    "sha256": "c32e34f1e3af0459b792d45ac8d90b73be8a0c8297af6db359d8d457deafe337"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11835334/fullTextXML",
+      "retrieved_at": "2026-11-29T17:02:22.328460+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11835334&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:54:25.152060+00:00",
+      "sha256": "c32e34f1e3af0459b792d45ac8d90b73be8a0c8297af6db359d8d457deafe337",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

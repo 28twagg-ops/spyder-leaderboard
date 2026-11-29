@@ -1,16 +1,68 @@
 {
   "pmcid": "PMC13783746",
+  "reference_count": 45,
+  "references_with_identifiers": 40,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec0005",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "df296a4329da687f0fe6421fa7025b7a91ff2ba8d40aa161096989a712fb6750",
+      "characters": 9286
+    },
+    {
+      "id": "sec0008",
+      "tag": "sec",
+      "heading": "Randomization, blinding, and allocation concealment",
+      "sha256": "9afb80e3337f0e97dbbc96f5dbc1470a114d1ac5dcc902a76bb2bd38f874c9d3",
+      "characters": 1006
+    },
+    {
+      "id": "sec0013",
+      "tag": "sec",
+      "heading": "Statistical methods",
+      "sha256": "b6c0257f794a85626966e73a74b8f2bab42b29038c77feac26ce5f39c9a60da3",
+      "characters": 1312
+    },
+    {
+      "id": "sec0020",
+      "tag": "sec",
+      "heading": "Strengths and limitations",
+      "sha256": "95c4eee9c242e4a5ed2183405f52c8e24ed2fac4e80dd36b3838fac96f878476",
+      "characters": 1742
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT05417334"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "P7-39"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13783746/fullTextXML",
-    "retrieved_at": "2026-11-29T17:25:43.954879+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13783746&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:59:22.408315+00:00",
+    "sha256": "0d6c9d583455b255f964b549e6bef1b3a0fbc7bc2a3c8b1a03815f01afd0d462"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13783746/fullTextXML",
+      "retrieved_at": "2026-11-29T17:25:43.954879+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13783746&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:59:22.408315+00:00",
+      "sha256": "0d6c9d583455b255f964b549e6bef1b3a0fbc7bc2a3c8b1a03815f01afd0d462",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

@@ -1,16 +1,113 @@
 {
   "pmcid": "PMC13197902",
+  "reference_count": 33,
+  "references_with_identifiers": 33,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "BMH4-CT98-3314",
+    "Breakthrough",
+    "Denmark",
+    "Diabetes Research Foundation",
+    "European Commission",
+    "European Union’s",
+    "JDRF",
+    "Lundbeck Foundation",
+    "Ministry of Education and Research",
+    "Ministry of Health and Care Services",
+    "NIEHS",
+    "NIH",
+    "NINDS",
+    "NS",
+    "Norwegian",
+    "Novo Nordisk Foundation",
+    "Research Council of Finland",
+    "The",
+    "University Hospitals"
+  ],
+  "structured_award_ids": [
+    "047537-01",
+    "047537-06A1",
+    "1",
+    "1D",
+    "292538",
+    "339922",
+    "5253-00016B",
+    "N01-ES-75558",
+    "R381-2021-1428",
+    "UO1"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "8e0dbcbf8a6ac84fbe700ce5e2d70459af9e932eca45cf063aa8d57fed21b3e9",
+      "characters": 736
+    },
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "a03684c135ad820ced8935a9423caece29d09cae2001fd34e31e7df4d6152e5a",
+      "characters": 11918
+    },
+    {
+      "id": "sec2.4",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "60520917d1e7e9d9c5b27266828620fcc046f775a42fee0753b0029f48eb74d6",
+      "characters": 3039
+    },
+    {
+      "id": "sec4.2",
+      "tag": "sec",
+      "heading": "Strengths and limitations",
+      "sha256": "1fe52c924a77e9803f4ab29661c7e46b1b32882fbdaaf3ed15ea0e617486ce2e",
+      "characters": 3228
+    },
+    {
+      "id": "sec7",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "56e0f100c27f263541b82edfbed7b7ec70106ba9cfe2e324349728835ad044a9",
+      "characters": 974
+    },
+    {
+      "id": "coi0010",
+      "tag": "sec",
+      "heading": "Conflict of interest",
+      "sha256": "5fde5b8fbffdd28d2f66a636650ffae3351cafd0cfe6a60d8b096ccaee5c8509",
+      "characters": 65
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT00798226"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B01-092"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13197902/fullTextXML",
-    "retrieved_at": "2026-11-29T17:18:25.197830+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13197902&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:57:24.200093+00:00",
+    "sha256": "ec003244993f30c7a83ac52da0e269d7efff7ae3aff122d152fa6eae714e5d5b"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13197902/fullTextXML",
+      "retrieved_at": "2026-11-29T17:18:25.197830+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13197902&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:57:24.200093+00:00",
+      "sha256": "ec003244993f30c7a83ac52da0e269d7efff7ae3aff122d152fa6eae714e5d5b",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

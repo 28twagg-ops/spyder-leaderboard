@@ -1,17 +1,75 @@
 {
   "pmcid": "PMC6988936",
+  "reference_count": 56,
+  "references_with_identifiers": 47,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "http://dx.doi.org/10.13039/100000865 Bill and Melinda Gates Foundation",
+    "http://dx.doi.org/10.13039/100009633 Eunice Kennedy Shriver National Institute of Child Health and Human Development"
+  ],
+  "structured_award_ids": [
+    "NIH U10 HD 076474",
+    "OPP1055867"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "90223eb056541c94ab28f5e5c473853e58c5feb36e6f53f8d9c201ea78b0aeb0",
+      "characters": 645
+    },
+    {
+      "id": "sec003",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "76fcb9cb375f8f42c2eec91ef8faa9edc67356206134f534061a1ad1c390cf61",
+      "characters": 8080
+    },
+    {
+      "id": "sec006",
+      "tag": "sec",
+      "heading": "Subjects and randomization",
+      "sha256": "260ba9eb04c94aab8599bb7063ba9e5fdc31084fd04384ff011e61e03ad527f4",
+      "characters": 1389
+    },
+    {
+      "id": "sec011",
+      "tag": "sec",
+      "heading": "Statistical methods",
+      "sha256": "91d9e75e9016619fc69ac57f29bc385b13fc5a904cd3caca333bd92c3883e269",
+      "characters": 1085
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT01883193"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "VIS6-058",
     "VIS6-059"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6988936/fullTextXML",
-    "retrieved_at": "2026-11-29T17:51:44.585492+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6988936&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:07:44.856191+00:00",
+    "sha256": "221392be4f5496beba006bdfe33eb394977ecacef5d3e78801f75ad4ab1d2413"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6988936/fullTextXML",
+      "retrieved_at": "2026-11-29T17:51:44.585492+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6988936&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:07:44.856191+00:00",
+      "sha256": "221392be4f5496beba006bdfe33eb394977ecacef5d3e78801f75ad4ab1d2413",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

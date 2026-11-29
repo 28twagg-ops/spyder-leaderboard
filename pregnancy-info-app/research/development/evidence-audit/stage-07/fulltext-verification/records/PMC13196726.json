@@ -1,16 +1,75 @@
 {
   "pmcid": "PMC13196726",
+  "reference_count": 28,
+  "references_with_identifiers": 28,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Startup Fund for Scientific Research from Fujian Medical University"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "696a296d12a7bc35d44fb28eb476d98dae5f99eded007ee176aa8e1d917d1809",
+      "characters": 694
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "10b867ed836093168b7b1e086bbdfe8f6e15be49e4c5c18282cc77c8954515fa",
+      "characters": 189
+    },
+    {
+      "id": "s0002",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "6fd7eb687252d32ebd920f9181f774516074ec97a5eecbd0f5fb7c8ec2998320",
+      "characters": 13957
+    },
+    {
+      "id": "s0002-s2008",
+      "tag": "sec",
+      "heading": "Statistical Analysis",
+      "sha256": "70020cb43e1862ad630c43842dd103b16c4e9284eb2b981ee03449c9f1013be5",
+      "characters": 3133
+    },
+    {
+      "id": "s0008",
+      "tag": "sec",
+      "heading": "Disclosure",
+      "sha256": "478872a7ae8dfa74ab9cc96e610e69ebe4877452bb94e515748cdeaf499c3d92",
+      "characters": 78
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "S120"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13196726/fullTextXML",
-    "retrieved_at": "2026-11-29T17:18:12.074292+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13196726&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:57:23.367447+00:00",
+    "sha256": "e5aae4c58671c6222c64cdd69fff7f387d612cccded5ebb42f71af9b20c482c0"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13196726/fullTextXML",
+      "retrieved_at": "2026-11-29T17:18:12.074292+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13196726&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:57:23.367447+00:00",
+      "sha256": "e5aae4c58671c6222c64cdd69fff7f387d612cccded5ebb42f71af9b20c482c0",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

@@ -1,16 +1,65 @@
 {
   "pmcid": "PMC10294643",
+  "reference_count": 45,
+  "references_with_identifiers": 45,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "HHS | NIH | NIH Clinical Center (CC) https://doi.org/10.13039/100000098",
+    "JHU | Johns Hopkins Bloomberg School of Public Health (JHSPH) https://doi.org/10.13039/100008309",
+    "Rutgers, The State University of New Jersey (RU) https://doi.org/10.13039/100011132"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "e1b54d0035b5bef4b19d1f20f281a8247316cc80ee0b8fb08e1babcbc374a464",
+      "characters": 318
+    },
+    {
+      "id": "s4",
+      "tag": "sec",
+      "heading": "MATERIALS AND METHODS",
+      "sha256": "050a0542ff4739c8bc5308a2b835ac30e70f89ccfda79cef779facf27cdddf73",
+      "characters": 8831
+    },
+    {
+      "id": "s4-2",
+      "tag": "sec",
+      "heading": "Study procedure: randomization and vaginal seeding.",
+      "sha256": "09e55a371811116735aa5d2512da139b31b0d555cd3f485c08b2393b82cc752c",
+      "characters": 1803
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT03298334"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "P7-55"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10294643/fullTextXML",
-    "retrieved_at": "2026-11-29T16:49:14.019689+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10294643&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:50:32.650391+00:00",
+    "sha256": "5cae2a01d11bb2341624cfe1c8e2c5b54dc34c180581e7a8b78c92f374a120c8"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10294643/fullTextXML",
+      "retrieved_at": "2026-11-29T16:49:14.019689+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10294643&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:50:32.650391+00:00",
+      "sha256": "5cae2a01d11bb2341624cfe1c8e2c5b54dc34c180581e7a8b78c92f374a120c8",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

@@ -1,16 +1,126 @@
 {
   "pmcid": "PMC13112917",
+  "reference_count": 36,
+  "references_with_identifiers": 26,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "http://dx.doi.org/10.13039/501100017034 Health Technology Assessment international"
+  ],
+  "structured_award_ids": [
+    "NIHR127325"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "2d61c290941c3149c5c81ebbc13774c614e7f664a8de61a73307d6c822e7e12d",
+      "characters": 1053
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "7ef8425b921639dd2dd10afe2fec991465e2658ee830b87a7c8289df3a5cafd7",
+      "characters": 62
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "3c16c4d4ce6a1ed8e3c7689d7a76a6de3c98528ec50d8c1b365ff20ef616576c",
+      "characters": 93
+    },
+    {
+      "id": "Sec6",
+      "tag": "sec",
+      "heading": "Methods: participants, interventions, and outcomes",
+      "sha256": "d6d7009cf7a6f4a0fb65f11614a29c87fe851c48a52a605427c9fd2cc9b6276c",
+      "characters": 5758
+    },
+    {
+      "id": "Sec32",
+      "tag": "sec",
+      "heading": "Assignment of interventions: blinding",
+      "sha256": "b9299e8593658f3e5a7e8e0026bcf79f0065026e704c4f5e3b59702ed3983475",
+      "characters": 5580
+    },
+    {
+      "id": "Sec33",
+      "tag": "sec",
+      "heading": "Who will be blinded {17a}",
+      "sha256": "36fd03e3702c2ef2bfe375055f34efe5cf93cbb70f583d1dd656b0a517e7095e",
+      "characters": 413
+    },
+    {
+      "id": "Sec34",
+      "tag": "sec",
+      "heading": "Procedure for unblinding if needed {17b}",
+      "sha256": "049e5a8017b0a80296b3548df3226263ba6e103d8e0c190f3acdfc987327d669",
+      "characters": 1150
+    },
+    {
+      "id": "Sec41",
+      "tag": "sec",
+      "heading": "Statistical methods",
+      "sha256": "5fb028c845839e193721a7f779225a084fcaa33ca833787a4d5254ba79a5468a",
+      "characters": 7235
+    },
+    {
+      "id": "Sec42",
+      "tag": "sec",
+      "heading": "Statistical methods for primary and secondary outcomes {20a}",
+      "sha256": "97498197548b12a504615771f8e0ef7305defe354d3dc3b7463488ae2147e1cc",
+      "characters": 4154
+    },
+    {
+      "id": "Sec46",
+      "tag": "sec",
+      "heading": "Methods for additional analyses (e.g. subgroup analyses) {20b}",
+      "sha256": "ee9704405b3f0c0243b5c9eb645aa6d8faaf346c386387186a9fdb9493970b11",
+      "characters": 1295
+    },
+    {
+      "id": "Sec47",
+      "tag": "sec",
+      "heading": "Methods in analysis to handle protocol non-adherence and any statistical methods to handle missing data {20c}",
+      "sha256": "7d4792bb69c54fb0945a72bee928d4b717fb17b0e501fb9bacaedf8dc1ae53da",
+      "characters": 807
+    },
+    {
+      "id": "Sec48",
+      "tag": "sec",
+      "heading": "Plans to give access to the full protocol, participant-level data, and statistical code {31c}",
+      "sha256": "f83dd20ef7b8eccea3f5b5608c5f92f54befddf1b268a8931ac4eb6e381fcf0c",
+      "characters": 385
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "DR004"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13112917/fullTextXML",
-    "retrieved_at": "2026-11-29T17:17:20.529487+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13112917&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:56:59.234228+00:00",
+    "sha256": "159e240a7f29db0cd6ba41749c487d66abd49effdb241dd669c38b04bdb44beb"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13112917/fullTextXML",
+      "retrieved_at": "2026-11-29T17:17:20.529487+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13112917&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:56:59.234228+00:00",
+      "sha256": "159e240a7f29db0cd6ba41749c487d66abd49effdb241dd669c38b04bdb44beb",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

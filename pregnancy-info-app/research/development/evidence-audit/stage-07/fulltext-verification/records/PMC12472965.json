@@ -1,16 +1,65 @@
 {
   "pmcid": "PMC12472965",
+  "reference_count": 47,
+  "references_with_identifiers": 36,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Fogarty International Center and the Institute of Allergy and Infectious Diseases of the National Institutes of Health",
+    "Office of Technical and Program Quality, Bureau for Humanitarian Assistance, USAID"
+  ],
+  "structured_award_ids": [
+    "720FDA18IO00035",
+    "D43TW011519"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "bb0ab9352a7a2db2f1f78801aefdf0dcb3035f7d99cc7e7b4b87c826c81f987d",
+      "characters": 561
+    },
+    {
+      "id": "sec2-nutrients-17-02997",
+      "tag": "sec",
+      "heading": "2. Materials and Methods",
+      "sha256": "6d0f15632711b08bb5f5e4f2afbfc2e08527876103535cb09cef13bf9bf09cec",
+      "characters": 5658
+    },
+    {
+      "id": "sec2dot4-nutrients-17-02997",
+      "tag": "sec",
+      "heading": "2.4. Analytical Methods",
+      "sha256": "cfcd61511846413704bebf3da3f9d0966125fa70f97889f1aa7db5cf45ebde12",
+      "characters": 706
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B03-030"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12472965/fullTextXML",
-    "retrieved_at": "2026-11-29T17:08:43.483933+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12472965&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:56:02.526974+00:00",
+    "sha256": "61ec68cf222a93ff2d3435cf6d3794754175d13f0e54062048b12ff9dc812dec"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12472965/fullTextXML",
+      "retrieved_at": "2026-11-29T17:08:43.483933+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12472965&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:56:02.526974+00:00",
+      "sha256": "61ec68cf222a93ff2d3435cf6d3794754175d13f0e54062048b12ff9dc812dec",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

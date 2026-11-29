@@ -1,17 +1,83 @@
 {
   "pmcid": "PMC12406897",
+  "reference_count": 38,
+  "references_with_identifiers": 37,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Norwegian Women’s Public Health Association"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Method",
+      "sha256": "cf76a3c3f180ee3561380227d3ad50bf4b5baa8a4092286370bdcfebcd6cc4f6",
+      "characters": 396
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "41aec178f3f6b14fdc95b10536bf1748ebc9868efe26fc98b9bca317e2ae3597",
+      "characters": 43
+    },
+    {
+      "id": "s2",
+      "tag": "sec",
+      "heading": "Method",
+      "sha256": "5e5404e88fa810eabe108df6c3eb26b35cb369cddda3a179f002d87b8671fe09",
+      "characters": 10446
+    },
+    {
+      "id": "s2-6",
+      "tag": "sec",
+      "heading": "Statistical analyses",
+      "sha256": "c3bd0ee19b3ed5eccbc432c68cc7c39aa89740bbfa8b3698f6e49ec72e59f2db",
+      "characters": 906
+    },
+    {
+      "id": "s4-2",
+      "tag": "sec",
+      "heading": "Limitations",
+      "sha256": "913af7c44e07c9a887caca5e13862609aa756465b512e19b5df3adda2c0c4120",
+      "characters": 5384
+    },
+    {
+      "id": null,
+      "tag": "fn",
+      "heading": "",
+      "sha256": "d868feadd84fb699b1a122072849edde1cc3c435ed1cf580495fbfb30f3dcc00",
+      "characters": 85
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "H035",
     "P3-18"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12406897/fullTextXML",
-    "retrieved_at": "2026-11-29T17:07:40.621488+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12406897&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:55:41.957324+00:00",
+    "sha256": "7b8870c10f50589392b41474d9f90e52d26c8e7ae5529b6f94167bae25b6938b"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12406897/fullTextXML",
+      "retrieved_at": "2026-11-29T17:07:40.621488+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12406897&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:55:41.957324+00:00",
+      "sha256": "7b8870c10f50589392b41474d9f90e52d26c8e7ae5529b6f94167bae25b6938b",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

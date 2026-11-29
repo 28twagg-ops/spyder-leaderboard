@@ -1,16 +1,63 @@
 {
   "pmcid": "PMC10680311",
+  "reference_count": 39,
+  "references_with_identifiers": 39,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "This study was supported by a grant by the Ministry of Culture, Sports and Tourism in South Korea"
+  ],
+  "structured_award_ids": [
+    "SR202106002"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "f337947b9179ac1490b15baf478784ffcd443657bc3521a6ad8a587a69b24500",
+      "characters": 574
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "95620754f0efa2a7e85b1125c1f148a58fa9f02cf35f6cd70c02d05832403efc",
+      "characters": 202
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "f227bd8c2676ff81051016e61240b17127544793cab49ce7cda1fbf5352f048e",
+      "characters": 12771
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "DR012"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10680311/fullTextXML",
-    "retrieved_at": "2026-11-29T16:52:12.955691+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10680311&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:51:25.223523+00:00",
+    "sha256": "07a3800985c100bdc42fecd036570edaca34bb6d25efca32f6ada51fb4544071"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10680311/fullTextXML",
+      "retrieved_at": "2026-11-29T16:52:12.955691+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10680311&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:51:25.223523+00:00",
+      "sha256": "07a3800985c100bdc42fecd036570edaca34bb6d25efca32f6ada51fb4544071",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

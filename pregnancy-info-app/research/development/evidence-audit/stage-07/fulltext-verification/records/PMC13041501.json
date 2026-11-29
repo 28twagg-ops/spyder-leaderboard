@@ -1,16 +1,91 @@
 {
   "pmcid": "PMC13041501",
+  "reference_count": 68,
+  "references_with_identifiers": 62,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Japan Society for the Promotion of Science"
+  ],
+  "structured_award_ids": [
+    "JP22K17510"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "fd63c4e023457248f5902a72c299c333d286f5c24e8037e4702037f9d6d44a4c",
+      "characters": 849
+    },
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Trial registration",
+      "sha256": "290f14557eaa8d01d30361a63331d216c37468d8c21941b2ef67f071d725bb83",
+      "characters": 146
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "f4a5f2fd1c7b601ccfc1e53335808750247d0859f3c9f053bd7318fb83ee2f6b",
+      "characters": 53
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "e3f075300ebd48c712a5d24fd5f5e046f567ab985d33dea95cbcafb9776f4d59",
+      "characters": 16924
+    },
+    {
+      "id": "Sec5",
+      "tag": "sec",
+      "heading": "Recruitment, assignment, randomization, and blinding",
+      "sha256": "7cebddd9dbbcf922bc59295ac1dc6a2ff43da27f73e850b81a7f8597445c9f4f",
+      "characters": 2043
+    },
+    {
+      "id": "Sec15",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "67e996ec16df28d2e1435f06cc46afff71aef0efac07aa152502b140c82f5254",
+      "characters": 1347
+    },
+    {
+      "id": "Sec28",
+      "tag": "sec",
+      "heading": "Strengths and limitations",
+      "sha256": "f51c318cdbc6ae88c5ec99a7ca56dc21f8778794b64ddcbebda3b03b0348edcd",
+      "characters": 1435
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B05-004"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13041501/fullTextXML",
-    "retrieved_at": "2026-11-29T17:15:41.929470+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13041501&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:56:54.405062+00:00",
+    "sha256": "daf06ff332775158dcb1ea175faa8512798d5cdca7bdf0da269e2bea2c05aadd"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13041501/fullTextXML",
+      "retrieved_at": "2026-11-29T17:15:41.929470+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13041501&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:56:54.405062+00:00",
+      "sha256": "daf06ff332775158dcb1ea175faa8512798d5cdca7bdf0da269e2bea2c05aadd",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

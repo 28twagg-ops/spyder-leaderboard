@@ -1,17 +1,76 @@
 {
   "pmcid": "PMC13090193",
+  "reference_count": 45,
+  "references_with_identifiers": 43,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Università degli Studi di Genova"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "909d23883c49210350415af370715a6a4efa3b3d7211069dbfc3f650d29bb2eb",
+      "characters": 374
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "e2cacac69fdb7644e0082e92ec31e3651683ac881590af526895e83fa25d9fac",
+      "characters": 129
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Material & method",
+      "sha256": "3c02e1d6ecaf0cee609990853c52ec3fd4a6e47405cffed41f6eadec15512127",
+      "characters": 6068
+    },
+    {
+      "id": "Sec7",
+      "tag": "sec",
+      "heading": "Statistical analysis",
+      "sha256": "8d6ffd9c1407e562b9661faab3dc6442b7cbf5472a405a8e8ffb5386e084b2a3",
+      "characters": 1151
+    },
+    {
+      "id": "Sec13",
+      "tag": "sec",
+      "heading": "Risk of bias",
+      "sha256": "e9458f471699740f629cc038ba5d0a55d2afc601427f33c335eb816f6d47b44f",
+      "characters": 275
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "N301",
     "P3-13"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13090193/fullTextXML",
-    "retrieved_at": "2026-11-29T17:16:54.454733+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13090193&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:56:57.602738+00:00",
+    "sha256": "df4ce0c9ed51f6793f4aee81b83f0d8b54ef0fd1ee6d781039c2e8f94a0b9210"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13090193/fullTextXML",
+      "retrieved_at": "2026-11-29T17:16:54.454733+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13090193&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:56:57.602738+00:00",
+      "sha256": "df4ce0c9ed51f6793f4aee81b83f0d8b54ef0fd1ee6d781039c2e8f94a0b9210",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

@@ -1,17 +1,76 @@
 {
   "pmcid": "PMC12484086",
+  "reference_count": 41,
+  "references_with_identifiers": 36,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "University of Canberra"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "e895ffa3b22428c6caa6da2d61e6c706049386172cd75a8019717b87b26eebfd",
+      "characters": 266
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "e50ca66a4e70eded8b5775abf709e4bc1c3eff175482758be6d5116c8418b306",
+      "characters": 100
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "d9d4e4ffdd1e2c593d3613f92c6a66b0aaadc6664e9acf124371eef564713a3d",
+      "characters": 8770
+    },
+    {
+      "id": "Sec5",
+      "tag": "sec",
+      "heading": "Methodological Quality Assessment",
+      "sha256": "95a952655c27611b56c789fb1d6f6df041ae5da692f09a48ab7fb713bb116afb",
+      "characters": 687
+    },
+    {
+      "id": "Sec17",
+      "tag": "sec",
+      "heading": "Limitations",
+      "sha256": "a962d394da9393b52eb626b8444b274abfa449675baf2918ab8354c3fdf64505",
+      "characters": 614
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "P1-09",
     "P2-19"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12484086/fullTextXML",
-    "retrieved_at": "2026-11-29T17:08:56.297869+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12484086&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:56:03.369761+00:00",
+    "sha256": "de1fc91d1d771054bc6cac98d8c5f59261b09159115a8881a10f8a51124d799d"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12484086/fullTextXML",
+      "retrieved_at": "2026-11-29T17:08:56.297869+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12484086&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:56:03.369761+00:00",
+      "sha256": "de1fc91d1d771054bc6cac98d8c5f59261b09159115a8881a10f8a51124d799d",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

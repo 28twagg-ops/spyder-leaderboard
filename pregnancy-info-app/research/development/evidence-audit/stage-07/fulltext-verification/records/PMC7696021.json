@@ -1,16 +1,55 @@
 {
   "pmcid": "PMC7696021",
+  "reference_count": 37,
+  "references_with_identifiers": 35,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "sec2-nutrients-12-03505",
+      "tag": "sec",
+      "heading": "2. Materials and Methods",
+      "sha256": "55fdce16440bb3d0a077771889c1cd16b31587d64553d8a711485f565d04cce4",
+      "characters": 11281
+    },
+    {
+      "id": "sec2dot5-nutrients-12-03505",
+      "tag": "sec",
+      "heading": "2.5. Statistical Analysis",
+      "sha256": "a9ede467c2a58947fcd95cb95df6f8efe3097654ef05e282590f4db0e70707db",
+      "characters": 945
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "ISRCTN13389832",
+    "ISRCTN84389045"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "I1-B01-029"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7696021/fullTextXML",
-    "retrieved_at": "2026-11-29T17:54:59.922892+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7696021&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:09:38.297811+00:00",
+    "sha256": "2930481509c906bbdb0b4ba0e3c95db87ab1a38fe6bc74f1170588b749eb2b28"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7696021/fullTextXML",
+      "retrieved_at": "2026-11-29T17:54:59.922892+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7696021&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:09:38.297811+00:00",
+      "sha256": "2930481509c906bbdb0b4ba0e3c95db87ab1a38fe6bc74f1170588b749eb2b28",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

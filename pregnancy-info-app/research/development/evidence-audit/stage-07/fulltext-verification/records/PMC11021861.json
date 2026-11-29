@@ -1,16 +1,107 @@
 {
   "pmcid": "PMC11021861",
+  "reference_count": 57,
+  "references_with_identifiers": 56,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Healthcare Committee",
+    "Region Västra Götaland 10.13039/100007212",
+    "Research and Development Centre Gothenburg and Södra Bohuslän"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": "abs2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "e763caa2d514b92c2b875f7540b4e185cd645729de7c2f8462d4b13c08110edf",
+      "characters": 754
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "664437e8b1fa77ce4ed0bf28e2ca90876dab91358e3b91361dc6307601515d54",
+      "characters": 124
+    },
+    {
+      "id": "sec4",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "94e603a1416679f3e61487f5c136c1a9f47cffd25eacb72f397df78c5c54dd2d",
+      "characters": 12230
+    },
+    {
+      "id": "sec10",
+      "tag": "sec",
+      "heading": "Statistical Analysis",
+      "sha256": "8d52ae00fb2aad6e20adc1bc2a7f45724f35b595f7bb437654bb2314ee624dc4",
+      "characters": 1810
+    },
+    {
+      "id": "sec11",
+      "tag": "sec",
+      "heading": "Role of the Funding Source",
+      "sha256": "91ea884321709b2d4063036abdd2e434956e7c8b96b817080203540cd0eaec17",
+      "characters": 244
+    },
+    {
+      "id": "sec17",
+      "tag": "sec",
+      "heading": "Limitations",
+      "sha256": "56a85e338c99a54471edc298a4b27e3c45b32c0b71f3f032c209feb510c47764",
+      "characters": 2890
+    },
+    {
+      "id": "sec21",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "984a2cd068140a1b816082fd3398811fcf7f94d9a333cee99c169c89ba54f128",
+      "characters": 165
+    },
+    {
+      "id": "sec22",
+      "tag": "sec",
+      "heading": "Clinical Trial Registration",
+      "sha256": "1bf27fa0286854b492ecac1327a25577939664f04906a0a2b3809cadc9225688",
+      "characters": 92
+    },
+    {
+      "id": "sec23",
+      "tag": "sec",
+      "heading": "Disclosures and Presentations",
+      "sha256": "22c0d87b163a2f07b4bc33f1cccaa4e240842ec3ed5c719038e50f240c03eef8",
+      "characters": 314
+    }
+  ],
+  "registry_candidates_from_methods": [
+    "NCT03703804"
+  ],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "P3-17"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11021861/fullTextXML",
-    "retrieved_at": "2026-11-29T16:54:30.085082+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11021861&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:51:40.181981+00:00",
+    "sha256": "dd4db30ce84c4b87f9453b126707a4b92ced3af433d11b024bf696665f298482"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11021861/fullTextXML",
+      "retrieved_at": "2026-11-29T16:54:30.085082+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11021861&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:51:40.181981+00:00",
+      "sha256": "dd4db30ce84c4b87f9453b126707a4b92ced3af433d11b024bf696665f298482",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

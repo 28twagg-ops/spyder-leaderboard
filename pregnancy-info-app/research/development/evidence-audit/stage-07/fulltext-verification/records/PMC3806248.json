@@ -1,17 +1,38 @@
 {
   "pmcid": "PMC3806248",
+  "reference_count": 16,
+  "references_with_identifiers": 16,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "R010",
     "S206"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3806248/fullTextXML",
-    "retrieved_at": "2026-11-29T17:32:28.266475+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3806248&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T22:02:01.089957+00:00",
+    "sha256": "25f1f077d12d4be9e9c1516d076fa6fe8982678e1af9ba606fc123999d6b8f78"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3806248/fullTextXML",
+      "retrieved_at": "2026-11-29T17:32:28.266475+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3806248&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T22:02:01.089957+00:00",
+      "sha256": "25f1f077d12d4be9e9c1516d076fa6fe8982678e1af9ba606fc123999d6b8f78",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

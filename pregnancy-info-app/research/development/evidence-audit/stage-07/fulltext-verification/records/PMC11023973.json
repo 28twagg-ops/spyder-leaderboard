@@ -1,16 +1,82 @@
 {
   "pmcid": "PMC11023973",
+  "reference_count": 80,
+  "references_with_identifiers": 74,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "University of Patras"
+  ],
+  "structured_award_ids": [],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "76f84b9ef6d3f76699692dd1ffece6c8313aec1085d2cce15953aea6d177e48d",
+      "characters": 472
+    },
+    {
+      "id": null,
+      "tag": "funding-group",
+      "heading": "",
+      "sha256": "243c0f854414ee1d360d6c2245228d0741ba629967bda8c23f53ce9f0614e6e5",
+      "characters": 70
+    },
+    {
+      "id": "Sec2",
+      "tag": "sec",
+      "heading": "Materials and Methods",
+      "sha256": "91bffcfe3511e1169f7a77f09bfd30429085b2c204129380c7ef3e5a4ba0c27a",
+      "characters": 3353
+    },
+    {
+      "id": "Sec4",
+      "tag": "sec",
+      "heading": "Quality of Included Studies",
+      "sha256": "8f9a4c990b04d01c618417dc6e902f8423d9fddb55696be4ce90eef250976bb9",
+      "characters": 1472
+    },
+    {
+      "id": "Sec21",
+      "tag": "sec",
+      "heading": "Limitations of the Studies Included",
+      "sha256": "2901fda9e975814217600d1cb19f6c7323831ffcf8491d2018a8f4b18e969491",
+      "characters": 2787
+    },
+    {
+      "id": "Sec22",
+      "tag": "sec",
+      "heading": "Study Limitations",
+      "sha256": "0f48f06ba631a8bc55a4339507a0ddc5e4ea926615873ef882df6fe8b08c5dae",
+      "characters": 2212
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "S043"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11023973/fullTextXML",
-    "retrieved_at": "2026-11-29T16:54:43.121038+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11023973&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:51:41.016574+00:00",
+    "sha256": "fab029e7981ac35e1dbd92bddfd6d364e2287a2177df29b48fb48caeb8db3a23"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11023973/fullTextXML",
+      "retrieved_at": "2026-11-29T16:54:43.121038+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11023973&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:51:41.016574+00:00",
+      "sha256": "fab029e7981ac35e1dbd92bddfd6d364e2287a2177df29b48fb48caeb8db3a23",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }

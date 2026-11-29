@@ -1,16 +1,106 @@
 {
   "pmcid": "PMC12174595",
+  "reference_count": 59,
+  "references_with_identifiers": 58,
+  "retracted_citation_matches": [],
+  "structured_funding_sources": [
+    "Acupuncture Neuroscience and Artificial Intelligence Innovation Research Team",
+    "Traditional Chinese Medicine and Artificial Intelligence Core Faculty Teaching Team"
+  ],
+  "structured_award_ids": [
+    "(ZG-KY-2023-026)"
+  ],
+  "methods_disclosure_locators": [
+    {
+      "id": null,
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "7b9e8fb0802bbf61c345bf2f3a9b71641d3b45c83cd7dd75490d63a5f645643d",
+      "characters": 419
+    },
+    {
+      "id": "sec2",
+      "tag": "sec",
+      "heading": "Methods",
+      "sha256": "8d9955f4887f5505e3cb29680baf650520832857946a7750dcb8350d117c50ac",
+      "characters": 4712
+    },
+    {
+      "id": "sec2.4",
+      "tag": "sec",
+      "heading": "Risk of bias assessment",
+      "sha256": "9e9c52e819a6674a3abc73d9fe56a8a404647f8c60fc83c6ce931a5251f5d683",
+      "characters": 419
+    },
+    {
+      "id": "sec2.5",
+      "tag": "sec",
+      "heading": "Data synthesis and statistical analysis",
+      "sha256": "58755b0dbe5903bd02d0cadecaefeef145582b15c181782c1d1f617c839ca361",
+      "characters": 2065
+    },
+    {
+      "id": "sec3.2",
+      "tag": "sec",
+      "heading": "Characteristics of included studies",
+      "sha256": "f3797e97af721d0b6d21a13b21fcd8721e59e54ec4a6b5abf9a3bfab4a59e9cf",
+      "characters": 2918
+    },
+    {
+      "id": "sec3.3",
+      "tag": "sec",
+      "heading": "Risk of bias",
+      "sha256": "5b11192e52ce14de8ca95efe4150ed8cde528c73d4d6d1e1e43ac1605dfe0d9b",
+      "characters": 541
+    },
+    {
+      "id": "sec5.1",
+      "tag": "sec",
+      "heading": "Strengths and limitations",
+      "sha256": "963cd64187189c441c91a0a2652cfa82631cd86d10e81693f70e9d1d06785751",
+      "characters": 769
+    },
+    {
+      "id": "sec12",
+      "tag": "sec",
+      "heading": "Funding",
+      "sha256": "0050a040f1351ce81b1a6aec27086a198d47775353258b1463b91a0bb1d70af4",
+      "characters": 312
+    },
+    {
+      "id": "coi0010",
+      "tag": "sec",
+      "heading": "Declaration of competing interests",
+      "sha256": "e2e5ad50c56fa6ae18a2872294aea32bf42a218299d9f2e364d0f99fcbd7565f",
+      "characters": 124
+    }
+  ],
+  "registry_candidates_from_methods": [],
+  "clinical_review": false,
+  "full_appraisal": false,
+  "publish": false,
   "record_ids": [
     "CS5-021"
   ],
   "provenance": {
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12174595/fullTextXML",
-    "retrieved_at": "2026-11-29T17:05:05.467135+00:00",
-    "error": "TimeoutError: The read operation timed out"
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12174595&retmode=xml&tool=everwell_evidence_audit",
+    "retrieved_at": "2026-11-29T21:54:33.472164+00:00",
+    "sha256": "f86eecf2f4d94ff4491691adf9b5627385978e6c4338f6535598ab5a9146ce9b"
   },
-  "status": "unavailable_or_identity_not_confirmed",
-  "error": "TimeoutError: The read operation timed out",
-  "clinical_review": false,
-  "full_appraisal": false,
-  "publish": false
+  "status": "parsed_exact_pmcid",
+  "attempt_history": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12174595/fullTextXML",
+      "retrieved_at": "2026-11-29T17:05:05.467135+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "parse_error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12174595&retmode=xml&tool=everwell_evidence_audit",
+      "retrieved_at": "2026-11-29T21:54:33.472164+00:00",
+      "sha256": "f86eecf2f4d94ff4491691adf9b5627385978e6c4338f6535598ab5a9146ce9b",
+      "provider": "ncbi",
+      "parsed": true
+    }
+  ]
 }
