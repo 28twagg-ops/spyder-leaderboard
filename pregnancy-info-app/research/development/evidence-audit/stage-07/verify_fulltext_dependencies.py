@@ -14,11 +14,14 @@ def stamp():return datetime.datetime.now(datetime.timezone.utc).isoformat()
 def local(x):return x.tag.rsplit("}",1)[-1]
 def text(x):return " ".join(" ".join(x.itertext()).split())
 def norm_doi(s):return s.lower().strip().removeprefix("https://doi.org/").rstrip(".,;")
-def fetch(pmc):
-    url="https://www.ebi.ac.uk/europepmc/webservices/rest/"+pmc+"/fullTextXML"
+def fetch(pmc,provider="ncbi"):
+    if provider=="ncbi":
+        url="https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?"+urllib.parse.urlencode({"db":"pmc","id":pmc[3:],"retmode":"xml","tool":"everwell_evidence_audit"})
+    else:
+        url="https://www.ebi.ac.uk/europepmc/webservices/rest/"+pmc+"/fullTextXML"
     time.sleep(.55)
     try:
-        with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"EverwellEvidenceAudit/3.0"}),timeout=12) as r:
+        with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"EverwellEvidenceAudit/3.0"}),timeout=20) as r:
             b=r.read(25000001)
             if len(b)>25000000:raise ValueError("response too large")
         return b,{"url":url,"retrieved_at":stamp(),"sha256":hashlib.sha256(b).hexdigest()}
@@ -43,7 +46,12 @@ def targets():
 def parse(b,pmc,known):
     root=ET.fromstring(b)
     # Use top-level JATS article only; reject ambiguous nested article trees.
+    if local(root) in ("pmc-articleset","article-set"):
+        articles=[n for n in root if local(n)=="article"]
+        if len(articles)!=1:raise ValueError("ambiguous article set")
+        root=articles[0]
     if local(root)!="article":raise ValueError("not a JATS article")
+    if not any(local(n)=="body" for n in root):raise ValueError("front matter only, no full text body")
     actual=set()
     for meta in root:
         if local(meta)=="front":
@@ -82,25 +90,46 @@ def main():
     for r in s["records"]:
         for pmc in r["identifiers"]["pmcid"]:
             if re.fullmatch(r"PMC\d+",pmc):groups[pmc].update(r["record_ids"])
-    hits=[];available=[];failed=[];funding=[];methods=[]
+    hits=[];available=[];failed=[];funding=[];methods=[];attempted=0;preserved=0
     for pmc,ids in sorted(groups.items()):
         p=OUT/"records"/(pmc+".json")
-        b,prov=fetch(pmc)
-        try:
-            if b is None:raise ValueError(prov.get("error","no response"))
-            result=parse(b,pmc,known);result.update({"record_ids":sorted(ids),"provenance":prov,"status":"parsed_exact_pmcid"})
+        previous=read(p) if p.exists() else {}
+        if previous.get("status")=="parsed_exact_pmcid" and set(previous.get("record_ids",[]))==ids:
+            result=previous;preserved+=1
+        else:
+            attempted+=1;attempts=list(previous.get("attempt_history",[]))
+            if previous.get("provenance") and not attempts:attempts.append(dict(previous["provenance"],parse_error=previous.get("error")))
+            result=None
+            for provider in ("ncbi","europe"):
+                b,prov=fetch(pmc,provider)
+                try:
+                    if b is None:raise ValueError(prov.get("error","no response"))
+                    result=parse(b,pmc,known)
+                    attempts.append(dict(prov,provider=provider,parsed=True))
+                    result.update({"record_ids":sorted(ids),"provenance":prov,"status":"parsed_exact_pmcid","attempt_history":attempts})
+                    break
+                except (ValueError,ET.ParseError) as exc:
+                    attempts.append(dict(prov,provider=provider,parse_error=str(exc)[:200]))
+            if result is None:
+                result={"pmcid":pmc,"record_ids":sorted(ids),"provenance":prov,"status":"unavailable_or_identity_not_confirmed","error":attempts[-1].get("parse_error"),"attempt_history":attempts,"clinical_review":False,"full_appraisal":False,"publish":False}
+            write(p,result)
+            if attempted%25==0:print("Retried",attempted,"of",len(groups),"full-text groups",flush=True)
+        if result["status"]=="parsed_exact_pmcid":
             available.extend(ids)
             if result["retracted_citation_matches"]:hits.append({"pmcid":pmc,"record_ids":sorted(ids),"matches":result["retracted_citation_matches"]})
             if result["structured_funding_sources"] or result["structured_award_ids"]:funding.extend(ids)
             if result["methods_disclosure_locators"]:methods.extend(ids)
-        except (ValueError,ET.ParseError) as exc:
-            result={"pmcid":pmc,"record_ids":sorted(ids),"provenance":prov,"status":"unavailable_or_identity_not_confirmed","error":str(exc)[:200],"clinical_review":False,"full_appraisal":False,"publish":False};failed.append(pmc)
-        write(p,result)
-    summary={"generated_at":stamp(),"target_pmcids":len(groups),"target_record_ids":len(set().union(*groups.values())),"parsed_pmcids":len(groups)-len(failed),"parsed_record_ids":len(set(available)),"unavailable_pmcids":len(failed),"record_ids_with_structured_funding":len(set(funding)),"record_ids_with_method_or_disclosure_locators":len(set(methods)),"retracted_citation_hit_articles":len(hits),"retracted_citation_hits":hits,"retraction_target_identifiers":known,"new_full_appraisals":0,"limitations":"Open JATS only; no reference match does not establish absence, especially for unstructured references. Citation matches do not demonstrate pooled inclusion, outcome dependency or need to overturn conclusions. Structured funding is not complete disclosure. No publication or clinical clearance."}
+        else:failed.append(pmc)
+    summary={"generated_at":stamp(),"target_pmcids":len(groups),"attempted_this_run":attempted,"preserved_previous_parsed_pmcids":preserved,"target_record_ids":len(set().union(*groups.values())),"parsed_pmcids":len(groups)-len(failed),"parsed_record_ids":len(set(available)),"unavailable_pmcids":len(failed),"record_ids_with_structured_funding":len(set(funding)),"record_ids_with_method_or_disclosure_locators":len(set(methods)),"retracted_citation_hit_articles":len(hits),"retracted_citation_hits":hits,"retraction_target_identifiers":known,"new_full_appraisals":0,"limitations":"Open JATS only; no reference match does not establish absence, especially for unstructured references. Citation matches do not demonstrate pooled inclusion, outcome dependency or need to overturn conclusions. Structured funding is not complete disclosure. No publication or clinical clearance."}
     write(OUT/"summary.json",summary);print(json.dumps({k:v for k,v in summary.items() if k not in ("retracted_citation_hits","retraction_target_identifiers")},indent=2))
 if __name__=="__main__":
     fixture=b'<article><front><article-meta><article-id pub-id-type="pmc">123</article-id></article-meta></front><body><sec sec-type="methods"><title>Methods</title><p>NCT12345678</p></sec></body><back><ref-list><ref id="r1"><element-citation><pub-id pub-id-type="pmid">456</pub-id></element-citation></ref></ref-list></back></article>'
     x=parse(fixture,"PMC123",{"pmid:456":"TEST"});assert x["retracted_citation_matches"][0]["matched_identifiers"]["pmid:456"]=="TEST" and x["registry_candidates_from_methods"]==["NCT12345678"]
     assert text(ET.fromstring("<sec><title>Methods</title><p>NCT12345678</p></sec>"))=="Methods NCT12345678"
-    print("Offline JATS identity, citation and registry fixtures passed.",flush=True)
+    assert parse(b"<pmc-articleset>"+fixture+b"</pmc-articleset>","PMC123",{"pmid:456":"TEST"})["pmcid"]=="PMC123"
+    try:
+        parse(b'<article><front><article-meta><article-id pub-id-type="pmc">123</article-id></article-meta></front></article>',"PMC123",{})
+    except ValueError:pass
+    else:raise AssertionError("front-only XML accepted")
+    print("Offline JATS identity, citation, registry and alternate-response fixtures passed.",flush=True)
     main()
