@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-11-29T04:58:31.647115+00:00",
+  "retrieval_summary_sha256": "10184805c56c7176b0c3d6fc41c21f689fc06d75996e49c8d0732f0af8234e9b",
+  "master_ledger_sha256": "5ccc6c9c8af5b6aa8c79fb79a12cc4aab36f6b954446d2da0764fec7ff2c231f",
+  "archived_priority_queue_sha256": "d83c740a7b6ecdca9b82af482ac45b480494ca648da9772b5d6d94e78db7dd40",
+  "inventory_records_screened": 1437,
+  "groups_screened": 1356,
+  "record_counts_by_signal_nonexclusive": {
+    "integrity_relationship_requires_classification": 226,
+    "indexed_coi_statement": 356,
+    "possible_corporate_affiliation": 17,
+    "shared_identifier_or_record_group_review": 264,
+    "funding_or_sponsor_candidate": 419,
+    "fulltext_disclosure_locators": 249,
+    "registry_design_and_outcomes_available": 20
+  },
+  "group_counts_by_signal_nonexclusive": {
+    "integrity_relationship_requires_classification": 210,
+    "indexed_coi_statement": 338,
+    "possible_corporate_affiliation": 16,
+    "shared_identifier_or_record_group_review": 183,
+    "funding_or_sponsor_candidate": 396,
+    "fulltext_disclosure_locators": 238,
+    "registry_design_and_outcomes_available": 20
+  },
+  "shared_identifier_links": 55,
+  "new_full_appraisals": 0,
+  "limitations": "Signals only. Missing flags do not establish absence. Shared identifiers do not establish shared cohorts. Current ledger is unchanged; queue priority historical. No design-specific bias ratings, clinical approval, claim applicability or visual rights determination."
+}
