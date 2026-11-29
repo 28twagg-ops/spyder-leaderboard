@@ -1,0 +1,42 @@
+name: Everwell appraisal screening
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/everwell-appraisal-screen.yml'
+      - 'pregnancy-info-app/research/development/evidence-audit/stage-07/screen_appraisal_candidates.py'
+permissions:
+  contents: write
+concurrency:
+  group: everwell-appraisal-screen
+  cancel-in-progress: false
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: pregnancy-info-app/research/development/evidence-audit/stage-07/
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Screen all candidate records and validate inventory
+        run: python screen_appraisal_candidates.py
+      - name: Save screening results only
+        run: |
+          git config user.name "everwell-evidence-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- appraisal-screen/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Everwell: save automated appraisal signal screen"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - uses: actions/upload-artifact@v4
+        with:
+          name: everwell-appraisal-screen
+          path: pregnancy-info-app/research/development/evidence-audit/stage-07/appraisal-screen/
