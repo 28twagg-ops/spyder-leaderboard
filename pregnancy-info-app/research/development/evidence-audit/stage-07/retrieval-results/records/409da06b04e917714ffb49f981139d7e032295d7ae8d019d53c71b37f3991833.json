@@ -3,20 +3,32 @@
   "record_ids": [
     "MED3-B02-021"
   ],
-  "retrieved_at": "2026-11-29T01:02:04.848932+00:00",
+  "retrieved_at": "2026-11-29T04:07:51.236125+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": {
+      "page_title": "＃17母乳について後悔はしてほしくないなという助産師が通りま... - LADYのおとも〜助産師が語るラジオ〜 - Apple Podcast",
+      "metadata": {
+        "og:title": "＃17母乳について後悔はしてほしくないなという助産師が通ります。",
+        "og:type": "website"
+      },
+      "identity_requires_manual_review": true
+    }
   },
   "provenance": {
     "page_candidate": {
       "url": "https://podcasts.apple.com/jp/podcast/episode/id1828109269?i=1000736957125",
-      "retrieved_at": "2026-11-29T01:02:04.848983+00:00",
-      "error": "HTTPError: HTTP Error 301: Moved Permanently"
+      "retrieved_at": "2026-11-29T04:07:51.236180+00:00",
+      "http_status": 200,
+      "final_url": "https://podcasts.apple.com/jp/podcast/17%E6%AF%8D%E4%B9%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E5%BE%8C%E6%82%94%E3%81%AF%E3%81%97%E3%81%A6%E3%81%BB%E3%81%97%E3%81%8F%E3%81%AA%E3%81%84%E3%81%AA%E3%81%A8%E3%81%84%E3%81%86%E5%8A%A9%E7%94%A3%E5%B8%AB%E3%81%8C%E9%80%9A%E3%82%8A%E3%81%BE%E3%81%99/id1828109269?i=1000736957125",
+      "content_type": "text/html",
+      "prefix_sha256": "ad573b280f2561751399ac28fe5cdeb2af60f665b661ed2792d2c502c686b547",
+      "bytes_hashed": 151091,
+      "truncated": false
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

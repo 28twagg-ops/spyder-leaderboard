@@ -3,20 +3,77 @@
   "record_ids": [
     "UP4-064"
   ],
-  "retrieved_at": "2026-11-29T00:43:16.767917+00:00",
-  "metadata_retrieved": false,
+  "retrieved_at": "2026-11-29T04:05:16.051060+00:00",
+  "metadata_retrieved": true,
   "evidence": {
-    "url_identifiers": {},
-    "page_candidate": null
-  },
-  "provenance": {
+    "url_identifiers": {
+      "doi": "10.1186/ISRCTN16299220"
+    },
+    "europe_pmc": null,
     "page_candidate": {
-      "url": "https://www.isrctn.com/ISRCTN16299220",
-      "retrieved_at": "2026-11-29T00:43:16.767973+00:00",
-      "error": "HTTPError: HTTP Error 303: See Other"
+      "page_title": "ISRCTN",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    },
+    "crossref": {
+      "DOI": "10.1186/isrctn16299220",
+      "title": [
+        "The Supporting MumS (SMS) study: can we use an automated text message intervention for weight management in women after childbirth?"
+      ],
+      "type": "dataset",
+      "funder": [
+        {
+          "DOI": "10.13039/501100000272",
+          "name": "National Institute for Health Research",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100000272",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            2,
+            10
+          ]
+        ]
+      }
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2FISRCTN16299220%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T04:05:17.178822+00:00",
+      "sha256": "a5cb1b264092815c067798984d19b39f3c8495b40ce058c3f3961d136f7f4c54",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://www.isrctn.com/ISRCTN16299220",
+      "retrieved_at": "2026-11-29T04:05:17.178903+00:00",
+      "http_status": 200,
+      "final_url": "https://www.isrctn.com/holding",
+      "content_type": "text/html",
+      "prefix_sha256": "3757ecac49e9121336f48099fb963d69f765fd18298df6e0f1f5a01aecaac81b",
+      "bytes_hashed": 1206,
+      "truncated": false
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1186%2FISRCTN16299220",
+      "retrieved_at": "2026-11-29T04:05:18.860163+00:00",
+      "sha256": "55d9fa383cdb148bca020ad535f41432f039c8df287e6bda83fbbf530fd87de9"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,20 +3,77 @@
   "record_ids": [
     "UP4-065"
   ],
-  "retrieved_at": "2026-11-29T00:43:17.521031+00:00",
-  "metadata_retrieved": false,
+  "retrieved_at": "2026-11-29T04:05:18.860840+00:00",
+  "metadata_retrieved": true,
   "evidence": {
-    "url_identifiers": {},
-    "page_candidate": null
-  },
-  "provenance": {
+    "url_identifiers": {
+      "doi": "10.1186/ISRCTN85493925"
+    },
+    "europe_pmc": null,
     "page_candidate": {
-      "url": "https://www.isrctn.com/ISRCTN85493925",
-      "retrieved_at": "2026-11-29T00:43:17.521088+00:00",
-      "error": "HTTPError: HTTP Error 303: See Other"
+      "page_title": "ISRCTN",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    },
+    "crossref": {
+      "DOI": "10.1186/isrctn85493925",
+      "title": [
+        "Women who are breastfeeding: Increasing Self-Efficacy to improve outcomes (WISE) Trial"
+      ],
+      "type": "dataset",
+      "funder": [
+        {
+          "DOI": "10.13039/501100000024",
+          "name": "Canadian Institutes of Health Research (CIHR) (Canada)",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100000024",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2013,
+            7,
+            26
+          ]
+        ]
+      }
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2FISRCTN85493925%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T04:05:24.459327+00:00",
+      "sha256": "5bda8736adbd12f63746c35bb3de54bd79375b7cf98f899236a5af971091033b",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://www.isrctn.com/ISRCTN85493925",
+      "retrieved_at": "2026-11-29T04:05:24.459396+00:00",
+      "http_status": 200,
+      "final_url": "https://www.isrctn.com/holding",
+      "content_type": "text/html",
+      "prefix_sha256": "119218634f6247ee258ae5aafb96a4ac881f833d88ec57558933bb13ae83d0e7",
+      "bytes_hashed": 1206,
+      "truncated": false
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1186%2FISRCTN85493925",
+      "retrieved_at": "2026-11-29T04:05:26.145749+00:00",
+      "sha256": "689bb6ff3a885ac234076f646c3b9dc8511c16d845fc5dfec17ff987857e942d"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

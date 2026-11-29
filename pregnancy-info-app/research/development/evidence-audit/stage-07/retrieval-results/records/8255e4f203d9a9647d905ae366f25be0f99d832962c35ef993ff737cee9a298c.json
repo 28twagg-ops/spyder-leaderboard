@@ -3,20 +3,32 @@
   "record_ids": [
     "MED3-B02-025"
   ],
-  "retrieved_at": "2026-11-29T01:02:09.255133+00:00",
+  "retrieved_at": "2026-11-29T04:07:54.299409+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": {
+      "page_title": "#19 パパにもきいてほしい、母乳育児がほぼ軌道に乗るまで - 私はママで研究者 #ままけん - Apple Podcast",
+      "metadata": {
+        "og:title": "#19 パパにもきいてほしい、母乳育児がほぼ軌道に乗るまで",
+        "og:type": "website"
+      },
+      "identity_requires_manual_review": true
+    }
   },
   "provenance": {
     "page_candidate": {
       "url": "https://podcasts.apple.com/jp/podcast/episode/id1835129803?i=1000745198110",
-      "retrieved_at": "2026-11-29T01:02:09.255193+00:00",
-      "error": "HTTPError: HTTP Error 301: Moved Permanently"
+      "retrieved_at": "2026-11-29T04:07:54.299460+00:00",
+      "http_status": 200,
+      "final_url": "https://podcasts.apple.com/jp/podcast/19-%E3%83%91%E3%83%91%E3%81%AB%E3%82%82%E3%81%8D%E3%81%84%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84-%E6%AF%8D%E4%B9%B3%E8%82%B2%E5%85%90%E3%81%8C%E3%81%BB%E3%81%BC%E8%BB%8C%E9%81%93%E3%81%AB%E4%B9%97%E3%82%8B%E3%81%BE%E3%81%A7/id1835129803?i=1000745198110",
+      "content_type": "text/html",
+      "prefix_sha256": "c3528ed2fc3f7b16c8cf1e1ec0eb0cc191f1fa33b890b9439ab94780e32f9644",
+      "bytes_hashed": 148899,
+      "truncated": false
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

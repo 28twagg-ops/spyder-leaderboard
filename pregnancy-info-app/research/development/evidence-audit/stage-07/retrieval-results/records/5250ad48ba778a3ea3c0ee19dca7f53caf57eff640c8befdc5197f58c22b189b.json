@@ -3,20 +3,64 @@
   "record_ids": [
     "UP4-067"
   ],
-  "retrieved_at": "2026-11-29T00:43:18.999844+00:00",
-  "metadata_retrieved": false,
+  "retrieved_at": "2026-11-29T04:05:28.958798+00:00",
+  "metadata_retrieved": true,
   "evidence": {
-    "url_identifiers": {},
-    "page_candidate": null
-  },
-  "provenance": {
+    "url_identifiers": {
+      "doi": "10.1186/ISRCTN14819650"
+    },
+    "europe_pmc": null,
     "page_candidate": {
-      "url": "https://www.isrctn.com/ISRCTN14819650",
-      "retrieved_at": "2026-11-29T00:43:18.999920+00:00",
-      "error": "HTTPError: HTTP Error 303: See Other"
+      "page_title": "ISRCTN",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    },
+    "crossref": {
+      "DOI": "10.1186/isrctn14819650",
+      "title": [
+        "LatchOn: a breastfeeding support study"
+      ],
+      "type": "dataset",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            2,
+            11
+          ]
+        ]
+      }
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2FISRCTN14819650%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T04:05:30.115371+00:00",
+      "sha256": "9d56099edaaaa0336d0f4ab2e53434656224ba3b5b77340ce32dc92ace279c1b",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://www.isrctn.com/ISRCTN14819650",
+      "retrieved_at": "2026-11-29T04:05:30.115442+00:00",
+      "http_status": 200,
+      "final_url": "https://www.isrctn.com/holding",
+      "content_type": "text/html",
+      "prefix_sha256": "e677371ad525c6e37228c4649827701564ed2122db967c7d83d6a31019aa0ca0",
+      "bytes_hashed": 1206,
+      "truncated": false
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1186%2FISRCTN14819650",
+      "retrieved_at": "2026-11-29T04:05:31.783953+00:00",
+      "sha256": "53ee734612f05bbd9b8fddaee9262bf24ca3bf5a04f7629ca75b85c129d10b75"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

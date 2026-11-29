@@ -3,7 +3,7 @@
   "record_ids": [
     "PED-DRI-macronutrients"
   ],
-  "retrieved_at": "2026-11-29T00:54:30.931409+00:00",
+  "retrieved_at": "2026-11-29T04:06:50.530508+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
@@ -12,7 +12,7 @@
   "provenance": {
     "page_candidate": {
       "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-macronutrients.html",
-      "retrieved_at": "2026-11-29T00:54:30.931473+00:00",
+      "retrieved_at": "2026-11-29T04:06:50.530566+00:00",
       "error": "TimeoutError: The read operation timed out"
     }
   },

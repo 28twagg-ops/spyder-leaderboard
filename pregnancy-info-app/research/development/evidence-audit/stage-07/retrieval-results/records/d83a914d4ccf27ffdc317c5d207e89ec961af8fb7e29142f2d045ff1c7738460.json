@@ -3,20 +3,29 @@
   "record_ids": [
     "MED3-101"
   ],
-  "retrieved_at": "2026-11-29T01:01:36.564906+00:00",
+  "retrieved_at": "2026-11-29T04:07:43.564632+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": {
+      "page_title": "Fiocruz apresenta resultados inéditos sobre gestação, parto e nascimento no RJ",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
   },
   "provenance": {
     "page_candidate": {
       "url": "https://portaldeboaspraticas.iff.fiocruz.br/atencao-mulher/fiocruz-apresenta-resultados-ineditos-sobre-gestacao-parto-e-nascimento-no-rj/",
-      "retrieved_at": "2026-11-29T01:01:36.564955+00:00",
-      "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+      "retrieved_at": "2026-11-29T04:07:43.564690+00:00",
+      "http_status": 200,
+      "final_url": "https://portaldeboaspraticas.iff.fiocruz.br/atencao-mulher/fiocruz-apresenta-resultados-ineditos-sobre-gestacao-parto-e-nascimento-no-rj/",
+      "content_type": "text/html",
+      "prefix_sha256": "2e66bbd250abe813419be62903899f76a930cdc1ec3ddbbb6bf378e883173857",
+      "bytes_hashed": 74098,
+      "truncated": false
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

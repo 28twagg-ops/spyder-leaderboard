@@ -3,20 +3,32 @@
   "record_ids": [
     "VIS6-054"
   ],
-  "retrieved_at": "2026-11-29T01:03:13.934146+00:00",
+  "retrieved_at": "2026-11-29T04:08:10.688146+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": {
+      "page_title": "Early Initiation of Breastfeeding - Video - Global Health Media Project",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Early Initiation of Breastfeeding - Video - Global Health Media Project"
+      },
+      "identity_requires_manual_review": true
+    }
   },
   "provenance": {
     "page_candidate": {
       "url": "https://globalhealthmedia.org/portfolio-items/early-initiation-of-breastfeeding/?portfolioID=5623",
-      "retrieved_at": "2026-11-29T01:03:13.934196+00:00",
-      "error": "HTTPError: HTTP Error 301: Moved Permanently"
+      "retrieved_at": "2026-11-29T04:08:10.688201+00:00",
+      "http_status": 200,
+      "final_url": "https://globalhealthmedia.org/video/early-initiation-of-breastfeeding/?portfolioID=5623",
+      "content_type": "text/html",
+      "prefix_sha256": "1d5f27576cda404ca7708453dc85ac1643232da4f5a236e501659ed3bf242ee6",
+      "bytes_hashed": 362982,
+      "truncated": false
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

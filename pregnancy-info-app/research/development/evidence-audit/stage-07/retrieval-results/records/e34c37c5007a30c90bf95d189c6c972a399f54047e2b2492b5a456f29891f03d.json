@@ -3,20 +3,135 @@
   "record_ids": [
     "P7-40"
   ],
-  "retrieved_at": "2026-11-29T00:36:57.020959+00:00",
-  "metadata_retrieved": false,
+  "retrieved_at": "2026-11-29T04:01:34.447759+00:00",
+  "metadata_retrieved": true,
   "evidence": {
-    "url_identifiers": {},
-    "page_candidate": null
-  },
-  "provenance": {
-    "page_candidate": {
-      "url": "https://www.bmj.com/content/348/bmj.g2107.full",
-      "retrieved_at": "2026-11-29T00:36:57.021012+00:00",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+    "url_identifiers": {
+      "doi": "10.1136/bmj.g2107"
+    },
+    "europe_pmc": {
+      "pmid": "24690625",
+      "pmcid": "PMC3972414",
+      "doi": "10.1136/bmj.g2107",
+      "title": "Treating infant colic with the probiotic Lactobacillus reuteri: double blind, placebo controlled randomised trial.",
+      "authorString": "Sung V, Hiscock H, Tang ML, Mensah FK, Nation ML, Satzke C, Heine RG, Stock A, Barr RG, Wake M.",
+      "pubYear": "2014",
+      "isOpenAccess": "Y",
+      "pubTypeList": {
+        "pubType": [
+          "Clinical Trial, Phase III",
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ]
+      },
+      "grantsList": null,
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7501-9257"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3343-0379"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3839-5293"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6951-9949"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2029-6331"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3017-2770"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3164-8849"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "24690628",
+            "reference": "BMJ. 2014 Apr 01;348:g2286. doi: 10.1136/bmj.g2286",
+            "type": "Comment in",
+            "orderIn": 1
+          },
+          {
+            "source": "MED",
+            "id": "25165159",
+            "reference": "Evid Based Med. 2014 Dec;19(6):215. doi: 10.1136/ebmed-2014-110027",
+            "type": "Comment in",
+            "orderIn": 2
+          },
+          {
+            "source": "MED",
+            "id": "25343150",
+            "reference": "J Fam Pract. 2014 Oct;63(10):602.",
+            "type": "Comment in",
+            "orderIn": 3
+          }
+        ]
+      }
+    },
+    "crossref": {
+      "DOI": "10.1136/bmj.g2107",
+      "title": [
+        "Treating infant colic with the probiotic Lactobacillus reuteri: double blind, placebo controlled randomised trial"
+      ],
+      "type": "journal-article",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2014,
+            4,
+            1
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC3972414",
+      "disclosure_section_candidates": [],
+      "license_candidates": [
+        {}
+      ]
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1136%2Fbmj.g2107%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T04:01:35.923703+00:00",
+      "sha256": "a15ef1206efe512f1d0e5e7411e4c8045e531d6774f3d1e1075fae4af9ed22d7"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1136%2Fbmj.g2107",
+      "retrieved_at": "2026-11-29T04:01:36.706593+00:00",
+      "sha256": "1ad72c957870837149252104a49f046b96628dc0aaf8b3aec017a6f297fc42d8"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3972414/fullTextXML",
+      "retrieved_at": "2026-11-29T04:02:00.527624+00:00",
+      "sha256": "6d3f6d160f6368aa8c88d5ab91dd75860d415b8e1658bcc1c85e44c178d542c8"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

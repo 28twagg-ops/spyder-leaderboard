@@ -3,20 +3,58 @@
   "record_ids": [
     "P6-16"
   ],
-  "retrieved_at": "2026-11-29T00:55:42.416484+00:00",
+  "retrieved_at": "2026-11-29T04:07:07.594262+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": null,
+    "title_candidate": {
+      "matched_archive_title": "Serum Vaccine Antibody Concentrations in Children Exposed to Perfluorinated Compounds",
+      "identity_requires_manual_review": true,
+      "metadata": {
+        "DOI": "10.1001/jama.2011.2034",
+        "title": [
+          "Serum Vaccine Antibody Concentrations in Children Exposed to Perfluorinated Compounds"
+        ],
+        "type": "journal-article",
+        "funder": null,
+        "relation": {
+          "has-review": [
+            {
+              "id-type": "doi",
+              "id": "10.3410/f.13657958.15067068",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "update-to": null,
+        "updated-by": null,
+        "license": null,
+        "published": {
+          "date-parts": [
+            [
+              2012,
+              1,
+              25
+            ]
+          ]
+        }
+      }
+    }
   },
   "provenance": {
     "page_candidate": {
       "url": "https://jamanetwork.com/journals/jama/fullarticle/1104903",
-      "retrieved_at": "2026-11-29T00:55:42.416537+00:00",
+      "retrieved_at": "2026-11-29T04:07:07.594335+00:00",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    "title_candidate": {
+      "url": "https://api.crossref.org/works/?query.bibliographic=Serum+Vaccine+Antibody+Concentrations+in+Children+Exposed+to+Perfluorinated+Compounds&rows=8",
+      "retrieved_at": "2026-11-29T04:07:09.144825+00:00",
+      "sha256": "cfd24e04e09c795c2ff356382b0a5c47dc964524951b9ab3f9515d21a19e0b9d"
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

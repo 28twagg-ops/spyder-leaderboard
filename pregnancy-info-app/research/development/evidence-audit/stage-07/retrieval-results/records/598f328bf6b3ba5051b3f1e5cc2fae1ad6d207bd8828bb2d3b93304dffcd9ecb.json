@@ -3,20 +3,36 @@
   "record_ids": [
     "TH2-091"
   ],
-  "retrieved_at": "2026-11-29T00:39:58.134935+00:00",
+  "retrieved_at": "2026-11-29T04:02:12.913192+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": {
+      "page_title": "Brasil - Nascer no Recôncavo das águas (Bahia, século XX) Nascer no Recôncavo das águas (Bahia, século XX)",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Nascer no Recôncavo das águas (Bahia, século XX)",
+        "citation_doi": "10.1590/1806-9584-2024v32n198152",
+        "dc.identifier": "doi:10.1590/1806-9584-2024v32n198152",
+        "citation_title": "Nascer no Recôncavo das águas (Bahia, século XX)",
+        "citation_publication_date": "2024"
+      },
+      "identity_requires_manual_review": true
+    }
   },
   "provenance": {
     "page_candidate": {
       "url": "https://new.scielo.br/j/ref/a/PHb5WWmL6wHT4PFVgcmpkPs/",
-      "retrieved_at": "2026-11-29T00:39:58.134993+00:00",
-      "error": "HTTPError: HTTP Error 301: MOVED PERMANENTLY"
+      "retrieved_at": "2026-11-29T04:02:12.913241+00:00",
+      "http_status": 200,
+      "final_url": "https://new.scielo.br/j/ref/a/PHb5WWmL6wHT4PFVgcmpkPs/?format=html&lang=pt&ilang=pt_BR",
+      "content_type": "text/html",
+      "prefix_sha256": "822a8b0be0c58778ae1808f2809759ad51dac2501a6fbcf949834bddbc98e210",
+      "bytes_hashed": 161965,
+      "truncated": false
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

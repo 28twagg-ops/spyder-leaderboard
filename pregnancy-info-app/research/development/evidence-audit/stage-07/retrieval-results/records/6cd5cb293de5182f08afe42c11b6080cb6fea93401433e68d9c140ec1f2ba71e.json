@@ -3,20 +3,32 @@
   "record_ids": [
     "VIS6-050"
   ],
-  "retrieved_at": "2026-11-29T01:03:09.620626+00:00",
+  "retrieved_at": "2026-11-29T04:07:59.553858+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": {
+      "page_title": "Breastfeeding the Small Baby - Video - Global Health Media Project",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Breastfeeding the Small Baby - Video - Global Health Media Project"
+      },
+      "identity_requires_manual_review": true
+    }
   },
   "provenance": {
     "page_candidate": {
       "url": "https://globalhealthmedia.org/portfolio-items/breastfeeding-the-small-baby/?portfolioID=5623",
-      "retrieved_at": "2026-11-29T01:03:09.620683+00:00",
-      "error": "HTTPError: HTTP Error 301: Moved Permanently"
+      "retrieved_at": "2026-11-29T04:07:59.553923+00:00",
+      "http_status": 200,
+      "final_url": "https://globalhealthmedia.org/video/breastfeeding-the-small-baby/?portfolioID=5623",
+      "content_type": "text/html",
+      "prefix_sha256": "1add0ccb58eb01ffc0a588267036a1e6a0597d20f3ffa2296859adcaac8cfb8d",
+      "bytes_hashed": 362462,
+      "truncated": false
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

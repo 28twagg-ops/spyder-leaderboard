@@ -3,20 +3,29 @@
   "record_ids": [
     "MED3-B02-017"
   ],
-  "retrieved_at": "2026-11-29T01:01:58.580893+00:00",
+  "retrieved_at": "2026-11-29T04:07:47.181297+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": {
+      "page_title": "O Cuidado em Rede e a Prevenção da Morte Materna e Perinatal",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
   },
   "provenance": {
     "page_candidate": {
       "url": "https://portaldeboaspraticas.iff.fiocruz.br/atencao-mulher/o-cuidado-em-rede-e-a-prevencao-da-morte-materna-e-perinatal/",
-      "retrieved_at": "2026-11-29T01:01:58.580956+00:00",
-      "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+      "retrieved_at": "2026-11-29T04:07:47.181377+00:00",
+      "http_status": 200,
+      "final_url": "https://portaldeboaspraticas.iff.fiocruz.br/atencao-mulher/o-cuidado-em-rede-e-a-prevencao-da-morte-materna-e-perinatal/",
+      "content_type": "text/html",
+      "prefix_sha256": "85751285f628339596394b6bdfc23a687e543850341502de6f61f89e62b1ccbb",
+      "bytes_hashed": 78349,
+      "truncated": false
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

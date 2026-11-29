@@ -3,20 +3,32 @@
   "record_ids": [
     "MED3-B02-020"
   ],
-  "retrieved_at": "2026-11-29T01:02:03.989395+00:00",
+  "retrieved_at": "2026-11-29T04:07:50.278183+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": {
+      "page_title": "＃18妊娠中の栄養の基本①〜初期にとってほしい栄養編〜 - LADYのおとも〜助産師が語るラジオ〜 - Apple Podcast",
+      "metadata": {
+        "og:title": "＃18妊娠中の栄養の基本①〜初期にとってほしい栄養編〜",
+        "og:type": "website"
+      },
+      "identity_requires_manual_review": true
+    }
   },
   "provenance": {
     "page_candidate": {
       "url": "https://podcasts.apple.com/jp/podcast/episode/id1828109269?i=1000738302464",
-      "retrieved_at": "2026-11-29T01:02:03.989447+00:00",
-      "error": "HTTPError: HTTP Error 301: Moved Permanently"
+      "retrieved_at": "2026-11-29T04:07:50.278243+00:00",
+      "http_status": 200,
+      "final_url": "https://podcasts.apple.com/jp/podcast/18%E5%A6%8A%E5%A8%A0%E4%B8%AD%E3%81%AE%E6%A0%84%E9%A4%8A%E3%81%AE%E5%9F%BA%E6%9C%AC-%E5%88%9D%E6%9C%9F%E3%81%AB%E3%81%A8%E3%81%A3%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84%E6%A0%84%E9%A4%8A%E7%B7%A8/id1828109269?i=1000738302464",
+      "content_type": "text/html",
+      "prefix_sha256": "60d14c92f0c909ad2a4583609094e4c7cb7488dc1c184839a8e8278b9b42eb3d",
+      "bytes_hashed": 151623,
+      "truncated": false
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,7 +3,7 @@
   "record_ids": [
     "P6-G12"
   ],
-  "retrieved_at": "2026-11-29T00:55:58.731310+00:00",
+  "retrieved_at": "2026-11-29T04:07:14.858020+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
@@ -12,8 +12,8 @@
   "provenance": {
     "page_candidate": {
       "url": "https://www.fda.gov/consumers/consumer-updates/7-tips-cleaning-fruits-vegetables",
-      "retrieved_at": "2026-11-29T00:55:58.731358+00:00",
-      "error": "HTTPError: HTTP Error 302: Moved Temporarily"
+      "retrieved_at": "2026-11-29T04:07:14.858069+00:00",
+      "error": "HTTPError: HTTP Error 404: Not Found"
     }
   },
   "status": "manual_url_identity_media_or_rights_review",

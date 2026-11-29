@@ -3,20 +3,32 @@
   "record_ids": [
     "MED3-B02-022"
   ],
-  "retrieved_at": "2026-11-29T01:02:05.661278+00:00",
+  "retrieved_at": "2026-11-29T04:07:52.158479+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": {
+      "page_title": "＃15産後に必要なサポートとは？ - LADYのおとも〜助産師が語るラジオ〜 - Apple Podcast",
+      "metadata": {
+        "og:title": "＃15産後に必要なサポートとは？",
+        "og:type": "website"
+      },
+      "identity_requires_manual_review": true
+    }
   },
   "provenance": {
     "page_candidate": {
       "url": "https://podcasts.apple.com/jp/podcast/episode/id1828109269?i=1000735048399",
-      "retrieved_at": "2026-11-29T01:02:05.661329+00:00",
-      "error": "HTTPError: HTTP Error 301: Moved Permanently"
+      "retrieved_at": "2026-11-29T04:07:52.158529+00:00",
+      "http_status": 200,
+      "final_url": "https://podcasts.apple.com/jp/podcast/15%E7%94%A3%E5%BE%8C%E3%81%AB%E5%BF%85%E8%A6%81%E3%81%AA%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%A8%E3%81%AF/id1828109269?i=1000735048399",
+      "content_type": "text/html",
+      "prefix_sha256": "0082836964ac2efe5de81d2f2f8d8c463b81d54d753f95f17d8f1c3dab8344b5",
+      "bytes_hashed": 147208,
+      "truncated": false
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

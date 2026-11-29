@@ -3,20 +3,32 @@
   "record_ids": [
     "S160"
   ],
-  "retrieved_at": "2026-11-29T00:52:37.908672+00:00",
+  "retrieved_at": "2026-11-29T04:06:03.390408+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": {
+      "page_title": "Oral Health Care During Pregnancy and Through the Lifespan | ACOG - College",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "Oral Health Care During Pregnancy and Through the Lifespan"
+      },
+      "identity_requires_manual_review": true
+    }
   },
   "provenance": {
     "page_candidate": {
       "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2013/08/oral-health-care-during-pregnancy-and-through-the-lifespan",
-      "retrieved_at": "2026-11-29T00:52:37.908721+00:00",
-      "error": "HTTPError: HTTP Error 301: Moved Permanently"
+      "retrieved_at": "2026-11-29T04:06:03.390457+00:00",
+      "http_status": 200,
+      "final_url": "https://www.acog.org/clinical/guidance/committee-opinion/2013/08/oral-health-care-during-pregnancy-and-through-the-lifespan",
+      "content_type": "text/html",
+      "prefix_sha256": "06cfb609cbcb2f06a82c5023dea95119f034f066a87d3ee5844d8468d478a8d1",
+      "bytes_hashed": 102051,
+      "truncated": false
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

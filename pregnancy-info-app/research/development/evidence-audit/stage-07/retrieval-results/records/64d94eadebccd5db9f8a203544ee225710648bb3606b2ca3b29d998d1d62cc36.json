@@ -3,20 +3,32 @@
   "record_ids": [
     "H045"
   ],
-  "retrieved_at": "2026-11-29T00:49:27.193539+00:00",
+  "retrieved_at": "2026-11-29T04:05:37.804368+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": {
+      "page_title": "Carrier Screening for Genetic Conditions | ACOG - College",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "Carrier Screening for Genetic Conditions"
+      },
+      "identity_requires_manual_review": true
+    }
   },
   "provenance": {
     "page_candidate": {
       "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2017/03/carrier-screening-for-genetic-conditions",
-      "retrieved_at": "2026-11-29T00:49:27.193597+00:00",
-      "error": "HTTPError: HTTP Error 301: Moved Permanently"
+      "retrieved_at": "2026-11-29T04:05:37.804420+00:00",
+      "http_status": 200,
+      "final_url": "https://www.acog.org/clinical/guidance/committee-opinion/2017/03/carrier-screening-for-genetic-conditions",
+      "content_type": "text/html",
+      "prefix_sha256": "39680e87ef15a4b5659ca3a24a5a6d2dbb6b6977960b6e92e1952f53eced5bce",
+      "bytes_hashed": 101942,
+      "truncated": false
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

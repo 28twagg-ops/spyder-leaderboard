@@ -3,7 +3,7 @@
   "record_ids": [
     "S175"
   ],
-  "retrieved_at": "2026-11-29T00:52:40.001170+00:00",
+  "retrieved_at": "2026-11-29T04:06:06.409117+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
@@ -12,8 +12,8 @@
   "provenance": {
     "page_candidate": {
       "url": "https://www.acog.org/programs/perinatal-mental-health/implementing-perinatal-mental-health-screening",
-      "retrieved_at": "2026-11-29T00:52:40.001224+00:00",
-      "error": "HTTPError: HTTP Error 301: Moved Permanently"
+      "retrieved_at": "2026-11-29T04:06:06.409174+00:00",
+      "error": "HTTPError: HTTP Error 404: Not Found"
     }
   },
   "status": "manual_url_identity_media_or_rights_review",

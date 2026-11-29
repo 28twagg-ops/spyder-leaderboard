@@ -5,7 +5,7 @@
     "P5-29",
     "P6-06"
   ],
-  "retrieved_at": "2026-11-29T00:52:40.678875+00:00",
+  "retrieved_at": "2026-11-29T04:06:07.330074+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
@@ -14,8 +14,8 @@
   "provenance": {
     "page_candidate": {
       "url": "https://www.fda.gov/food/consumers/advice-about-eating-fish",
-      "retrieved_at": "2026-11-29T00:52:40.678933+00:00",
-      "error": "HTTPError: HTTP Error 302: Moved Temporarily"
+      "retrieved_at": "2026-11-29T04:06:07.330128+00:00",
+      "error": "HTTPError: HTTP Error 404: Not Found"
     }
   },
   "status": "manual_url_identity_media_or_rights_review",

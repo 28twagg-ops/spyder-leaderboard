@@ -3,20 +3,50 @@
   "record_ids": [
     "S203"
   ],
-  "retrieved_at": "2026-11-29T00:53:00.770312+00:00",
+  "retrieved_at": "2026-11-29T04:06:09.924493+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": null,
+    "title_candidate": {
+      "matched_archive_title": "Changes in Physical Activity and Breast-Related Factors During and After Pregnancy",
+      "identity_requires_manual_review": true,
+      "metadata": {
+        "DOI": "10.1123/wspaj.2024-0125",
+        "title": [
+          "Changes in Physical Activity and Breast-Related Factors During and After Pregnancy"
+        ],
+        "type": "journal-article",
+        "funder": null,
+        "relation": null,
+        "update-to": null,
+        "updated-by": null,
+        "license": null,
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              1,
+              1
+            ]
+          ]
+        }
+      }
+    }
   },
   "provenance": {
     "page_candidate": {
       "url": "https://irep.ntu.ac.uk/id/eprint/53662/1/2386876_Griggs.pdf",
-      "retrieved_at": "2026-11-29T00:53:00.770362+00:00",
+      "retrieved_at": "2026-11-29T04:06:09.924548+00:00",
       "error": "HTTPError: HTTP Error 301: Moved Permanently"
+    },
+    "title_candidate": {
+      "url": "https://api.crossref.org/works/?query.bibliographic=Changes+in+Physical+Activity+and+Breast-Related+Factors+During+and+After+Pregnancy&rows=8",
+      "retrieved_at": "2026-11-29T04:06:12.419103+00:00",
+      "sha256": "883f134590e5dce6d84a6648987088572f56d76804a330713e8f5ede27e64fd3"
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

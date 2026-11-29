@@ -3,20 +3,32 @@
   "record_ids": [
     "P7-27"
   ],
-  "retrieved_at": "2026-11-29T00:58:58.793647+00:00",
+  "retrieved_at": "2026-11-29T04:07:20.035380+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": {
+      "page_title": "Breastfeeding Challenges | ACOG - College",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "Breastfeeding Challenges"
+      },
+      "identity_requires_manual_review": true
+    }
   },
   "provenance": {
     "page_candidate": {
       "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2021/02/breastfeeding-challenges",
-      "retrieved_at": "2026-11-29T00:58:58.793699+00:00",
-      "error": "HTTPError: HTTP Error 301: Moved Permanently"
+      "retrieved_at": "2026-11-29T04:07:20.035429+00:00",
+      "http_status": 200,
+      "final_url": "https://www.acog.org/clinical/guidance/committee-opinion/2021/02/breastfeeding-challenges",
+      "content_type": "text/html",
+      "prefix_sha256": "b41b0fbe7927a50b83489df76deb294785ce10140a14d0f9476026162d410cc8",
+      "bytes_hashed": 105107,
+      "truncated": false
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

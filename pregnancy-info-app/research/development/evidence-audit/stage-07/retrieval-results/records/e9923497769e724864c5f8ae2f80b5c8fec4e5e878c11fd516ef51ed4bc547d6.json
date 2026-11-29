@@ -3,17 +3,24 @@
   "record_ids": [
     "P7-57"
   ],
-  "retrieved_at": "2026-11-29T00:36:59.617625+00:00",
+  "retrieved_at": "2026-11-29T04:02:02.316435+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": null,
+    "title_candidate": null
   },
   "provenance": {
     "page_candidate": {
       "url": "https://publications.aap.org/pediatrics/article-abstract/149/2/e2021055554/184545",
-      "retrieved_at": "2026-11-29T00:36:59.617673+00:00",
+      "retrieved_at": "2026-11-29T04:02:02.316482+00:00",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    "title_candidate": {
+      "error": "no unique exact archived title in public Crossref results",
+      "attempted_titles": [
+        "Risks of Infectious Diseases in Newborns Exposed to Alternative Perinatal Practices"
+      ]
     }
   },
   "status": "manual_url_identity_media_or_rights_review",

@@ -3,20 +3,29 @@
   "record_ids": [
     "MED3-B02-032"
   ],
-  "retrieved_at": "2026-11-29T01:02:17.756021+00:00",
+  "retrieved_at": "2026-11-29T04:07:56.427529+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": {
+      "page_title": "- YouTube",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
   },
   "provenance": {
     "page_candidate": {
       "url": "https://www.youtube.com/watch?v=cVUZYXzvGUI",
-      "retrieved_at": "2026-11-29T01:02:17.756072+00:00",
-      "error": "HTTPError: HTTP Error 302: Found"
+      "retrieved_at": "2026-11-29T04:07:56.427580+00:00",
+      "http_status": 200,
+      "final_url": "https://www.youtube.com/watch?v=cVUZYXzvGUI",
+      "content_type": "text/html",
+      "prefix_sha256": "aed0b3c2dbd843b9a70d9987c560338002e33b399a7f412991ea2ae3e3aeaf7f",
+      "bytes_hashed": 1000000,
+      "truncated": true
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

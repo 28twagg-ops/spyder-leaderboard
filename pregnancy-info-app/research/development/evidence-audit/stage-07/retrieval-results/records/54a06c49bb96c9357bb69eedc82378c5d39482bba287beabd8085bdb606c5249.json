@@ -3,17 +3,24 @@
   "record_ids": [
     "P6-24"
   ],
-  "retrieved_at": "2026-11-29T00:37:05.655591+00:00",
+  "retrieved_at": "2026-11-29T04:02:06.063513+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": null,
+    "title_candidate": null
   },
   "provenance": {
     "page_candidate": {
       "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2850460",
-      "retrieved_at": "2026-11-29T00:37:05.655649+00:00",
+      "retrieved_at": "2026-11-29T04:02:06.063564+00:00",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    "title_candidate": {
+      "error": "no unique exact archived title in public Crossref results",
+      "attempted_titles": [
+        "Gestational Exposure to 10 Classes of Priority Chemicals and Birth Outcomes in the ECHO Cohort"
+      ]
     }
   },
   "status": "manual_url_identity_media_or_rights_review",

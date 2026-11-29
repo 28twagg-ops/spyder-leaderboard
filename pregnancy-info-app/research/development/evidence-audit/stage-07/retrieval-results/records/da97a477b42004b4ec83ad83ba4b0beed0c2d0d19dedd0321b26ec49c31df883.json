@@ -3,20 +3,36 @@
   "record_ids": [
     "TH2-094"
   ],
-  "retrieved_at": "2026-11-29T00:40:01.308764+00:00",
+  "retrieved_at": "2026-11-29T04:02:18.430287+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": {
+      "page_title": "Brasil - O saber/fazer das parteiras na Maternidade Carmela Dutra de Florianópolis - SC (1967/1994) O saber/fazer das parteiras na Maternidade Carmela Dutra de Florianópolis - SC (1967/1994)",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "O saber/fazer das parteiras na Maternidade Carmela Dutra de Florianópolis - SC (1967/1994)",
+        "citation_doi": "10.1590/S0034-71672011000300003",
+        "dc.identifier": "doi:10.1590/S0034-71672011000300003",
+        "citation_title": "O saber/fazer das parteiras na Maternidade Carmela Dutra de Florianópolis - SC (1967/1994)",
+        "citation_publication_date": "2011"
+      },
+      "identity_requires_manual_review": true
+    }
   },
   "provenance": {
     "page_candidate": {
       "url": "https://new.scielo.br/j/reben/a/ptXC56fyHVwdcw4dbnbND5H/",
-      "retrieved_at": "2026-11-29T00:40:01.308821+00:00",
-      "error": "HTTPError: HTTP Error 301: MOVED PERMANENTLY"
+      "retrieved_at": "2026-11-29T04:02:18.430346+00:00",
+      "http_status": 200,
+      "final_url": "https://new.scielo.br/j/reben/a/ptXC56fyHVwdcw4dbnbND5H/?format=html&lang=pt&ilang=pt_BR",
+      "content_type": "text/html",
+      "prefix_sha256": "f1a103c0049153c6c213cbf9614e8344861522f93de822123dc2d13769db7a37",
+      "bytes_hashed": 135747,
+      "truncated": false
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

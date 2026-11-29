@@ -3,20 +3,64 @@
   "record_ids": [
     "UP4-066"
   ],
-  "retrieved_at": "2026-11-29T00:43:18.264265+00:00",
-  "metadata_retrieved": false,
+  "retrieved_at": "2026-11-29T04:05:26.146441+00:00",
+  "metadata_retrieved": true,
   "evidence": {
-    "url_identifiers": {},
-    "page_candidate": null
-  },
-  "provenance": {
+    "url_identifiers": {
+      "doi": "10.1186/ISRCTN25664149"
+    },
+    "europe_pmc": null,
     "page_candidate": {
-      "url": "https://www.isrctn.com/ISRCTN25664149",
-      "retrieved_at": "2026-11-29T00:43:18.264321+00:00",
-      "error": "HTTPError: HTTP Error 303: See Other"
+      "page_title": "ISRCTN",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    },
+    "crossref": {
+      "DOI": "10.1186/isrctn25664149",
+      "title": [
+        "A controlled trial of a community based mother-infant intervention in a South African peri-urban settlement"
+      ],
+      "type": "dataset",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2012,
+            12,
+            6
+          ]
+        ]
+      }
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2FISRCTN25664149%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T04:05:27.273711+00:00",
+      "sha256": "42d9d5ebc83a2a7dde8b2f6ffe9ea926cb5d629c4c3768a921b9251f25ebaa19",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://www.isrctn.com/ISRCTN25664149",
+      "retrieved_at": "2026-11-29T04:05:27.273835+00:00",
+      "http_status": 200,
+      "final_url": "https://www.isrctn.com/holding",
+      "content_type": "text/html",
+      "prefix_sha256": "1464e25a9c67a0938b7b310c48d58b4d8740d24953601eb59563eed095017cfc",
+      "bytes_hashed": 1206,
+      "truncated": false
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1186%2FISRCTN25664149",
+      "retrieved_at": "2026-11-29T04:05:28.958153+00:00",
+      "sha256": "aadeed7a6f96bbbfff7edf50944490d931d0bfb823c158be926e5357109e3762"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

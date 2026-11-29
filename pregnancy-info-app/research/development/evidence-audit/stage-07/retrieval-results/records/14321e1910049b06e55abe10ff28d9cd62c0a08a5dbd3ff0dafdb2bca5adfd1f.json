@@ -3,17 +3,24 @@
   "record_ids": [
     "UP4-018"
   ],
-  "retrieved_at": "2026-11-29T00:41:09.057516+00:00",
+  "retrieved_at": "2026-11-29T04:03:27.688610+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": null,
+    "title_candidate": null
   },
   "provenance": {
     "page_candidate": {
       "url": "https://teses.usp.br/teses/disponiveis/22/22133/tde-28112011-165347/pt-br.html",
-      "retrieved_at": "2026-11-29T00:41:09.057581+00:00",
+      "retrieved_at": "2026-11-29T04:03:27.688673+00:00",
       "error": "URLError: <urlopen error timed out>"
+    },
+    "title_candidate": {
+      "error": "no unique exact archived title in public Crossref results",
+      "attempted_titles": [
+        "TENS for postpartum uterine contraction pain during breastfeeding"
+      ]
     }
   },
   "status": "manual_url_identity_media_or_rights_review",

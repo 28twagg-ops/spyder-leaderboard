@@ -3,17 +3,24 @@
   "record_ids": [
     "N305"
   ],
-  "retrieved_at": "2026-11-29T00:50:17.902929+00:00",
+  "retrieved_at": "2026-11-29T04:05:40.043436+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": null,
+    "title_candidate": null
   },
   "provenance": {
     "page_candidate": {
       "url": "https://bjsm.bmj.com/content/59/8/515/",
-      "retrieved_at": "2026-11-29T00:50:17.902981+00:00",
+      "retrieved_at": "2026-11-29T04:05:40.043483+00:00",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    "title_candidate": {
+      "error": "no unique exact archived title in public Crossref results",
+      "attempted_titles": [
+        "2025 Canadian guideline for postpartum physical activity"
+      ]
     }
   },
   "status": "manual_url_identity_media_or_rights_review",

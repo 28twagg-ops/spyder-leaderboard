@@ -3,20 +3,32 @@
   "record_ids": [
     "VIS6-053"
   ],
-  "retrieved_at": "2026-11-29T01:03:12.942885+00:00",
+  "retrieved_at": "2026-11-29T04:08:08.066728+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": {
+      "page_title": "Continuous Skin-to-Skin Care - Video - Global Health Media Project",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Continuous Skin-to-Skin Care - Video - Global Health Media Project"
+      },
+      "identity_requires_manual_review": true
+    }
   },
   "provenance": {
     "page_candidate": {
       "url": "https://globalhealthmedia.org/portfolio-items/continuous-skin-to-skin-care/?portfolioID=5623",
-      "retrieved_at": "2026-11-29T01:03:12.942934+00:00",
-      "error": "HTTPError: HTTP Error 301: Moved Permanently"
+      "retrieved_at": "2026-11-29T04:08:08.066813+00:00",
+      "http_status": 200,
+      "final_url": "https://globalhealthmedia.org/video/continuous-skin-to-skin-care/?portfolioID=5623",
+      "content_type": "text/html",
+      "prefix_sha256": "bc24d395f4d092ff183896cdf5b2dda5ecaaffc48a4cd4ce8bf3493015d5f382",
+      "bytes_hashed": 362885,
+      "truncated": false
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

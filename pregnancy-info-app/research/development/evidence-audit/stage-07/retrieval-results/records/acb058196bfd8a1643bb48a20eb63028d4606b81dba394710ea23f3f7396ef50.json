@@ -3,20 +3,32 @@
   "record_ids": [
     "VIS6-055"
   ],
-  "retrieved_at": "2026-11-29T01:03:14.942575+00:00",
+  "retrieved_at": "2026-11-29T04:08:13.626598+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": {
+      "page_title": "Care of the Cord - Video - Global Health Media Project",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Care of the Cord - Video - Global Health Media Project"
+      },
+      "identity_requires_manual_review": true
+    }
   },
   "provenance": {
     "page_candidate": {
       "url": "https://globalhealthmedia.org/portfolio-items/care-of-the-cord/?portfolioID=5623",
-      "retrieved_at": "2026-11-29T01:03:14.942623+00:00",
-      "error": "HTTPError: HTTP Error 301: Moved Permanently"
+      "retrieved_at": "2026-11-29T04:08:13.626653+00:00",
+      "http_status": 200,
+      "final_url": "https://globalhealthmedia.org/video/care-of-the-cord/?portfolioID=5623",
+      "content_type": "text/html",
+      "prefix_sha256": "88ea6c532b677f2f14439fff133e509c907951910ee80f8393d48a5c6f53d960",
+      "bytes_hashed": 361901,
+      "truncated": false
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T01:04:00.009878+00:00",
+  "generated_at": "2026-11-29T04:08:19.429308+00:00",
   "inventory": 1437,
   "groups": 1356,
-  "attempted_this_run": 561,
+  "attempted_this_run": 177,
   "groups_with_saved_result": 1356,
-  "metadata_groups": 803,
-  "metadata_record_ids": 858,
-  "url_candidate_only_groups": 376,
-  "url_candidate_only_record_ids": 392,
+  "metadata_groups": 809,
+  "metadata_record_ids": 864,
+  "url_candidate_only_groups": 415,
+  "url_candidate_only_record_ids": 431,
   "new_full_appraisals": 0,
   "records": [
     {
@@ -1126,9 +1126,9 @@
       "record_ids": [
         "P7-40"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
-      "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "status": "retrieved_candidate_requires_identity_and_scientific_review",
+      "metadata_retrieved": true,
+      "url_candidate_retrieved": true,
       "file": "records/e34c37c5007a30c90bf95d189c6c972a399f54047e2b2492b5a456f29891f03d.json"
     },
     {
@@ -1176,9 +1176,9 @@
       "record_ids": [
         "P7-56"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/5340c079df7d9fd27924e322f48b9d333e27989a7c42b599863226caf9dbc4a5.json"
     },
     {
@@ -4376,9 +4376,9 @@
       "record_ids": [
         "TH2-090"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/e73a921118386eeea00bf0652979d5ad67975c7481c7b3aee1f9515f7d0319a2.json"
     },
     {
@@ -4386,9 +4386,9 @@
       "record_ids": [
         "TH2-091"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/598f328bf6b3ba5051b3f1e5cc2fae1ad6d207bd8828bb2d3b93304dffcd9ecb.json"
     },
     {
@@ -4396,9 +4396,9 @@
       "record_ids": [
         "TH2-092"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/4a103a6731de33873ae6ceb5555b6b4af732a05c6f09757a3bf6ef148bfedec8.json"
     },
     {
@@ -4416,9 +4416,9 @@
       "record_ids": [
         "TH2-094"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/da97a477b42004b4ec83ad83ba4b0beed0c2d0d19dedd0321b26ec49c31df883.json"
     },
     {
@@ -5216,9 +5216,9 @@
       "record_ids": [
         "UP4-063"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
-      "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "status": "retrieved_candidate_requires_identity_and_scientific_review",
+      "metadata_retrieved": true,
+      "url_candidate_retrieved": true,
       "file": "records/b2a23ba63aa2324a6222495a895298dd3edd23f5bf7f6c9955253ca39bddefd7.json"
     },
     {
@@ -5226,9 +5226,9 @@
       "record_ids": [
         "UP4-064"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
-      "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "status": "retrieved_candidate_requires_identity_and_scientific_review",
+      "metadata_retrieved": true,
+      "url_candidate_retrieved": true,
       "file": "records/49f73166797cc48e5cc3044d54c05c0cd1338b9e3d5d8d4e3bf39f6b3b388d68.json"
     },
     {
@@ -5236,9 +5236,9 @@
       "record_ids": [
         "UP4-065"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
-      "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "status": "retrieved_candidate_requires_identity_and_scientific_review",
+      "metadata_retrieved": true,
+      "url_candidate_retrieved": true,
       "file": "records/61c54299d00d655b3e6c8f84d4c5c8fcd0e0c87a67724cf8335d3f306dfa01a6.json"
     },
     {
@@ -5246,9 +5246,9 @@
       "record_ids": [
         "UP4-066"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
-      "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "status": "retrieved_candidate_requires_identity_and_scientific_review",
+      "metadata_retrieved": true,
+      "url_candidate_retrieved": true,
       "file": "records/57d2b910b63ca49c715c724be4a83ae2038e082cbf08bea70287596cd2765ceb.json"
     },
     {
@@ -5256,9 +5256,9 @@
       "record_ids": [
         "UP4-067"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
-      "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "status": "retrieved_candidate_requires_identity_and_scientific_review",
+      "metadata_retrieved": true,
+      "url_candidate_retrieved": true,
       "file": "records/5250ad48ba778a3ea3c0ee19dca7f53caf57eff640c8befdc5197f58c22b189b.json"
     },
     {
@@ -5396,9 +5396,9 @@
       "record_ids": [
         "CL08"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/6032052596ffaf5abcbf24409d2e848935aa1f802ee987ee1b9293294d082a1d.json"
     },
     {
@@ -6314,9 +6314,9 @@
       "record_ids": [
         "H045"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/64d94eadebccd5db9f8a203544ee225710648bb3606b2ca3b29d998d1d62cc36.json"
     },
     {
@@ -6869,9 +6869,9 @@
       "record_ids": [
         "P1-08"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/fca0242323695675048f4567c9dbda161ecf0b15d838fb285da30bd5c0d4a6a8.json"
     },
     {
@@ -6911,9 +6911,9 @@
       "record_ids": [
         "P1-12"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/813f88a65c2eca48b33c33014ee6a1e3338ef3fd18ca2802fc580ddf72bf833b.json"
     },
     {
@@ -7494,9 +7494,9 @@
       "record_ids": [
         "P3-33"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/060f111b08cef096c337afc9bcded28b34795733175c3e7bd27db1d6ab59d595.json"
     },
     {
@@ -7637,9 +7637,9 @@
       "record_ids": [
         "P4-15"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/4f08d1c96d764a363b0cefa9e9343e1407edf4c88054e2c208d9c835138af6e4.json"
     },
     {
@@ -8974,9 +8974,9 @@
       "record_ids": [
         "S142"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/7aa546633ad4d7a94532e10700ce9fdf7c98b6d163d81036d4a5ea10dd6e10b3.json"
     },
     {
@@ -9154,9 +9154,9 @@
       "record_ids": [
         "S160"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/553a393d8c8d6e8447fa03352883862c93ab2faa72fb3ec7a34a2a97b40c424e.json"
     },
     {
@@ -9296,9 +9296,9 @@
       "record_ids": [
         "S174"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/80f7916729abc8a574850adfb948616978ec630ecbbdf8e522869bc5761dc724.json"
     },
     {
@@ -9568,9 +9568,9 @@
       "record_ids": [
         "S203"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/eb6efbac217d7e2a60fc973d1c67e19d122088b105e8953951eed8e1c69edd06.json"
     },
     {
@@ -10159,9 +10159,9 @@
       "record_ids": [
         "PED-FETUS"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/869559cd9652baed02e9a9d1e49f3aa53073d9ecf3972972e6a5974b3197f626.json"
     },
     {
@@ -10729,9 +10729,9 @@
       "record_ids": [
         "P6-16"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/62bbb423611e44d14753719268bcfa62eefb03f56de0fc5882ef1793ee948879.json"
     },
     {
@@ -11289,9 +11289,9 @@
       "record_ids": [
         "P7-11"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/deb006bbae1723853f6d8bd62f286d399ae720b65d968f93e7aa626cc1252744.json"
     },
     {
@@ -11429,9 +11429,9 @@
       "record_ids": [
         "P7-27"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/9e952492928e9dbefcf071365ea7eb90e79aef32dccf090fc50365ee5812d42e.json"
     },
     {
@@ -11729,9 +11729,9 @@
       "record_ids": [
         "P9-G03"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/2703d8114f788f8ab228ac00013097799307dc8769dcba89f55504da43e26630.json"
     },
     {
@@ -12659,9 +12659,9 @@
       "record_ids": [
         "MED3-083"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/979c791caf1b86516b88e03e4e4a82eda69dca0156eb157d0a393ee0d976f718.json"
     },
     {
@@ -12839,9 +12839,9 @@
       "record_ids": [
         "MED3-101"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/d83a914d4ccf27ffdc317c5d207e89ec961af8fb7e29142f2d045ff1c7738460.json"
     },
     {
@@ -13009,9 +13009,9 @@
       "record_ids": [
         "MED3-B02-017"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/a520077ef564d3fabc5058eac4a25e4a30206ac7f27a5494643bf8132165bd8a.json"
     },
     {
@@ -13029,9 +13029,9 @@
       "record_ids": [
         "MED3-B02-019"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/c3472c0c0eaea970a00ad6ab3f6a1cc51bfa5c3017ec28a77296e68bbae38b05.json"
     },
     {
@@ -13039,9 +13039,9 @@
       "record_ids": [
         "MED3-B02-020"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/162a4e269811de2a9ab099491d80bbeb974b9838aa5df257221db44246b1a00e.json"
     },
     {
@@ -13049,9 +13049,9 @@
       "record_ids": [
         "MED3-B02-021"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/409da06b04e917714ffb49f981139d7e032295d7ae8d019d53c71b37f3991833.json"
     },
     {
@@ -13059,9 +13059,9 @@
       "record_ids": [
         "MED3-B02-022"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/664037def841a0068c84295e4e261c5b345701677180c1248f664a86d3628433.json"
     },
     {
@@ -13069,9 +13069,9 @@
       "record_ids": [
         "MED3-B02-023"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/8ccf85c2a14166b45c87d999b8b3e69f8f69310ff5dd3776036f31cc207ac2db.json"
     },
     {
@@ -13089,9 +13089,9 @@
       "record_ids": [
         "MED3-B02-025"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/8255e4f203d9a9647d905ae366f25be0f99d832962c35ef993ff737cee9a298c.json"
     },
     {
@@ -13129,9 +13129,9 @@
       "record_ids": [
         "MED3-B02-029"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/54f3c7f2054b28e54173d1dd2cc700605bb0edda6f51172e2c12cd59ddbbd7df.json"
     },
     {
@@ -13159,9 +13159,9 @@
       "record_ids": [
         "MED3-B02-032"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/2d389bdda3b7960655a7985a5db10e1d190dc7a5e4867c2ea2df1e81ca89a4f0.json"
     },
     {
@@ -13169,9 +13169,9 @@
       "record_ids": [
         "MED3-B02-033"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/d7cecd68c1b047b6eded1bd6dc3c6a9961d6d23a679175160488dba473816b35.json"
     },
     {
@@ -13529,9 +13529,9 @@
       "record_ids": [
         "VIS6-050"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/6cd5cb293de5182f08afe42c11b6080cb6fea93401433e68d9c140ec1f2ba71e.json"
     },
     {
@@ -13539,9 +13539,9 @@
       "record_ids": [
         "VIS6-051"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/6db5bfa37158e3a52718cc9f0c26f654b74cfb9a814e4f37efe0fbe4da2a6a3b.json"
     },
     {
@@ -13549,9 +13549,9 @@
       "record_ids": [
         "VIS6-052"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/eda78bfbd59a94a75caef097ed969facfa159936cf6a43b0109d347ab6ceebea.json"
     },
     {
@@ -13559,9 +13559,9 @@
       "record_ids": [
         "VIS6-053"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/780b106090729e77325ae2f69dda8b37fe9a417cff23cfb4fd2d6b074054345e.json"
     },
     {
@@ -13569,9 +13569,9 @@
       "record_ids": [
         "VIS6-054"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/00411f3dd1bea6d80e9192188bbb77341973f71d5f0fdf9dda0f24601cb513e1.json"
     },
     {
@@ -13579,9 +13579,9 @@
       "record_ids": [
         "VIS6-055"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/acb058196bfd8a1643bb48a20eb63028d4606b81dba394710ea23f3f7396ef50.json"
     },
     {
@@ -13589,9 +13589,9 @@
       "record_ids": [
         "VIS6-056"
       ],
-      "status": "manual_url_identity_media_or_rights_review",
+      "status": "url_candidate_requires_manual_identity_and_scientific_review",
       "metadata_retrieved": false,
-      "url_candidate_retrieved": false,
+      "url_candidate_retrieved": true,
       "file": "records/35353860ebc17d262cdcac3441afec7d7e3b2906508dba0742bc143d8d7b585c.json"
     },
     {

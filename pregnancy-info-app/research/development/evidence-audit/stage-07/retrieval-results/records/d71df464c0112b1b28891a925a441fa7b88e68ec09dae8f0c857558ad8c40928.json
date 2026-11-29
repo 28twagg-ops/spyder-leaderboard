@@ -3,17 +3,24 @@
   "record_ids": [
     "CL07"
   ],
-  "retrieved_at": "2026-11-29T00:44:14.795665+00:00",
+  "retrieved_at": "2026-11-29T04:05:31.784631+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": null,
+    "title_candidate": null
   },
   "provenance": {
     "page_candidate": {
       "url": "https://jamanetwork.com/journals/jama/fullarticle/2706136",
-      "retrieved_at": "2026-11-29T00:44:14.795721+00:00",
+      "retrieved_at": "2026-11-29T04:05:31.784691+00:00",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    "title_candidate": {
+      "error": "no unique exact archived title in public Crossref results",
+      "attempted_titles": [
+        "2018 immediate versus delayed pushing RCT"
+      ]
     }
   },
   "status": "manual_url_identity_media_or_rights_review",

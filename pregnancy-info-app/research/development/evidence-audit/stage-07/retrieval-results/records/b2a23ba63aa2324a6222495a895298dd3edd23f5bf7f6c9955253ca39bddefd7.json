@@ -3,20 +3,77 @@
   "record_ids": [
     "UP4-063"
   ],
-  "retrieved_at": "2026-11-29T00:43:15.984087+00:00",
-  "metadata_retrieved": false,
+  "retrieved_at": "2026-11-29T04:05:12.991368+00:00",
+  "metadata_retrieved": true,
   "evidence": {
-    "url_identifiers": {},
-    "page_candidate": null
-  },
-  "provenance": {
+    "url_identifiers": {
+      "doi": "10.1186/ISRCTN16425597"
+    },
+    "europe_pmc": null,
     "page_candidate": {
-      "url": "https://www.isrctn.com/ISRCTN16425597",
-      "retrieved_at": "2026-11-29T00:43:15.984142+00:00",
-      "error": "HTTPError: HTTP Error 303: See Other"
+      "page_title": "ISRCTN",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    },
+    "crossref": {
+      "DOI": "10.1186/isrctn16425597",
+      "title": [
+        "Prevention of anaemia with oral iron supplementation"
+      ],
+      "type": "dataset",
+      "funder": [
+        {
+          "DOI": "10.13039/501100000272",
+          "name": "National Institute for Health and Care Research",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100000272",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            11,
+            20
+          ]
+        ]
+      }
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2FISRCTN16425597%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T04:05:14.292338+00:00",
+      "sha256": "45ffe0c655c54e6a6e2ed48d931bc06987af7fb5646af46b3cfd07f7029a36e6",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://www.isrctn.com/ISRCTN16425597",
+      "retrieved_at": "2026-11-29T04:05:14.292414+00:00",
+      "http_status": 200,
+      "final_url": "https://www.isrctn.com/holding",
+      "content_type": "text/html",
+      "prefix_sha256": "e89cd66e551d9ec9c9aedb9c19dd62ac6b3b370e92b05ede05fd23c54ca416bc",
+      "bytes_hashed": 1206,
+      "truncated": false
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1186%2FISRCTN16425597",
+      "retrieved_at": "2026-11-29T04:05:16.050307+00:00",
+      "sha256": "754bfc674e035b3d571e55232174d8fedb7153608d393def26cd241acef81831"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

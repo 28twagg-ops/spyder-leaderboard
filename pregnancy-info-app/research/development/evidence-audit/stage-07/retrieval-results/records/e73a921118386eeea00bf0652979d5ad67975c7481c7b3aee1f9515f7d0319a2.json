@@ -3,20 +3,98 @@
   "record_ids": [
     "TH2-090"
   ],
-  "retrieved_at": "2026-11-29T00:39:57.254607+00:00",
+  "retrieved_at": "2026-11-29T04:02:11.241535+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": null,
+    "title_candidate": {
+      "matched_archive_title": "As parteiras tradicionais e a medicalização do parto na região rural do Amazonas",
+      "identity_requires_manual_review": true,
+      "metadata": {
+        "DOI": "10.1590/1984-6487.sess.2019.33.05.a",
+        "title": [
+          "As parteiras tradicionais e a medicalização do parto na região rural do Amazonas"
+        ],
+        "type": "journal-article",
+        "funder": null,
+        "relation": null,
+        "update-to": null,
+        "updated-by": null,
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2019,
+                  12,
+                  1
+                ]
+              ],
+              "date-time": "2019-12-01T00:00:00Z",
+              "timestamp": 1575158400000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "http://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2019,
+                  12,
+                  1
+                ]
+              ],
+              "date-time": "2019-12-01T00:00:00Z",
+              "timestamp": 1575158400000
+            },
+            "content-version": "am",
+            "delay-in-days": 0,
+            "URL": "http://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2019,
+                  12,
+                  1
+                ]
+              ],
+              "date-time": "2019-12-01T00:00:00Z",
+              "timestamp": 1575158400000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "http://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2019,
+              12
+            ]
+          ]
+        }
+      }
+    }
   },
   "provenance": {
     "page_candidate": {
       "url": "https://www.scielo.br/j/sess/a/yWpMCwqPXHVKpLVrty5DFsv/",
-      "retrieved_at": "2026-11-29T00:39:57.254656+00:00",
+      "retrieved_at": "2026-11-29T04:02:11.241584+00:00",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    "title_candidate": {
+      "url": "https://api.crossref.org/works/?query.bibliographic=As+parteiras+tradicionais+e+a+medicaliza%C3%A7%C3%A3o+do+parto+na+regi%C3%A3o+rural+do+Amazonas&rows=8",
+      "retrieved_at": "2026-11-29T04:02:12.911961+00:00",
+      "sha256": "a4666fbb1ae6be82f3d5b0deb59e8763a983bb7ae7c84a956fe9c5173a3a66a4"
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

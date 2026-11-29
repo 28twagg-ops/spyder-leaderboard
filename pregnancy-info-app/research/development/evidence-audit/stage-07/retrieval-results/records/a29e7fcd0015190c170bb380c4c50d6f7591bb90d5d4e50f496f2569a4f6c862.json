@@ -3,17 +3,22 @@
   "record_ids": [
     "R019"
   ],
-  "retrieved_at": "2026-11-29T00:37:04.849210+00:00",
+  "retrieved_at": "2026-11-29T04:02:05.403304+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": null,
+    "title_candidate": null
   },
   "provenance": {
     "page_candidate": {
       "url": "https://www.ajogmfm.org/article/S258993332400048X/pdf",
-      "retrieved_at": "2026-11-29T00:37:04.849259+00:00",
+      "retrieved_at": "2026-11-29T04:02:05.403354+00:00",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    "title_candidate": {
+      "error": "no unique exact archived title in public Crossref results",
+      "attempted_titles": []
     }
   },
   "status": "manual_url_identity_media_or_rights_review",

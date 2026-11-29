@@ -3,17 +3,24 @@
   "record_ids": [
     "UP4-016"
   ],
-  "retrieved_at": "2026-11-29T00:40:51.939529+00:00",
+  "retrieved_at": "2026-11-29T04:03:00.504032+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": null,
+    "title_candidate": null
   },
   "provenance": {
     "page_candidate": {
       "url": "https://teses.usp.br/teses/disponiveis/5/5139/tde-05092025-152010/",
-      "retrieved_at": "2026-11-29T00:40:51.939584+00:00",
+      "retrieved_at": "2026-11-29T04:03:00.504091+00:00",
       "error": "URLError: <urlopen error timed out>"
+    },
+    "title_candidate": {
+      "error": "no unique exact archived title in public Crossref results",
+      "attempted_titles": [
+        "Pessary versus progesterone for short cervix singleton pregnancy"
+      ]
     }
   },
   "status": "manual_url_identity_media_or_rights_review",

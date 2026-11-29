@@ -3,17 +3,24 @@
   "record_ids": [
     "TH2-015"
   ],
-  "retrieved_at": "2026-11-29T00:38:43.792154+00:00",
+  "retrieved_at": "2026-11-29T04:02:09.787144+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": null,
+    "title_candidate": null
   },
   "provenance": {
     "page_candidate": {
       "url": "https://academic.oup.com/chicago-scholarship-online/book/17974",
-      "retrieved_at": "2026-11-29T00:38:43.792211+00:00",
+      "retrieved_at": "2026-11-29T04:02:09.787194+00:00",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    "title_candidate": {
+      "error": "no unique exact archived title in public Crossref results",
+      "attempted_titles": [
+        "Justine Siegemund, The Court Midwife (1690)"
+      ]
     }
   },
   "status": "manual_url_identity_media_or_rights_review",

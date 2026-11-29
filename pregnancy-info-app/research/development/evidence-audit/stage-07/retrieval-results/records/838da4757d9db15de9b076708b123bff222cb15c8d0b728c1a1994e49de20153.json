@@ -3,7 +3,7 @@
   "record_ids": [
     "P7-68"
   ],
-  "retrieved_at": "2026-11-29T00:59:29.486941+00:00",
+  "retrieved_at": "2026-11-29T04:07:24.205095+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
@@ -12,8 +12,8 @@
   "provenance": {
     "page_candidate": {
       "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/some-homeopathic-products-may-put-you-risk",
-      "retrieved_at": "2026-11-29T00:59:29.486998+00:00",
-      "error": "HTTPError: HTTP Error 302: Moved Temporarily"
+      "retrieved_at": "2026-11-29T04:07:24.205144+00:00",
+      "error": "HTTPError: HTTP Error 404: Not Found"
     }
   },
   "status": "manual_url_identity_media_or_rights_review",

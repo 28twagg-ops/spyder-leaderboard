@@ -3,17 +3,24 @@
   "record_ids": [
     "UP4-023"
   ],
-  "retrieved_at": "2026-11-29T00:41:51.881534+00:00",
+  "retrieved_at": "2026-11-29T04:04:34.235274+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": null,
+    "title_candidate": null
   },
   "provenance": {
     "page_candidate": {
       "url": "https://teses.usp.br/teses/disponiveis/17/17145/tde-28052026-140133/en.html",
-      "retrieved_at": "2026-11-29T00:41:51.881601+00:00",
+      "retrieved_at": "2026-11-29T04:04:34.235338+00:00",
       "error": "URLError: <urlopen error timed out>"
+    },
+    "title_candidate": {
+      "error": "no unique exact archived title in public Crossref results",
+      "attempted_titles": [
+        "Water immersion and amniotic fluid index"
+      ]
     }
   },
   "status": "manual_url_identity_media_or_rights_review",

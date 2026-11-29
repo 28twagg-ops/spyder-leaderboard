@@ -3,20 +3,50 @@
   "record_ids": [
     "P1-12"
   ],
-  "retrieved_at": "2026-11-29T00:50:53.572912+00:00",
+  "retrieved_at": "2026-11-29T04:05:45.200097+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": null,
+    "title_candidate": {
+      "matched_archive_title": "A child-oriented approach to toilet training",
+      "identity_requires_manual_review": true,
+      "metadata": {
+        "DOI": "10.1542/peds.29.1.121",
+        "title": [
+          "A CHILD-ORIENTED APPROACH TO TOILET TRAINING"
+        ],
+        "type": "journal-article",
+        "funder": null,
+        "relation": null,
+        "update-to": null,
+        "updated-by": null,
+        "license": null,
+        "published": {
+          "date-parts": [
+            [
+              1962,
+              1,
+              1
+            ]
+          ]
+        }
+      }
+    }
   },
   "provenance": {
     "page_candidate": {
       "url": "https://publications.aap.org/pediatrics/article/29/1/121/77640/A-CHILD-ORIENTED-APPROACH-TO-TOILET-TRAINING",
-      "retrieved_at": "2026-11-29T00:50:53.572970+00:00",
+      "retrieved_at": "2026-11-29T04:05:45.200158+00:00",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    "title_candidate": {
+      "url": "https://api.crossref.org/works/?query.bibliographic=A+child-oriented+approach+to+toilet+training&rows=8",
+      "retrieved_at": "2026-11-29T04:05:46.960999+00:00",
+      "sha256": "3a5075e2ed3d5fe140f269250f3c2b61873170a418df745cf2a1a341460e1e13"
     }
   },
-  "status": "manual_url_identity_media_or_rights_review",
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

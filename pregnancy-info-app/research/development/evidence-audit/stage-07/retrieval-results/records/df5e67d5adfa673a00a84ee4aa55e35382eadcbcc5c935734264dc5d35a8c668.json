@@ -3,17 +3,24 @@
   "record_ids": [
     "TH2-012"
   ],
-  "retrieved_at": "2026-11-29T00:38:42.256051+00:00",
+  "retrieved_at": "2026-11-29T04:02:08.342088+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": null,
+    "title_candidate": null
   },
   "provenance": {
     "page_candidate": {
       "url": "https://academic.oup.com/shm/article/24/1/74/1669107",
-      "retrieved_at": "2026-11-29T00:38:42.256122+00:00",
+      "retrieved_at": "2026-11-29T04:02:08.342162+00:00",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    "title_candidate": {
+      "error": "no unique exact archived title in public Crossref results",
+      "attempted_titles": [
+        "Latin adaptations of Hippocratic gynaecological treatises"
+      ]
     }
   },
   "status": "manual_url_identity_media_or_rights_review",

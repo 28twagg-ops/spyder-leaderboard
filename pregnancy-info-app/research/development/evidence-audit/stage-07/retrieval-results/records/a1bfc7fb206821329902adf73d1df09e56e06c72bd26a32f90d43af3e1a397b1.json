@@ -3,17 +3,22 @@
   "record_ids": [
     "UP4-020"
   ],
-  "retrieved_at": "2026-11-29T00:41:26.190417+00:00",
+  "retrieved_at": "2026-11-29T04:03:54.018847+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
-    "page_candidate": null
+    "page_candidate": null,
+    "title_candidate": null
   },
   "provenance": {
     "page_candidate": {
       "url": "https://teses.usp.br/teses/disponiveis/5/5131/tde-21052024-171902/pt-br.html",
-      "retrieved_at": "2026-11-29T00:41:26.190484+00:00",
+      "retrieved_at": "2026-11-29T04:03:54.018912+00:00",
       "error": "URLError: <urlopen error timed out>"
+    },
+    "title_candidate": {
+      "error": "no unique exact archived title in public Crossref results",
+      "attempted_titles": []
     }
   },
   "status": "manual_url_identity_media_or_rights_review",

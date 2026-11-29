@@ -3,7 +3,7 @@
   "record_ids": [
     "RP002"
   ],
-  "retrieved_at": "2026-11-29T00:53:41.279500+00:00",
+  "retrieved_at": "2026-11-29T04:06:16.009707+00:00",
   "metadata_retrieved": false,
   "evidence": {
     "url_identifiers": {},
@@ -12,8 +12,8 @@
   "provenance": {
     "page_candidate": {
       "url": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/ipledge-risk-evaluation-and-mitigation-strategy-rems",
-      "retrieved_at": "2026-11-29T00:53:41.279556+00:00",
-      "error": "HTTPError: HTTP Error 302: Moved Temporarily"
+      "retrieved_at": "2026-11-29T04:06:16.009787+00:00",
+      "error": "HTTPError: HTTP Error 404: Not Found"
     }
   },
   "status": "manual_url_identity_media_or_rights_review",
