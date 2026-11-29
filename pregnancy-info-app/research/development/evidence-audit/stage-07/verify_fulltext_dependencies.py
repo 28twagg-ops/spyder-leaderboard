@@ -12,7 +12,7 @@ def write(p,x):
     t=p.with_suffix(".tmp");t.write_text(json.dumps(x,ensure_ascii=False,indent=2)+"\n");t.replace(p)
 def stamp():return datetime.datetime.now(datetime.timezone.utc).isoformat()
 def local(x):return x.tag.rsplit("}",1)[-1]
-def text(x):return " ".join("".join(x.itertext()).split())
+def text(x):return " ".join(" ".join(x.itertext()).split())
 def norm_doi(s):return s.lower().strip().removeprefix("https://doi.org/").rstrip(".,;")
 def fetch(pmc):
     url="https://www.ebi.ac.uk/europepmc/webservices/rest/"+pmc+"/fullTextXML"
@@ -101,4 +101,6 @@ def main():
 if __name__=="__main__":
     fixture=b'<article><front><article-meta><article-id pub-id-type="pmc">123</article-id></article-meta></front><body><sec sec-type="methods"><title>Methods</title><p>NCT12345678</p></sec></body><back><ref-list><ref id="r1"><element-citation><pub-id pub-id-type="pmid">456</pub-id></element-citation></ref></ref-list></back></article>'
     x=parse(fixture,"PMC123",{"pmid:456":"TEST"});assert x["retracted_citation_matches"][0]["matched_identifiers"]["pmid:456"]=="TEST" and x["registry_candidates_from_methods"]==["NCT12345678"]
+    assert text(ET.fromstring("<sec><title>Methods</title><p>NCT12345678</p></sec>"))=="Methods NCT12345678"
+    print("Offline JATS identity, citation and registry fixtures passed.",flush=True)
     main()
