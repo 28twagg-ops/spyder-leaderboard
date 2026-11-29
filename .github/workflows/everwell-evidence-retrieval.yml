@@ -14,6 +14,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/everwell-evidence-retrieval.yml'
+      - 'pregnancy-info-app/research/development/evidence-audit/stage-07/retrieve_evidence.py'
 permissions:
   contents: write
 concurrency:
@@ -33,7 +34,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Validate inventory and parser
+      - name: Validate inventory, URL parser and evidence fixtures
         run: python retrieve_evidence.py --self-test
       - name: Retrieve evidence candidates
         env:
