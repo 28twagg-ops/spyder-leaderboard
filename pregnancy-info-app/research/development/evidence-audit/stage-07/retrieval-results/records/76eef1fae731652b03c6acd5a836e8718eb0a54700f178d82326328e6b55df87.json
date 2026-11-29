@@ -3,11 +3,30 @@
   "record_ids": [
     "H007"
   ],
-  "retrieved_at": "2026-11-28T21:56:34.385689+00:00",
+  "retrieved_at": "2026-11-29T00:47:27.431472+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Guideline development group: calcium supplementation for the prevention of pre-eclampsia",
+      "metadata": {
+        "og:title": "Guideline development group: calcium supplementation for the prevention of pre-eclampsia"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.who.int/news-room/articles-detail/guideline-development-group-calcium-supplementation-for-the-prevention-of-pre-eclampsia",
+      "retrieved_at": "2026-11-29T00:47:27.431527+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "bea8f7634c16bb53d104746466bec4667185db310adb62458d35f472a6e81ca6",
+      "bytes_hashed": 110008,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,59 @@
   "record_ids": [
     "R010"
   ],
-  "retrieved_at": "2026-11-28T22:58:26.124643+00:00",
+  "retrieved_at": "2026-11-29T00:53:16.924564+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC3806248"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "Genome-Wide Association Analysis Implicates Elastic Microfibrils in the Development of Nonsyndromic Striae Distensae - PMC Lock",
+      "metadata": {
+        "citation_title": "Genome-Wide Association Analysis Implicates Elastic Microfibrils in the Development of Nonsyndromic Striae Distensae",
+        "citation_publication_date": "2013 Jul 11",
+        "citation_doi": "10.1038/jid.2013.196",
+        "citation_pmid": "23633020",
+        "og:title": "Genome-Wide Association Analysis Implicates Elastic Microfibrils in the Development of Nonsyndromic Striae Distensae",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC3806248",
+      "disclosure_section_candidates": [],
+      "license_candidates": [
+        {
+          "license-type": "open-access",
+          "{http://www.w3.org/1999/xlink}href": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC3806248%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:53:18.225708+00:00",
+      "sha256": "2b250dfbecd634647553f12c363abb7821cc9be62e4205c334e99251ffce0df8",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3806248/",
+      "retrieved_at": "2026-11-29T00:53:18.225784+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "e7d91846f65a4efd9e8ce6b9f086d213b91ff576bb7038905185f4db9c74c1fb",
+      "bytes_hashed": 132020,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3806248/fullTextXML",
+      "retrieved_at": "2026-11-29T00:53:40.671643+00:00",
+      "sha256": "b9aec2603e4024c38ae7dcad57da40b130b36d70ae8eb7711aaf033a5e29cc84"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

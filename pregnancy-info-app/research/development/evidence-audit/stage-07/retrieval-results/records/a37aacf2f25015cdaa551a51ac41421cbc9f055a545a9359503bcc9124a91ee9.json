@@ -3,11 +3,30 @@
   "record_ids": [
     "MED3-084"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.803886+00:00",
+  "retrieved_at": "2026-11-29T01:01:10.966619+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Episode #41 - Vaccines, pregnancy, menstruation, lactation and fertility",
+      "metadata": {
+        "og:title": "Episode #41 - Vaccines, pregnancy, menstruation, lactation and fertility"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.who.int/podcasts/episode/science-in-5/episode--41---vaccines--pregnancy--menstruation--lactation-and-fertility",
+      "retrieved_at": "2026-11-29T01:01:10.966666+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "99e2e6c9a0493cdc4d31b5784ec55b644555dc51fd43a691cdc4ddedf3856391",
+      "bytes_hashed": 106504,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

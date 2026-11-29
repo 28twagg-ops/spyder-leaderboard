@@ -3,11 +3,30 @@
   "record_ids": [
     "PED-GESTATION"
   ],
-  "retrieved_at": "2026-11-28T22:59:57.462900+00:00",
+  "retrieved_at": "2026-11-29T00:54:08.189370+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Fetal development: MedlinePlus Medical EncyclopediaLock",
+      "metadata": {
+        "og:title": "Fetal development: MedlinePlus Medical Encyclopedia"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://medlineplus.gov/ency/article/002398.htm",
+      "retrieved_at": "2026-11-29T00:54:08.189437+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "169b275b4399062025fb1e072c2a834574a58f641856f7034681af3a866c3572",
+      "bytes_hashed": 33971,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

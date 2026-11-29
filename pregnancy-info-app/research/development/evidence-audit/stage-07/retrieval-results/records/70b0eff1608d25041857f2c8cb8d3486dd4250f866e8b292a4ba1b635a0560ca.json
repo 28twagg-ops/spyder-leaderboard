@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-006"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.790595+00:00",
+  "retrieved_at": "2026-11-29T00:59:48.000587+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "EBB 410 - Evidence and Controversy Surrounding Freebirth - Evidence Based Birth®",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "EBB 410 - Evidence and Controversy Surrounding Freebirth - Evidence Based Birth®",
+        "article:published_time": "2026-09-09T04:00:31+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://evidencebasedbirth.com/ebb-410-evidence-and-controversy-surrounding-freebirth/",
+      "retrieved_at": "2026-11-29T00:59:48.000647+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "869c29bf92cc9d09bc48f90de0af0d0b6cf24ce92a0a65e4a26f309675eac3ca",
+      "bytes_hashed": 444395,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

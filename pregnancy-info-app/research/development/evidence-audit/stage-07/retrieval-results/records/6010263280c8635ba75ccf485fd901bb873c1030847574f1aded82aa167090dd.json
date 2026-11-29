@@ -3,11 +3,31 @@
   "record_ids": [
     "VIS6-017"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.816095+00:00",
+  "retrieved_at": "2026-11-29T01:02:55.304537+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Epidermis - Servier Medical Art",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Epidermis - Servier Medical Art"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://smart.servier.com/smart_image/epidermis/",
+      "retrieved_at": "2026-11-29T01:02:55.304594+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "70cb13f36082c41a62901f5a88ccdddee0224cf0fba2f8735262a38e100ec829",
+      "bytes_hashed": 54816,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

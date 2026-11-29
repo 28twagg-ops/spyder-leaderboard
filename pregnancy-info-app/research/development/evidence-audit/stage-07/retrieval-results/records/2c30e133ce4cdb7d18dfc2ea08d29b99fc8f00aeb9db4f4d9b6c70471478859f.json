@@ -3,11 +3,120 @@
   "record_ids": [
     "UP4-044"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.869672+00:00",
+  "retrieved_at": "2026-11-29T00:43:03.183717+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "nct": "NCT07579039"
+    },
+    "registry_candidate": {
+      "identificationModule": {
+        "nctId": "NCT07579039",
+        "orgStudyIdInfo": {
+          "id": "Riphah/G-III/RCR&AHS/B45-069"
+        },
+        "organization": {
+          "fullName": "Riphah International University",
+          "class": "OTHER"
+        },
+        "briefTitle": "Combined Effect of Prenatal Stretching and Kinesiotaping in Pregnant Women With Low Back Pain",
+        "officialTitle": "Combined Effect of Prenatal Stretching and Kinesiotaping on Pain, Mobility and Quality of Life in Pregnant Women With Low Back Pain"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2026-05",
+        "overallStatus": "RECRUITING",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2025-08-31",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2026-09-30",
+          "type": "ESTIMATED"
+        },
+        "completionDateStruct": {
+          "date": "2026-09-30",
+          "type": "ESTIMATED"
+        },
+        "studyFirstSubmitDate": "2026-05-05",
+        "studyFirstSubmitQcDate": "2026-05-05",
+        "studyFirstPostDateStruct": {
+          "date": "2026-05-11",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2026-05-05",
+        "lastUpdatePostDateStruct": {
+          "date": "2026-05-11",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "SPONSOR"
+        },
+        "leadSponsor": {
+          "name": "Riphah International University",
+          "class": "OTHER"
+        }
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "RANDOMIZED",
+          "interventionModel": "PARALLEL",
+          "primaryPurpose": "TREATMENT",
+          "maskingInfo": {
+            "masking": "DOUBLE",
+            "whoMasked": [
+              "PARTICIPANT",
+              "INVESTIGATOR"
+            ]
+          }
+        },
+        "enrollmentInfo": {
+          "count": 34,
+          "type": "ESTIMATED"
+        }
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Numeric rating scale",
+            "description": "Numeric rating scale is a simple and reliable tool commonly used to assess pain intensity, including low back pain. It consists of a scale from 0 to 10, where 0 indicates \"no pain\" and 10 represents the \"worst imaginable pain.\" Patients are asked to select a number that best reflects the severity of their pain. NRS is frequently used in clinical settings to evaluate back pain due to its ease of use, quick administration, and applicability in both acute and chronic conditions. It helps healthcare providers monitor pain progression and treatment effectiveness",
+            "timeFrame": "6 weeks"
+          },
+          {
+            "measure": "Schober test",
+            "description": "this test is used to check the mobility",
+            "timeFrame": "6 weeks"
+          },
+          {
+            "measure": "SF 36 health survey",
+            "description": "The SF-36 is a validated, self-administered questionnaire designed to assess health-related quality of life across eight domains, including physical functioning, role limitations, pain, general health, vitality, social functioning, emotional well-being, and mental health. Each domain is scored on a scale from 0 to 100, with higher scores reflecting better perceived health status. It is extensively used in clinical research and healthcare evaluations due to its reliability and broad applicability",
+            "timeFrame": "6 weeks"
+          }
+        ]
+      },
+      "oversightModule": {
+        "oversightHasDmc": false,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false
+      }
+    }
+  },
+  "provenance": {
+    "registry_candidate": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07579039",
+      "retrieved_at": "2026-11-29T00:43:03.852540+00:00",
+      "sha256": "4eb7a28ac0385a3043e90b589a861331de0686ac38d952506f8aaf8b9cd3dd3b"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

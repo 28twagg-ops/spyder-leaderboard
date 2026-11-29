@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-074"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.802114+00:00",
+  "retrieved_at": "2026-11-29T01:00:57.503029+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "About -",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "About -"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://bornforthis.us/about/",
+      "retrieved_at": "2026-11-29T01:00:57.503084+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "db261e04e179c683bb0b450397990f81206bee2ec16ea5babc6b56deb7940c03",
+      "bytes_hashed": 211197,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

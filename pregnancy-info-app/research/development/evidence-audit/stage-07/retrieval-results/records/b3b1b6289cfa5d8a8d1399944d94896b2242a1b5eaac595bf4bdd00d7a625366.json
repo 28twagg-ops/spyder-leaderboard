@@ -3,11 +3,31 @@
   "record_ids": [
     "P3-30"
   ],
-  "retrieved_at": "2026-11-28T22:15:10.934828+00:00",
+  "retrieved_at": "2026-11-29T00:51:38.201019+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Topical Acne Treatments - MotherToBaby",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Topical Acne Treatments"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://mothertobaby.org/fact-sheets/topical-acne-treatments-pregnancy/",
+      "retrieved_at": "2026-11-29T00:51:38.201076+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "7716674a48f6d438ab94b54f0325b1fd228d661637fa985aac063c6b85094986",
+      "bytes_hashed": 116113,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

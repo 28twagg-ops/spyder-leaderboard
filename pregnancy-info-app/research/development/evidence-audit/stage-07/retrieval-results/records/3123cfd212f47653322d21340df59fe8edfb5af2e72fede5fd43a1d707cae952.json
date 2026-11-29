@@ -3,11 +3,30 @@
   "record_ids": [
     "MED3-068"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.801130+00:00",
+  "retrieved_at": "2026-11-29T01:00:47.660336+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Professor Marian Knight | University of Oxford Podcasts",
+      "metadata": {
+        "og:title": "Professor Marian Knight"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://podcasts.ox.ac.uk/professor-marian-knight",
+      "retrieved_at": "2026-11-29T01:00:47.660386+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "f301040632f74a53d79d3426eb382bbbec6ea7087cb94bb7f2d852ba2f1b34cb",
+      "bytes_hashed": 33165,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

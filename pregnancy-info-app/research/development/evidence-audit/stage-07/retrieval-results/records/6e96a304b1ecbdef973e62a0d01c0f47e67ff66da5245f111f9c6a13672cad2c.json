@@ -3,11 +3,31 @@
   "record_ids": [
     "PED-CPR"
   ],
-  "retrieved_at": "2026-11-28T22:59:38.642246+00:00",
+  "retrieved_at": "2026-11-29T00:53:54.787508+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Adult and Pediatric (Child and Baby) CPR/AED Online",
+      "metadata": {
+        "og:title": "Adult and Pediatric (Child and Baby) CPR/AED Online",
+        "og:type": "website"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.redcross.org/take-a-class/classes/adult-and-pediatric-child-and-baby-cpr%2Faed-online/a6RVx000000a6zl.html",
+      "retrieved_at": "2026-11-29T00:53:54.787674+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "72bcabe2f8d5fda5fb274977371bf89d97a5b157fe8127eddc7920ec28c6f6b6",
+      "bytes_hashed": 264032,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

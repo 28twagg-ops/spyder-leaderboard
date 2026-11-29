@@ -3,11 +3,28 @@
   "record_ids": [
     "MED3-071"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.801624+00:00",
+  "retrieved_at": "2026-11-29T01:00:52.015967+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://bornathomefilm.com/",
+      "retrieved_at": "2026-11-29T01:00:52.016021+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "2c49dc3921a7384d7d3d8cf99b7cd1ec4da2b585953a9c132c99fcc2e26ffe8c",
+      "bytes_hashed": 116652,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

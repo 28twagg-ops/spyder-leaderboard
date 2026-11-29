@@ -3,11 +3,31 @@
   "record_ids": [
     "P5-28"
   ],
-  "retrieved_at": "2026-11-28T23:02:54.294333+00:00",
+  "retrieved_at": "2026-11-29T00:54:41.592227+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Dietary Supplements and Life Stages: Pregnancy - Health Professional Fact Sheet",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Dietary Supplements and Life Stages: Pregnancy - Health Professional Fact Sheet"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://ods.od.nih.gov/factsheets/pregnancy-healthprofessional/",
+      "retrieved_at": "2026-11-29T00:54:41.592298+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "5ebcb97ab5c36895df24242eeab836f06e0e5ceb90ae3fd8779d9c6cfc8fe978",
+      "bytes_hashed": 748538,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

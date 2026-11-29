@@ -3,11 +3,129 @@
   "record_ids": [
     "UP4-062"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.872723+00:00",
+  "retrieved_at": "2026-11-29T00:43:15.323104+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "nct": "NCT01631461"
+    },
+    "registry_candidate": {
+      "identificationModule": {
+        "nctId": "NCT01631461",
+        "orgStudyIdInfo": {
+          "id": "PainBreastfeed"
+        },
+        "organization": {
+          "fullName": "Göteborg University",
+          "class": "OTHER"
+        },
+        "briefTitle": "Painful Breastfeeding and Bacterial or Yeast Infection",
+        "officialTitle": "The Prevalence of Yeast and Bacteria in Women With Painful Breastfeeding and the Diagnostic Value of Signs and Symptoms"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2016-11",
+        "overallStatus": "COMPLETED",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2006-12"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2009-12",
+          "type": "ACTUAL"
+        },
+        "completionDateStruct": {
+          "date": "2009-12",
+          "type": "ACTUAL"
+        },
+        "studyFirstSubmitDate": "2012-06-12",
+        "studyFirstSubmitQcDate": "2012-06-28",
+        "studyFirstPostDateStruct": {
+          "date": "2012-06-29",
+          "type": "ESTIMATED"
+        },
+        "lastUpdateSubmitDate": "2016-11-14",
+        "lastUpdatePostDateStruct": {
+          "date": "2016-11-15",
+          "type": "ESTIMATED"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "SPONSOR"
+        },
+        "leadSponsor": {
+          "name": "Göteborg University",
+          "class": "OTHER"
+        },
+        "collaborators": [
+          {
+            "name": "Vastra Gotaland Region",
+            "class": "OTHER_GOV"
+          }
+        ]
+      },
+      "designModule": {
+        "studyType": "OBSERVATIONAL",
+        "designInfo": {
+          "observationalModel": "CASE_CONTROL",
+          "timePerspective": "PROSPECTIVE"
+        },
+        "enrollmentInfo": {
+          "count": 136,
+          "type": "ACTUAL"
+        }
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Bacteria",
+            "description": "Occurrence of bacteria: yes/no",
+            "timeFrame": "Baseline (at admission)"
+          },
+          {
+            "measure": "Yeast",
+            "description": "Occurence of yeast: yes/no",
+            "timeFrame": "Baseline (at admission)"
+          }
+        ],
+        "secondaryOutcomes": [
+          {
+            "measure": "Pain",
+            "description": "VAS",
+            "timeFrame": "Baseline (at admission)"
+          },
+          {
+            "measure": "Signs",
+            "description": "Nipple areola: cracks, red/pink, flaky, shiny, blurred, swollen, itching, smarting",
+            "timeFrame": "Baseline (at admission)"
+          },
+          {
+            "measure": "Bacteria at follow-up",
+            "description": "Occurence of bacteria: yes/no",
+            "timeFrame": "2 weeks after baseline"
+          },
+          {
+            "measure": "Yeast at follow-up",
+            "description": "Occurence of yeast: yes/no",
+            "timeFrame": "2 weeks after baseline"
+          }
+        ]
+      },
+      "oversightModule": {
+        "oversightHasDmc": false
+      }
+    }
+  },
+  "provenance": {
+    "registry_candidate": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT01631461",
+      "retrieved_at": "2026-11-29T00:43:15.983437+00:00",
+      "sha256": "0c3ade2c9d41fc982fb8c72768e66d7715e25f98dd42ab849ab08424d47d4d4b"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

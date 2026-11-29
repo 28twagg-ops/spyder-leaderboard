@@ -3,10 +3,19 @@
   "record_ids": [
     "UP4-013"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.864421+00:00",
+  "retrieved_at": "2026-11-29T00:40:26.024711+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://teses.usp.br/teses/disponiveis/5/5139/tde-10032026-114936/en.html",
+      "retrieved_at": "2026-11-29T00:40:26.024765+00:00",
+      "error": "URLError: <urlopen error timed out>"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

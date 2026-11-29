@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-080"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.803184+00:00",
+  "retrieved_at": "2026-11-29T01:01:05.883088+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Pollution, Pregnancy, and Paediatrics - European Medical Journal",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Pollution, Pregnancy, and Paediatrics",
+        "article:published_time": "2025-10-30T17:04:09+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.emjreviews.com/en-us/amj/reproductive-health/podcasts/pollution-pregnancy-and-paediatrics/",
+      "retrieved_at": "2026-11-29T01:01:05.883139+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "6f14da0576491664cd279fc75cb4a66a7213360462a5fb02aea0cdf13f6129c6",
+      "bytes_hashed": 449096,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

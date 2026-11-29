@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-073"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.801953+00:00",
+  "retrieved_at": "2026-11-29T01:00:56.788007+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "THE BUSINESS OF BEING BORN | The Business Of",
+      "metadata": {
+        "og:title": "THE BUSINESS OF BEING BORN | The Business Of",
+        "og:type": "website"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.thebusinessof.life/the-business-of-being-born",
+      "retrieved_at": "2026-11-29T01:00:56.788062+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "eb237e015797a072071cb1e42c071ef357e31102cc3f3fba71cac74638297226",
+      "bytes_hashed": 877212,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

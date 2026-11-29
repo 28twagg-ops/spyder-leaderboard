@@ -3,11 +3,31 @@
   "record_ids": [
     "M06"
   ],
-  "retrieved_at": "2026-11-28T22:03:08.851006+00:00",
+  "retrieved_at": "2026-11-29T00:49:41.141470+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Pelvic Health Videos - English | POGP",
+      "metadata": {
+        "og:title": "Pelvic Health Videos - English",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://thepogp.co.uk/pelvic_health_videos_-_english.aspx",
+      "retrieved_at": "2026-11-29T00:49:41.141524+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "888ac2789df9c847fb5dd46af3a8fc164f8769b1bbb80f608258a85f49f453a0",
+      "bytes_hashed": 124917,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

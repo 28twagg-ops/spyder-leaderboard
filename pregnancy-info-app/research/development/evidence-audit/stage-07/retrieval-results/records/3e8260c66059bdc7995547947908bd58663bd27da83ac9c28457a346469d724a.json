@@ -3,11 +3,30 @@
   "record_ids": [
     "P2-32"
   ],
-  "retrieved_at": "2026-11-28T22:11:34.195422+00:00",
+  "retrieved_at": "2026-11-29T00:51:05.635479+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Infant and young child feeding",
+      "metadata": {
+        "og:title": "Infant and young child feeding"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding/",
+      "retrieved_at": "2026-11-29T00:51:05.635539+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "22e391b02612c91fea1de5022ef5321dd7be966da9bd3235a625bc14dc10e9fb",
+      "bytes_hashed": 137810,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

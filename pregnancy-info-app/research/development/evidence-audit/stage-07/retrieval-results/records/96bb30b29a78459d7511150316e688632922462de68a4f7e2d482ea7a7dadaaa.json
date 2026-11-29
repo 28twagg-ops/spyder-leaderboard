@@ -3,11 +3,28 @@
   "record_ids": [
     "UX12"
   ],
-  "retrieved_at": "2026-11-28T22:56:46.268913+00:00",
+  "retrieved_at": "2026-11-29T00:53:13.488060+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Health Literacy Online at a Glance - Health Literacy Online | odphp.health.gov",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://odphp.health.gov/healthliteracyonline/health-literacy-online-glance",
+      "retrieved_at": "2026-11-29T00:53:13.488120+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "477df969494bc2aa7128acb87a1bc7115a5a5ff3bc8afbcd8ea2a1b083fabe08",
+      "bytes_hashed": 41041,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

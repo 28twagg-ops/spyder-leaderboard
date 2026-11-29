@@ -3,11 +3,28 @@
   "record_ids": [
     "M02"
   ],
-  "retrieved_at": "2026-11-28T22:03:08.850198+00:00",
+  "retrieved_at": "2026-11-29T00:49:36.479175+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "- YouTube",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.youtube.com/watch?v=APCdcePoMik",
+      "retrieved_at": "2026-11-29T00:49:36.479231+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "69b26fd1103a30cee0cf41b23e73d4a8e52f0828ec1a42abf70c27b2d0dedddd",
+      "bytes_hashed": 1000000,
+      "truncated": true
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

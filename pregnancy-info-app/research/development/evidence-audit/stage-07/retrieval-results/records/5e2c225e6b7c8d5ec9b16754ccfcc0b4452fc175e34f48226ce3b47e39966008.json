@@ -3,11 +3,28 @@
   "record_ids": [
     "P7-34"
   ],
-  "retrieved_at": "2026-11-28T23:10:35.899178+00:00",
+  "retrieved_at": "2026-11-29T00:59:10.463111+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Interventions for treating painful nipples among breastfeeding women | Cochrane",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.cochrane.org/evidence/CD007366_interventions-treating-painful-nipples-among-breastfeeding-women",
+      "retrieved_at": "2026-11-29T00:59:10.463166+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "9d6ec2ddef3d896ba11f1d76bf5e3ea100899635de8ea0be755554b85981e989",
+      "bytes_hashed": 84649,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

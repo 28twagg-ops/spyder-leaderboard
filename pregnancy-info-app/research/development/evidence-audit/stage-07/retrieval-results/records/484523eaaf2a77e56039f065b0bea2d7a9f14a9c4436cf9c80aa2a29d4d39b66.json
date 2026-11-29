@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-B02-005"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.807613+00:00",
+  "retrieved_at": "2026-11-29T01:01:41.691926+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Radio UNAM | Podcast",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "Escucha el programa 33_Hipocrates_Paracetamol_embarazo_M300925 de la serie \"Hipócrates 2.0\" en el podcast de @RadioUNAM  "
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.radiopodcast.unam.mx/podcast/audio/44068",
+      "retrieved_at": "2026-11-29T01:01:41.691988+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "cc0f9702871e400793e62a120b477adc5fd88561ef67972d4282030efc122149",
+      "bytes_hashed": 45688,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

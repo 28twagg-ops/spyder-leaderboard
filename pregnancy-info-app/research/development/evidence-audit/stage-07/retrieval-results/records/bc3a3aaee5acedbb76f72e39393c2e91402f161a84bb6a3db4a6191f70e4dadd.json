@@ -3,11 +3,34 @@
   "record_ids": [
     "TH2-089"
   ],
-  "retrieved_at": "2026-11-28T21:46:37.667412+00:00",
+  "retrieved_at": "2026-11-29T00:39:55.378811+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "出産前後の里帰りにおける実母の援助と母子関係・母性性の発達",
+      "metadata": {
+        "citation_title": "出産前後の里帰りにおける実母の援助と母子関係・母性性の発達",
+        "citation_publication_date": "2010",
+        "citation_doi": "10.3418/jjam.24.28",
+        "dc.identifier": "10.3418/jjam.24.28",
+        "og:title": "出産前後の里帰りにおける実母の援助と母子関係・母性性の発達"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.jstage.jst.go.jp/article/jjam/24/1/24_1_28/_article/-char/ja/",
+      "retrieved_at": "2026-11-29T00:39:55.378918+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "d4a4139792308363bae642de5ffbdbce0e55b5f87d2492fe9fbc2c36bb6ebcb3",
+      "bytes_hashed": 88717,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

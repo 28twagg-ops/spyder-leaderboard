@@ -5,10 +5,19 @@
     "VIS6-048",
     "VIS6-049"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.817893+00:00",
+  "retrieved_at": "2026-11-29T01:03:09.005518+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://westernhealth.org.au/postnatal-recovery",
+      "retrieved_at": "2026-11-29T01:03:09.005567+00:00",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

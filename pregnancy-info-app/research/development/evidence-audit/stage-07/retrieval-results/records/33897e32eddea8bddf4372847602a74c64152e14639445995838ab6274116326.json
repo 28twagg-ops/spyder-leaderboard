@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-087"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.804382+00:00",
+  "retrieved_at": "2026-11-29T01:01:15.170188+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "How babies learn through play | UNICEF Parenting",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "How babies learn through play"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.unicef.org/parenting/child-development/how-babies-learn-through-play",
+      "retrieved_at": "2026-11-29T01:01:15.170243+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "1befe1a65bcdc29ed2ce45abf5aded7e8abb2c0a10849a11af53706398be4b62",
+      "bytes_hashed": 193234,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

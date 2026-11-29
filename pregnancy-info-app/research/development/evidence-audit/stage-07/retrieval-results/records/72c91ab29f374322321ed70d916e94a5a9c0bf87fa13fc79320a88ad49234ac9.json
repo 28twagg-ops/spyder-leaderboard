@@ -3,11 +3,32 @@
   "record_ids": [
     "M03"
   ],
-  "retrieved_at": "2026-11-28T22:03:08.850393+00:00",
+  "retrieved_at": "2026-11-29T00:49:37.683378+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Prenatal and postnatal yoga video - NHSNHS",
+      "metadata": {
+        "og:title": "Prenatal and postnatal yoga video",
+        "og:type": "website",
+        "article:published_time": "26 Sep 2023, 9:35 a.m."
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.nhs.uk/live-well/exercise/pilates-and-yoga/prenatal-and-postnatal-exercise/",
+      "retrieved_at": "2026-11-29T00:49:37.683426+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "b858b483fd4b19e4184ade61fdcbcf42650e9ffa4ab96c744fbd3c61861f6940",
+      "bytes_hashed": 26387,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-019"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.792877+00:00",
+  "retrieved_at": "2026-11-29T01:00:05.118557+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Pregnancy sickness and hyperemesis breakthrough with Professor Sir Stephen O’Rahilly FRS",
+      "metadata": {
+        "og:title": "Pregnancy sickness and hyperemesis breakthrough with Professor Sir Stephen O’Rahilly FRS - The Midwives' Cauldron",
+        "og:type": "video.episode"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.buzzsprout.com/1178486/episodes/14676670-pregnancy-sickness-and-hyperemesis-breakthrough-with-professor-sir-stephen-o-rahilly-frs",
+      "retrieved_at": "2026-11-29T01:00:05.118612+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "ff63cfbaefb2938e04ff3f6a67b910da5f54fe2ea00e8193237f04dfd66b4653",
+      "bytes_hashed": 165797,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,27 @@
   "record_ids": [
     "G002"
   ],
-  "retrieved_at": "2026-11-28T21:55:10.760896+00:00",
+  "retrieved_at": "2026-11-29T00:45:46.952186+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "content_type": "application/pdf",
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-centella-asiatica-l-urb-herba-revision-1_en.pdf",
+      "retrieved_at": "2026-11-29T00:45:46.952238+00:00",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "prefix_sha256": "f2c9e8e24b52679a4b6a64f8d9faf7048112f5681b7c8c41b8435b1bb16b0861",
+      "bytes_hashed": 267336,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

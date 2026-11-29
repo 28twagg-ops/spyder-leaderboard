@@ -3,10 +3,19 @@
   "record_ids": [
     "VIS6-056"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.819159+00:00",
+  "retrieved_at": "2026-11-29T01:03:15.934319+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://globalhealthmedia.org/portfolio-items/keeping-the-baby-warm/?portfolioID=5623",
+      "retrieved_at": "2026-11-29T01:03:15.934367+00:00",
+      "error": "HTTPError: HTTP Error 301: Moved Permanently"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

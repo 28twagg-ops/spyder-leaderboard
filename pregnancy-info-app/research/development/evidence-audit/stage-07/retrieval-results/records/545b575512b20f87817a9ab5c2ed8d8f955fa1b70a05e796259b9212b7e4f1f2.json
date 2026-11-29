@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-082"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.803528+00:00",
+  "retrieved_at": "2026-11-29T01:01:09.019936+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "[Physio Discussed] A practical... - Physio Network - Apple Podcasts",
+      "metadata": {
+        "og:title": "[Physio Discussed] A practical guide to exercise & pelvic health during pregnancy and postpartum with Dr Silvia Giagio and Gráinne Donnelly",
+        "og:type": "website"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://podcasts.apple.com/au/podcast/physio-discussed-a-practical-guide-to-exercise/id1533280935?i=1000679190068",
+      "retrieved_at": "2026-11-29T01:01:09.019987+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "c4ddb68b2793706d6ef4bf07fb5c03c2642f4eb3afa71760f64b5545e8bbbc1e",
+      "bytes_hashed": 149952,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

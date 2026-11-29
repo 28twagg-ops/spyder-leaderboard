@@ -3,11 +3,200 @@
   "record_ids": [
     "UP4-048"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.870420+00:00",
+  "retrieved_at": "2026-11-29T00:43:05.866832+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "nct": "NCT07426770"
+    },
+    "registry_candidate": {
+      "identificationModule": {
+        "nctId": "NCT07426770",
+        "orgStudyIdInfo": {
+          "id": "2023/6-1527-986"
+        },
+        "secondaryIdInfos": [
+          {
+            "id": "Vilnius University",
+            "type": "OTHER",
+            "domain": "Vilnius University is responsible for this study (Bioethics, study enrolment)"
+          },
+          {
+            "id": "Vilnius University Hospital",
+            "type": "OTHER",
+            "domain": "This study is going in Vilnius University Hospital \"Santaros Clinic\" and \"Vilniaus gimdymo namai\""
+          }
+        ],
+        "organization": {
+          "fullName": "Vilnius University",
+          "class": "OTHER"
+        },
+        "briefTitle": "Comparison of Outpatient Rehabilitation Versus Self-training for the Treatment and Prevention of Postpartum Pelvic Floor Dysfunction",
+        "officialTitle": "Prevention of Female Pelvic Floor Dysfunction Rehabilitation Postpartum.",
+        "acronym": "DDDPREV"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2026-02",
+        "overallStatus": "RECRUITING",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2024-01-30",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2027-09-30",
+          "type": "ESTIMATED"
+        },
+        "completionDateStruct": {
+          "date": "2029-09-30",
+          "type": "ESTIMATED"
+        },
+        "studyFirstSubmitDate": "2026-01-17",
+        "studyFirstSubmitQcDate": "2026-02-16",
+        "studyFirstPostDateStruct": {
+          "date": "2026-02-23",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2026-02-16",
+        "lastUpdatePostDateStruct": {
+          "date": "2026-02-23",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "PRINCIPAL_INVESTIGATOR",
+          "investigatorFullName": "Karolina Eva Romeikiene",
+          "investigatorTitle": "Obstetrician-gynaecologist, PhD student, Karolina Eva Romeikiene",
+          "investigatorAffiliation": "Vilnius University"
+        },
+        "leadSponsor": {
+          "name": "Vilnius University",
+          "class": "OTHER"
+        },
+        "collaborators": [
+          {
+            "name": "Vilnius University Hospital Santaros Klinikos",
+            "class": "OTHER"
+          },
+          {
+            "name": "Vilnius Maternity Hospital",
+            "class": "UNKNOWN"
+          }
+        ]
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "RANDOMIZED",
+          "interventionModel": "PARALLEL",
+          "interventionModelDescription": "Study participant will do two different options of training postpartum. Group one - training with specialist supervision Group two - self-training",
+          "primaryPurpose": "PREVENTION",
+          "maskingInfo": {
+            "masking": "NONE"
+          }
+        },
+        "enrollmentInfo": {
+          "count": 80,
+          "type": "ESTIMATED"
+        }
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Improvement in pelvic floor dysfunction symptoms",
+            "description": "Self-reported improvement of symptoms (for example: pain, urinary incontinence, fecal incontinence, vaginal \"laxity\")",
+            "timeFrame": "Asked at the beginning (first postpartum visit, 6-8 weeks postpartum), after first set of training (6months), after second set of training (12 months)"
+          },
+          {
+            "measure": "Change in PFM contraction force and strength according to the Modified Oxford Scale",
+            "description": "Individual change in Oxford scores (0-5), bigger number means stronger contraction.",
+            "timeFrame": "Measured before training, immediately after first set of training, 6 months from the beginning, before starting second set of training and immediately after second set of training, about 12 months from the beginning"
+          },
+          {
+            "measure": "Change in POP-Q scale",
+            "description": "changes in POP-Q scales (especially in gh - genital hiatus, pb - perineal body, measured by centimeters, bigger number in gh means wider genital hiatus -worse outcome; smaller number in pb means thin perineal body - worse outcome)",
+            "timeFrame": "Measured before starting the program, after first set of training (6 months from beginning) and after second set of training (12 months from beginning)"
+          },
+          {
+            "measure": "Change in life quality questionnaires ICIQ-UI SF",
+            "description": "Quality of Life (QoL) and clinical outcome questionnaires: \\* ICIQ-UI SF (International Consultation on Incontinence Questionnaire Short Form); scores 1-21, higher the number - worse outcome",
+            "timeFrame": "Questionnaires will be given at the beginning (excluding sexual function related questionnaires, due to short time after delivery), after first set of training (6 months from the beginning), after second set of training (12 months from the beginning)."
+          },
+          {
+            "measure": "Better voluntary pelvic floor muscle control",
+            "description": "observation (compensatory muscles: abdominal, thighs, glutes movements during the contraction)",
+            "timeFrame": "Measured before training, immediately after first set of training, 6 months from the beginning, before starting second set of training and immediately after second set of training, about 12 months from the beginning"
+          },
+          {
+            "measure": "Objectively measured change in pelvic floor muscle strength",
+            "description": "Contraction measured with Myomed biofeedback device (manometry kPha)",
+            "timeFrame": "Measured before training, immediately after first set of training, 6 months from the beginning, before starting second set of training and immediately after second set of training, about 12 months from the beginning"
+          },
+          {
+            "measure": "Quality of Life (QoL) and clinical outcome questionnaires: P-QoL",
+            "description": "P-QoL (Prolapse Quality-of-Life Questionnaire) measures the impact of pelvic organ prolapse (POP) on a patient's life across eight domains, with total scores ranging from 0 (best) to 100 (worst). High scores indicate poor quality of life, while lower scores (often \\<40 or \\<20) indicate higher QOL and improvement after intervention",
+            "timeFrame": "Questionnaires will be given at the beginning (excluding sexual function related questionnaires, due to short time after delivery), after first set of training (6 months from the beginning), after second set of training (12 months from the beginning)."
+          },
+          {
+            "measure": "Quality of Life (QoL) and clinical outcome questionnaires: PISQ-IR",
+            "description": "PISQ-IR (Pelvic Organ Prolapse/Urinary Incontinence Sexual Questionnaire IUGA revised) evaluates female sexual function (FSF) in women with pelvic floor disorders (PFD), using a 2.68 summary score cutoff for sexually active (SA) women to identify sexual dysfunction (values \\>2.68 indicate no dysfunction). The survey separates patients into SA and not sexually active (NSA) groups.\n\nSA Scale: Higher scores indicate better sexual function. A mean score \\\\(\\>2.68\\\\) suggests no dysfunction, with \\\\(90\\\\%\\\\) sensitivity and \\\\(73\\\\%\\\\) specificity.NSA Scale: Higher scores indicate a greater negative impact of pelvic floor disorders on sexual inactivity.",
+            "timeFrame": "Questionnaires will be given at the beginning (excluding sexual function related questionnaires, due to short time after delivery), after first set of training (6 months from the beginning), after second set of training (12 months from the beginning)"
+          },
+          {
+            "measure": "Quality of Life (QoL) and clinical outcome questionnaires: FSFI (Female Sexual Function Index)",
+            "description": "FSFI (Female Sexual Function Index) is a 19-item validated questionnaire assessing female sexual function over the past month, with total scores ranging from 2.0 to 36.0. A total score of ≤26.55 is the standard cutoff indicating a potential risk for Female Sexual Dysfunction (FSD). Higher scores indicate better, more robust sexual functioning",
+            "timeFrame": "Questionnaires will be given at the beginning (excluding sexual function related questionnaires, due to short time after delivery), after first set of training (6 months from the beginning), after second set of training (12 months from the beginning)"
+          },
+          {
+            "measure": "Quality of Life (QoL) and clinical outcome questionnaires: MOS-SF36",
+            "description": "MOS-SF36 (Medical Outcomes Study Short Form-36). s a 36-item, patient-reported survey measuring health-related quality of life across eight dimensions. Scores range from 0 to 100 for each subscale, with higher scores indicating better health functioning or fewer limitations. The survey evaluates physical, mental, and social health domains",
+            "timeFrame": "Questionnaires will be given at the beginning (excluding sexual function related questionnaires, due to short time after delivery), after first set of training (6 months from the beginning), after second set of training (12 months from the beginning)"
+          }
+        ],
+        "secondaryOutcomes": [
+          {
+            "measure": "Factors potentially influencing the effectiveness of the rehabilitation program: mean age",
+            "description": "Age in years Advanced age is a risk factor for PFD",
+            "timeFrame": "Asked and documented at first postpartum visit, 6-8 weeks postpartum"
+          },
+          {
+            "measure": "Other participant and birth related factors which may have influence on pelvic floor: BMI",
+            "description": "BMI (kg/m\\^2) Higher BMI is a risk factor for PFD",
+            "timeFrame": "Asked and documented at first postpartum visit, 6-8 weeks postpartum"
+          },
+          {
+            "measure": "Other participant and birth related factors which may have influence on pelvic floor: number of births",
+            "description": "Number of births (after 22 gestational weeks) Higher number of births is a risk factor for PFD",
+            "timeFrame": "Asked and documented at first postpartum visit, 6-8 weeks postpartum"
+          },
+          {
+            "measure": "Other participant and birth related factors which may have influence on pelvic floor: mode of delivery",
+            "description": "Mode of delivery: natural, vacuum, forceps, c - section Vacuum or forceps assisted delivery is related to higher PFD rates compared to c - section or natural",
+            "timeFrame": "Asked and documented at first postpartum visit, 6-8 weeks postpartum"
+          }
+        ]
+      },
+      "oversightModule": {
+        "oversightHasDmc": true,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false
+      }
+    }
+  },
+  "provenance": {
+    "registry_candidate": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07426770",
+      "retrieved_at": "2026-11-29T00:43:06.553989+00:00",
+      "sha256": "d1937a8b16ed994882692aeeee118f1c943fbcdd9d68b1a836d8405934ed3840"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

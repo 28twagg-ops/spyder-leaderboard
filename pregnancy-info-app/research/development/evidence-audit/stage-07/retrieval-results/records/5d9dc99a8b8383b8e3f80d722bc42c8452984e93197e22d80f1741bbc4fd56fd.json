@@ -3,11 +3,30 @@
   "record_ids": [
     "S205"
   ],
-  "retrieved_at": "2026-11-28T22:52:38.527420+00:00",
+  "retrieved_at": "2026-11-29T00:53:02.935928+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Skin and hair changes during pregnancy: MedlinePlus Medical EncyclopediaLock",
+      "metadata": {
+        "og:title": "Skin and hair changes during pregnancy: MedlinePlus Medical Encyclopedia"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.medlineplus.gov/ency/patientinstructions/000611.htm",
+      "retrieved_at": "2026-11-29T00:53:02.935988+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "cfc65cf008e1288234e802acd26c1078956ed48d237b52198cbf47c036da579a",
+      "bytes_hashed": 28329,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,132 @@
   "record_ids": [
     "UP4-052"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.871065+00:00",
+  "retrieved_at": "2026-11-29T00:43:08.574083+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "nct": "NCT03041246"
+    },
+    "registry_candidate": {
+      "identificationModule": {
+        "nctId": "NCT03041246",
+        "orgStudyIdInfo": {
+          "id": "3722-16-SMC"
+        },
+        "organization": {
+          "fullName": "Sheba Medical Center",
+          "class": "OTHER_GOV"
+        },
+        "briefTitle": "Manual Fascial Manipulation in Pregnant Women",
+        "officialTitle": "The Influence of Manual Fascial Manipulation on the Function of the Pelvic Floor in Pregnant Women"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2020-06",
+        "overallStatus": "COMPLETED",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2018-07-01",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2020-06-01",
+          "type": "ACTUAL"
+        },
+        "completionDateStruct": {
+          "date": "2020-06-01",
+          "type": "ACTUAL"
+        },
+        "studyFirstSubmitDate": "2017-01-24",
+        "studyFirstSubmitQcDate": "2017-02-01",
+        "studyFirstPostDateStruct": {
+          "date": "2017-02-02",
+          "type": "ESTIMATED"
+        },
+        "lastUpdateSubmitDate": "2020-06-07",
+        "lastUpdatePostDateStruct": {
+          "date": "2020-06-09",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "PRINCIPAL_INVESTIGATOR",
+          "investigatorFullName": "Dr. Aya Mohr-Sasson",
+          "investigatorTitle": "Principal Investigator",
+          "investigatorAffiliation": "Sheba Medical Center"
+        },
+        "leadSponsor": {
+          "name": "Sheba Medical Center",
+          "class": "OTHER_GOV"
+        }
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "RANDOMIZED",
+          "interventionModel": "PARALLEL",
+          "interventionModelDescription": "On enrollment, dividing the healthy ( n=40) from the pathological function of the pelvic floor ( n=40). From the second group, randomizing the groups to study group: recieving pelvic floor fascial mobilization (PFFM) treatment (n=20)compared to control group (n=20).",
+          "primaryPurpose": "TREATMENT",
+          "maskingInfo": {
+            "masking": "NONE"
+          }
+        },
+        "enrollmentInfo": {
+          "count": 80,
+          "type": "ACTUAL"
+        }
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Contraction strength",
+            "description": "Contraction strength assessed by Oxford grading scale",
+            "timeFrame": "Change of contraction strength is assessed - from baseline to 2 weeks after last treatment ( up to maximum of 1 month )"
+          },
+          {
+            "measure": "Contraction pressure",
+            "description": "Contraction pressure measured by using Peritron perineometer",
+            "timeFrame": "Change of contraction pressure is assessed - from baseline to 2 weeks after last treatment ( up to maximum of 1 month )"
+          }
+        ],
+        "secondaryOutcomes": [
+          {
+            "measure": "Symptoms associated with pelvic dysfunction",
+            "description": "Assessment of symptoms associated with pelvic dysfunction: urinary incontinence, fecal incontinence, frequency and urgency (by the use of pelvic floor disability index 20 - a questionaire including 20 questions on pelvic floor function)",
+            "timeFrame": "Change of pelvic dysfunction is assessed - from baseline to 2 weeks after last treatment ( up to maximum of 1 month )"
+          },
+          {
+            "measure": "FEV1",
+            "description": "Forced expiratory volume 1",
+            "timeFrame": "Change of FEV1 is assessed - from baseline to 2 weeks after last treatment ( up to maximum of 1 month )"
+          },
+          {
+            "measure": "Voice Handicap Index - 10 among Hebrew speakers (VHI-10-HEB) questionaire",
+            "description": "Evaluation of the validity of the voice handicap index that includes ten questions concerning voice usage among hebrew speakers",
+            "timeFrame": "Change of VHI-10-HEB is assessed - from baseline to 2 weeks after last treatment ( up to maximum of 1 month )"
+          }
+        ]
+      },
+      "oversightModule": {
+        "oversightHasDmc": false,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false
+      }
+    }
+  },
+  "provenance": {
+    "registry_candidate": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT03041246",
+      "retrieved_at": "2026-11-29T00:43:09.253276+00:00",
+      "sha256": "917e73a87042281a024737642067a9620850f649af137970d0f29f42cf59ed3d"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

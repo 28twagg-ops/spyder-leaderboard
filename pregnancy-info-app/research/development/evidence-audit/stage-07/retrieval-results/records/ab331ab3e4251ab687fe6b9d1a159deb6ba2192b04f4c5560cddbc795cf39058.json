@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-008"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.791022+00:00",
+  "retrieved_at": "2026-11-29T00:59:51.354754+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Evidence on: Pitocin® During the Third Stage of Labor - Evidence Based Birth®",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Evidence on: Pitocin® During the Third Stage of Labor - Evidence Based Birth®",
+        "article:published_time": "2020-06-23T14:29:17+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://evidencebasedbirth.com/evidence-on-pitocin-during-the-third-stage-of-labor/",
+      "retrieved_at": "2026-11-29T00:59:51.354809+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "bf9489e9075d9b3dab5e8087f2252c58cba936290f9d941deb7b17590c20e30c",
+      "bytes_hashed": 446507,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

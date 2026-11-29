@@ -3,11 +3,31 @@
   "record_ids": [
     "M15"
   ],
-  "retrieved_at": "2026-11-28T22:03:08.852649+00:00",
+  "retrieved_at": "2026-11-29T00:49:55.218381+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Pregnancy - SignHealth",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Pregnancy - SignHealth"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://signhealth.org.uk/videotags/pregnancy/",
+      "retrieved_at": "2026-11-29T00:49:55.218430+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "2bca14d81e45908880251f40834e9e668a1459c35854f4b49f3276c0ae9177d3",
+      "bytes_hashed": 132735,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

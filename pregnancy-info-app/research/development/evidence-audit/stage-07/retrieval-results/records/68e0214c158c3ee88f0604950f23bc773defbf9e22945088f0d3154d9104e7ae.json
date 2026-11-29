@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-023"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.793573+00:00",
+  "retrieved_at": "2026-11-29T01:00:07.989516+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Labour pauses - Failure to progress or just normal? - An interview with Dr Marina Weckend",
+      "metadata": {
+        "og:title": "Labour pauses - Failure to progress or just normal? - An interview with Dr Marina Weckend - The Midwives' Cauldron",
+        "og:type": "video.episode"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.buzzsprout.com/1178486/episodes/13841990-labour-pauses-failure-to-progress-or-just-normal-an-interview-with-dr-marina-weckend",
+      "retrieved_at": "2026-11-29T01:00:07.989581+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "6036837b18169a847f315844fed521bfaa402132f059d881a432d631788ac95d",
+      "bytes_hashed": 164367,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

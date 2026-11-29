@@ -3,11 +3,93 @@
   "record_ids": [
     "UP4-070"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.873843+00:00",
-  "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "retrieved_at": "2026-11-29T00:43:21.928237+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "url_identifiers": {
+      "doi": "10.64898/2026.08.28.26361604",
+      "versioned_url": "https://www.medrxiv.org/content/10.64898/2026.08.28.26361604v1"
+    },
+    "europe_pmc": {
+      "pmid": null,
+      "pmcid": null,
+      "doi": "10.64898/2026.08.28.26361604",
+      "title": "Nurture Early for Optimal Nutrition (NEON): A pilot cluster randomised controlled trial of community-facilitator-led participatory learning and action women’s groups to improve infant feeding & care among South Asian families in East London",
+      "authorString": "Manikam L, Fatima A, Patil P, Mayadewi CA, El Khatib T, Drazdzewska J, Oyebode O, Llewellyn CH, Webb-Martin K, Irish C, Archibong M, Gilmour J, Kalungi P, Batura N, Shringarpure K, Lakhanpaul M, Heys M.",
+      "pubYear": "2026",
+      "isOpenAccess": "N",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "grantsList": null,
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5288-3325"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9855-2043"
+          }
+        ]
+      },
+      "commentCorrectionList": null
+    },
+    "crossref": {
+      "DOI": "10.64898/2026.08.28.26361604",
+      "title": [
+        "Nurture Early for Optimal Nutrition (NEON): A pilot cluster randomised controlled trial of community-facilitator-led participatory learning and action women’s groups to improve infant feeding &amp; care among South Asian families in East London"
+      ],
+      "type": "posted-content",
+      "funder": null,
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                31
+              ]
+            ],
+            "date-time": "2026-08-31T00:00:00Z",
+            "timestamp": 1788134400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            31
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2026.08.28.26361604%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:43:32.833754+00:00",
+      "sha256": "6b6ff94740ab27f431e5c957a076b5e5de53f6753669e5ac7f096525790e97a4"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.64898%2F2026.08.28.26361604",
+      "retrieved_at": "2026-11-29T00:43:33.577690+00:00",
+      "sha256": "48909603440dc762d28a89192523c92d2bdc1fe6cf0f5a3d805a26929fa432a0"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

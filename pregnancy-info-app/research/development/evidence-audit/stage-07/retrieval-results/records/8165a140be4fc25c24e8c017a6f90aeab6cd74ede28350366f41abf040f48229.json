@@ -3,11 +3,31 @@
   "record_ids": [
     "S084"
   ],
-  "retrieved_at": "2026-11-28T22:32:17.120880+00:00",
+  "retrieved_at": "2026-11-29T00:52:18.901014+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Folate - Health Professional Fact Sheet",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Folate - Health Professional Fact Sheet"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://ods.od.nih.gov/factsheets/folate-healthprofessional/",
+      "retrieved_at": "2026-11-29T00:52:18.901066+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "ec109cfb4f6a6dbc593924d675c512fe78f288ba2a5cd144855b3724f3cfab79",
+      "bytes_hashed": 400917,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,31 @@
   "record_ids": [
     "UP4-009"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.863716+00:00",
+  "retrieved_at": "2026-11-29T00:40:20.356588+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Bridging the gap between mother’s needs to breastfeed and institutional policies: A mixed methods study exploring factors influencing breastfeeding - White Rose eTheses Online",
+      "metadata": {
+        "dc.title": "Bridging the gap between mother’s needs to breastfeed and institutional policies: A mixed methods study exploring factors influencing breastfeeding",
+        "dc.identifier": "https://etheses.whiterose.ac.uk/id/eprint/34210/3/PhDFinal%2025012024.docx"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://etheses.whiterose.ac.uk/id/eprint/34210/",
+      "retrieved_at": "2026-11-29T00:40:20.356649+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "2d244213c4599a2a5a64f48afbb1f9034dedc58736b095d6862a86ac9351188c",
+      "bytes_hashed": 41664,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

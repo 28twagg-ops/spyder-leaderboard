@@ -3,11 +3,64 @@
   "record_ids": [
     "P7-24"
   ],
-  "retrieved_at": "2026-11-28T23:10:29.030447+00:00",
+  "retrieved_at": "2026-11-29T00:58:31.872898+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC9684698"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "The effect of Moringa oleifera capsule in increasing breast milk volume in early postpartum patients: A double-blind, randomized controlled trial - PMC Lock",
+      "metadata": {
+        "citation_title": "The effect of Moringa oleifera capsule in increasing breast milk volume in early postpartum patients: A double-blind, randomized controlled trial",
+        "citation_publication_date": "2022 Nov 17",
+        "citation_doi": "10.1016/j.eurox.2022.100171",
+        "citation_pmid": "36440058",
+        "og:title": "The effect of Moringa oleifera capsule in increasing breast milk volume in early postpartum patients: A double-blind, randomized controlled trial",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC9684698",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": null,
+          "heading": "Declaration of Competing Interest",
+          "text_sha256": "0c12f636ae00a48dc1646f79de7e3d8b5bc09dc01c173c45d789aef517188ed8",
+          "characters": 203
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC9684698%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:58:38.337663+00:00",
+      "sha256": "230bc57670de74468c162dc3b48fe9d309419110f2f36cf896d08a566bfc5dba",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9684698/",
+      "retrieved_at": "2026-11-29T00:58:38.337748+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "31d304e91c67c561bfd62f41db6bfa60e85dc065a873c6abfeafe389df3fbbc7",
+      "bytes_hashed": 137671,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9684698/fullTextXML",
+      "retrieved_at": "2026-11-29T00:58:58.156970+00:00",
+      "sha256": "5752c77f739ee00e859bdd353940b068c9846dda74046f31bb443cfed38bc955"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,64 @@
   "record_ids": [
     "TH2-009"
   ],
-  "retrieved_at": "2026-11-28T21:34:35.992567+00:00",
+  "retrieved_at": "2026-11-29T00:37:43.165845+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC11507931"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "Cultural Practices of Mothers and Babies during the Postnatal Period: A Qualitative Study in Rural Bangladesh - PMC Lock",
+      "metadata": {
+        "citation_title": "Cultural Practices of Mothers and Babies during the Postnatal Period: A Qualitative Study in Rural Bangladesh",
+        "citation_publication_date": "2024 Oct 11",
+        "citation_doi": "10.3390/ijerph21101344",
+        "citation_pmid": "39457317",
+        "og:title": "Cultural Practices of Mothers and Babies during the Postnatal Period: A Qualitative Study in Rural Bangladesh",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC11507931",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "56c71e2e043503b1ee78de91a68cef8cceb379f50a48847d901d0310ea6207a4",
+          "characters": 166
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC11507931%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:37:50.646968+00:00",
+      "sha256": "baca52e267f548dabc1c6770b8736a4c467cd6d35041c3e8636030adca5c68f1",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11507931/",
+      "retrieved_at": "2026-11-29T00:37:50.647049+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "3a11e80c1e8b1e85377b6eef29022c641bb32c49c873acc80aeb39e6c1d600c4",
+      "bytes_hashed": 176383,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11507931/fullTextXML",
+      "retrieved_at": "2026-11-29T00:38:11.791937+00:00",
+      "sha256": "c63e3d075764062cf1dabb2a3ac4144b0367a2e86b1f0a6edde24d3fc4eca563"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

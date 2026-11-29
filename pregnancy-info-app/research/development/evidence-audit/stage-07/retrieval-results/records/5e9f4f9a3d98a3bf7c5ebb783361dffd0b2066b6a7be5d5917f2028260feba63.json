@@ -3,11 +3,50 @@
   "record_ids": [
     "DR018"
   ],
-  "retrieved_at": "2026-11-28T21:53:51.523284+00:00",
+  "retrieved_at": "2026-11-29T00:44:38.070802+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC13652543"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "Physical Rehabilitation for Postpartum Perineal Morbidity After Episiotomy and Childbirth-Related Perineal Trauma: A Systematic Review and Meta-analysis of Randomized Controlled Trials - PMC Lock",
+      "metadata": {
+        "citation_title": "Physical Rehabilitation for Postpartum Perineal Morbidity After Episiotomy and Childbirth-Related Perineal Trauma: A Systematic Review and Meta-analysis of Randomized Controlled Trials",
+        "citation_publication_date": "2026 Oct 7",
+        "citation_doi": "10.52965/001c.171902",
+        "citation_pmid": "42857478",
+        "og:title": "Physical Rehabilitation for Postpartum Perineal Morbidity After Episiotomy and Childbirth-Related Perineal Trauma: A Systematic Review and Meta-analysis of Randomized Controlled Trials",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC13652543%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:44:39.249136+00:00",
+      "sha256": "2401675a1e09cb96fe4a2d14e24dd3a874dcc88256a9374a0c2a5a7e95f69240",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13652543/",
+      "retrieved_at": "2026-11-29T00:44:39.249235+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "a5529f700584613de58346a60490b574e2255bdbb7c74f362e8f30006f9b401a",
+      "bytes_hashed": 168978,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13652543/fullTextXML",
+      "retrieved_at": "2026-11-29T00:45:15.479551+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

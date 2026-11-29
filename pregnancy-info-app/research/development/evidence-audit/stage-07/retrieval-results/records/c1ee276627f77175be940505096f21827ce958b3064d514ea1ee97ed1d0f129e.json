@@ -3,11 +3,32 @@
   "record_ids": [
     "S200"
   ],
-  "retrieved_at": "2026-11-28T22:52:38.526580+00:00",
+  "retrieved_at": "2026-11-29T00:52:58.058748+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Sex and contraception after birth - NHSNHS",
+      "metadata": {
+        "og:title": "Sex and contraception after birth",
+        "og:type": "website",
+        "article:published_time": "7 Dec 2020, 11:55 p.m."
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.nhs.uk/baby/support-and-services/sex-and-contraception-after-birth/",
+      "retrieved_at": "2026-11-29T00:52:58.058803+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "33b5103018cd93925363ba6eac9418af3be6515a28db388cadea91073e3ede40",
+      "bytes_hashed": 32063,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

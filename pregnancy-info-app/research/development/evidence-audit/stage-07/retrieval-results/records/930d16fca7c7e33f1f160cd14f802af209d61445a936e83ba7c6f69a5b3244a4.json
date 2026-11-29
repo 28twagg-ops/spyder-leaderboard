@@ -5,10 +5,19 @@
     "PED-FORMULA",
     "P6-G03"
   ],
-  "retrieved_at": "2026-11-28T22:11:34.194889+00:00",
+  "retrieved_at": "2026-11-29T00:51:03.605221+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html",
+      "retrieved_at": "2026-11-29T00:51:03.605274+00:00",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

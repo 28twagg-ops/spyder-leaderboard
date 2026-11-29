@@ -3,11 +3,27 @@
   "record_ids": [
     "S182"
   ],
-  "retrieved_at": "2026-11-28T22:47:26.680606+00:00",
+  "retrieved_at": "2026-11-29T00:52:46.731060+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "content_type": "application/pdf",
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.nice.org.uk/guidance/ng192/resources/caesarean-birth-pdf-66142078788805",
+      "retrieved_at": "2026-11-29T00:52:46.731110+00:00",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "prefix_sha256": "625d0e6d7b232b93a2cb9a1312f5015520c3e9bed91baa5b8f6ad8d22f778fa7",
+      "bytes_hashed": 310241,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

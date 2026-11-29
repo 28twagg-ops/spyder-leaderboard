@@ -3,11 +3,28 @@
   "record_ids": [
     "G004"
   ],
-  "retrieved_at": "2026-11-28T21:55:10.761286+00:00",
+  "retrieved_at": "2026-11-29T00:45:49.194500+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.thewomens.org.au/health-information/pregnancy-and-birth/your-health-after-birth/exercise-after-birth",
+      "retrieved_at": "2026-11-29T00:45:49.194550+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "904af1f4351272a3db4542ef3e8f454a8b04d3a0789af08a00d4d29208c1a83e",
+      "bytes_hashed": 8875,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

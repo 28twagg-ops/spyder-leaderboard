@@ -3,11 +3,32 @@
   "record_ids": [
     "UP4-032"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.867672+00:00",
+  "retrieved_at": "2026-11-29T00:42:40.352649+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "The impact of inflammatory and metabolic breast milk profiles associated with maternal HIV on infant growth and development",
+      "metadata": {
+        "citation_title": "The impact of inflammatory and metabolic breast milk profiles associated with maternal HIV on infant growth and development",
+        "citation_publication_date": "2024-06",
+        "citation_doi": "10.25403/UPresearchdata.26078695"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://repository.up.ac.za/items/ed0f599b-8da6-4b69-a768-2460a3f9f874",
+      "retrieved_at": "2026-11-29T00:42:40.352706+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "5cd9d51b8ace47eb4734374f2b4d873589c93b8f85a4620d60dc0d80c0161dda",
+      "bytes_hashed": 417652,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

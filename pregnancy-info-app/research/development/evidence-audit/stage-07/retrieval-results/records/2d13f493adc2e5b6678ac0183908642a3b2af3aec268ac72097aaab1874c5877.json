@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-B02-026"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.811114+00:00",
+  "retrieved_at": "2026-11-29T01:02:10.040309+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Pendekatan Holistik untuk Keha…–Wholystically – Apple Podcasts",
+      "metadata": {
+        "og:title": "Pendekatan Holistik untuk Kehamilan & Persalinan - Tia Pratignyo | Ep. 50",
+        "og:type": "website"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://podcasts.apple.com/id/podcast/pendekatan-holistik-untuk-kehamilan-persalinan-tia/id1502436322?i=1000656026352",
+      "retrieved_at": "2026-11-29T01:02:10.040361+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "ab4a37e13e70f25cf89a55f861a73a3eff88aea396d41a5390005386e538dafd",
+      "bytes_hashed": 140344,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

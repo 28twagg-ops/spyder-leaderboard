@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-B02-036"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.812751+00:00",
+  "retrieved_at": "2026-11-29T01:02:22.653236+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Senegal transforms the childbirth experience through WHO‑recommended care models | WHO | Regional Office for Africa",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Senegal transforms the childbirth experience through WHO‑recommended care models"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://afro.who.int/countries/senegal/news/senegal-transforms-childbirth-experience-through-who-recommended-care-models",
+      "retrieved_at": "2026-11-29T01:02:22.653297+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "585c95c4c8fc209eec2c541fb45324daf9f2419a17cce2458e9f176c869ee344",
+      "bytes_hashed": 53022,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

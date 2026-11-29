@@ -3,11 +3,31 @@
   "record_ids": [
     "PED-CHOLINE"
   ],
-  "retrieved_at": "2026-11-28T22:59:57.463098+00:00",
+  "retrieved_at": "2026-11-29T00:54:08.896422+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Choline - Health Professional Fact Sheet",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Choline - Health Professional Fact Sheet"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://ods.od.nih.gov/factsheets/Choline-HealthProfessional/",
+      "retrieved_at": "2026-11-29T00:54:08.896478+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "c79465a4232356ccf86657aa1eb072026c0cafcf70731a82df19d5593c1db08d",
+      "bytes_hashed": 216101,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

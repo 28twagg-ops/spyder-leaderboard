@@ -3,11 +3,30 @@
   "record_ids": [
     "MED3-069"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.801288+00:00",
+  "retrieved_at": "2026-11-29T01:00:49.072423+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Maternal capital and offspring development | University of Oxford Podcasts",
+      "metadata": {
+        "og:title": "Maternal capital and offspring development"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://podcasts.ox.ac.uk/maternal-capital-and-offspring-development",
+      "retrieved_at": "2026-11-29T01:00:49.072473+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "c37480c8346f9284f834d76893c343d724c1e8d46a22fd8b79ac6ff2159dc7a2",
+      "bytes_hashed": 29676,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

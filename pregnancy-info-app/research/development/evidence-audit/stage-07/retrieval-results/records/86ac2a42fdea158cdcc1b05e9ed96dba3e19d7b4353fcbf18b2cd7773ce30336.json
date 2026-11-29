@@ -3,11 +3,32 @@
   "record_ids": [
     "UP4-040"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.869021+00:00",
+  "retrieved_at": "2026-11-29T00:42:53.165233+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Seeking safe harbour: Water immersion for women with complex pregnancy",
+      "metadata": {
+        "citation_title": "Seeking safe harbour: Water immersion for women with complex pregnancy",
+        "citation_publication_date": "2021",
+        "citation_doi": "https://doi.org/10.34074/thes.5592"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.researchbank.ac.nz/items/40030078-19c4-4f04-b06b-795015fa1d28",
+      "retrieved_at": "2026-11-29T00:42:53.165286+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "bb8823b3310c925558d74d45637633e133eb6e2cda3ad801b339a65be44ec62b",
+      "bytes_hashed": 575906,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

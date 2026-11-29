@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-018"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.792717+00:00",
+  "retrieved_at": "2026-11-29T01:00:04.368561+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Newborn weight loss",
+      "metadata": {
+        "og:title": "Newborn weight loss - The Midwives' Cauldron",
+        "og:type": "video.episode"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.buzzsprout.com/1178486/episodes/15024328-newborn-weight-loss",
+      "retrieved_at": "2026-11-29T01:00:04.368618+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "30a062c762f4327cbb3caad704a4248556da420659b6542266207df2be3b0a52",
+      "bytes_hashed": 163067,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

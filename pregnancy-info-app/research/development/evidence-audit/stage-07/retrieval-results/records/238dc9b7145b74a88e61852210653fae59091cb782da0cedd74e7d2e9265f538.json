@@ -3,11 +3,31 @@
   "record_ids": [
     "VIS6-018"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.816256+00:00",
+  "retrieved_at": "2026-11-29T01:02:57.009437+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Epidermis - Melanocyte - Servier Medical Art",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Epidermis - Melanocyte - Servier Medical Art"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://smart.servier.com/smart_image/smart-blue-epidermis/",
+      "retrieved_at": "2026-11-29T01:02:57.009492+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "80816a075595fa54ef51773267f70a91e8bbcf8f0786bf339e697c7065b1de1b",
+      "bytes_hashed": 55088,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

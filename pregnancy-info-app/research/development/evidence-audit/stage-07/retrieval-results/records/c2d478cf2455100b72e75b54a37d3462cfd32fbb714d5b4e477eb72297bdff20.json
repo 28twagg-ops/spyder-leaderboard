@@ -3,11 +3,30 @@
   "record_ids": [
     "MED3-066"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.800812+00:00",
+  "retrieved_at": "2026-11-29T01:00:44.600390+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "The Effect of Maternal Stress on Birth Outcomes: Exploiting a Natural Experiment | University of Oxford Podcasts",
+      "metadata": {
+        "og:title": "The Effect of Maternal Stress on Birth Outcomes: Exploiting a Natural Experiment"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://podcasts.ox.ac.uk/effect-maternal-stress-birth-outcomes-exploiting-natural-experiment",
+      "retrieved_at": "2026-11-29T01:00:44.600451+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "b67c1966b90bb61726d049f56875941c5474a9b92759ea02b46bcb96b9048440",
+      "bytes_hashed": 32100,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

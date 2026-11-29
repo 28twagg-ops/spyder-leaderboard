@@ -3,11 +3,31 @@
   "record_ids": [
     "COMP07"
   ],
-  "retrieved_at": "2026-11-28T21:49:10.059098+00:00",
+  "retrieved_at": "2026-11-29T00:44:30.199252+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "We provide information to make pregnancy safer | Tommy'sClose announcement",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "We provide information to make pregnancy safer"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.tommys.org/about-us/what-we-do/we-provide-information-make-pregnancy-safer",
+      "retrieved_at": "2026-11-29T00:44:30.199300+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "a4718475117cae8107d41c7994d2ef0f2bdb6943e0fb1341ba43ed96885960d6",
+      "bytes_hashed": 137292,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

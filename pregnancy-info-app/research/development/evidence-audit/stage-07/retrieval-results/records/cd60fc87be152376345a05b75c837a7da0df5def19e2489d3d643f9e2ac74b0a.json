@@ -3,11 +3,33 @@
   "record_ids": [
     "P6-G11"
   ],
-  "retrieved_at": "2026-11-28T23:09:34.657986+00:00",
+  "retrieved_at": "2026-11-29T00:55:58.000690+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Pesticides and Food: Healthy, Sensible Food Practices | US EPALockPrimary navigationOpen Sidenav MenuClose Sidenav Menu",
+      "metadata": {
+        "dc.title": "Pesticides and Food: Healthy, Sensible Food Practices",
+        "og:type": "Basic page",
+        "og:title": "Pesticides and Food: Healthy, Sensible Food Practices | US EPA",
+        "article:published_time": "2015-03-18T10:05:23-04:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.epa.gov/safepestcontrol/pesticides-and-food-healthy-sensible-food-practices",
+      "retrieved_at": "2026-11-29T00:55:58.000739+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "12a43d643730d1d5fe5500f1514482886238f4a76713c7043a22ff64c51ff71f",
+      "bytes_hashed": 56496,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

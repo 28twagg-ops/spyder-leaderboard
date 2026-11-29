@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-B02-024"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.810704+00:00",
+  "retrieved_at": "2026-11-29T01:02:07.448062+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "【後編】助産師シオリーヌさんが語る「専門職だから感じた」出産・母乳のリアル | crumii（クルミー）",
+      "metadata": {
+        "og:title": "【後編】助産師シオリーヌさんが語る「専門職だから感じた」出産・母乳のリアル",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.crumii.com/categories/srhrandowomensmedical/321",
+      "retrieved_at": "2026-11-29T01:02:07.448113+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "b8617d09d5596654b366eea8c46e431a2fd1c66e3153d7d7dd4a5bc27c2f6e45",
+      "bytes_hashed": 824024,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

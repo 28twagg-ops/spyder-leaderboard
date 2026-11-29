@@ -3,11 +3,120 @@
   "record_ids": [
     "UP4-058"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.872046+00:00",
+  "retrieved_at": "2026-11-29T00:43:12.644384+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "nct": "NCT01723995"
+    },
+    "registry_candidate": {
+      "identificationModule": {
+        "nctId": "NCT01723995",
+        "orgStudyIdInfo": {
+          "id": "CEP 1710-9"
+        },
+        "organization": {
+          "fullName": "Federal University of São Paulo",
+          "class": "OTHER"
+        },
+        "briefTitle": "Laser Therapy in Nipples Injured During Breastfeeding",
+        "officialTitle": "Effect of Low-level of Laser Therapy in Nipple Trauma During Breastfeeding",
+        "acronym": "LTNIBF"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2018-02",
+        "overallStatus": "COMPLETED",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2011-02"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2011-11",
+          "type": "ACTUAL"
+        },
+        "completionDateStruct": {
+          "date": "2013-07",
+          "type": "ACTUAL"
+        },
+        "studyFirstSubmitDate": "2012-10-10",
+        "studyFirstSubmitQcDate": "2012-11-06",
+        "studyFirstPostDateStruct": {
+          "date": "2012-11-08",
+          "type": "ESTIMATED"
+        },
+        "lastUpdateSubmitDate": "2018-02-23",
+        "lastUpdatePostDateStruct": {
+          "date": "2018-02-26",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "PRINCIPAL_INVESTIGATOR",
+          "investigatorFullName": "Kelly Pereira Coca",
+          "investigatorTitle": "PhD student - Nurse midwife",
+          "investigatorAffiliation": "Federal University of São Paulo"
+        },
+        "leadSponsor": {
+          "name": "Federal University of São Paulo",
+          "class": "OTHER"
+        }
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "RANDOMIZED",
+          "interventionModel": "PARALLEL",
+          "primaryPurpose": "TREATMENT",
+          "maskingInfo": {
+            "masking": "QUADRUPLE",
+            "whoMasked": [
+              "PARTICIPANT",
+              "CARE_PROVIDER",
+              "INVESTIGATOR",
+              "OUTCOMES_ASSESSOR"
+            ]
+          }
+        },
+        "enrollmentInfo": {
+          "count": 66,
+          "type": "ACTUAL"
+        }
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Reduction of nipple pain during breastfeeding",
+            "description": "The mothers treated with low-level laser therapy should present a decrease in the degree of pain during breastfeeding in the presence of nipple trauma compared to the control group.",
+            "timeFrame": "Time - between 12 and 60 hours"
+          }
+        ],
+        "secondaryOutcomes": [
+          {
+            "measure": "Tissue repair in nipples during breastfeeding",
+            "description": "Secondarily, the nipple wound characteristics shall be assessed regarding tissue repair with the use of laser, compared to the control group.",
+            "timeFrame": "Between 12 and 60 hours"
+          }
+        ]
+      },
+      "oversightModule": {
+        "oversightHasDmc": false
+      }
+    }
+  },
+  "provenance": {
+    "registry_candidate": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT01723995",
+      "retrieved_at": "2026-11-29T00:43:13.310405+00:00",
+      "sha256": "1b3088f7b0469c958eb14709b24130284e322f4e7975cc1e7130448ec444b69a"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

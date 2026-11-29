@@ -3,11 +3,31 @@
   "record_ids": [
     "M05"
   ],
-  "retrieved_at": "2026-11-28T22:03:08.850836+00:00",
+  "retrieved_at": "2026-11-29T00:49:40.242317+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Antenatal Perineal Massage - Leeds Teaching Hospitals NHS Trust",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Antenatal Perineal Massage - Leeds Teaching Hospitals NHS Trust"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.leedsth.nhs.uk/patients/resources/antenatal-perineal-massage/",
+      "retrieved_at": "2026-11-29T00:49:40.242367+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "dc1cc3363392ce26d002c2a38d429d491dfeee38427e0c59f46c85f46f2f538c",
+      "bytes_hashed": 109734,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

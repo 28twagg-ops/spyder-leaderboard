@@ -3,11 +3,31 @@
   "record_ids": [
     "S201"
   ],
-  "retrieved_at": "2026-11-28T22:52:38.526747+00:00",
+  "retrieved_at": "2026-11-29T00:52:59.189084+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Dietary Supplements: What You Need to Know - Consumer",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Dietary Supplements: What You Need to Know - Consumer"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://ods.od.nih.gov/factsheets/WYNTK-Consumer/",
+      "retrieved_at": "2026-11-29T00:52:59.189142+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "36fe38827d284216566e31f9b94a29ed99cc323bb834c1eeba9cf0027a4e8e9d",
+      "bytes_hashed": 145271,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

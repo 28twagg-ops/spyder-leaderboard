@@ -4,11 +4,30 @@
     "VIS6-039",
     "VIS6-040"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.817408+00:00",
+  "retrieved_at": "2026-11-29T01:03:05.878962+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Head circumference for age",
+      "metadata": {
+        "og:title": "Head circumference for age"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.who.int/tools/child-growth-standards/standards/head-circumference-for-age",
+      "retrieved_at": "2026-11-29T01:03:05.879016+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "9909604ec49fa8b299aef0729a32b0cc0ce49d1234f5164341afc5d72aced269",
+      "bytes_hashed": 114033,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

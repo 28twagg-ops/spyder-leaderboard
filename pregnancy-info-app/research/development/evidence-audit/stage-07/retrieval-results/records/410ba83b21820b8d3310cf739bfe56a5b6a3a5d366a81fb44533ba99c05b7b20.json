@@ -3,11 +3,31 @@
   "record_ids": [
     "S145"
   ],
-  "retrieved_at": "2026-11-28T22:38:51.246147+00:00",
+  "retrieved_at": "2026-11-29T00:52:33.855414+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Fertility evaluation of infertile women: a committee opinion (2026) | American Society for Reproductive Medicine | ASRM",
+      "metadata": {
+        "og:title": "Fertility evaluation of infertile women: a committee opinion (2026)",
+        "og:type": "Article"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2026",
+      "retrieved_at": "2026-11-29T00:52:33.855467+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "c1b05a3813f19ad3320f9356c95ed0c32106323a8dd26165453d1ddf1636a556",
+      "bytes_hashed": 195701,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,28 @@
   "record_ids": [
     "UX08"
   ],
-  "retrieved_at": "2026-11-28T22:56:45.666692+00:00",
+  "retrieved_at": "2026-11-29T00:53:10.950184+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Patient decision aids to help people who are facing decisions about health treatment or screening | Cochrane",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.cochrane.org/evidence/CD001431_patient-decision-aids-help-people-who-are-facing-decisions-about-health-treatment-or-screening",
+      "retrieved_at": "2026-11-29T00:53:10.950230+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "069e0e0cd75c6948d23d51ac81879c6f3c556ca19935e57fd9ecc3c2c3119f27",
+      "bytes_hashed": 90729,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

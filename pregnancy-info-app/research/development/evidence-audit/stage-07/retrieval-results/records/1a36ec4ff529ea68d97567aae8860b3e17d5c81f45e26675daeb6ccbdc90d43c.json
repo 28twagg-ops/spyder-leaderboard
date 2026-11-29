@@ -3,11 +3,31 @@
   "record_ids": [
     "VIS6-013"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.815453+00:00",
+  "retrieved_at": "2026-11-29T01:02:48.784022+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Uterine cycle - Servier Medical Art",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Uterine cycle - Servier Medical Art"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://smart.servier.com/smart_image/uterine-cycle/",
+      "retrieved_at": "2026-11-29T01:02:48.784080+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "b4b16be86f744a80b02a1b5350f984027c3b47fb62b922a3e01bd2e20fdeee72",
+      "bytes_hashed": 55228,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

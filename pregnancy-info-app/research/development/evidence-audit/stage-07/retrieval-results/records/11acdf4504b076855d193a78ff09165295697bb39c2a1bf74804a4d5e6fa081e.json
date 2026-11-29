@@ -3,11 +3,31 @@
   "record_ids": [
     "UP4-002"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.862510+00:00",
+  "retrieved_at": "2026-11-29T00:40:09.401207+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "A trick or a treat: market, family and gendered subjectivities in the commercialisation of postpartum ‘sitting the month’ in China - White Rose eTheses Online",
+      "metadata": {
+        "dc.title": "A trick or a treat: market, family and gendered subjectivities in the commercialisation of postpartum ‘sitting the month’ in China",
+        "dc.identifier": "   Ge, Xiao  (2024) A trick or a treat: market, family and gendered subjectivities in the commercialisation of postpartum ‘sitting the month’ in China.  PhD thesis, University of York.   "
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://etheses.whiterose.ac.uk/id/eprint/36594/",
+      "retrieved_at": "2026-11-29T00:40:09.401254+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "1fe84b6200ad59e7c97f6793f5583dbdcec73c5d5bc7897630cc26ee8c3c39fc",
+      "bytes_hashed": 34592,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

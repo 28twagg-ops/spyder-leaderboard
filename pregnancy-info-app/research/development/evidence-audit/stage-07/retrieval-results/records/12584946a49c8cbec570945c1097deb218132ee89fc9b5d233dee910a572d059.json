@@ -3,11 +3,28 @@
   "record_ids": [
     "S189"
   ],
-  "retrieved_at": "2026-11-28T22:50:56.449723+00:00",
+  "retrieved_at": "2026-11-29T00:52:50.226916+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Recommendations | Postnatal care | Guidance | NICE",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.dejavu.org/cgi-bin/get.cgi?url=https%3A%2F%2Fwww.nice.org.uk%2Fguidance%2Fng194%2Fchapter%2FRecommendations%23postnatal-care-of-the-baby&ver=95",
+      "retrieved_at": "2026-11-29T00:52:50.226972+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "6cc897d37a161eb4935294c391412989691a14304f291fedb56f9426c6da869f",
+      "bytes_hashed": 143769,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

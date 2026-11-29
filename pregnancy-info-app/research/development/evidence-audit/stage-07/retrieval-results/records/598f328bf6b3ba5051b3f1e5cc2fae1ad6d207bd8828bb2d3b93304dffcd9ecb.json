@@ -3,10 +3,19 @@
   "record_ids": [
     "TH2-091"
   ],
-  "retrieved_at": "2026-11-28T21:46:37.667784+00:00",
+  "retrieved_at": "2026-11-29T00:39:58.134935+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://new.scielo.br/j/ref/a/PHb5WWmL6wHT4PFVgcmpkPs/",
+      "retrieved_at": "2026-11-29T00:39:58.134993+00:00",
+      "error": "HTTPError: HTTP Error 301: MOVED PERMANENTLY"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

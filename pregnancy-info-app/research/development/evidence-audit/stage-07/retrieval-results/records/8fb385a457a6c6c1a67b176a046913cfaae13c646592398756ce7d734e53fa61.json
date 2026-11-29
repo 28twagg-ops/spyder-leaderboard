@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-003"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.790079+00:00",
+  "retrieved_at": "2026-11-29T00:59:43.019617+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "EBB 139 - Evidence on Red Raspberry Leaf Tea for Natural Labor Induction - Evidence Based Birth®",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "EBB 139 - Evidence on Red Raspberry Leaf Tea for Natural Labor Induction - Evidence Based Birth®",
+        "article:published_time": "2020-08-18T19:09:58+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://evidencebasedbirth.com/ebb-139-red-raspberry-leaf-tea/",
+      "retrieved_at": "2026-11-29T00:59:43.019674+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "725b5f587f0f3efd14b9cdc3349830d429453d878e90d9cda0bc32174cfed2eb",
+      "bytes_hashed": 408553,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

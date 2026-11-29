@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-B02-034"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.812436+00:00",
+  "retrieved_at": "2026-11-29T01:02:19.785450+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "From uncertainty to confidence: How breastfeeding support is transforming care for mothers and newborns in Sierra Leone | WHO | Regional Office for Africa",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "From uncertainty to confidence: How breastfeeding support is transforming care for mothers and newborns in Sierra Leone"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://afro.who.int/countries/sierra-leone/news/uncertainty-confidence-how-breastfeeding-support-transforming-care-mothers-and-newborns-sierra-leone",
+      "retrieved_at": "2026-11-29T01:02:19.785497+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "c3e55e9b79b734064587cc496ff8368a1e768b2efd36661a40fa99e8bccc306a",
+      "bytes_hashed": 50872,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

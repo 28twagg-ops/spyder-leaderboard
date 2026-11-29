@@ -3,11 +3,31 @@
   "record_ids": [
     "UP4-008"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.863553+00:00",
+  "retrieved_at": "2026-11-29T00:40:19.035729+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Postnatal Sleep and its Impact on First-time Mothers - White Rose eTheses Online",
+      "metadata": {
+        "dc.title": "Postnatal Sleep and its Impact on First-time Mothers",
+        "dc.identifier": "   Chenery, Alison  (2013) Postnatal Sleep and its Impact on First-time Mothers.  DClinPsy thesis, University of Sheffield.   "
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://etheses.whiterose.ac.uk/id/eprint/4117/",
+      "retrieved_at": "2026-11-29T00:40:19.035783+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "a65ea9e91c4e74a641c890ad007429ed06c4466213a171f7df4160321d970306",
+      "bytes_hashed": 27896,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

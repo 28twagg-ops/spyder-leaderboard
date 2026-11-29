@@ -3,11 +3,188 @@
   "record_ids": [
     "UP4-051"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.870909+00:00",
+  "retrieved_at": "2026-11-29T00:43:07.901670+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "nct": "NCT06382428"
+    },
+    "registry_candidate": {
+      "identificationModule": {
+        "nctId": "NCT06382428",
+        "orgStudyIdInfo": {
+          "id": "T-DAYICAN-002"
+        },
+        "organization": {
+          "fullName": "Izmir Tinaztepe University",
+          "class": "OTHER"
+        },
+        "briefTitle": "The Effects of Pelvic Floor Muscle Training Applied With the Telerehabilitation Method in the Postpartum Period",
+        "officialTitle": "Comparison of the Effects of Pelvic Floor Muscle Training Applied With the Telerehabilitation Method and Supervised in the Postpartum Period on Pelvic Floor Muscle Function, Pelvic Floor Symptoms and Quality of Life"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2024-04",
+        "overallStatus": "COMPLETED",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2022-12-30",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2023-11-30",
+          "type": "ACTUAL"
+        },
+        "completionDateStruct": {
+          "date": "2024-01-30",
+          "type": "ACTUAL"
+        },
+        "studyFirstSubmitDate": "2024-04-17",
+        "studyFirstSubmitQcDate": "2024-04-21",
+        "studyFirstPostDateStruct": {
+          "date": "2024-04-24",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2024-04-21",
+        "lastUpdatePostDateStruct": {
+          "date": "2024-04-24",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "PRINCIPAL_INVESTIGATOR",
+          "investigatorFullName": "Damla Korkmaz Dayican",
+          "investigatorTitle": "Lecturer",
+          "investigatorAffiliation": "Izmir Tinaztepe University"
+        },
+        "leadSponsor": {
+          "name": "Izmir Tinaztepe University",
+          "class": "OTHER"
+        },
+        "collaborators": [
+          {
+            "name": "Biruni University",
+            "class": "OTHER"
+          },
+          {
+            "name": "Yeditepe University",
+            "class": "OTHER"
+          },
+          {
+            "name": "Fenerbahce University",
+            "class": "OTHER"
+          }
+        ]
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "RANDOMIZED",
+          "interventionModel": "PARALLEL",
+          "primaryPurpose": "TREATMENT",
+          "maskingInfo": {
+            "masking": "TRIPLE",
+            "whoMasked": [
+              "PARTICIPANT",
+              "INVESTIGATOR",
+              "OUTCOMES_ASSESSOR"
+            ]
+          }
+        },
+        "enrollmentInfo": {
+          "count": 58,
+          "type": "ACTUAL"
+        }
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Pelvic Floor Distress Inventory-20 to measure the total pelvic floor symptoms",
+            "description": "It was used to assess the severity of the pelvic floor symptoms such as pelvic organ prolapse, colorectal-anal, and urinary symptoms. It consists of 20 questions and three subdimensions: Pelvic Organ Prolapse Distress Inventory-6, Colorectal-Anal Distress Inventory-8, and Urinary Distress Inventory-6. Each subdimension is averaged and multiplied by 25 to convert the score of the scale to a number out of 100. The score of the subdimension ranges from 0 to 100 and the total score ranges from 0 to 300. A higher score on the scale indicates greater severity of the complaints.",
+            "timeFrame": "pre-intervention; immediately after the intervention"
+          },
+          {
+            "measure": "Pelvic Floor Distress Inventory-20 to measure the pelvic organ prolapse symptoms",
+            "description": "It was used to assess the severity of the pelvic floor symptoms such as pelvic organ prolapse, colorectal-anal, and urinary symptoms. It consists of 20 questions and three subdimensions: Pelvic Organ Prolapse Distress Inventory-6, Colorectal-Anal Distress Inventory-8, and Urinary Distress Inventory-6. Each subdimension is averaged and multiplied by 25 to convert the score of the scale to a number out of 100. The score of the subdimension ranges from 0 to 100 and the total score ranges from 0 to 300. A higher score on the scale indicates greater severity of the complaints.",
+            "timeFrame": "pre-intervention; immediately after the intervention"
+          },
+          {
+            "measure": "Pelvic Floor Distress Inventory-20 to measure the colorectal-anal symptoms",
+            "description": "It was used to assess the severity of the pelvic floor symptoms such as pelvic organ prolapse, colorectal-anal, and urinary symptoms. It consists of 20 questions and three subdimensions: Pelvic Organ Prolapse Distress Inventory-6, Colorectal-Anal Distress Inventory-8, and Urinary Distress Inventory-6. Each subdimension is averaged and multiplied by 25 to convert the score of the scale to a number out of 100. The score of the subdimension ranges from 0 to 100 and the total score ranges from 0 to 300. A higher score on the scale indicates greater severity of the complaints.",
+            "timeFrame": "pre-intervention; immediately after the intervention"
+          },
+          {
+            "measure": "Pelvic Floor Distress Inventory-20 to measure the urinary symptoms",
+            "description": "It was used to assess the severity of the pelvic floor symptoms such as pelvic organ prolapse, colorectal-anal, and urinary symptoms. It consists of 20 questions and three subdimensions: Pelvic Organ Prolapse Distress Inventory-6, Colorectal-Anal Distress Inventory-8, and Urinary Distress Inventory-6. Each subdimension is averaged and multiplied by 25 to convert the score of the scale to a number out of 100. The score of the subdimension ranges from 0 to 100 and the total score ranges from 0 to 300. A higher score on the scale indicates greater severity of the complaints.",
+            "timeFrame": "pre-intervention; immediately after the intervention"
+          },
+          {
+            "measure": "Pelvic Floor Impact Questionnaire-7 to measure the total pelvic floor symptoms related quality of life",
+            "description": "It was used to evaluate the impact of pelvic floor symptoms on quality of life. It consists of 21 questions and three subdimensions: Urinary Impact Questionnaire-7, Colorectal-Anal Impact Questionnaire-7, and Pelvic Organ Prolapse Impact Questionnaire-7. It is calculated by taking the average of each subdimension and multiplying it by 100/3 to convert the score of the scale into a 100-point system. The score of the subdimension ranges from 0 to 100 and the total score ranges from 0 to 300. A high score indicates that the pelvic floor symptoms negatively affect quality of life.",
+            "timeFrame": "pre-intervention; immediately after the intervention"
+          },
+          {
+            "measure": "Pelvic Floor Impact Questionnaire-7 to measure the pelvic organ prolapse symptoms related quality of life",
+            "description": "It was used to evaluate the impact of pelvic floor symptoms on quality of life. It consists of 21 questions and three subdimensions: Urinary Impact Questionnaire-7, Colorectal-Anal Impact Questionnaire-7, and Pelvic Organ Prolapse Impact Questionnaire-7. It is calculated by taking the average of each subdimension and multiplying it by 100/3 to convert the score of the scale into a 100-point system. The score of the subdimension ranges from 0 to 100 and the total score ranges from 0 to 300. A high score indicates that the pelvic floor symptoms negatively affect quality of life.",
+            "timeFrame": "pre-intervention; immediately after the intervention"
+          },
+          {
+            "measure": "Pelvic Floor Impact Questionnaire-7 to measure the colorectal-anal symptoms related quality of life",
+            "description": "It was used to evaluate the impact of pelvic floor symptoms on quality of life. It consists of 21 questions and three subdimensions: Urinary Impact Questionnaire-7, Colorectal-Anal Impact Questionnaire-7, and Pelvic Organ Prolapse Impact Questionnaire-7. It is calculated by taking the average of each subdimension and multiplying it by 100/3 to convert the score of the scale into a 100-point system. The score of the subdimension ranges from 0 to 100 and the total score ranges from 0 to 300. A high score indicates that the pelvic floor symptoms negatively affect quality of life.",
+            "timeFrame": "pre-intervention; immediately after the intervention"
+          },
+          {
+            "measure": "Pelvic Floor Impact Questionnaire-7 to measure the urinary symptoms related quality of life",
+            "description": "It was used to evaluate the impact of pelvic floor symptoms on quality of life. It consists of 21 questions and three subdimensions: Urinary Impact Questionnaire-7, Colorectal-Anal Impact Questionnaire-7, and Pelvic Organ Prolapse Impact Questionnaire-7. It is calculated by taking the average of each subdimension and multiplying it by 100/3 to convert the score of the scale into a 100-point system. The score of the subdimension ranges from 0 to 100 and the total score ranges from 0 to 300. A high score indicates that the pelvic floor symptoms negatively affect quality of life.",
+            "timeFrame": "pre-intervention; immediately after the intervention"
+          },
+          {
+            "measure": "Surface electromyography (EMG) to measure the pre-basal activity of the pelvic floor muscles",
+            "description": "The NeuroTract Myoplus 2 PRO (Verity Medical LTD., UK) brand EMG device was used to evaluate pelvic floor muscle function. EMG activities of the pelvic floor muscles were recorded with disposable 3.2 x 3.2 cm superficial electrodes. Bipolar electrodes were placed on the right and left sides of the perineal body (3-9 o'clock), and the monopolar reference electrode was placed on the right spina iliac anterior superior. Measurements were performed in the supine position during voluntary relaxation and voluntary contraction of the pelvic floor muscles. The Glazer Protocol, which is a valid and reliable method to evaluate pelvic floor muscle function, was used. According to this protocol, Pre-baseline rest activity, phasic activity, tonic activity, endurance activity and post-baseline rest activity of the pelvic floor muscles were evaluated. EMG activities were automatically recorded by the device.",
+            "timeFrame": "pre-intervention; immediately after the intervention"
+          },
+          {
+            "measure": "Surface electromyography (EMG) to measure the phasic activity of the pelvic floor muscles",
+            "description": "The NeuroTract Myoplus 2 PRO (Verity Medical LTD., UK) brand EMG device was used to evaluate pelvic floor muscle function. EMG activities of the pelvic floor muscles were recorded with disposable 3.2 x 3.2 cm superficial electrodes. Bipolar electrodes were placed on the right and left sides of the perineal body (3-9 o'clock), and the monopolar reference electrode was placed on the right spina iliac anterior superior. Measurements were performed in the supine position during voluntary relaxation and voluntary contraction of the pelvic floor muscles. The Glazer Protocol, which is a valid and reliable method to evaluate pelvic floor muscle function, was used. According to this protocol, Pre-baseline rest activity, phasic activity, tonic activity, endurance activity and post-baseline rest activity of the pelvic floor muscles were evaluated. EMG activities were automatically recorded by the device.",
+            "timeFrame": "pre-intervention; immediately after the intervention"
+          },
+          {
+            "measure": "Surface electromyography (EMG) to measure the tonic activity of the pelvic floor muscles",
+            "description": "The NeuroTract Myoplus 2 PRO (Verity Medical LTD., UK) brand EMG device was used to evaluate pelvic floor muscle function. EMG activities of the pelvic floor muscles were recorded with disposable 3.2 x 3.2 cm superficial electrodes. Bipolar electrodes were placed on the right and left sides of the perineal body (3-9 o'clock), and the monopolar reference electrode was placed on the right spina iliac anterior superior. Measurements were performed in the supine position during voluntary relaxation and voluntary contraction of the pelvic floor muscles. The Glazer Protocol, which is a valid and reliable method to evaluate pelvic floor muscle function, was used. According to this protocol, Pre-baseline rest activity, phasic activity, tonic activity, endurance activity and post-baseline rest activity of the pelvic floor muscles were evaluated. EMG activities were automatically recorded by the device.",
+            "timeFrame": "pre-intervention; immediately after the intervention"
+          },
+          {
+            "measure": "Surface electromyography (EMG) to measure the endurance activity of the pelvic floor muscles",
+            "description": "The NeuroTract Myoplus 2 PRO (Verity Medical LTD., UK) brand EMG device was used to evaluate pelvic floor muscle function. EMG activities of the pelvic floor muscles were recorded with disposable 3.2 x 3.2 cm superficial electrodes. Bipolar electrodes were placed on the right and left sides of the perineal body (3-9 o'clock), and the monopolar reference electrode was placed on the right spina iliac anterior superior. Measurements were performed in the supine position during voluntary relaxation and voluntary contraction of the pelvic floor muscles. The Glazer Protocol, which is a valid and reliable method to evaluate pelvic floor muscle function, was used. According to this protocol, Pre-baseline rest activity, phasic activity, tonic activity, endurance activity and post-baseline rest activity of the pelvic floor muscles were evaluated. EMG activities were automatically recorded by the device.",
+            "timeFrame": "pre-intervention; immediately after the intervention"
+          },
+          {
+            "measure": "Surface electromyography (EMG) to measure the post-baseline rest activity of the pelvic floor muscles",
+            "description": "The NeuroTract Myoplus 2 PRO (Verity Medical LTD., UK) brand EMG device was used to evaluate pelvic floor muscle function. EMG activities of the pelvic floor muscles were recorded with disposable 3.2 x 3.2 cm superficial electrodes. Bipolar electrodes were placed on the right and left sides of the perineal body (3-9 o'clock), and the monopolar reference electrode was placed on the right spina iliac anterior superior. Measurements were performed in the supine position during voluntary relaxation and voluntary contraction of the pelvic floor muscles. The Glazer Protocol, which is a valid and reliable method to evaluate pelvic floor muscle function, was used. According to this protocol, Pre-baseline rest activity, phasic activity, tonic activity, endurance activity and post-baseline rest activity of the pelvic floor muscles were evaluated. EMG activities were automatically recorded by the device.",
+            "timeFrame": "pre-intervention; immediately after the intervention"
+          }
+        ]
+      },
+      "oversightModule": {
+        "oversightHasDmc": false,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false
+      }
+    }
+  },
+  "provenance": {
+    "registry_candidate": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06382428",
+      "retrieved_at": "2026-11-29T00:43:08.573298+00:00",
+      "sha256": "3b96de9bc17e99032a7ccec81eac970e56c3dbbbfdcfe6f27cd319df4c892f42"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

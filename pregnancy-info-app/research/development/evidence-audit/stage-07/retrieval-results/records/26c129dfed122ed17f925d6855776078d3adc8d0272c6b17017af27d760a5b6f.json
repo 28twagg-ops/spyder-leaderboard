@@ -3,11 +3,107 @@
   "record_ids": [
     "UP4-069"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.873685+00:00",
-  "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "retrieved_at": "2026-11-29T00:43:19.763547+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "url_identifiers": {
+      "doi": "10.1101/2022.05.28.22275719",
+      "versioned_url": "https://www.medrxiv.org/content/10.1101/2022.05.28.22275719v3"
+    },
+    "europe_pmc": {
+      "pmid": null,
+      "pmcid": null,
+      "doi": "10.1101/2022.05.28.22275719",
+      "title": "The impact of antenatal balanced plate nutrition education for pregnant women on birth weight: a cluster randomised controlled trial in rural Bangladesh",
+      "authorString": "Chowdhury M, Raynes-Greenow C, Kelly PJ, Alam A, Afsana K, Billah SM, Dibley MJ.",
+      "pubYear": "2022",
+      "isOpenAccess": "N",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "grantsList": null,
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7034-1095"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1554-5180"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5015-0977"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8690-6932"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8802-6226"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "36364949",
+            "reference": "Nutrients. 2022 Nov;14(21):4687",
+            "type": "Preprint of",
+            "note": "CrossRef Pre-print loader",
+            "orderIn": 10001
+          }
+        ]
+      }
+    },
+    "crossref": {
+      "DOI": "10.1101/2022.05.28.22275719",
+      "title": [
+        "The impact of antenatal balanced plate nutrition education for pregnant women on birth weight: a cluster randomised controlled trial in rural Bangladesh"
+      ],
+      "type": "posted-content",
+      "funder": null,
+      "relation": {
+        "is-preprint-of": [
+          {
+            "id-type": "doi",
+            "id": "10.3390/nu14214687",
+            "asserted-by": "subject"
+          }
+        ]
+      },
+      "update-to": null,
+      "updated-by": null,
+      "license": null,
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            5,
+            29
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1101%2F2022.05.28.22275719%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:43:21.127238+00:00",
+      "sha256": "9cd8c6d1ce1cab35514e56b765fc2e0eecca20cde13e7f41304f9257911c6d90"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1101%2F2022.05.28.22275719",
+      "retrieved_at": "2026-11-29T00:43:21.927563+00:00",
+      "sha256": "f01d2959075ce892c3ba782e27bb0ffc87b958eab7e47268abaf181f4a0bb2ef"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

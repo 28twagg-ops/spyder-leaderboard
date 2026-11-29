@@ -3,10 +3,19 @@
   "record_ids": [
     "P1-08"
   ],
-  "retrieved_at": "2026-11-28T22:04:42.863759+00:00",
+  "retrieved_at": "2026-11-29T00:50:52.965583+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.sciencedirect.com/science/article/pii/S1477513125003341",
+      "retrieved_at": "2026-11-29T00:50:52.965630+00:00",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

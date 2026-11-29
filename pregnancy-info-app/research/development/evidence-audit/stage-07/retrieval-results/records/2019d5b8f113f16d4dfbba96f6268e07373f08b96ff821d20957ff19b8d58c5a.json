@@ -3,11 +3,31 @@
   "record_ids": [
     "UP4-031"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.867511+00:00",
+  "retrieved_at": "2026-11-29T00:42:36.753476+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "The interplay between magnesium and hypertensive disorders of pregnancy in a pregnant, Black South African population.",
+      "metadata": {
+        "citation_title": "The interplay between magnesium and hypertensive disorders of pregnancy in a pregnant, Black South African population.",
+        "citation_publication_date": "2025"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://researchspace.ukzn.ac.za/items/61823618-d7c3-4ce8-8f8e-982551a2359d/full",
+      "retrieved_at": "2026-11-29T00:42:36.753538+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "5306d1e3cb9579c189336fe81263e6b483ff6bdbe7a72aa58d2f5b66dc728f9c",
+      "bytes_hashed": 485340,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

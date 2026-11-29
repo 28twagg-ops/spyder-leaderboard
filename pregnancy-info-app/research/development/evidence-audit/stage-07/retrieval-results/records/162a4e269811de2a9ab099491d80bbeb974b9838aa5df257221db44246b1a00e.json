@@ -3,10 +3,19 @@
   "record_ids": [
     "MED3-B02-020"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.810043+00:00",
+  "retrieved_at": "2026-11-29T01:02:03.989395+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://podcasts.apple.com/jp/podcast/episode/id1828109269?i=1000738302464",
+      "retrieved_at": "2026-11-29T01:02:03.989447+00:00",
+      "error": "HTTPError: HTTP Error 301: Moved Permanently"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

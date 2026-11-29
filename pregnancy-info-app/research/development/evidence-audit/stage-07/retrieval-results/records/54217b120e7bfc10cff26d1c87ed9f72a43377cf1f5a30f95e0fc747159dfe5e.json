@@ -3,11 +3,31 @@
   "record_ids": [
     "VIS6-015"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.815780+00:00",
+  "retrieved_at": "2026-11-29T01:02:52.157674+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Ovary cycle - Servier Medical Art",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Ovary cycle - Servier Medical Art"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://smart.servier.com/smart_image/ovary-cycle/",
+      "retrieved_at": "2026-11-29T01:02:52.157728+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "d6fb8713840d17fbd06dd83181fee6b7812c1bad5ab543bc3bdb3eadb11a1cf0",
+      "bytes_hashed": 55245,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

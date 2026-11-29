@@ -3,11 +3,28 @@
   "record_ids": [
     "M14"
   ],
-  "retrieved_at": "2026-11-28T22:03:08.852488+00:00",
+  "retrieved_at": "2026-11-29T00:49:54.252468+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Maternal Warning Signs – Maternal Warning Signs",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://maternalwarningsigns.org/",
+      "retrieved_at": "2026-11-29T00:49:54.252528+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "6a03ff1385550ebdb12d47a8a7524b45b9d517f032f85b9bf9471f3323834ef6",
+      "bytes_hashed": 100140,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

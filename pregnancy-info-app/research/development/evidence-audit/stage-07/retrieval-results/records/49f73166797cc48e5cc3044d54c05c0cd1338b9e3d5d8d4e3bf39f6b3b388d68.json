@@ -3,10 +3,19 @@
   "record_ids": [
     "UP4-064"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.873033+00:00",
+  "retrieved_at": "2026-11-29T00:43:16.767917+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.isrctn.com/ISRCTN16299220",
+      "retrieved_at": "2026-11-29T00:43:16.767973+00:00",
+      "error": "HTTPError: HTTP Error 303: See Other"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

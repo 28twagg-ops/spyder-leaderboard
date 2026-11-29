@@ -3,11 +3,30 @@
   "record_ids": [
     "MED3-B02-015"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.809236+00:00",
+  "retrieved_at": "2026-11-29T01:01:55.246591+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Educare | Da barriga ao berço: O Papel do ferro no desenvolvimento",
+      "metadata": {
+        "og:title": "Da barriga ao berço: O Papel do ferro no desenvolvimento"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://educare.fiocruz.br/resource/show?id=3lIRgzhY",
+      "retrieved_at": "2026-11-29T01:01:55.246647+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "95f5462ff346c61f1202a5ea95330cd7e9d4091747df9457774c8e74f4e98495",
+      "bytes_hashed": 31860,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

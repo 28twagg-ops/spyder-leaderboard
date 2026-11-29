@@ -3,11 +3,31 @@
   "record_ids": [
     "P4-23"
   ],
-  "retrieved_at": "2026-11-28T22:18:54.223812+00:00",
+  "retrieved_at": "2026-11-29T00:52:14.817496+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Young Children Learning Multiple Languages: Parent FAQs - HealthyChildren.org",
+      "metadata": {
+        "og:title": "Young Children Learning Multiple Languages: Parent FAQs",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.healthychildren.org/english/ages-stages/gradeschool/school/pages/7-myths-facts-bilingual-children-learning-language.aspx",
+      "retrieved_at": "2026-11-29T00:52:14.817556+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "28129b30034a14b697d59afef7b706db240695ceb30c5c907e365f8c4a4883b1",
+      "bytes_hashed": 101194,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,30 @@
   "record_ids": [
     "P9-G12"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.789188+00:00",
+  "retrieved_at": "2026-11-29T00:59:37.320113+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Postpartum Birth Control | ACOG",
+      "metadata": {
+        "og:title": "Postpartum Birth Control"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.acog.org/womens-health/faqs/postpartum-birth-control",
+      "retrieved_at": "2026-11-29T00:59:37.320174+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "ecdf697d6c2fc27315b9b593bfa81d00246693ea739a47b6c742c868c302718c",
+      "bytes_hashed": 172545,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

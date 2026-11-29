@@ -3,11 +3,31 @@
   "record_ids": [
     "P6-18"
   ],
-  "retrieved_at": "2026-11-28T23:05:16.583634+00:00",
+  "retrieved_at": "2026-11-29T00:55:43.900325+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Clinical Evaluation and Management: PFAS Information for Clinicians - 2024 | PFAS and Your Health | ATSDR",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Clinical Evaluation and Management: PFAS Information for Clinicians - 2024"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.atsdr.cdc.gov/pfas/hcp/clinical-overview/clinical-evaluation-management.html",
+      "retrieved_at": "2026-11-29T00:55:43.900389+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "ac4b0d294cec52afb031d806b5ea07785c3a33307800926adb33e12b4dd422e7",
+      "bytes_hashed": 70737,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

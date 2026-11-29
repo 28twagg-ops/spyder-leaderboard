@@ -3,11 +3,28 @@
   "record_ids": [
     "P7-33"
   ],
-  "retrieved_at": "2026-11-28T23:10:35.898984+00:00",
+  "retrieved_at": "2026-11-29T00:59:09.227392+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Local cooling for relieving pain from perineal trauma sustained during childbirth | Cochrane",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.cochrane.org/evidence/CD006304_local-cooling-relieving-pain-perineal-trauma-sustained-during-childbirth",
+      "retrieved_at": "2026-11-29T00:59:09.227453+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "ac45bc5a112c8410f2e4b42afcc28401063b2b2fdd0b61195b051b4756df1349",
+      "bytes_hashed": 87739,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

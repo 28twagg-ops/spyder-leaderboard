@@ -3,11 +3,31 @@
   "record_ids": [
     "H049"
   ],
-  "retrieved_at": "2026-11-28T22:00:30.456832+00:00",
+  "retrieved_at": "2026-11-29T00:49:27.933346+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "File:Anatomy The Skin - NCI Visuals Online.jpg - Wikimedia Commons",
+      "metadata": {
+        "og:title": "File:Anatomy The Skin - NCI Visuals Online.jpg - Wikimedia Commons",
+        "og:type": "website"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://commons.wikimedia.org/wiki/File:Anatomy_The_Skin_-_NCI_Visuals_Online.jpg",
+      "retrieved_at": "2026-11-29T00:49:27.933396+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "7d3696eadbf51ae80c43131352a356f6e8a3802242debba7dfc95bb855bfa11a",
+      "bytes_hashed": 108028,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

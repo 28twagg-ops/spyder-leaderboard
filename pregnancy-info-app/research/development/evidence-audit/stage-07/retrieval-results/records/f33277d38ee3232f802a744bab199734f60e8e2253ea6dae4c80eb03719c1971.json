@@ -6,11 +6,32 @@
     "VIS6-045",
     "VIS6-046"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.817732+00:00",
+  "retrieved_at": "2026-11-29T01:03:07.500827+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Women's health physiotherapy in Western Sydney | NSW Government",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "Women's health physiotherapy in Western Sydney",
+        "article:published_time": "2025-10-22"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.nsw.gov.au/departments-and-agencies/wslhd/services/womens-health/womens-physiotherapy",
+      "retrieved_at": "2026-11-29T01:03:07.500897+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "3f5b727275c79c2206eacc9f09b5ec5e1a9c1fa69c1b8235ce756d01c35508f3",
+      "bytes_hashed": 221634,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

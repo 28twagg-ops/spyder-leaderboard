@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-B02-038"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.813070+00:00",
+  "retrieved_at": "2026-11-29T01:02:25.549736+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Regina Patricia Pepa: midwife taking on challenges to help women in Central African Republic | WHO | Regional Office for Africa",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Regina Patricia Pepa: midwife taking on challenges to help women in Central African Republic"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://afro.who.int/countries/central-african-republic/news/regina-patricia-pepa-midwife-taking-challenges-help-women-central-african-republic",
+      "retrieved_at": "2026-11-29T01:02:25.549792+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "e6dd27899d15b1e3eddb1b3983c03e2715a5a3056db7089f562425667bfbb3f1",
+      "bytes_hashed": 52674,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

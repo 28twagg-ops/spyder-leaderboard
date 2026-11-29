@@ -3,11 +3,31 @@
   "record_ids": [
     "H051"
   ],
-  "retrieved_at": "2026-11-28T22:00:30.457267+00:00",
+  "retrieved_at": "2026-11-29T00:49:29.803210+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "File:Pelvis (female).jpg - Wikimedia Commons",
+      "metadata": {
+        "og:title": "File:Pelvis (female).jpg - Wikimedia Commons",
+        "og:type": "website"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://commons.wikimedia.org/wiki/File:Pelvis_(female).jpg",
+      "retrieved_at": "2026-11-29T00:49:29.803260+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "62072dd39191557fd6e49bb1859ae9cb268a414f9751555c590b5e1dcf556045",
+      "bytes_hashed": 93095,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

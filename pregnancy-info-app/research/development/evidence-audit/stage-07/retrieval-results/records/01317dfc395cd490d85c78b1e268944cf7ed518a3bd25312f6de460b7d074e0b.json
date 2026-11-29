@@ -3,11 +3,66 @@
   "record_ids": [
     "TH2-008"
   ],
-  "retrieved_at": "2026-11-28T21:34:35.992343+00:00",
+  "retrieved_at": "2026-11-29T00:37:19.322215+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC7014728"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "Factors influencing adoption of facility-assisted delivery - a qualitative study of women and other stakeholders in a Maasai community in Ngorongoro District, Tanzania - PMC Lock",
+      "metadata": {
+        "citation_title": "Factors influencing adoption of facility-assisted delivery - a qualitative study of women and other stakeholders in a Maasai community in Ngorongoro District, Tanzania",
+        "citation_publication_date": "2020 Feb 12",
+        "citation_doi": "10.1186/s12884-020-2728-2",
+        "citation_pmid": "32050919",
+        "og:title": "Factors influencing adoption of facility-assisted delivery - a qualitative study of women and other stakeholders in a Maasai community in Ngorongoro District, Tanzania",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC7014728",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "d24b4b1748cc49a1e92d9ee06aa998a267f6279101b3451aaf289b70caa6b006",
+          "characters": 26
+        }
+      ],
+      "license_candidates": [
+        {
+          "license-type": "OpenAccess"
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC7014728%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:37:25.776402+00:00",
+      "sha256": "a163631fd8e257159b7e221a7a7193ff1842324971b6fbb81c836a01e57d2d7a",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7014728/",
+      "retrieved_at": "2026-11-29T00:37:25.776493+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "406a010a582ee3325fce271e5a804972d10e331a7bb102322f91584d36982889",
+      "bytes_hashed": 206883,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7014728/fullTextXML",
+      "retrieved_at": "2026-11-29T00:37:43.163212+00:00",
+      "sha256": "e405213bbdc42ff8ed372954e6979bb7ecd6d4a86bd11b707baf8071ffcc28b4"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

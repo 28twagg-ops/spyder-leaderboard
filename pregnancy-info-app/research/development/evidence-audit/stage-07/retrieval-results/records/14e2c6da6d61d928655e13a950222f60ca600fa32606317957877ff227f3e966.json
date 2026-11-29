@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-075"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.802275+00:00",
+  "retrieved_at": "2026-11-29T01:01:01.005972+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "A Midwife's Birth Stories and Honoring the Lying In Period - The Birth Hour",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "A Midwife's Birth Stories and Honoring the Lying In Period - The Birth Hour",
+        "article:published_time": "2026-02-19T03:24:00+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://thebirthhour.com/a-midwifes-birth-stories-and-honoring-the-lying-in-period/",
+      "retrieved_at": "2026-11-29T01:01:01.006031+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "159ae693b20d9d9f3c04899f3c2cbbb497831a9e704771be053caa82b3bd1667",
+      "bytes_hashed": 79257,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

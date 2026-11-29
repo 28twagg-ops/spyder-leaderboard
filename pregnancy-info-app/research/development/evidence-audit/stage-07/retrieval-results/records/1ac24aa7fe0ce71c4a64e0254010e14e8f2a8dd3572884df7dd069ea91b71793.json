@@ -3,11 +3,31 @@
   "record_ids": [
     "COMP08"
   ],
-  "retrieved_at": "2026-11-28T21:49:10.059260+00:00",
+  "retrieved_at": "2026-11-29T00:44:31.768330+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Signature Article Directory - Evidence Based Birth®",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Signature Article Directory - Evidence Based Birth®"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://evidencebasedbirth.com/signature-article-directory/",
+      "retrieved_at": "2026-11-29T00:44:31.768380+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "a1eef6bf1c210bf267fa1870690a6ebc2866f3d785ad7ad60fdccb08642945a4",
+      "bytes_hashed": 287169,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

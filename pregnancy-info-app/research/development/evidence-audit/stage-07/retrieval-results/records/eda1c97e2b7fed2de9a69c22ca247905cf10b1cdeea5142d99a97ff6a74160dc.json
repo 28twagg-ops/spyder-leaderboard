@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-091"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.805028+00:00",
+  "retrieved_at": "2026-11-29T01:01:22.877250+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "7 questions about babies every new parent asks | UNICEF",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "7 questions about babies every new parent asks"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.unicef.org/lac/en/parenting-lac/nurturing-care/7-questions-about-babies-every-new-parent-asks-video",
+      "retrieved_at": "2026-11-29T01:01:22.877306+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "540db2033066166f15d0fc2c5260f7f827b1266d193cf367d1ebae4057a2924a",
+      "bytes_hashed": 186961,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

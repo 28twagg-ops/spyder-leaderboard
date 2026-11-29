@@ -3,11 +3,50 @@
   "record_ids": [
     "TH2-016"
   ],
-  "retrieved_at": "2026-11-28T21:35:21.534894+00:00",
+  "retrieved_at": "2026-11-29T00:38:44.381497+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC2791243"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "Justina Siegemund and the Art of Midwifery - PMC Lock",
+      "metadata": {
+        "citation_title": "Justina Siegemund and the Art of Midwifery",
+        "citation_publication_date": "2010 Jan",
+        "citation_doi": "10.2105/AJPH.2009.171371",
+        "citation_pmid": "19910341",
+        "og:title": "Justina Siegemund and the Art of Midwifery",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC2791243%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:38:52.754427+00:00",
+      "sha256": "a825dc48e71bfc2e54947a7ffe56b14cc357143b6cce33f9deb85ce7b3c46a4e",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2791243/",
+      "retrieved_at": "2026-11-29T00:38:52.754502+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "293b0b6a1d3ee841f3451b01314964e88591185b3711e76b9cf74ada275c1286",
+      "bytes_hashed": 100793,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2791243/fullTextXML",
+      "retrieved_at": "2026-11-29T00:39:54.352304+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-014"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.792025+00:00",
+  "retrieved_at": "2026-11-29T01:00:01.363971+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "What you didn't know about donor milk and milk sharing",
+      "metadata": {
+        "og:title": "What you didn't know about donor milk and milk sharing - The Midwives' Cauldron",
+        "og:type": "video.episode"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.buzzsprout.com/1178486/episodes/15727556-what-you-didn-t-know-about-donor-milk-and-milk-sharing",
+      "retrieved_at": "2026-11-29T01:00:01.364020+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "03027e9130341682dcda112a2d599cbbe02f35aa07ab867872b39e99ff998e2a",
+      "bytes_hashed": 164730,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

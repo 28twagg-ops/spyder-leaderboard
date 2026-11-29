@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-020"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.793035+00:00",
+  "retrieved_at": "2026-11-29T01:00:05.830143+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Born at Home with Amanda Banks and Eleanor Currie",
+      "metadata": {
+        "og:title": "Born at Home with Amanda Banks and Eleanor Currie - The Midwives' Cauldron",
+        "og:type": "video.episode"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.buzzsprout.com/1178486/episodes/14377414-born-at-home-with-amanda-banks-and-eleanor-currie",
+      "retrieved_at": "2026-11-29T01:00:05.830200+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "d878247a9d0dcd843cd875c0ca12538062596b378da31bbac06eec498249438b",
+      "bytes_hashed": 162997,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,31 @@
   "record_ids": [
     "UP4-028"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.867004+00:00",
+  "retrieved_at": "2026-11-29T00:42:25.621984+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Investigating the role of placental microbiome in the pathogenesis of early- and late-onset pre-eclampsia.",
+      "metadata": {
+        "citation_title": "Investigating the role of placental microbiome in the pathogenesis of early- and late-onset pre-eclampsia.",
+        "citation_publication_date": "2026"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://researchspace.ukzn.ac.za/items/4b47bfc9-b018-4b8c-8ad4-8740266300ec/full",
+      "retrieved_at": "2026-11-29T00:42:25.622042+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "d9b10ad9614809b593c848b62a9e09b3f9e4dbd58da7ab20ab472174b8fa486b",
+      "bytes_hashed": 487011,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

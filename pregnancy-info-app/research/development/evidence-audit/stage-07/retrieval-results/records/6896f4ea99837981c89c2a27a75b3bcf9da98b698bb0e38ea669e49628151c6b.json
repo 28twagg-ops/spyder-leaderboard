@@ -3,11 +3,28 @@
   "record_ids": [
     "P7-43"
   ],
-  "retrieved_at": "2026-11-28T20:38:14.974418+00:00",
+  "retrieved_at": "2026-11-29T00:36:57.622413+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Probiotics for prevention of necrotising enterocolitis in very preterm or very low birth weight infants | Cochrane",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.cochrane.org/evidence/CD005496_probiotics-prevention-necrotising-enterocolitis-very-preterm-or-very-low-birth-weight-infants",
+      "retrieved_at": "2026-11-29T00:36:57.622469+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "e577f2e4c748684407f82815cdbe7a1bfb5ae3a983af8774453312c0d9e9a7d6",
+      "bytes_hashed": 86776,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

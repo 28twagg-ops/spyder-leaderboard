@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-B02-010"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.808439+00:00",
+  "retrieved_at": "2026-11-29T01:01:47.390935+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Lactancia y embarazo con Dolores Sevillano",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "Lactancia y embarazo con Dolores Sevillano"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.spreaker.com/episode/lactancia-y-embarazo-con-dolores-sevillano--51637636",
+      "retrieved_at": "2026-11-29T01:01:47.390993+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "a5cc7ce1ac096e8214d4a9db24cf3446ca960cbc09aaa0678f6b5005644365ff",
+      "bytes_hashed": 364254,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-024"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.793738+00:00",
+  "retrieved_at": "2026-11-29T01:00:08.726683+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Late preterm and early term infants - why these babies struggle so much with breastfeeding",
+      "metadata": {
+        "og:title": "Late preterm and early term infants - why these babies struggle so much with breastfeeding  - The Midwives' Cauldron",
+        "og:type": "video.episode"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.buzzsprout.com/1178486/episodes/13706096-late-preterm-and-early-term-infants-why-these-babies-struggle-so-much-with-breastfeeding",
+      "retrieved_at": "2026-11-29T01:00:08.726738+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "8f7aa57e522677197074e75938d9b4de23e870d7e5c7e3fedb8e611c33662a46",
+      "bytes_hashed": 165512,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

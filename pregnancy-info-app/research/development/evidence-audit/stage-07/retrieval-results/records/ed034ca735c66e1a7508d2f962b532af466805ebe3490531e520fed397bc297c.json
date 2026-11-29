@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-072"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.801785+00:00",
+  "retrieved_at": "2026-11-29T01:00:55.687064+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Why Not Home?",
+      "metadata": {
+        "og:title": "Why Not Home?",
+        "og:type": "website"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.whynothome.com/",
+      "retrieved_at": "2026-11-29T01:00:55.687113+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "6ac56493c7972eedcf843d3606ad77060a138908fc0db7bf864db3dcb37aad3a",
+      "bytes_hashed": 272501,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

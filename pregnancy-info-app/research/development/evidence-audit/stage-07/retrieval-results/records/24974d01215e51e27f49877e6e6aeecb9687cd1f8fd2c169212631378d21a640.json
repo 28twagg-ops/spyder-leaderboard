@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-040"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.796463+00:00",
+  "retrieved_at": "2026-11-29T01:00:24.028762+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Protein Requirements in Pregnancy are Higher Than Previously Thought - Lily Nichols RDN",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Protein Requirements in Pregnancy are Higher Than Previously Thought - Lily Nichols RDN",
+        "article:published_time": "2021-06-21T18:50:05+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://lilynicholsrdn.com/protein-requirements-pregnancy/",
+      "retrieved_at": "2026-11-29T01:00:24.028813+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "1a33a739d75f308590e6da3da2bf13006b3b01341cb2822fad43966e395a4ff9",
+      "bytes_hashed": 684646,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

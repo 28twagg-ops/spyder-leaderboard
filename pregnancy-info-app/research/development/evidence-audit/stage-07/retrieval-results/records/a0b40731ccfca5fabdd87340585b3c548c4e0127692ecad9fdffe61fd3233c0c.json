@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-012"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.791696+00:00",
+  "retrieved_at": "2026-11-29T00:59:57.992635+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "EBB 392 - Enduring a 54-Hour Long Induction for Preeclampsia with Paige Wener and Kevin Booth, Graduates of the EBB Childbirth Class - Evidence Based Birth®",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "EBB 392 - Enduring a 54-Hour Long Induction for Preeclampsia with Paige Wener and Kevin Booth, Graduates of the EBB Childbirth Class - Evidence Based Birth®",
+        "article:published_time": "2026-03-25T04:00:59+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://evidencebasedbirth.com/ebb-392-enduring-a-54-hour-long-labor-induction-for-preeclampsia-with-paige-wener-and-kevin-booth-graduates-of-the-ebb-childbirth-class/",
+      "retrieved_at": "2026-11-29T00:59:57.992687+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "6174503490ce4db5a6d658c4a9d13906a70f43d65f3a69bba901af9574272166",
+      "bytes_hashed": 425467,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-B02-035"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.812595+00:00",
+  "retrieved_at": "2026-11-29T01:02:21.307991+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "When science protects the most vulnerable: An interview with Professor Anne Esther Njom Nlend (Cameroon) | WHO | Regional Office for Africa",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "When science protects the most vulnerable: An interview with Professor Anne Esther Njom Nlend (Cameroon)"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://afro.who.int/countries/cameroon/news/when-science-protects-most-vulnerable-interview-professor-anne-esther-njom-nlend-cameroon",
+      "retrieved_at": "2026-11-29T01:02:21.308037+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "4a1cf72dd5686b13a4f8e7228ea29f0c6eb082433989d13dfce2ff3fc187ee55",
+      "bytes_hashed": 52522,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

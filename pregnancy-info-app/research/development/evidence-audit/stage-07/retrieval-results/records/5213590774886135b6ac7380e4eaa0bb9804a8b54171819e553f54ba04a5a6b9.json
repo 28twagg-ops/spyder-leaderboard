@@ -3,11 +3,43 @@
   "record_ids": [
     "P6-08"
   ],
-  "retrieved_at": "2026-11-28T23:03:12.275907+00:00",
+  "retrieved_at": "2026-11-29T00:54:47.511805+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC5765748"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "Checking your browser - reCAPTCHA",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC5765748%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:54:48.960642+00:00",
+      "sha256": "319190a5928009c9252645418dcf23bed06437ff97dae0122bb97ed06ea7c47b",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5765748/",
+      "retrieved_at": "2026-11-29T00:54:48.960731+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "d87280c2f3a54895a7da070c839a92a1cda04300c4c124265cab4b16a1117e1d",
+      "bytes_hashed": 21401,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5765748/fullTextXML",
+      "retrieved_at": "2026-11-29T00:55:42.415985+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

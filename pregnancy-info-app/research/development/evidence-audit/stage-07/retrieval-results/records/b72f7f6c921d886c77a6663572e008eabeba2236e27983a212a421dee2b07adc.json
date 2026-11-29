@@ -3,11 +3,31 @@
   "record_ids": [
     "TH2-014"
   ],
-  "retrieved_at": "2026-11-28T21:35:21.534451+00:00",
+  "retrieved_at": "2026-11-29T00:38:42.839933+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "The midwives book. Or the whole art of midwifery discovered. Directing childbearing women how to behave themselves / [Jane Sharp]. | Wellcome CollectionWellcome Collection homepageWellcome Collection",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "The midwives book. Or the whole art of midwifery discovered. Directing childbearing women how to behave themselves / [Jane Sharp]."
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://wellcomecollection.org/works/sw68jftr",
+      "retrieved_at": "2026-11-29T00:38:42.839988+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "5dc8973fca08f5f0344a351782fb3512cd494b163993dd908a2e512acd8cdc6a",
+      "bytes_hashed": 114286,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

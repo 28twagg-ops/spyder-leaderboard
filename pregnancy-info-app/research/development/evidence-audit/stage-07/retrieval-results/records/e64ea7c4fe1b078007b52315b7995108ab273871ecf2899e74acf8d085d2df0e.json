@@ -3,11 +3,30 @@
   "record_ids": [
     "H026"
   ],
-  "retrieved_at": "2026-11-28T21:57:26.620545+00:00",
+  "retrieved_at": "2026-11-29T00:49:11.800611+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "28.6 Lactation - Anatomy and Physiology 2e | OpenStaxSearchSearchSearch",
+      "metadata": {
+        "og:title": "28.6 Lactation  - Anatomy and Physiology 2e | OpenStax"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-6-lactation",
+      "retrieved_at": "2026-11-29T00:49:11.800657+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "9de413e435956acd9674a0efae29340c8d9da47e5e5fd9b885b44a271790e4d0",
+      "bytes_hashed": 344230,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-007"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.790857+00:00",
+  "retrieved_at": "2026-11-29T00:59:49.651509+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "EBB 165 - Fetal Position During Labor with L&D Nurse, Ann Marie Gilligan - Evidence Based Birth®",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "EBB 165 - Fetal Position During Labor with L&D Nurse, Ann Marie Gilligan - Evidence Based Birth®",
+        "article:published_time": "2021-02-24T02:00:12+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://evidencebasedbirth.com/fetal-position-during-labor-with-ld-nurse-ann-marie-gilligan/",
+      "retrieved_at": "2026-11-29T00:59:49.651564+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "a0ea9623f9d6162ed9eee4a6b33af97acab0c2f10dbff16db5141fe4ce8a2978",
+      "bytes_hashed": 456787,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

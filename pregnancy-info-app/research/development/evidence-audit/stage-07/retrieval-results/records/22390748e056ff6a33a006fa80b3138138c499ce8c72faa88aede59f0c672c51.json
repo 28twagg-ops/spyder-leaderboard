@@ -3,11 +3,115 @@
   "record_ids": [
     "UP4-043"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.869515+00:00",
+  "retrieved_at": "2026-11-29T00:43:02.514743+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "nct": "NCT07467837"
+    },
+    "registry_candidate": {
+      "identificationModule": {
+        "nctId": "NCT07467837",
+        "orgStudyIdInfo": {
+          "id": "SPASK016"
+        },
+        "organization": {
+          "fullName": "Stratpharma AG",
+          "class": "INDUSTRY"
+        },
+        "briefTitle": "Prevention of Stretch Marks in Expectant Mothers",
+        "officialTitle": "Prevention (Reduction of Incidence) of Stretch Marks in Expectant Mothers",
+        "acronym": "PRIME"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2026-03",
+        "overallStatus": "RECRUITING",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2026-02-24",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2027-02",
+          "type": "ESTIMATED"
+        },
+        "completionDateStruct": {
+          "date": "2027-02",
+          "type": "ESTIMATED"
+        },
+        "studyFirstSubmitDate": "2026-03-02",
+        "studyFirstSubmitQcDate": "2026-03-11",
+        "studyFirstPostDateStruct": {
+          "date": "2026-03-12",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2026-03-11",
+        "lastUpdatePostDateStruct": {
+          "date": "2026-03-12",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "SPONSOR"
+        },
+        "leadSponsor": {
+          "name": "Stratpharma AG",
+          "class": "INDUSTRY"
+        },
+        "collaborators": [
+          {
+            "name": "St Andrew's War Memorial Hospital",
+            "class": "OTHER"
+          }
+        ]
+      },
+      "designModule": {
+        "studyType": "OBSERVATIONAL",
+        "patientRegistry": true,
+        "targetDuration": "30 Weeks",
+        "designInfo": {
+          "observationalModel": "COHORT",
+          "timePerspective": "PROSPECTIVE"
+        },
+        "enrollmentInfo": {
+          "count": 10000,
+          "type": "ESTIMATED"
+        }
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Incidence of stretch marks",
+            "description": "The proportion of participants who develop new stretch marks during pregnancy and up to the postpartum period, as assessed by monthly self-reports completed by the participant. The patient reports whether stretch marks have developed by answering yes/no (binary scale).",
+            "timeFrame": "From enrolment until 6-8 weeks postpartum"
+          }
+        ],
+        "secondaryOutcomes": [
+          {
+            "measure": "Adherence to Product Application",
+            "description": "Tracking participants' adherence to the recommended usage regimen. % Adherence over time measured on a continuous scale from 0-100%, where 100% is better than 0%. Minimum adherence being 0 days and maximum being 7 days.",
+            "timeFrame": "From enrolment until 6-8 weeks postpartum"
+          }
+        ]
+      },
+      "oversightModule": {
+        "oversightHasDmc": false,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false
+      }
+    }
+  },
+  "provenance": {
+    "registry_candidate": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07467837",
+      "retrieved_at": "2026-11-29T00:43:03.183129+00:00",
+      "sha256": "9cb9dc02710f7f47a42b0450215367a673c26e49be6857a417b79175a69685f3"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

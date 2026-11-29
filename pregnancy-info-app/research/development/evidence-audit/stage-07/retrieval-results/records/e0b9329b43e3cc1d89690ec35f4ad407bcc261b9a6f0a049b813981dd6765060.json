@@ -3,11 +3,50 @@
   "record_ids": [
     "H003"
   ],
-  "retrieved_at": "2026-11-28T21:56:34.384782+00:00",
+  "retrieved_at": "2026-11-29T00:46:10.065678+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC6038017"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "Prevalence of maternal urinary ketones in pregnancy in overweight and obese women - PMC Lock",
+      "metadata": {
+        "citation_title": "Prevalence of maternal urinary ketones in pregnancy in overweight and obese women",
+        "citation_publication_date": "2017 Dec 5",
+        "citation_doi": "10.1177/1753495X17743163",
+        "citation_pmid": "29997690",
+        "og:title": "Prevalence of maternal urinary ketones in pregnancy in overweight and obese women",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC6038017%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:46:16.361354+00:00",
+      "sha256": "3ce20df99d83061819eef0f349efd3cab15982c4e649d43d36afc1c350d6da3c",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6038017/",
+      "retrieved_at": "2026-11-29T00:46:16.361438+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "1c3793cd0694a46bd740d4455c6d8c13b16a5e9c4d187f34889032eec96a890d",
+      "bytes_hashed": 141257,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6038017/fullTextXML",
+      "retrieved_at": "2026-11-29T00:47:10.392480+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

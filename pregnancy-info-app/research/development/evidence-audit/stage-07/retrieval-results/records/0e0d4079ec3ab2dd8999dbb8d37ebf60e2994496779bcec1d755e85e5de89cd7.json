@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-089"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.804706+00:00",
+  "retrieved_at": "2026-11-29T01:01:19.695642+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Building babies’ brains through play | UNICEF",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "Building babies’ brains through play"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.unicef.org/lac/en/parenting-lac/early-learning/building-babies-brains-through-play-video",
+      "retrieved_at": "2026-11-29T01:01:19.695698+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "43ed331b8bbe55fb1080058203f10b3dde6c62fc7c6fb2d0985b8c696e6368d2",
+      "bytes_hashed": 170344,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

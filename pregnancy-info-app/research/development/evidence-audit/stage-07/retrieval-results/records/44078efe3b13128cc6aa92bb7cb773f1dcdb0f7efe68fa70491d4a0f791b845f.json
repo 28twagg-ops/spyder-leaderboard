@@ -3,11 +3,71 @@
   "record_ids": [
     "P7-01"
   ],
-  "retrieved_at": "2026-11-28T23:09:34.659699+00:00",
+  "retrieved_at": "2026-11-29T00:56:05.234258+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC11536023"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "The Use of Ginger Bioactive Compounds in Pregnancy: An Evidence Scan and Umbrella Review of Existing Meta-Analyses - PMC Lock",
+      "metadata": {
+        "citation_title": "The Use of Ginger Bioactive Compounds in Pregnancy: An Evidence Scan and Umbrella Review of Existing Meta-Analyses",
+        "citation_publication_date": "2024 Sep 28",
+        "citation_doi": "10.1016/j.advnut.2024.100308",
+        "citation_pmid": "39343171",
+        "og:title": "The Use of Ginger Bioactive Compounds in Pregnancy: An Evidence Scan and Umbrella Review of Existing Meta-Analyses",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC11536023",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "sec7a",
+          "heading": "Funding",
+          "text_sha256": "c36c40e7646dfb5ca23b15e2d6e0baea66ef3fcd67a0392d029050406e413632",
+          "characters": 261
+        },
+        {
+          "tag": "sec",
+          "id": "sec50",
+          "heading": "Conflict of interest",
+          "text_sha256": "a8e3a66da43c5b32a691ec8364665e2b013539824e72ed47944000835751a980",
+          "characters": 64
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC11536023%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:56:17.731015+00:00",
+      "sha256": "4644fc946ba32102cbcd83e13cd8d4831eff0f4389e35edf669be8fd03ce08ce",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11536023/",
+      "retrieved_at": "2026-11-29T00:56:17.731102+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "4f2e919190a062c9aa6f4cd0081211d80fb462a19f36bc6c42a80055f1f4f1e0",
+      "bytes_hashed": 319840,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11536023/fullTextXML",
+      "retrieved_at": "2026-11-29T00:56:21.006125+00:00",
+      "sha256": "4799d56e90589c5687c188d559e081171a3003b919f864935f858264596bf280"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

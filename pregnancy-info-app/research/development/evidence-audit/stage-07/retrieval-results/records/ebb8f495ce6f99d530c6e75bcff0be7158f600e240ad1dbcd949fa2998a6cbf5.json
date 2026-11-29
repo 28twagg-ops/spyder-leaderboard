@@ -3,11 +3,28 @@
   "record_ids": [
     "P7-18"
   ],
-  "retrieved_at": "2026-11-28T23:09:34.661955+00:00",
+  "retrieved_at": "2026-11-29T00:58:29.403594+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Immersion in water in labour and birth | Cochrane",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.cochrane.org/evidence/CD000111_immersion-water-labour-and-birth",
+      "retrieved_at": "2026-11-29T00:58:29.403643+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "668e16aa1f3af67e32eef96d68a511e79fd196828f1a56e7311ca774506165bb",
+      "bytes_hashed": 86623,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

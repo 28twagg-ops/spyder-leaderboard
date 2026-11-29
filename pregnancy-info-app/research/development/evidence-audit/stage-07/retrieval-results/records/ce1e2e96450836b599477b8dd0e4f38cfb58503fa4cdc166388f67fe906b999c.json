@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-025"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.793899+00:00",
+  "retrieved_at": "2026-11-29T01:00:09.491111+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Plus Size Pregnancy - an interview with Dr Sara Wickham",
+      "metadata": {
+        "og:title": "Plus Size Pregnancy - an interview with Dr Sara Wickham - The Midwives' Cauldron",
+        "og:type": "video.episode"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.buzzsprout.com/1178486/episodes/13456102-plus-size-pregnancy-an-interview-with-dr-sara-wickham",
+      "retrieved_at": "2026-11-29T01:00:09.491160+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "feea04f6f53403be71b2ecf78dc06600f3013234e18dc022fb5a45c6fbb3b712",
+      "bytes_hashed": 163884,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

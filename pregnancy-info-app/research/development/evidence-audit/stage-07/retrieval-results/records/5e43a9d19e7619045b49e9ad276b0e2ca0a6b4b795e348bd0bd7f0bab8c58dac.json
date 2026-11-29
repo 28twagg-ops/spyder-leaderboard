@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-095"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.805683+00:00",
+  "retrieved_at": "2026-11-29T01:01:29.892796+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Primeros alimentos para tu bebé ¿cuáles son los mejores? (video) | UNICEF",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "Primeros alimentos para tu bebé ¿cuáles son los mejores? (video)"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.unicef.org/lac/crianza/alimento-nutricion/cuales-los-mejores-primeros-alimentos-para-bebe-video",
+      "retrieved_at": "2026-11-29T01:01:29.892849+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "ca99cf17ba0d42f06a584dd040020e2dbf3e929a33e67c3355756c9eafe4adcd",
+      "bytes_hashed": 191810,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

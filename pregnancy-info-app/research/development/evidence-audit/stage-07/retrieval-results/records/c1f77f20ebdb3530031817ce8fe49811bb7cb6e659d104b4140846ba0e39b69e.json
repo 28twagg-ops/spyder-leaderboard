@@ -3,11 +3,31 @@
   "record_ids": [
     "UP4-026"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.866681+00:00",
+  "retrieved_at": "2026-11-29T00:42:17.568645+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Chemical investigation of isihlambezo or traditional pregnancy-related medicines.",
+      "metadata": {
+        "citation_title": "Chemical investigation of isihlambezo or traditional pregnancy-related medicines.",
+        "citation_publication_date": "2004"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://researchspace.ukzn.ac.za/items/5dc0052f-8bc0-4cfb-b865-9991aa760a78",
+      "retrieved_at": "2026-11-29T00:42:17.568714+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "275a4b746ae7252b1f0bda0af336e3721504fff6d847c26bb956aab5ee8ca55d",
+      "bytes_hashed": 442896,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

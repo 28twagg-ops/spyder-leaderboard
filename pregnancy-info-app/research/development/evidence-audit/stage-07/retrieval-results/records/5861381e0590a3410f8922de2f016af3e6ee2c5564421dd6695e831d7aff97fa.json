@@ -3,11 +3,31 @@
   "record_ids": [
     "VIS6-019"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.816432+00:00",
+  "retrieved_at": "2026-11-29T01:02:58.689240+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Spermatozoon - Servier Medical Art",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Spermatozoon - Servier Medical Art"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://smart.servier.com/smart_image/spermatozoon-ov/",
+      "retrieved_at": "2026-11-29T01:02:58.689298+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "f30161a2f6dbdf1df4d4e3a6467790767a239b240d1554aa94e9c2f7852d8182",
+      "bytes_hashed": 54647,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

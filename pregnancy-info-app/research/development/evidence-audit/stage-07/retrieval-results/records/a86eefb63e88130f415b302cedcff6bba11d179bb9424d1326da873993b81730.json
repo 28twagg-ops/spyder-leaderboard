@@ -4,11 +4,274 @@
     "VIS6-058",
     "VIS6-059"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.819510+00:00",
-  "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "retrieved_at": "2026-11-29T01:03:34.890709+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "url_identifiers": {
+      "doi": "10.1371/journal.pone.0218960"
+    },
+    "europe_pmc": {
+      "pmid": "31995570",
+      "pmcid": "PMC6988936",
+      "doi": "10.1371/journal.pone.0218960",
+      "title": "Preconception nutrition intervention improved birth length and reduced stunting and wasting in newborns in South Asia: The Women First Randomized Controlled Trial.",
+      "authorString": "Dhaded SM, Hambidge KM, Ali SA, Somannavar M, Saleem S, Pasha O, Khan U, Herekar V, Vernekar S, Kumar S Y, Westcott JE, Thorsten VR, Sridhar A, Das A, McClure E, Derman RJ, Goldenberg RL, Koso-Thomas M, Goudar SS, Krebs NF.",
+      "pubYear": "2020",
+      "isOpenAccess": "Y",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Randomized Controlled Trial",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "NICHD NIH HHS",
+            "acronym": "HD",
+            "grantId": "U10 HD076474",
+            "orderIn": 0
+          },
+          {
+            "agency": "NICHD NIH HHS",
+            "acronym": "HD",
+            "grantId": "U10 HD078438",
+            "orderIn": 0
+          },
+          {
+            "agency": "NICHD NIH HHS",
+            "acronym": "HD",
+            "grantId": "UG1 HD076457",
+            "orderIn": 0
+          },
+          {
+            "agency": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+            "grantId": "NIH U10 HD 076474",
+            "orderIn": 0
+          },
+          {
+            "agency": "NICHD NIH HHS",
+            "acronym": "HD",
+            "grantId": "UG1 HD076474",
+            "orderIn": 0
+          },
+          {
+            "agency": "Bill and Melinda Gates Foundation",
+            "grantId": "OPP1055867",
+            "orderIn": 0
+          },
+          {
+            "agency": "NICHD NIH HHS",
+            "acronym": "HD",
+            "grantId": "UG1 HD078438",
+            "orderIn": 0
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7216-7713"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7691-9935"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8659-5444"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9575-5251"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9646-4675"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-0635-8041"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8680-7053"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8871-5072"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0017-5444"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2722-0479"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4046-3918"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4430-1473"
+          }
+        ]
+      },
+      "commentCorrectionList": null
+    },
+    "crossref": {
+      "DOI": "10.1371/journal.pone.0218960",
+      "title": [
+        "Preconception nutrition intervention improved birth length and reduced stunting and wasting in newborns in South Asia: The Women First Randomized Controlled Trial"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100000865",
+          "name": "Bill and Melinda Gates Foundation",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "OPP1055867"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "OPP1055867"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000865",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100009633",
+          "name": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "NIH U10 HD 076474"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "NIH U10 HD 076474"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100009633",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "relation": {
+        "has-part": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pone.0218960.g001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pone.0218960.g002",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pone.0218960.g003",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pone.0218960.t001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pone.0218960.t002",
+            "asserted-by": "subject"
+          }
+        ]
+      },
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                1,
+                29
+              ]
+            ],
+            "date-time": "2020-01-29T00:00:00Z",
+            "timestamp": 1580256000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            1,
+            29
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC6988936",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "8b230bd950e7b941c05cf65ea805a9354a5c169fe01390cb1d5d5ef63ba3a5e5",
+          "characters": 631
+        }
+      ],
+      "license_candidates": [
+        {
+          "{http://www.w3.org/1999/xlink}href": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1371%2Fjournal.pone.0218960%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T01:03:37.289282+00:00",
+      "sha256": "862f4265e1fc98ca8726d6bca9632f3a2015f3320b090ee4339284ed5f403bf6"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1371%2Fjournal.pone.0218960",
+      "retrieved_at": "2026-11-29T01:03:38.079226+00:00",
+      "sha256": "3b3b106c7dc8398fb4292908a41a96148ad8787db1f46df1213b2dc90e1772d7"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6988936/fullTextXML",
+      "retrieved_at": "2026-11-29T01:03:54.516882+00:00",
+      "sha256": "1d6fffbd8ef36b64917fbe19a99493bc2a34eb1db86f770ebd1d89c26b804b7f"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

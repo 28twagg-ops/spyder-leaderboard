@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-046"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.797443+00:00",
+  "retrieved_at": "2026-11-29T01:00:29.917849+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "The newborn feeding schedule: The evidence for feeding on cue",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "The newborn feeding schedule: The evidence for feeding on cue",
+        "article:published_time": "2017-09-02T00:26:00+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://parentingscience.com/newborn-feeding-schedule/",
+      "retrieved_at": "2026-11-29T01:00:29.917954+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "94b81ca576733aeff176b2a443d41f08e8917f20aa489a4b7fdf4c122b0bc558",
+      "bytes_hashed": 354597,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

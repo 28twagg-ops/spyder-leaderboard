@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-048"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.797801+00:00",
+  "retrieved_at": "2026-11-29T01:00:32.641878+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Ferber method: What does the evidence tell us about \"cry it out\" ?",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Ferber method: What does the evidence tell us about \"cry it out\" ?",
+        "article:published_time": "2023-09-16T05:00:00+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://parentingscience.com/ferber-method/",
+      "retrieved_at": "2026-11-29T01:00:32.641932+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "5becbc31faa0d34d2f00ce1a24732dc02e095131922255ecbd3fa358f506fbe0",
+      "bytes_hashed": 375441,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,131 @@
   "record_ids": [
     "UP4-057"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.871888+00:00",
+  "retrieved_at": "2026-11-29T00:43:11.962748+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "nct": "NCT04259619"
+    },
+    "registry_candidate": {
+      "identificationModule": {
+        "nctId": "NCT04259619",
+        "orgStudyIdInfo": {
+          "id": "2019-01374"
+        },
+        "organization": {
+          "fullName": "University of Zurich",
+          "class": "OTHER"
+        },
+        "briefTitle": "Low-Level Laser Therapy (LLLT) Treatment for Breast-Feeding Women With Painful Nipple Lesions",
+        "officialTitle": "Low-Level-Lasertherapie (LLLT) Bei Schmerzhaften, Wunden Mamillen Stillender Frauen"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2026-02",
+        "overallStatus": "TERMINATED",
+        "whyStopped": "Low recruitment",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2020-03-02",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2026-02-01",
+          "type": "ACTUAL"
+        },
+        "completionDateStruct": {
+          "date": "2026-02-01",
+          "type": "ACTUAL"
+        },
+        "studyFirstSubmitDate": "2020-02-05",
+        "studyFirstSubmitQcDate": "2020-02-05",
+        "studyFirstPostDateStruct": {
+          "date": "2020-02-06",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2026-02-03",
+        "lastUpdatePostDateStruct": {
+          "date": "2026-02-05",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "SPONSOR"
+        },
+        "leadSponsor": {
+          "name": "University of Zurich",
+          "class": "OTHER"
+        }
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "RANDOMIZED",
+          "interventionModel": "PARALLEL",
+          "interventionModelDescription": "prospective, randomized double-blinded study",
+          "primaryPurpose": "TREATMENT",
+          "maskingInfo": {
+            "masking": "TRIPLE",
+            "maskingDescription": "The low-level laser and the placebo-laser cannot be differentiated visually. The lasers are marked with the names \"Geraet1\" and \"Geraet2\". The therapy is carried out identical in the way of application, duration and preventive measures. After the participant is randomized, the study nurse hands out the corresponding laser for the therapy.",
+            "whoMasked": [
+              "PARTICIPANT",
+              "CARE_PROVIDER",
+              "INVESTIGATOR"
+            ]
+          }
+        },
+        "enrollmentInfo": {
+          "count": 96,
+          "type": "ACTUAL"
+        }
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Pain Reduction: visual pain scale from 1 (no pain) to 10 (worst pain)",
+            "description": "The primary goal is to evaluate the pain change with the help of a visual pain scale form 1 to 10 (0 = no pain; 10 = worst pain).",
+            "timeFrame": "though individual study completion, an average of 3 days"
+          }
+        ],
+        "secondaryOutcomes": [
+          {
+            "measure": "Wound Healing",
+            "description": "One secondary goal is to evaluate the effect of the low-level laser therapy (LLLT) on wound healing. For this evaluation the nipple lesions are staged from 1-4 and photo documented and inflammatory markers (C reactive protein (CRP) and leucocytes (Lc)) and modulators (interleukin 6 (IL6) and tumor necrosis factor alpha (TNF-a) are analyzed in the blood.",
+            "timeFrame": "though individual study completion, an average of 3 days"
+          },
+          {
+            "measure": "Milk Production",
+            "description": "Another secondary goal is to evaluate the effect of the low-level laser therapy (LLLT) on milk production. This is done through measuring the milk production after 15 minutes pumping of both breasts and analyzing the prolactin in the blood.",
+            "timeFrame": "though individual study completion, an average of 3 days"
+          },
+          {
+            "measure": "Satisfaction with the low-level laser therapy (LLLT): visual analogue scale from 1 (low satisfaction) to 10 (highest satisfaction)",
+            "description": "An additional secondary goal is to evaluate the participants' degree of satisfaction with the LLLT. This is accomplished with the help of a visual analogue scaled.",
+            "timeFrame": "though individual study completion, an average of 3 days"
+          }
+        ]
+      },
+      "oversightModule": {
+        "oversightHasDmc": true,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false
+      }
+    }
+  },
+  "provenance": {
+    "registry_candidate": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04259619",
+      "retrieved_at": "2026-11-29T00:43:12.643729+00:00",
+      "sha256": "9dbc18426b1e2cd649bc875ff7af6ab83bda1f32d352df9319432cc843891491"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

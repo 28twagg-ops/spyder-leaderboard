@@ -3,10 +3,19 @@
   "record_ids": [
     "CL18"
   ],
-  "retrieved_at": "2026-11-28T21:49:07.997372+00:00",
+  "retrieved_at": "2026-11-29T00:44:22.011318+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2758827",
+      "retrieved_at": "2026-11-29T00:44:22.011373+00:00",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

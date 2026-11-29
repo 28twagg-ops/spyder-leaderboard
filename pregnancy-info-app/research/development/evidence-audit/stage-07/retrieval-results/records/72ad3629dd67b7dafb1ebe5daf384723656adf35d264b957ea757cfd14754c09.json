@@ -3,11 +3,56 @@
   "record_ids": [
     "H021"
   ],
-  "retrieved_at": "2026-11-28T21:57:26.025341+00:00",
+  "retrieved_at": "2026-11-29T00:48:44.282836+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC11889499"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "Core muscle strength and stability-oriented breathing training reduces inter-recti distance in postpartum women - PMC Lock",
+      "metadata": {
+        "citation_title": "Core muscle strength and stability-oriented breathing training reduces inter-recti distance in postpartum women",
+        "citation_publication_date": "2025 Feb 28",
+        "citation_doi": "10.1515/med-2025-1164",
+        "citation_pmid": "40061833",
+        "og:title": "Core muscle strength and stability-oriented breathing training reduces inter-recti distance in postpartum women",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC11889499",
+      "disclosure_section_candidates": [],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC11889499%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:48:47.899558+00:00",
+      "sha256": "09e6f69f99e094f8e7b5dbb68b0e6570cbbac2771dc8de48a6a217e994c134e7",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11889499/",
+      "retrieved_at": "2026-11-29T00:48:47.899648+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "5c18fc94f5042c766b33608be398e2f0780a8f1e6b904f7300573665f534cb3a",
+      "bytes_hashed": 170790,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11889499/fullTextXML",
+      "retrieved_at": "2026-11-29T00:49:09.949426+00:00",
+      "sha256": "8e64c40ed016c00fe79e72912e7947efa2e2965e06fc78cc0f2114eeaf96cd7e"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,31 @@
   "record_ids": [
     "UP4-007"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.863385+00:00",
+  "retrieved_at": "2026-11-29T00:40:17.500711+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Infant feeding cues, maternal feeding decisions and the development of a self-directed responsive feeding resource - White Rose eTheses Online",
+      "metadata": {
+        "dc.title": "Infant feeding cues, maternal feeding decisions and the development of a self-directed responsive feeding resource",
+        "dc.identifier": "https://etheses.whiterose.ac.uk/id/eprint/22131/1/Janet%20McNally%20corrected%20Thesis%20changes%20accepted.pdf"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://etheses.whiterose.ac.uk/id/eprint/22131/",
+      "retrieved_at": "2026-11-29T00:40:17.500767+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "b2f6c5eb818338e80f79b030877c435b0ec6e98d6d5b764ba1ff893c4396d635",
+      "bytes_hashed": 91133,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

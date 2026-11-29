@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-076"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.802456+00:00",
+  "retrieved_at": "2026-11-29T01:01:01.749814+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Hospital Birth Story with Midwife and Postpartum Depression Discussion - The Birth Hour",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Hospital Birth Story with Midwife and Postpartum Depression Discussion - The Birth Hour",
+        "article:published_time": "2026-04-02T03:58:00+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://thebirthhour.com/hospital-birth-story-with-midwife-and-postpartum-depression-discussion/",
+      "retrieved_at": "2026-11-29T01:01:01.749919+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "56b04545b888051ab9da6b336bc165f5cd691c0baed35a7b93323a1a599f7fd8",
+      "bytes_hashed": 79903,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

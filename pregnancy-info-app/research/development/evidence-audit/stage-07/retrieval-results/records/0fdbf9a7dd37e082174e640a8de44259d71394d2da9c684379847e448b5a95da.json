@@ -3,11 +3,66 @@
   "record_ids": [
     "CL17"
   ],
-  "retrieved_at": "2026-11-28T21:49:07.997188+00:00",
+  "retrieved_at": "2026-11-29T00:44:16.359257+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC6485299"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "Cognitive Behavioral Therapy for Prenatal Insomnia: A Randomized Controlled Trial - PMC Lock",
+      "metadata": {
+        "citation_title": "Cognitive Behavioral Therapy for Prenatal Insomnia: A Randomized Controlled Trial",
+        "citation_publication_date": "2019 Apr 9",
+        "citation_doi": "10.1097/AOG.0000000000003216",
+        "citation_pmid": "30969203",
+        "og:title": "Cognitive Behavioral Therapy for Prenatal Insomnia: A Randomized Controlled Trial",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC6485299",
+      "disclosure_section_candidates": [
+        {
+          "tag": "fn",
+          "id": null,
+          "heading": "",
+          "text_sha256": "c47cb05b762b82ee25eeed3e9de16ec5e8f4efc905a33087e1b755b9dc4afa27",
+          "characters": 286
+        }
+      ],
+      "license_candidates": [
+        {
+          "license-type": "open-access"
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC6485299%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:44:17.515041+00:00",
+      "sha256": "bd699f6b6b51c62677ca6b946688beeb4215a82bf6fb130d8e9c1efaa084b456",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6485299/",
+      "retrieved_at": "2026-11-29T00:44:17.515122+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "2f1cbf85fd75762b962b105602bb75a44cfbb90534104cde6a530eef2b884f5e",
+      "bytes_hashed": 167441,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6485299/fullTextXML",
+      "retrieved_at": "2026-11-29T00:44:22.007721+00:00",
+      "sha256": "784d1eb9fb0a0ad1d0d17431ee36221a1341f8d0550d926881a4319353180d5a"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

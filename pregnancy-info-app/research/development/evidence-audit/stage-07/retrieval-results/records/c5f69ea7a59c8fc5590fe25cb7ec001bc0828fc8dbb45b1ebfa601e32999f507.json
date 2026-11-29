@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-013"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.791857+00:00",
+  "retrieved_at": "2026-11-29T00:59:59.704519+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "REPLAY: EBB 357 - Making Decisions about Elective Induction of Labor with Dr. Ann Peralta & Kari Radoff, CNM, from Partner to Decide - Evidence Based Birth®",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "REPLAY: EBB 357 - Making Decisions about Elective Induction of Labor with Dr. Ann Peralta & Kari Radoff, CNM, from Partner to Decide - Evidence Based Birth®",
+        "article:published_time": "2026-04-15T04:00:17+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://evidencebasedbirth.com/replay-ebb-357-making-decisions-about-elective-induction-of-labor-with-dr-ann-peralta-kari-radoff-cnm-from-partner-to-decide/",
+      "retrieved_at": "2026-11-29T00:59:59.704576+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "6337ed36928945ded2e90bd26d806d206f69637b6f3135221a4e319cf30588b8",
+      "bytes_hashed": 401230,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

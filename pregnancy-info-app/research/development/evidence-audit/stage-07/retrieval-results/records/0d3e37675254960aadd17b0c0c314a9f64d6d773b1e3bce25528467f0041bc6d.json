@@ -3,11 +3,28 @@
   "record_ids": [
     "N321"
   ],
-  "retrieved_at": "2026-11-28T22:03:25.590824+00:00",
+  "retrieved_at": "2026-11-29T00:50:23.659747+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Checking your browser - reCAPTCHA",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK501032/",
+      "retrieved_at": "2026-11-29T00:50:23.659797+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "0ca4b32d7b8e52f3da4b9664a3110c80d72f60a6cb6d9a4b0c479fbfecf40fe1",
+      "bytes_hashed": 21379,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

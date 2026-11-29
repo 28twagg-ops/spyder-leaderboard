@@ -3,10 +3,19 @@
   "record_ids": [
     "MED3-062"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.800159+00:00",
+  "retrieved_at": "2026-11-29T01:00:42.243546+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://raisingchildren.net.au/pregnancy/pregnancy-birth-videos/planning-for-birth",
+      "retrieved_at": "2026-11-29T01:00:42.243599+00:00",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

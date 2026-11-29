@@ -3,11 +3,30 @@
   "record_ids": [
     "S193"
   ],
-  "retrieved_at": "2026-11-28T22:52:09.625468+00:00",
+  "retrieved_at": "2026-11-29T00:52:52.256607+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Recommendations | Pelvic floor dysfunction: prevention and non-surgical management | Guidance | NICE",
+      "metadata": {
+        "dc.title": "Recommendations | Pelvic floor dysfunction: prevention and non-surgical management  | Guidance | NICE"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.nice.org.uk/guidance/ng210/chapter/Recommendations",
+      "retrieved_at": "2026-11-29T00:52:52.256657+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "8c4d31bccc737b840838086efc3f126619e3f4c0ca67407971f49d5eacfc66fd",
+      "bytes_hashed": 108332,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

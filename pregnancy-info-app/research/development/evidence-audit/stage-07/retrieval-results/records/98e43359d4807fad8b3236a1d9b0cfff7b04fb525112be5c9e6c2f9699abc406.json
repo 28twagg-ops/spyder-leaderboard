@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-081"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.803342+00:00",
+  "retrieved_at": "2026-11-29T01:01:07.923786+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Pediatric Environmental Health Radio: Healthy Pregnancy",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Pediatric Environmental Health Radio: Healthy Pregnancy",
+        "article:published_time": "2026-01-22T21:51:43+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://pehsu.net/pediatric-environmental-health-radio-episode-4-healthy-pregnancy/",
+      "retrieved_at": "2026-11-29T01:01:07.923842+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "ccf50c5f6f716b359848a38ec97f21c87ecaaa94f8e2bdb480bba6433f12c297",
+      "bytes_hashed": 173735,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

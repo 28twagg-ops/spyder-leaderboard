@@ -3,11 +3,30 @@
   "record_ids": [
     "H025"
   ],
-  "retrieved_at": "2026-11-28T21:57:26.620251+00:00",
+  "retrieved_at": "2026-11-29T00:49:11.194433+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "28.4 Changes During Pregnancy, Labor, and Birth - Anatomy and Physiology 2e | OpenStaxSearchSearchSearch",
+      "metadata": {
+        "og:title": "28.4 Changes During Pregnancy, Labor, and Birth  - Anatomy and Physiology 2e | OpenStax"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-4-changes-during-pregnancy-labor-and-birth",
+      "retrieved_at": "2026-11-29T00:49:11.194494+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "9427b0c7c797d6c88dfcb068b8d4752883957f741b8e42957f7b1de3ee026fa6",
+      "bytes_hashed": 360790,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

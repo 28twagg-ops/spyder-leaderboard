@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-027"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.794218+00:00",
+  "retrieved_at": "2026-11-29T01:00:10.992832+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "The unbelievable tactics of the formula industry- Do not think you can skip this episode!",
+      "metadata": {
+        "og:title": "The unbelievable tactics of the formula industry- Do not think you can skip this episode!  - The Midwives' Cauldron",
+        "og:type": "video.episode"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.buzzsprout.com/1178486/episodes/12979860-the-unbelievable-tactics-of-the-formula-industry-do-not-think-you-can-skip-this-episode",
+      "retrieved_at": "2026-11-29T01:00:10.992936+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "ed5793eb55fb0318ca232c45c3f95f3502e84d38394c10d9b83229ecdca30ec5",
+      "bytes_hashed": 165715,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

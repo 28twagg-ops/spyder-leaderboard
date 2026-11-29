@@ -3,11 +3,33 @@
   "record_ids": [
     "P6-20"
   ],
-  "retrieved_at": "2026-11-28T23:05:16.583974+00:00",
+  "retrieved_at": "2026-11-29T00:55:46.413367+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Proposed PFOA and PFOS Compliance Extension Rule | US EPALockPrimary navigationOpen Sidenav MenuClose Sidenav Menu",
+      "metadata": {
+        "dc.title": "Proposed PFOA and PFOS Compliance Extension Rule",
+        "og:type": "Basic page",
+        "og:title": "Proposed PFOA and PFOS Compliance Extension Rule | US EPA",
+        "article:published_time": "2026-04-21T09:42:14-04:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule",
+      "retrieved_at": "2026-11-29T00:55:46.413416+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "838a1544cebf3d2f32982326d20524be0e70e3cf768e910191cee7a6b49aab37",
+      "bytes_hashed": 66462,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

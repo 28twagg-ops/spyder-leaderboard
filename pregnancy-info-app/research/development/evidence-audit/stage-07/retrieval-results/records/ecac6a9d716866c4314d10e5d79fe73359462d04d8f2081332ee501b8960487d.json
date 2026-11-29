@@ -3,11 +3,50 @@
   "record_ids": [
     "H016"
   ],
-  "retrieved_at": "2026-11-28T21:57:15.159200+00:00",
+  "retrieved_at": "2026-11-29T00:47:33.618461+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC8924744"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "Evaluation of Postpartum Pelvic Floor Physical Therapy on Obstetrical Anal Sphincter Injury: A Randomized Controlled Trial - PMC Lock",
+      "metadata": {
+        "citation_title": "Evaluation of Postpartum Pelvic Floor Physical Therapy on Obstetrical Anal Sphincter Injury: A Randomized Controlled Trial",
+        "citation_publication_date": "2021 May 1",
+        "citation_doi": "10.1097/SPV.0000000000000849",
+        "citation_pmid": "32282525",
+        "og:title": "Evaluation of Postpartum Pelvic Floor Physical Therapy on Obstetrical Anal Sphincter Injury: A Randomized Controlled Trial",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": null
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC8924744%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:47:34.757139+00:00",
+      "sha256": "7eb0870ef40d054a678640d174bee78b7f078f39dcb9bd9be7fcc11a27ee30ec",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8924744/",
+      "retrieved_at": "2026-11-29T00:47:34.757218+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "53ac3ac5f73755f02c64a744c8d8de0db71f2a67778d800d22d95d70712015ee",
+      "bytes_hashed": 160312,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8924744/fullTextXML",
+      "retrieved_at": "2026-11-29T00:48:26.536225+00:00",
+      "error": "HTTPError: HTTP Error 500: "
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,30 @@
   "record_ids": [
     "S106"
   ],
-  "retrieved_at": "2026-11-28T22:33:39.205961+00:00",
+  "retrieved_at": "2026-11-29T00:52:22.689361+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Skin Conditions During Pregnancy | ACOG",
+      "metadata": {
+        "og:title": "Skin Conditions During Pregnancy"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.acog.org/womens-health/faqs/skin-conditions-during-pregnancy",
+      "retrieved_at": "2026-11-29T00:52:22.689422+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "fbf9f0e006ca922ab2b510bbf1a5e6ade02a55fbd0017b9d214d1b868a63c55d",
+      "bytes_hashed": 158923,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

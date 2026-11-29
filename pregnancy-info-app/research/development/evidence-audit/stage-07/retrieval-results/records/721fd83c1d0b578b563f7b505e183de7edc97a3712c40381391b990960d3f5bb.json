@@ -3,10 +3,19 @@
   "record_ids": [
     "P6-36"
   ],
-  "retrieved_at": "2026-11-28T23:07:09.311040+00:00",
+  "retrieved_at": "2026-11-29T00:55:51.083498+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.fda.gov/food/environmental-contaminants-food/microplastics-and-nanoplastics-foods",
+      "retrieved_at": "2026-11-29T00:55:51.083552+00:00",
+      "error": "HTTPError: HTTP Error 302: Moved Temporarily"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

@@ -3,11 +3,28 @@
   "record_ids": [
     "MED3-098"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.806168+00:00",
+  "retrieved_at": "2026-11-29T01:01:32.997550+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "One moment, please...Loader",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://presse.inserm.fr/perturbateurs-endocriniens-lexposition-au-methylparabene-et-au-bisphenol-s-pendant-la-grossesse-pourrait-etre-associee-a-des-troubles-du-comportement-chez-lenfant/71575/",
+      "retrieved_at": "2026-11-29T01:01:32.997617+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "2c8596ebfbbfa4e2082f5ddcff3cd2012e048158e87bba8d3f89ad9033f1a1dc",
+      "bytes_hashed": 12285,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

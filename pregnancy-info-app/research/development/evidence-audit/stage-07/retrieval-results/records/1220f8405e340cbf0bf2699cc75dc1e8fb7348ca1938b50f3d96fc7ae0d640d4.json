@@ -3,11 +3,31 @@
   "record_ids": [
     "TH2-017"
   ],
-  "retrieved_at": "2026-11-28T21:35:21.535066+00:00",
+  "retrieved_at": "2026-11-29T00:39:54.352778+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "The complete midwife's practice enlarged ... With instructions of the Queen of France's midwife [Louise Bourgeois]. | Wellcome CollectionWellcome Collection homepageWellcome Collection",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "The complete midwife's practice enlarged ... With instructions of the Queen of France's midwife [Louise Bourgeois]."
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://wellcomecollection.org/works/yz4v9nmd",
+      "retrieved_at": "2026-11-29T00:39:54.352826+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "bb6da3ecd75abf8b6c4dea6ded88f689fd2f41a7097d242770796260c7a8d7be",
+      "bytes_hashed": 119497,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

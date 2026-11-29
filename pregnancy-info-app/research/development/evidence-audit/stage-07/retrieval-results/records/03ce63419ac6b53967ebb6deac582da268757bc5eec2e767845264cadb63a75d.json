@@ -3,11 +3,31 @@
   "record_ids": [
     "S204"
   ],
-  "retrieved_at": "2026-11-28T22:52:38.527240+00:00",
+  "retrieved_at": "2026-11-29T00:53:02.207057+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Dermatologist-approved pregnancy skin careGo to AAD HomeGo to AAD HomeGo to AAD HomeAAD LogoAAD Logo",
+      "metadata": {
+        "og:title": "Dermatologist-approved pregnancy skin care",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/pregnancy-skin-care",
+      "retrieved_at": "2026-11-29T00:53:02.207104+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "86c6df87d38dedc50a029b31b2f83ae8090d861eda8bf4a872cacaf31a3208fa",
+      "bytes_hashed": 158246,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

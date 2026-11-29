@@ -3,11 +3,110 @@
   "record_ids": [
     "UP4-045"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.869839+00:00",
+  "retrieved_at": "2026-11-29T00:43:03.853219+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "nct": "NCT06841939"
+    },
+    "registry_candidate": {
+      "identificationModule": {
+        "nctId": "NCT06841939",
+        "orgStudyIdInfo": {
+          "id": "AEFUTHA/REC/VOL.3/2020/015"
+        },
+        "organization": {
+          "fullName": "Federal Teaching Hospital Abakaliki",
+          "class": "OTHER_GOV"
+        },
+        "briefTitle": "Effectiveness of Castor Oil in Preventing Formal Induction of Labour in a Tertiary Institution",
+        "officialTitle": "Effectiveness of Castor Oil in Preventing Formal Induction of Labour Among Pregnant Women at a Tertiary Institution in Abakaliki: A Randomized Controlled Trial."
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2025-02",
+        "overallStatus": "COMPLETED",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2021-03-05",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2022-01-04",
+          "type": "ACTUAL"
+        },
+        "completionDateStruct": {
+          "date": "2022-01-04",
+          "type": "ACTUAL"
+        },
+        "studyFirstSubmitDate": "2025-02-14",
+        "studyFirstSubmitQcDate": "2025-02-18",
+        "studyFirstPostDateStruct": {
+          "date": "2025-02-24",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2025-02-18",
+        "lastUpdatePostDateStruct": {
+          "date": "2025-02-24",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "SPONSOR_INVESTIGATOR",
+          "investigatorFullName": "Assumpta Nnenna Nweke",
+          "investigatorTitle": "Principal Investigator",
+          "investigatorAffiliation": "Federal Teaching Hospital Abakaliki"
+        },
+        "leadSponsor": {
+          "name": "Assumpta Nnenna Nweke",
+          "class": "OTHER_GOV"
+        }
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "RANDOMIZED",
+          "interventionModel": "PARALLEL",
+          "interventionModelDescription": "open label clinical superiority randomized controlled trial",
+          "primaryPurpose": "PREVENTION",
+          "maskingInfo": {
+            "masking": "NONE"
+          }
+        },
+        "enrollmentInfo": {
+          "count": 100,
+          "type": "ACTUAL"
+        }
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "formal Induction of labour",
+            "description": "proportion of women who had formal induction of labour",
+            "timeFrame": "24 hours"
+          }
+        ]
+      },
+      "oversightModule": {
+        "oversightHasDmc": false,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false
+      }
+    }
+  },
+  "provenance": {
+    "registry_candidate": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06841939",
+      "retrieved_at": "2026-11-29T00:43:04.518698+00:00",
+      "sha256": "88662c7720da76d8e58bea4a9466c76f6cedf347949abf4282cfd82345588b3e"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

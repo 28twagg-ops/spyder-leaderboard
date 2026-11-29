@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-005"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.790430+00:00",
+  "retrieved_at": "2026-11-29T00:59:46.411175+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Evidence on: Birthing Positions - Evidence Based Birth®",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Evidence on: Birthing Positions - Evidence Based Birth®",
+        "article:published_time": "2018-03-14T07:00:26+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://evidencebasedbirth.com/evidence-birthing-positions/",
+      "retrieved_at": "2026-11-29T00:59:46.411231+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "c8bd1d3e20443dc3c7c67a8760fb4e6a4caee4ae1dbdc287a435d6f291fe119e",
+      "bytes_hashed": 388669,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

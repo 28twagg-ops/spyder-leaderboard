@@ -3,11 +3,31 @@
   "record_ids": [
     "PED-CORRECTED"
   ],
-  "retrieved_at": "2026-11-28T22:59:38.642081+00:00",
+  "retrieved_at": "2026-11-29T00:53:53.652430+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Your Preemie's Growth & Developmental Milestones - HealthyChildren.org",
+      "metadata": {
+        "og:title": "Your Preemie's Growth & Developmental Milestones",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/preemie/pages/Preemie-Milestones.aspx",
+      "retrieved_at": "2026-11-29T00:53:53.652496+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "352669c79dfb586c03e83e40063a74e49979040258ef8d0b8321b824acd9ec50",
+      "bytes_hashed": 106347,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

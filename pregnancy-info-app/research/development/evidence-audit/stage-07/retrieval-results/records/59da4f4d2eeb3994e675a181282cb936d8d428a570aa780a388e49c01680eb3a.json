@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-032"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.795140+00:00",
+  "retrieved_at": "2026-11-29T01:00:14.564134+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Early labour–The Midwives' Cauldron – Apple Podcasts",
+      "metadata": {
+        "og:title": "Early labour",
+        "og:type": "website"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://podcasts.apple.com/sg/podcast/early-labour/id1523178579?i=1000622892541",
+      "retrieved_at": "2026-11-29T01:00:14.564198+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "adae0f1d08f61564355e98defd8c5630fdb0de3df24c6bf5b3bb4f98ffb8b0eb",
+      "bytes_hashed": 141196,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

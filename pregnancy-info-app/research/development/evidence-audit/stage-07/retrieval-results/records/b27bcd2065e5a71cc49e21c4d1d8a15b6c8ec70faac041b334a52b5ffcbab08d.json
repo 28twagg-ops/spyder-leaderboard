@@ -3,11 +3,32 @@
   "record_ids": [
     "N315"
   ],
-  "retrieved_at": "2026-11-28T22:03:25.589935+00:00",
+  "retrieved_at": "2026-11-29T00:50:19.417790+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Caesarean section - Recovery - NHSNHS",
+      "metadata": {
+        "og:title": "Caesarean section - Recovery",
+        "og:type": "website",
+        "article:published_time": "19 Oct 2017, 4:04 p.m."
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.nhs.uk/tests-and-treatments/caesarean-section/recovery/",
+      "retrieved_at": "2026-11-29T00:50:19.417844+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "3056625a29684eecfdae766b1d41948bcb6c179386cb370c7754b4d5e27d9fdf",
+      "bytes_hashed": 29739,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

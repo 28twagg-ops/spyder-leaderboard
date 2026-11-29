@@ -3,11 +3,31 @@
   "record_ids": [
     "UP4-012"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.864238+00:00",
+  "retrieved_at": "2026-11-29T00:40:24.483059+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Dietary Intake, and Child Feeding Practices in the context of Climate Change among Indigenous and rural Communities in Uganda - White Rose eTheses Online",
+      "metadata": {
+        "dc.title": "Dietary Intake, and Child Feeding Practices in the context of Climate Change among Indigenous and rural Communities in Uganda",
+        "dc.identifier": "https://etheses.whiterose.ac.uk/id/eprint/32829/1/Thesis_GScarpa_final.pdf"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://etheses.whiterose.ac.uk/id/eprint/32829/",
+      "retrieved_at": "2026-11-29T00:40:24.483111+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "857fa515bd6b8be792db0376ba81753107c524f159061d6a1b4ca1d41a5cfae5",
+      "bytes_hashed": 58557,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

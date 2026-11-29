@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-022"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.793373+00:00",
+  "retrieved_at": "2026-11-29T01:00:07.258756+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Freebirth stories - with Professor Emerita Mavis Kirkham",
+      "metadata": {
+        "og:title": "Freebirth stories - with Professor Emerita Mavis Kirkham - The Midwives' Cauldron",
+        "og:type": "video.episode"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.buzzsprout.com/1178486/episodes/13976940-freebirth-stories-with-professor-emerita-mavis-kirkham",
+      "retrieved_at": "2026-11-29T01:00:07.258811+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "0f0c2f02ce0dcdcddc7ac14012a956c50c9dfd6e08558a399c29c811bf6a3dd7",
+      "bytes_hashed": 163810,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

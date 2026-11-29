@@ -3,11 +3,28 @@
   "record_ids": [
     "P7-14"
   ],
-  "retrieved_at": "2026-11-28T23:09:34.661274+00:00",
+  "retrieved_at": "2026-11-29T00:57:08.637839+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Relaxation techniques for pain management in labour | Cochrane",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.cochrane.org/evidence/CD009514_relaxation-techniques-pain-management-labour",
+      "retrieved_at": "2026-11-29T00:57:08.637925+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "a518f43d3c9af74ed402ac5fa89109c11ce75475f45be40b473727f962e9a6ea",
+      "bytes_hashed": 85387,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,31 @@
   "record_ids": [
     "UP4-006"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.863202+00:00",
+  "retrieved_at": "2026-11-29T00:40:15.678095+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Understanding Antenatal Interoception: Assessment, and Associations with Body Satisfaction and Wellbeing - White Rose eTheses Online",
+      "metadata": {
+        "dc.title": "Understanding Antenatal Interoception: Assessment, and Associations with Body Satisfaction and Wellbeing",
+        "dc.identifier": "   Crossland, Anna Elizabeth  (2026) Understanding Antenatal Interoception: Assessment, and Associations with Body Satisfaction and Wellbeing.  PhD thesis, University of York.   "
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://etheses.whiterose.ac.uk/id/eprint/39409/",
+      "retrieved_at": "2026-11-29T00:40:15.678140+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "57cd3e51946c2770bc50cb89c61e9149e7cadc86611b77b03c5050bfae27e9ab",
+      "bytes_hashed": 131427,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,10 +3,19 @@
   "record_ids": [
     "N305"
   ],
-  "retrieved_at": "2026-11-28T22:03:25.000279+00:00",
+  "retrieved_at": "2026-11-29T00:50:17.902929+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://bjsm.bmj.com/content/59/8/515/",
+      "retrieved_at": "2026-11-29T00:50:17.902981+00:00",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

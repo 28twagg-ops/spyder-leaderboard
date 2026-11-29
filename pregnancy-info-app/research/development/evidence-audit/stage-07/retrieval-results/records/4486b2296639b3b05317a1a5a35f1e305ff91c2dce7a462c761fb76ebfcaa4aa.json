@@ -3,11 +3,31 @@
   "record_ids": [
     "UP4-011"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.864073+00:00",
+  "retrieved_at": "2026-11-29T00:40:23.115368+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "The influence of macronutrient dietary patterns on pregnancy weight gain and birth outcomes - White Rose eTheses Online",
+      "metadata": {
+        "dc.title": "The influence of macronutrient dietary patterns on pregnancy weight gain and birth outcomes",
+        "dc.identifier": "https://etheses.whiterose.ac.uk/id/eprint/26229/1/Sharma_SS_FoodSci_PhD_2019.pdf"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://etheses.whiterose.ac.uk/id/eprint/26229/",
+      "retrieved_at": "2026-11-29T00:40:23.115423+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "e7604d6394589b39256d76e8a174f5f7b0cebcdd196d16d0a298a7349b7250a2",
+      "bytes_hashed": 39681,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

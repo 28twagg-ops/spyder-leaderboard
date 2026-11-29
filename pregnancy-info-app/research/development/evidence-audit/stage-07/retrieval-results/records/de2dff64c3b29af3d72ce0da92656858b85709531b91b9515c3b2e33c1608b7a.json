@@ -3,11 +3,31 @@
   "record_ids": [
     "VIS6-014"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.815622+00:00",
+  "retrieved_at": "2026-11-29T01:02:50.485137+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Ovary and ovum - Servier Medical Art",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Ovary and ovum - Servier Medical Art"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://smart.servier.com/smart_image/ovary-and-ovum/",
+      "retrieved_at": "2026-11-29T01:02:50.485196+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "da5f54a773706aa0f196c42d2fddd8b302e2beffeaaa1f604de7a5049faecfa3",
+      "bytes_hashed": 54743,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

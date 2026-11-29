@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-079"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.803025+00:00",
+  "retrieved_at": "2026-11-29T01:01:04.985716+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Forever Chemicals: Hidden Dangers in Everyday Beauty | School of Public Health | Brown University",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Forever Chemicals: Hidden Dangers in Everyday Beauty"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://sph.brown.edu/news/2025-02-11/hiph-forever-chemicals",
+      "retrieved_at": "2026-11-29T01:01:04.985774+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "72722a47c0b29f191442842d416ca0dc1a634785ea335574df30b0439a6400ad",
+      "bytes_hashed": 84015,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

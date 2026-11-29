@@ -3,11 +3,33 @@
   "record_ids": [
     "P6-G10"
   ],
-  "retrieved_at": "2026-11-28T23:09:34.657786+00:00",
+  "retrieved_at": "2026-11-29T00:55:57.395294+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Guide to Air Cleaners in the Home | US EPALockPrimary navigationOpen Sidenav MenuClose Sidenav Menuexpand or collapse the child menu",
+      "metadata": {
+        "dc.title": "Guide to Air Cleaners in the Home",
+        "og:type": "Basic page",
+        "og:title": "Guide to Air Cleaners in the Home | US EPA",
+        "article:published_time": "2022-02-25T16:07:38-05:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home",
+      "retrieved_at": "2026-11-29T00:55:57.395342+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "4698454f90ecb330e12b55586bfcaafa805119575cc774063eb3c4107cc93225",
+      "bytes_hashed": 83703,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,33 @@
   "record_ids": [
     "P6-G16"
   ],
-  "retrieved_at": "2026-11-28T23:09:34.658857+00:00",
+  "retrieved_at": "2026-11-29T00:56:01.480789+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "A Brief Guide to Mold, Moisture and Your Home | US EPALockPrimary navigationOpen Sidenav MenuClose Sidenav Menu",
+      "metadata": {
+        "dc.title": "A Brief Guide to Mold, Moisture and Your Home",
+        "og:type": "Basic page",
+        "og:title": "A Brief Guide to Mold, Moisture and Your Home | US EPA",
+        "article:published_time": "2014-08-13T10:42:08-04:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "retrieved_at": "2026-11-29T00:56:01.480879+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "36926b5f84d2ec7f0036b02e69a36bd3597e3266b108df92372e623b01e42295",
+      "bytes_hashed": 79307,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

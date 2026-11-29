@@ -3,10 +3,19 @@
   "record_ids": [
     "S203"
   ],
-  "retrieved_at": "2026-11-28T22:52:38.527080+00:00",
+  "retrieved_at": "2026-11-29T00:53:00.770312+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://irep.ntu.ac.uk/id/eprint/53662/1/2386876_Griggs.pdf",
+      "retrieved_at": "2026-11-29T00:53:00.770362+00:00",
+      "error": "HTTPError: HTTP Error 301: Moved Permanently"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

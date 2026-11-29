@@ -3,11 +3,121 @@
   "record_ids": [
     "UP4-061"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.872563+00:00",
+  "retrieved_at": "2026-11-29T00:43:14.653625+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "nct": "NCT07529067"
+    },
+    "registry_candidate": {
+      "identificationModule": {
+        "nctId": "NCT07529067",
+        "orgStudyIdInfo": {
+          "id": "E-10840098-202.3.02-1630"
+        },
+        "organization": {
+          "fullName": "Medipol University",
+          "class": "OTHER"
+        },
+        "briefTitle": "Effect of the Marmet Technique on Breastfeeding Problems and Breastfeeding Self-Efficacy in Postpartum Women",
+        "officialTitle": "The Effect of Breast Massage Using the Marmet Technique on Breastfeeding Problems and Breastfeeding Self-Efficacy",
+        "acronym": "MARMET-BSE"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2026-04",
+        "overallStatus": "COMPLETED",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2024-04-01",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2024-10-01",
+          "type": "ACTUAL"
+        },
+        "completionDateStruct": {
+          "date": "2024-10-01",
+          "type": "ACTUAL"
+        },
+        "studyFirstSubmitDate": "2026-04-07",
+        "studyFirstSubmitQcDate": "2026-04-07",
+        "studyFirstPostDateStruct": {
+          "date": "2026-04-14",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2026-04-07",
+        "lastUpdatePostDateStruct": {
+          "date": "2026-04-14",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "PRINCIPAL_INVESTIGATOR",
+          "investigatorFullName": "Ayşenur Turan",
+          "investigatorTitle": "PhD",
+          "investigatorAffiliation": "Adiyaman University"
+        },
+        "leadSponsor": {
+          "name": "Medipol University",
+          "class": "OTHER"
+        }
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "RANDOMIZED",
+          "interventionModel": "PARALLEL",
+          "interventionModelDescription": "Participants were randomly assigned to either an intervention group receiving the Marmet breast massage technique or a control group receiving routine breastfeeding care. Both groups were followed in parallel, and outcomes were assessed at 24 hours and on postpartum day 15.",
+          "primaryPurpose": "SUPPORTIVE_CARE",
+          "maskingInfo": {
+            "masking": "SINGLE",
+            "whoMasked": [
+              "OUTCOMES_ASSESSOR"
+            ]
+          }
+        },
+        "enrollmentInfo": {
+          "count": 104,
+          "type": "ACTUAL"
+        }
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Breastfeeding Self-Efficacy",
+            "description": "Assessed using the Breastfeeding Self-Efficacy Scale (short form).",
+            "timeFrame": "24 hours postpartum and 15 days postpartum"
+          }
+        ],
+        "secondaryOutcomes": [
+          {
+            "measure": "Breastfeeding Problems",
+            "description": "Assessed using the Breastfeeding Problems Assessment Scale, including mechanical, process-related, milk insufficiency, breast-related, and social concerns.",
+            "timeFrame": "24 hours postpartum and 15 days postpartum"
+          }
+        ]
+      },
+      "oversightModule": {
+        "oversightHasDmc": false,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false
+      }
+    }
+  },
+  "provenance": {
+    "registry_candidate": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07529067",
+      "retrieved_at": "2026-11-29T00:43:15.322442+00:00",
+      "sha256": "cad09657600f5eeefec16111a988c2ac3fb012891e75217be37390dc5084d13c"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

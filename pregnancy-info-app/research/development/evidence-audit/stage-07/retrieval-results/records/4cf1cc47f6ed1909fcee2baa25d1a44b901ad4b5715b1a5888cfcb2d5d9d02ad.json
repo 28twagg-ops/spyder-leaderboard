@@ -3,11 +3,71 @@
   "record_ids": [
     "P7-05"
   ],
-  "retrieved_at": "2026-11-28T23:09:34.660116+00:00",
+  "retrieved_at": "2026-11-29T00:56:23.785480+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC10759543"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "Is oral consumption of dates (Phoenix dactylifera L. fruit) in the peripartum period effective and safe integrative care to facilitate childbirth and improve perinatal outcomes: a comprehensive revised systematic review and dose-response meta-analysis - PMC Lock",
+      "metadata": {
+        "citation_title": "Is oral consumption of dates (Phoenix dactylifera L. fruit) in the peripartum period effective and safe integrative care to facilitate childbirth and improve perinatal outcomes: a comprehensive revised systematic review and dose-response meta-analysis",
+        "citation_publication_date": "2024 Jan 2",
+        "citation_doi": "10.1186/s12884-023-06196-y",
+        "citation_pmid": "38166785",
+        "og:title": "Is oral consumption of dates (Phoenix dactylifera L. fruit) in the peripartum period effective and safe integrative care to facilitate childbirth and improve perinatal outcomes: a comprehensive revised systematic review and dose-response meta-analysis",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC10759543",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "notes2",
+          "heading": "Funding",
+          "text_sha256": "c319c8d7fe2123571c758ec26e8de5ba4031312a202054f3e36eb43c842fe86d",
+          "characters": 310
+        },
+        {
+          "tag": "sec",
+          "id": "FPar3",
+          "heading": "Competing interests",
+          "text_sha256": "89d9f427e5bab67454fb69f7c60232a5168e6ba7689e1ab6703eaeddde51b9c8",
+          "characters": 172
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC10759543%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:56:35.360567+00:00",
+      "sha256": "175c92b9515a56567d6ffb2b72d1cedbfce826b15ee68fb54e9e8ac54b2acf82",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10759543/",
+      "retrieved_at": "2026-11-29T00:56:35.360660+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "5e3424a0c5d29924032f4402fc91ebafd30d2ac4aa7c102461b124feecc55a75",
+      "bytes_hashed": 376228,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10759543/fullTextXML",
+      "retrieved_at": "2026-11-29T00:57:01.865989+00:00",
+      "sha256": "91f4e89d12de0867b22048acc959e39f701fd9cdea8fba006cc4301c7c6ad889"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

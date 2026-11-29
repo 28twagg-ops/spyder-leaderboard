@@ -3,11 +3,31 @@
   "record_ids": [
     "S144"
   ],
-  "retrieved_at": "2026-11-28T22:38:51.245960+00:00",
+  "retrieved_at": "2026-11-29T00:52:33.042367+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Optimizing natural fertility: a committee opinion (2022) | American Society for Reproductive Medicine | ASRM",
+      "metadata": {
+        "og:title": "Optimizing natural fertility: a committee opinion (2022)",
+        "og:type": "Article"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.asrm.org/practice-guidance/practice-committee-documents/optimizing-natural-fertility-a-committee-opinion-2021/?_t_hit.id=ASRM_Models_Pages_ContentPage%2F_e8b0b6a7-6cba-4683-86db-d137a0e55dca_en&_t_hit.pos=39&_t_tags=siteid%3A01216f06-3dc9-4ac9-96da-555740dd020c%2Clanguage%3Aen",
+      "retrieved_at": "2026-11-29T00:52:33.042422+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "f82bf772fb57ad115f9635c37d0a7f6f5be087106a612b69e267f1aaa42078a6",
+      "bytes_hashed": 197285,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

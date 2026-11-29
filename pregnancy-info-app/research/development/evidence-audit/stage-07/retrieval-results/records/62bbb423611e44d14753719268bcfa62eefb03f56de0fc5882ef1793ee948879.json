@@ -3,10 +3,19 @@
   "record_ids": [
     "P6-16"
   ],
-  "retrieved_at": "2026-11-28T23:05:16.583233+00:00",
+  "retrieved_at": "2026-11-29T00:55:42.416484+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/1104903",
+      "retrieved_at": "2026-11-29T00:55:42.416537+00:00",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

@@ -3,11 +3,28 @@
   "record_ids": [
     "N311"
   ],
-  "retrieved_at": "2026-11-28T22:03:25.589710+00:00",
+  "retrieved_at": "2026-11-29T00:50:18.526093+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Retinoid gels and creams (‘topical retinoids’)",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.medicinesinpregnancy.org/leaflets-a-z/isotretinoin-gel/",
+      "retrieved_at": "2026-11-29T00:50:18.526151+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "dad0525dd6a5b6debff0ca98034d3087bb5eb4961a5bcb57dde73167e28c1837",
+      "bytes_hashed": 31161,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

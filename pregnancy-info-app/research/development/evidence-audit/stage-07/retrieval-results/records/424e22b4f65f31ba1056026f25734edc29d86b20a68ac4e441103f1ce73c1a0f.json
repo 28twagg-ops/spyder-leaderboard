@@ -3,11 +3,64 @@
   "record_ids": [
     "P1-03"
   ],
-  "retrieved_at": "2026-11-28T22:04:19.407125+00:00",
+  "retrieved_at": "2026-11-29T00:50:27.986947+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC8513520"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "Conduct and reporting of formula milk trials: systematic review - PMC Lock",
+      "metadata": {
+        "citation_title": "Conduct and reporting of formula milk trials: systematic review",
+        "citation_publication_date": "2021 Oct 13",
+        "citation_doi": "10.1136/bmj.n2202",
+        "citation_pmid": "34645600",
+        "og:title": "Conduct and reporting of formula milk trials: systematic review",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC8513520",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "sec16",
+          "heading": "Conflict of interest in recently published formula trials",
+          "text_sha256": "e06a488be742eaf7aa4190ebd99ab607fae8421ca5cc993bc93def6de0942065",
+          "characters": 2178
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC8513520%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:50:35.570249+00:00",
+      "sha256": "f075aa24a30c1c1adaeaf9f8141d4d06c3401a8b2f271f29d70bb61e6d279fee",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8513520/",
+      "retrieved_at": "2026-11-29T00:50:35.570328+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "ffcf8f0ec955db02251bf67359fdacb61a26c44e48fd9513bc811b3da26780db",
+      "bytes_hashed": 197508,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8513520/fullTextXML",
+      "retrieved_at": "2026-11-29T00:50:52.962388+00:00",
+      "sha256": "e95446009d4a58487057ea794eb46219c4e2d690ec1c0253fe261e8d7f9f502b"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

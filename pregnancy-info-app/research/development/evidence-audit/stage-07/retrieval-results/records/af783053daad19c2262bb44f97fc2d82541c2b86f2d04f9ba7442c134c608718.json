@@ -3,11 +3,31 @@
   "record_ids": [
     "H050"
   ],
-  "retrieved_at": "2026-11-28T22:00:30.457072+00:00",
+  "retrieved_at": "2026-11-29T00:49:28.874650+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "File:1115 Muscles of the Pelvic Floor.jpg - Wikimedia Commons",
+      "metadata": {
+        "og:title": "File:1115 Muscles of the Pelvic Floor.jpg - Wikimedia Commons",
+        "og:type": "website"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://commons.wikimedia.org/wiki/File:Pelvic_Floor_Muscles.jpg",
+      "retrieved_at": "2026-11-29T00:49:28.874697+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "a2da063ff7b7a6fca8512fbb4191049d726458f79c3f240ef5671e6761f63cf7",
+      "bytes_hashed": 96300,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

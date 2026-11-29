@@ -3,11 +3,64 @@
   "record_ids": [
     "H030"
   ],
-  "retrieved_at": "2026-11-28T20:33:40.094903+00:00",
+  "retrieved_at": "2026-11-29T00:36:02.976643+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC9751955"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "Preventive effect of probiotics supplementation on occurrence of gestational diabetes mellitus: A systematic review and meta-analysis of randomized controlled trials - PMC Lock",
+      "metadata": {
+        "citation_title": "Preventive effect of probiotics supplementation on occurrence of gestational diabetes mellitus: A systematic review and meta-analysis of randomized controlled trials",
+        "citation_publication_date": "2022 Dec 1",
+        "citation_doi": "10.3389/fmed.2022.1031915",
+        "citation_pmid": "36530883",
+        "og:title": "Preventive effect of probiotics supplementation on occurrence of gestational diabetes mellitus: A systematic review and meta-analysis of randomized controlled trials",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC9751955",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "conf1",
+          "heading": "Conflict of interest",
+          "text_sha256": "4c55501f8b06bfb6cc262d14716e2b68efe42d1a4cda285e7331f00870e8a8df",
+          "characters": 192
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC9751955%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:36:04.279634+00:00",
+      "sha256": "203522311cfb3f65401dce3e22b217684a60b9e4a4a5cc3f98a3ab2ce94f2d3e",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9751955/",
+      "retrieved_at": "2026-11-29T00:36:04.279724+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "1f91e8f1d4760a188de45dad20bb23afe49e771f88d3ee6bd381b0935975c516",
+      "bytes_hashed": 252081,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9751955/fullTextXML",
+      "retrieved_at": "2026-11-29T00:36:26.213750+00:00",
+      "sha256": "74dddea387f9e0eebf6a3be85bcfa55a86d71d01db16f34cb238f0d155474d7d"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

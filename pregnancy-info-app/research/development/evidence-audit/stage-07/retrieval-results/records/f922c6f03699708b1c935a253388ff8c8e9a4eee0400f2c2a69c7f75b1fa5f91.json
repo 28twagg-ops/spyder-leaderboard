@@ -3,11 +3,31 @@
   "record_ids": [
     "PED-ANAPHYLAXIS"
   ],
-  "retrieved_at": "2026-11-28T22:59:57.463518+00:00",
+  "retrieved_at": "2026-11-29T00:54:10.545934+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Anaphylaxis in Infants & Children: Responding to Severe Allergic Reactions - HealthyChildren.org",
+      "metadata": {
+        "og:title": "Anaphylaxis in Infants & Children: Responding to Severe Allergic Reactions",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/pages/anaphylaxis.aspx",
+      "retrieved_at": "2026-11-29T00:54:10.545996+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "4e8a6a3525586e0c041d6b39e82d3a959cde914dc972b5d5b798276bdbe96d51",
+      "bytes_hashed": 99667,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

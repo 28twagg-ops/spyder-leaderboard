@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-033"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.795301+00:00",
+  "retrieved_at": "2026-11-29T01:00:15.681685+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Reclaiming childbirth as a rit…–The Midwives' Cauldron – Apple Podcasts",
+      "metadata": {
+        "og:title": "Reclaiming childbirth as a rite of passage",
+        "og:type": "website"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://podcasts.apple.com/ie/podcast/reclaiming-childbirth-as-a-rite-of-passage/id1523178579?i=1000513216711",
+      "retrieved_at": "2026-11-29T01:00:15.681736+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "817109ef02d48210b37bd6a08343d0558ecdcf3ce1b3fb9f06f5da84e697d1ae",
+      "bytes_hashed": 144744,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,31 @@
   "record_ids": [
     "UP4-003"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.862689+00:00",
+  "retrieved_at": "2026-11-29T00:40:11.420669+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Children’s and Infants’ Sleep and Bed-Culture in England and Scotland, c.1650-c.1830 - White Rose eTheses Online",
+      "metadata": {
+        "dc.title": "Children’s and Infants’ Sleep and Bed-Culture in England and Scotland, c.1650-c.1830",
+        "dc.identifier": "https://etheses.whiterose.ac.uk/id/eprint/31842/1/Long_106001946_Thesis.pdf"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://etheses.whiterose.ac.uk/id/eprint/31842/",
+      "retrieved_at": "2026-11-29T00:40:11.420724+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "8c328007ecb7180dc871804e285ac8daa2f85d051061d453a856774787dbcb68",
+      "bytes_hashed": 35267,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

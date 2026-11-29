@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-093"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.805343+00:00",
+  "retrieved_at": "2026-11-29T01:01:26.352177+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Breastfeeding: The science of milk production | UNICEF Europe and Central Asia",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Breastfeeding: The science of milk production",
+        "article:published_time": "2025-08-01T16:54:50+0000"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.unicef.org/eca/stories/breastfeeding-science-milk-production",
+      "retrieved_at": "2026-11-29T01:01:26.352246+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "7ee58c6bbc36645dc9927c20fbb2978262146ec259a1b470fc337c0f33090996",
+      "bytes_hashed": 209348,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

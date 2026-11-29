@@ -3,10 +3,19 @@
   "record_ids": [
     "VIS6-055"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.818917+00:00",
+  "retrieved_at": "2026-11-29T01:03:14.942575+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://globalhealthmedia.org/portfolio-items/care-of-the-cord/?portfolioID=5623",
+      "retrieved_at": "2026-11-29T01:03:14.942623+00:00",
+      "error": "HTTPError: HTTP Error 301: Moved Permanently"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

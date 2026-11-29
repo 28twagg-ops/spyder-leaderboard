@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-B02-006"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.807779+00:00",
+  "retrieved_at": "2026-11-29T01:01:42.657541+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Radio UNAM | Podcast",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "Escucha el programa 30_Mas_Salud_Mas_que_alimento_la_ciencia_de_la_lactancia_J060826 de la serie \"Más Salud\" en el podcast de @RadioUNAM  "
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.radiopodcast.unam.mx/podcast/audio/48220",
+      "retrieved_at": "2026-11-29T01:01:42.657592+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "400a3883580989e6e9df4a32632843d971d1b6d6f1b983e3b24b74dc03f9a45e",
+      "bytes_hashed": 46866,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

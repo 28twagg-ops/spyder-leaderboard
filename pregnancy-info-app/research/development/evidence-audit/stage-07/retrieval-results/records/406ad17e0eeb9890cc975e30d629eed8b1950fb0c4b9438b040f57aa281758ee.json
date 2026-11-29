@@ -3,11 +3,31 @@
   "record_ids": [
     "M17"
   ],
-  "retrieved_at": "2026-11-28T22:03:08.852808+00:00",
+  "retrieved_at": "2026-11-29T00:49:58.232138+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Evidence Based Birth® Podcast - Evidence Based Birth®",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Evidence Based Birth® Podcast - Evidence Based Birth®"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://evidencebasedbirth.com/evidence-based-birth-podcast/",
+      "retrieved_at": "2026-11-29T00:49:58.232196+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "8ac43f6c20a08afdb4381fa01bf8e7830c27cb0f3142f2b2671cf4a1635990ef",
+      "bytes_hashed": 300277,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

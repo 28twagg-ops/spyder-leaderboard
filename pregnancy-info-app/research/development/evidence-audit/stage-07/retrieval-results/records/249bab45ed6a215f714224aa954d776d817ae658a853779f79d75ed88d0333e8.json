@@ -3,11 +3,31 @@
   "record_ids": [
     "UP4-027"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.866846+00:00",
+  "retrieved_at": "2026-11-29T00:42:21.988090+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "The impact of low-dose aspirin on haemoglobin levels during pregnancy.",
+      "metadata": {
+        "citation_title": "The impact of low-dose aspirin on haemoglobin levels during pregnancy.",
+        "citation_publication_date": "2026"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://researchspace.ukzn.ac.za/items/15776af1-1583-4a5e-aa25-70ada95e1d7f/full",
+      "retrieved_at": "2026-11-29T00:42:21.988152+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "23dd36c11cb69aa012cdfb339a6e9e7ad67a307595cba9c7dc3b2dde326e5103",
+      "bytes_hashed": 483784,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

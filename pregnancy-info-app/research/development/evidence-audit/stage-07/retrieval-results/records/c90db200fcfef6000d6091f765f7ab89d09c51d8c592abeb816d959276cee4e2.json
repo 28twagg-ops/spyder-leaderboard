@@ -3,11 +3,78 @@
   "record_ids": [
     "P3-17"
   ],
-  "retrieved_at": "2026-11-28T22:13:34.727192+00:00",
+  "retrieved_at": "2026-11-29T00:51:08.204740+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC11021861"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "The Impact of Exercising on Pelvic Symptom Severity, Pelvic Floor Muscle Strength, and Diastasis Recti Abdominis After Pregnancy: A Longitudinal Prospective Cohort Study - PMC Lock",
+      "metadata": {
+        "citation_title": "The Impact of Exercising on Pelvic Symptom Severity, Pelvic Floor Muscle Strength, and Diastasis Recti Abdominis After Pregnancy: A Longitudinal Prospective Cohort Study",
+        "citation_publication_date": "2023 Dec 18",
+        "citation_doi": "10.1093/ptj/pzad171",
+        "citation_pmid": "38109793",
+        "og:title": "The Impact of Exercising on Pelvic Symptom Severity, Pelvic Floor Muscle Strength, and Diastasis Recti Abdominis After Pregnancy: A Longitudinal Prospective Cohort Study",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC11021861",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "sec11",
+          "heading": "Role of the Funding Source",
+          "text_sha256": "3763dbd579e72f1e31ec93a501880a8050ad8b4fd260f9060086109ab4815c35",
+          "characters": 243
+        },
+        {
+          "tag": "sec",
+          "id": "sec21",
+          "heading": "Funding",
+          "text_sha256": "61ca6696da132f2122beeb4abce866fba6f049c75dfe5f6c7b8a3fd7b090914d",
+          "characters": 164
+        },
+        {
+          "tag": "sec",
+          "id": "sec23",
+          "heading": "Disclosures and Presentations",
+          "text_sha256": "1e0c207e302926a1c8895e486a42b35958921d0cca11df04dd5570da57742186",
+          "characters": 312
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC11021861%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:51:15.623256+00:00",
+      "sha256": "708bda6f984e0481a73c74deaa11575fe0b8f095eb99b5a8fb04028e9e5eadcf",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11021861/",
+      "retrieved_at": "2026-11-29T00:51:15.623344+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "db4ba050e8ce2098ab90286c6a1e396a53b7c33d9a7fb1074e6935c820ad19c2",
+      "bytes_hashed": 244842,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11021861/fullTextXML",
+      "retrieved_at": "2026-11-29T00:51:38.197189+00:00",
+      "sha256": "9e906c0de7b5e16e0431c8fd086f83e9aacf658dd8226ced96933ea2a537306b"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-077"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.802618+00:00",
+  "retrieved_at": "2026-11-29T01:01:02.470747+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Air Pollution, Depression, and Pregnancy - One Health Trust",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Air Pollution, Depression, and Pregnancy - One Health Trust"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://onehealthtrust.org/news-media/podcasts/air-pollution-depression-and-pregnancy/",
+      "retrieved_at": "2026-11-29T01:01:02.470804+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "27f96353e0fb47a969d67ebfe55b3d0fa0f90a9a5cf32073714829a7059795f8",
+      "bytes_hashed": 97412,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

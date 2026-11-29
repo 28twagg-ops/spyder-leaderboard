@@ -3,11 +3,34 @@
   "record_ids": [
     "UX07"
   ],
-  "retrieved_at": "2026-11-28T22:56:45.666498+00:00",
+  "retrieved_at": "2026-11-29T00:53:09.649327+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "How video production affects student engagement: An empirical study of MOOC videos - Korea Advanced Institute of Science and Technology",
+      "metadata": {
+        "og:title": "How video production affects student engagement: An empirical study of MOOC videos",
+        "og:type": "article",
+        "citation_title": "How video production affects student engagement: An empirical study of MOOC videos",
+        "citation_publication_date": "2014",
+        "citation_doi": "10.1145/2556325.2566239"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://pure.kaist.ac.kr/en/publications/how-video-production-affects-student-engagement-an-empirical-stud/",
+      "retrieved_at": "2026-11-29T00:53:09.649374+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "2a0f2d796209932096ac439cc51afc22a82344c3b969b265e74b4e1ce2f39f61",
+      "bytes_hashed": 52565,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

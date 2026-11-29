@@ -3,11 +3,114 @@
   "record_ids": [
     "UP4-071"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.873998+00:00",
-  "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "retrieved_at": "2026-11-29T00:43:33.578347+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "url_identifiers": {
+      "doi": "10.64898/2026.11.22.26368693",
+      "versioned_url": "https://www.medrxiv.org/content/10.64898/2026.11.22.26368693v1"
+    },
+    "europe_pmc": {
+      "pmid": null,
+      "pmcid": null,
+      "doi": "10.64898/2026.11.22.26368693",
+      "title": "Pregnancies complicated by high maternal BMI and placental inflammation have lower placental efficiency and infant Apgar scores at preterm",
+      "authorString": "Scott H, Bloise E, Connor KL.",
+      "pubYear": "2026",
+      "isOpenAccess": "N",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Molly Towell Perinatal Research Foundation",
+            "orderIn": 0
+          },
+          {
+            "agency": "Faculty of Science, Carleton University",
+            "orderIn": 0
+          }
+        ]
+      },
+      "authorIdList": null,
+      "commentCorrectionList": null
+    },
+    "crossref": {
+      "DOI": "10.64898/2026.11.22.26368693",
+      "title": [
+        "Pregnancies complicated by high maternal BMI and placental inflammation have lower placental efficiency and infant Apgar scores at preterm"
+      ],
+      "type": "posted-content",
+      "funder": [
+        {
+          "name": "Molly Towell Perinatal Research Foundation",
+          "id": [
+            {
+              "id": "https://ror.org/035gh0k19",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "name": "Faculty of Science, Carleton University",
+          "id": [
+            {
+              "id": "https://ror.org/02qtvee93",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                24
+              ]
+            ],
+            "date-time": "2026-11-24T00:00:00Z",
+            "timestamp": 1795478400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.medrxiv.org/about/FAQ#license"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            24
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2026.11.22.26368693%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:43:44.687289+00:00",
+      "sha256": "c6e9e0ad82263d1fa8c23cbbb8960ff4002b4400a5f19af067db7f6f40863ac8"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.64898%2F2026.11.22.26368693",
+      "retrieved_at": "2026-11-29T00:43:45.420611+00:00",
+      "sha256": "274c84f10fdab452a5c382ed3f9dfc47bfb0991a08eddae1b345127eb6d5a704"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

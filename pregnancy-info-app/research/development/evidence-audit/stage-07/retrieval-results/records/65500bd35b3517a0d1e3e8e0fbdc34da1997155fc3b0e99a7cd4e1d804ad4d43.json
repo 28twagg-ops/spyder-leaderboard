@@ -3,11 +3,28 @@
   "record_ids": [
     "S178"
   ],
-  "retrieved_at": "2026-11-28T22:47:26.070578+00:00",
+  "retrieved_at": "2026-11-29T00:52:42.818220+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Recommendation: Iron Deficiency and Iron Deficiency Anemia During Pregnancy: Screening and Supplementation | United States Preventive Services Taskforce",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/iron-deficiency-anemia-in-pregnant-women-screening-and-supplementation",
+      "retrieved_at": "2026-11-29T00:52:42.818276+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "cfe48eece12130ae5a84bb379a583e40b13e66dec06cfe8a481894116e036186",
+      "bytes_hashed": 142208,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

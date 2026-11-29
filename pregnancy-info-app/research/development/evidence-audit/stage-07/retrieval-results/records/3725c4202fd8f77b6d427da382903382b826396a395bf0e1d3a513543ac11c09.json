@@ -3,11 +3,64 @@
   "record_ids": [
     "TH2-007"
   ],
-  "retrieved_at": "2026-11-28T21:34:35.992153+00:00",
+  "retrieved_at": "2026-11-29T00:37:06.277760+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC9690511"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "Use of Medicinal Plants during Pregnancy, Childbirth and Postpartum in Southern Morocco - PMC Lock",
+      "metadata": {
+        "citation_title": "Use of Medicinal Plants during Pregnancy, Childbirth and Postpartum in Southern Morocco",
+        "citation_publication_date": "2022 Nov 21",
+        "citation_doi": "10.3390/healthcare10112327",
+        "citation_pmid": "36421651",
+        "og:title": "Use of Medicinal Plants during Pregnancy, Childbirth and Postpartum in Southern Morocco",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC9690511",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "386f722201a7a0af2913958232ed192d0cea76e38ee25aadd8112d2db2d17240",
+          "characters": 33
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC9690511%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:37:10.986624+00:00",
+      "sha256": "aa2b24279d66b7eafc7437a794a525733decfd7fb6d395d228739af4b886db1c",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9690511/",
+      "retrieved_at": "2026-11-29T00:37:10.986710+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "f7e4482b9d10afc7002b80d2c50d38fbd150a2d8aabc9b55af4605b04df12e9c",
+      "bytes_hashed": 375184,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9690511/fullTextXML",
+      "retrieved_at": "2026-11-29T00:37:19.316554+00:00",
+      "sha256": "6869cc94687e12d88b7f5753977ef5121ff717e9a4471ab25b1b2e9743877209"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-B02-009"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.808256+00:00",
+  "retrieved_at": "2026-11-29T01:01:46.404240+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Neuromaternal: La maternidad nos cambia, empezando por el cerebro, con la Dra. Susana Carmona @neuromaternal",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "Neuromaternal: La maternidad nos cambia, empezando por el cerebro, con la Dra. Susana Carmona @neuromaternal"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.spreaker.com/episode/neuromaternal-la-maternidad-nos-cambia-empezando-por-el-cerebro-con-la-dra-susana-carmona-neuromaternal--60025490",
+      "retrieved_at": "2026-11-29T01:01:46.404296+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "1ca32bc3216f5f34a99af30774218a68e4a30f90818815b30fddf2ebdd51d3e6",
+      "bytes_hashed": 385902,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

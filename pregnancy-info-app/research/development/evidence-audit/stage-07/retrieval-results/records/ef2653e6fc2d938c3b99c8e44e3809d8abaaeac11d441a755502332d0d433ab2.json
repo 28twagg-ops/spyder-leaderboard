@@ -3,11 +3,27 @@
   "record_ids": [
     "S209"
   ],
-  "retrieved_at": "2026-11-28T22:53:30.445500+00:00",
+  "retrieved_at": "2026-11-29T00:53:03.627274+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "content_type": "application/pdf",
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.nice.org.uk/guidance/cg168/resources/varicose-veins-diagnosis-and-management-pdf-35109698485957",
+      "retrieved_at": "2026-11-29T00:53:03.627321+00:00",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "prefix_sha256": "f0e43252f3d2bfb0096f2ccd3f5acddcaec6d22d1247072bc506f290a8b846ce",
+      "bytes_hashed": 115699,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

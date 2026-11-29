@@ -3,11 +3,30 @@
   "record_ids": [
     "COMP05"
   ],
-  "retrieved_at": "2026-11-28T21:49:10.058763+00:00",
+  "retrieved_at": "2026-11-29T00:44:27.630178+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "‎Expecting and Empowered App - App Store",
+      "metadata": {
+        "og:title": "Expecting and Empowered App - App Store"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://apps.apple.com/us/app/expecting-and-empowered/id1594936110",
+      "retrieved_at": "2026-11-29T00:44:27.630236+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "017f8bb4df2e5c3af4f5e8c97365a25378401a2efc8b27fa7238883695547dfd",
+      "bytes_hashed": 631987,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

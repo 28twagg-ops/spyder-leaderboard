@@ -3,11 +3,116 @@
   "record_ids": [
     "UP4-054"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.871398+00:00",
+  "retrieved_at": "2026-11-29T00:43:09.930798+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "nct": "NCT06520735"
+    },
+    "registry_candidate": {
+      "identificationModule": {
+        "nctId": "NCT06520735",
+        "orgStudyIdInfo": {
+          "id": "P.T.REC/012/003610"
+        },
+        "organization": {
+          "fullName": "Cairo University",
+          "class": "OTHER"
+        },
+        "briefTitle": "Effect of Transcutaneous Electrical Nerve Stimulation Versus Capsicum Plaster on Emesis Gravidarum",
+        "officialTitle": "Effect of Transcutaneous Electrical Nerve Stimulation Versus Capsicum Plaster on Emesis Gravidarum"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2024-08",
+        "overallStatus": "COMPLETED",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2024-07-05",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2025-03-10",
+          "type": "ACTUAL"
+        },
+        "completionDateStruct": {
+          "date": "2025-03-30",
+          "type": "ACTUAL"
+        },
+        "studyFirstSubmitDate": "2024-07-20",
+        "studyFirstSubmitQcDate": "2024-07-20",
+        "studyFirstPostDateStruct": {
+          "date": "2024-07-25",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2025-06-17",
+        "lastUpdatePostDateStruct": {
+          "date": "2025-06-19",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "PRINCIPAL_INVESTIGATOR",
+          "investigatorFullName": "Peter Bahgat Milad",
+          "investigatorTitle": "Principal investigator",
+          "investigatorAffiliation": "Cairo University"
+        },
+        "leadSponsor": {
+          "name": "Cairo University",
+          "class": "OTHER"
+        }
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "RANDOMIZED",
+          "interventionModel": "PARALLEL",
+          "primaryPurpose": "TREATMENT",
+          "maskingInfo": {
+            "masking": "SINGLE",
+            "whoMasked": [
+              "OUTCOMES_ASSESSOR"
+            ]
+          }
+        },
+        "enrollmentInfo": {
+          "count": 50,
+          "type": "ACTUAL"
+        }
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Rhodes index for nausea and vomiting and retching",
+            "description": "It will be used to assess the severity of nausea (N), vomiting (V) and retching (R) for both groups before and after treatment.\n\nIt is an instrument consisting of eight 5-point self report items measuring the individual's perception of duration of nausea, frequency of nausea, distress from nausea, frequency of vomiting, amount of vomiting, distress from vomiting, frequency of retching, and distress from retching.\n\nIts score ranges from 0 to 32. A score of 0 indicated no nausea, vomiting, or retching (NVR), 1-8 indicated mild NVR, 9-16 indicated moderate NVR, 17-24 indicated severe NVR, and 24-32 indicated the worst levels of NVR.",
+            "timeFrame": "within Five days"
+          },
+          {
+            "measure": "Modified pregnancy unique quantification of emesis and nausea (MPUQE)",
+            "description": "Nausea and vomiting of pregnancy (NVP) were measured and classified into three groups of different severity by using the 24-h Modified Pregnancy Unique Quantification of Emesis Scale (PUQE). MPUQE consists of three items that are used to assess the severity of NVP; the number of hours of nausea, the number of episodes of retching, and the number of episodes of vomiting within the last 24 hours. Each item has five options which are scored from 1 to 5 points. The MPUQE score is calculated by adding the values from each item which adds up to a total score that ranges from 3 to 15 points. The obtained total MPUQE-score was used to classify the severity of NVP into mild ≤6 points; moderate 7-12 points; severe ≥13 points.",
+            "timeFrame": "within five days"
+          }
+        ]
+      },
+      "oversightModule": {
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false
+      }
+    }
+  },
+  "provenance": {
+    "registry_candidate": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06520735",
+      "retrieved_at": "2026-11-29T00:43:10.596664+00:00",
+      "sha256": "8430535c696eaa255e11643fdfc4a4ef9c86c87b620b866f389aea5bde63741b"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

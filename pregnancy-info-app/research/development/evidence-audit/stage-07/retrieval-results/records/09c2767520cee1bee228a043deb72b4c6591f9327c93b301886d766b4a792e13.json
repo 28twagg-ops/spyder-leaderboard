@@ -3,11 +3,109 @@
   "record_ids": [
     "UP4-046"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.869995+00:00",
+  "retrieved_at": "2026-11-29T00:43:04.519312+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "nct": "NCT07710911"
+    },
+    "registry_candidate": {
+      "identificationModule": {
+        "nctId": "NCT07710911",
+        "orgStudyIdInfo": {
+          "id": "UOL-PT-2026-01"
+        },
+        "organization": {
+          "fullName": "University of Lahore",
+          "class": "OTHER"
+        },
+        "briefTitle": "Comparative Analysis of Hypopressive Versus Core Stability Exercises in Postpartum Women",
+        "officialTitle": "A Randomized Controlled Trial on the Comparative Analysis of Hypopressive Versus Core Stability Exercises in Postpartum Women"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2026-07",
+        "overallStatus": "COMPLETED",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2025-06-05",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2026-02-05",
+          "type": "ACTUAL"
+        },
+        "completionDateStruct": {
+          "date": "2026-03-05",
+          "type": "ACTUAL"
+        },
+        "studyFirstSubmitDate": "2026-07-14",
+        "studyFirstSubmitQcDate": "2026-07-14",
+        "studyFirstPostDateStruct": {
+          "date": "2026-07-17",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2026-07-14",
+        "lastUpdatePostDateStruct": {
+          "date": "2026-07-17",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "SPONSOR"
+        },
+        "leadSponsor": {
+          "name": "University of Lahore",
+          "class": "OTHER"
+        }
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "RANDOMIZED",
+          "interventionModel": "PARALLEL",
+          "primaryPurpose": "TREATMENT",
+          "maskingInfo": {
+            "masking": "SINGLE",
+            "whoMasked": [
+              "OUTCOMES_ASSESSOR"
+            ]
+          }
+        },
+        "enrollmentInfo": {
+          "count": 36,
+          "type": "ACTUAL"
+        }
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Inter-recti Distance (IRD)",
+            "description": "Measured in centimeters (cm) using rehabilitative ultrasound imaging (RUSI) to assess the separation between the rectus abdominis muscles. A decrease in IRD indicates improvement in abdominal recovery.",
+            "timeFrame": "Baseline and 4 weeks"
+          }
+        ]
+      },
+      "oversightModule": {
+        "oversightHasDmc": false,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false
+      }
+    }
+  },
+  "provenance": {
+    "registry_candidate": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07710911",
+      "retrieved_at": "2026-11-29T00:43:05.185527+00:00",
+      "sha256": "85af09e4bbdadaadbfca74fd10517aad31669dbcf7af348847266b212077fa48"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

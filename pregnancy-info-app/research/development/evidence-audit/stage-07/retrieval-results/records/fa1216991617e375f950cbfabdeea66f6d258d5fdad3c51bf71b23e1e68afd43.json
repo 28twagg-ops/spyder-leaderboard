@@ -4,11 +4,31 @@
     "N319",
     "P7-63"
   ],
-  "retrieved_at": "2026-11-28T22:03:25.590490+00:00",
+  "retrieved_at": "2026-11-29T00:50:22.045535+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Herbal Products - MotherToBaby",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Herbal Products"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://mothertobaby.org/fact-sheets/herbal-products-pregnancy/",
+      "retrieved_at": "2026-11-29T00:50:22.045589+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "136ded3496fd6caa38ec14bb0ba0211cb40fecf7255b2445e704b35436adb0a4",
+      "bytes_hashed": 109353,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

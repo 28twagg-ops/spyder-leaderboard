@@ -3,11 +3,30 @@
   "record_ids": [
     "P7-08"
   ],
-  "retrieved_at": "2026-11-28T23:09:34.660467+00:00",
+  "retrieved_at": "2026-11-29T00:57:03.023018+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Recommendations | Inducing labour | Guidance | NICE",
+      "metadata": {
+        "dc.title": "Recommendations | Inducing labour | Guidance | NICE"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.nice.org.uk/guidance/ng207/chapter/recommendations",
+      "retrieved_at": "2026-11-29T00:57:03.023074+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "465d17130d74c53358db269c57a800170a22f4054fb1f3a19a90a00b3bac58ca",
+      "bytes_hashed": 100094,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

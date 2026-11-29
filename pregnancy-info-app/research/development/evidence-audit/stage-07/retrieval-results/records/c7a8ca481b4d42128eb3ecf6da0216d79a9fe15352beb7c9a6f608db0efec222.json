@@ -3,11 +3,30 @@
   "record_ids": [
     "MED3-070"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.801464+00:00",
+  "retrieved_at": "2026-11-29T01:00:50.452584+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Childhood Nutrition and Immunity | University of Oxford Podcasts",
+      "metadata": {
+        "og:title": "Childhood Nutrition and Immunity"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.podcasts.ox.ac.uk/childhood-nutrition-and-immunity-0",
+      "retrieved_at": "2026-11-29T01:00:50.452634+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "028691a2542b16b806a0656978e1fe997d47fda8f83eba16af4c06cd6a418b85",
+      "bytes_hashed": 31618,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

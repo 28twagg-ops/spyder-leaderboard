@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-094"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.805524+00:00",
+  "retrieved_at": "2026-11-29T01:01:29.285663+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "When do babies begin to learn? | UNICEF Parenting",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "When do babies begin to learn?"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.unicef.org/parenting/child-development/when-do-babies-begin-to-learn",
+      "retrieved_at": "2026-11-29T01:01:29.285719+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "859bc7055a42d6e3055eab9bf5e245f172d45fc7f4ae40b9fbb8178d3f2779a1",
+      "bytes_hashed": 192158,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,30 @@
   "record_ids": [
     "DR028"
   ],
-  "retrieved_at": "2026-11-28T21:55:01.926492+00:00",
+  "retrieved_at": "2026-11-29T00:45:45.632677+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Planning to Get Pregnant? Plan to See Your Ob-Gyn | ACOG",
+      "metadata": {
+        "og:title": "Planning to Get Pregnant? Plan to See Your Ob-Gyn"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.acog.org/womens-health/experts-and-stories/the-latest/planning-to-get-pregnant-plan-to-see-your-obgyn",
+      "retrieved_at": "2026-11-29T00:45:45.632737+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "ee3bf158ae198981c236cc3ee952e6d9dc43ed93fe25e9f4e4be906e3a77f95d",
+      "bytes_hashed": 139512,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

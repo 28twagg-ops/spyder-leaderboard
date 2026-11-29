@@ -3,11 +3,30 @@
   "record_ids": [
     "H013"
   ],
-  "retrieved_at": "2026-11-28T21:56:53.288455+00:00",
+  "retrieved_at": "2026-11-29T00:47:31.604776+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Understanding Eating Behaviors During Twin Pregnancies | NICHD - Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+      "metadata": {
+        "og:title": "Understanding Eating Behaviors During Twin Pregnancies"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.nichd.nih.gov/about/org/dir/dir_showcase/diphr-understanding-eating-behaviors-during-twin-pregnancies",
+      "retrieved_at": "2026-11-29T00:47:31.604824+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "0a41fe30d59a9db20c12e60de69cc284b5730507e86fcda0ed21604428f70a66",
+      "bytes_hashed": 229350,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

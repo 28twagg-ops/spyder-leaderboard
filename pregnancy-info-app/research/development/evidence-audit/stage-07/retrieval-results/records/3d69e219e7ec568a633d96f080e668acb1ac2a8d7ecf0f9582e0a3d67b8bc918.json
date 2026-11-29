@@ -3,11 +3,32 @@
   "record_ids": [
     "S188"
   ],
-  "retrieved_at": "2026-11-28T22:50:56.449545+00:00",
+  "retrieved_at": "2026-11-29T00:52:49.069956+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Exercise in pregnancy - NHSNHS",
+      "metadata": {
+        "og:title": "Exercise in pregnancy",
+        "og:type": "website",
+        "article:published_time": "2 Dec 2020, 2 p.m."
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/exercise/",
+      "retrieved_at": "2026-11-29T00:52:49.070016+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "05199d1922f8ab6245a5ef1625cce35c763ecb2f520698a5f1e91741d8344813",
+      "bytes_hashed": 36434,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,31 @@
   "record_ids": [
     "VIS6-011"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.815107+00:00",
+  "retrieved_at": "2026-11-29T01:02:45.120714+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Male genital apparatus - Servier Medical Art",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Male genital apparatus - Servier Medical Art"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://smart.servier.com/smart_image/penis/",
+      "retrieved_at": "2026-11-29T01:02:45.120775+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "8f3c2b0feadde856fbff946b5c0bb2020fbae81cf4b875a8b7710406de196402",
+      "bytes_hashed": 54918,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-047"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.797613+00:00",
+  "retrieved_at": "2026-11-29T01:00:31.432602+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Baby sleep patterns: An evidence-based guide",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Baby sleep patterns: An evidence-based guide",
+        "article:published_time": "2023-10-01T01:00:00+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://parentingscience.com/baby-sleep-patterns/",
+      "retrieved_at": "2026-11-29T01:00:31.432660+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "7950f05239a41b9f11f6d928b7aac2caf9a7030091de78bebd8ba2e14744f550",
+      "bytes_hashed": 369646,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

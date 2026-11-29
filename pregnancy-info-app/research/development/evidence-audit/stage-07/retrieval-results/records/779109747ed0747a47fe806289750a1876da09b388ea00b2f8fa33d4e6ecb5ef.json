@@ -3,11 +3,116 @@
   "record_ids": [
     "UP4-050"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.870747+00:00",
+  "retrieved_at": "2026-11-29T00:43:07.225564+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "nct": "NCT05252455"
+    },
+    "registry_candidate": {
+      "identificationModule": {
+        "nctId": "NCT05252455",
+        "orgStudyIdInfo": {
+          "id": "Prof. Qiu Jin"
+        },
+        "organization": {
+          "fullName": "Shanghai Tong Ren Hospital",
+          "class": "OTHER"
+        },
+        "briefTitle": "A RCT to Evaluate the Effects of Pelvic and Abdominal Mechanical Exercises During Pregnancy on Reducing the Rate of CS and Preventing PFD",
+        "officialTitle": "A Randomized Controlled Trial to Evaluate the Effects of Pelvic and Abdominal Mechanical Exercises During Pregnancy on Reducing the Rate of Cesarean Section and Preventing Pelvic Floor Dysfunction Diseases"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2022-02",
+        "overallStatus": "UNKNOWN",
+        "lastKnownStatus": "NOT_YET_RECRUITING",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2022-03",
+          "type": "ESTIMATED"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2024-03",
+          "type": "ESTIMATED"
+        },
+        "completionDateStruct": {
+          "date": "2024-03",
+          "type": "ESTIMATED"
+        },
+        "studyFirstSubmitDate": "2021-12-25",
+        "studyFirstSubmitQcDate": "2022-02-12",
+        "studyFirstPostDateStruct": {
+          "date": "2022-02-23",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2022-02-12",
+        "lastUpdatePostDateStruct": {
+          "date": "2022-02-23",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "SPONSOR_INVESTIGATOR",
+          "investigatorFullName": "Qiu Jin",
+          "investigatorTitle": "Executive director of Obstetrics and Gynecology",
+          "investigatorAffiliation": "Shanghai Tong Ren Hospital"
+        },
+        "leadSponsor": {
+          "name": "Qiu Jin",
+          "class": "OTHER"
+        }
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "RANDOMIZED",
+          "interventionModel": "PARALLEL",
+          "primaryPurpose": "PREVENTION",
+          "maskingInfo": {
+            "masking": "NONE"
+          }
+        },
+        "enrollmentInfo": {
+          "count": 200,
+          "type": "ESTIMATED"
+        }
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Mode of delivery",
+            "description": "Cesarean section rate for pregnant women who give birth at 37 weeks of gestation and later (full-term)",
+            "timeFrame": "2 years"
+          }
+        ],
+        "secondaryOutcomes": [
+          {
+            "measure": "Pelvic floor dysfunction",
+            "description": "Pelvic floor impact questionnaire-short form 7 (PFIQ-7). This questionnaire score scale is 0-100, higher scores mean a worse outcome.1-32 means minor distress,33-66 means moderate distress,67-100 means severe distress.",
+            "timeFrame": "2 years"
+          }
+        ]
+      },
+      "oversightModule": {
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false
+      }
+    }
+  },
+  "provenance": {
+    "registry_candidate": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT05252455",
+      "retrieved_at": "2026-11-29T00:43:07.901112+00:00",
+      "sha256": "639a68750f6fb471718ec4792de664c6c7282ecf600fe870bf9da1f66d3b19c0"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-B02-028"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.811459+00:00",
+  "retrieved_at": "2026-11-29T01:02:11.990828+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Est-ce vraiment mieux d'allaiter mon bébé ? | Europe 1",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Est-ce vraiment mieux d'allaiter mon bébé ?"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.europe1.fr/emissions/sage-meuf-le-podcast-maternite-qui-vous-accompagne-pendant-votre-grossesse-et-apres-laccouchement/est-ce-vraiment-mieux-dallaiter-mon-bebe-69379",
+      "retrieved_at": "2026-11-29T01:02:11.990926+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "41ae2b61ba84c2aa053cd96c2ea6ddea13713ef60a945143556cd7b7c699829b",
+      "bytes_hashed": 91279,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

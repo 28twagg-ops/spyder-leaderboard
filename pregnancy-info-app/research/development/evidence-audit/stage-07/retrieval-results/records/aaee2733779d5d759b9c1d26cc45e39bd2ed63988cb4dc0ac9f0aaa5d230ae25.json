@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-B02-002"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.807116+00:00",
+  "retrieved_at": "2026-11-29T01:01:38.682882+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Radio UNAM | Podcast",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "Escucha el programa 43_Hipocrates_Medicina_Materno_Fetal_M221122 de la serie \"Hipócrates 2.0\" en el podcast de @RadioUNAM  "
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.radiopodcast.unam.mx/podcast/audio/30811",
+      "retrieved_at": "2026-11-29T01:01:38.682943+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "d4e2298828a1182948e85e186f401386e775c04e712a7db3bb4a59cc42ba0dcd",
+      "bytes_hashed": 45987,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

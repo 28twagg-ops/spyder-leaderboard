@@ -3,11 +3,32 @@
   "record_ids": [
     "UP4-041"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.869181+00:00",
+  "retrieved_at": "2026-11-29T00:42:56.849106+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "\"There’s a problem with BMI”: An exploration of midwives’ perspectives on the provision of maternity care to women with an increased BMI during pregnancy and childbirth in NZ",
+      "metadata": {
+        "citation_title": "\"There’s a problem with BMI”: An exploration of midwives’ perspectives on the provision of maternity care to women with an increased BMI during pregnancy and childbirth in NZ",
+        "citation_publication_date": "2021",
+        "citation_doi": "https://doi.org/10.34074/thes.5483"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.researchbank.ac.nz/items/33d1a38b-c3c7-4075-aac8-6c703c5c69be",
+      "retrieved_at": "2026-11-29T00:42:56.849168+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "5c6003ca7546a53f3e1f2da447d28d879857958e1f4269459683d73d61b902d6",
+      "bytes_hashed": 585553,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

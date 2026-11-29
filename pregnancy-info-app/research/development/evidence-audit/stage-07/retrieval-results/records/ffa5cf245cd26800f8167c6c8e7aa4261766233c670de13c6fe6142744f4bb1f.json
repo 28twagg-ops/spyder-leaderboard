@@ -3,10 +3,19 @@
   "record_ids": [
     "TH2-015"
   ],
-  "retrieved_at": "2026-11-28T21:35:21.534704+00:00",
+  "retrieved_at": "2026-11-29T00:38:43.792154+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://academic.oup.com/chicago-scholarship-online/book/17974",
+      "retrieved_at": "2026-11-29T00:38:43.792211+00:00",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

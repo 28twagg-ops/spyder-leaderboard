@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-010"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.791344+00:00",
+  "retrieved_at": "2026-11-29T00:59:54.672913+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "EBB 359 - Mini Q & A on Early Induction for Gestational Hypertension, Acupuncture/Acupressure for Labor, and Time Intervals between Pregnancies - Evidence Based Birth®",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "EBB 359 - Mini Q & A on Early Induction for Gestational Hypertension, Acupuncture/Acupressure for Labor, and Time Intervals between Pregnancies - Evidence Based Birth®",
+        "article:published_time": "2025-05-20T19:08:51+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://evidencebasedbirth.com/ebb-359-mini-q-and-a-on-early-induction-for-gestational-hypertension-acupuncture-acupressure-for-labor-and-time-intervals-between-pregnancies/",
+      "retrieved_at": "2026-11-29T00:59:54.672965+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "c01c557f23fff4140b9dd264a5456233e24aaefb5f57a67969a0b1ceb6a2d901",
+      "bytes_hashed": 446083,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

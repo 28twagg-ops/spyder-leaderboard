@@ -3,10 +3,19 @@
   "record_ids": [
     "R004"
   ],
-  "retrieved_at": "2026-11-28T22:58:07.409547+00:00",
+  "retrieved_at": "2026-11-29T00:53:16.324299+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://diabetesjournals.org/care/article/42/6/1009/36025/Efficacy-of-Fish-Oil-and-or-Probiotic-Intervention",
+      "retrieved_at": "2026-11-29T00:53:16.324356+00:00",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

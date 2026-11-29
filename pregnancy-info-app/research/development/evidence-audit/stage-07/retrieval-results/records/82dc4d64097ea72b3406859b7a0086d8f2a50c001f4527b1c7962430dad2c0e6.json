@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-042"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.796783+00:00",
+  "retrieved_at": "2026-11-29T01:00:25.430476+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Early Gestational Diabetes Screening: The Research on Monitoring Blood Sugar Earlier in Pregnancy - Lily Nichols RDN",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Early Gestational Diabetes Screening: The Research on Monitoring Blood Sugar Earlier in Pregnancy - Lily Nichols RDN",
+        "article:published_time": "2025-06-17T06:00:06+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://lilynicholsrdn.com/early-gestational-diabetes-screening/",
+      "retrieved_at": "2026-11-29T01:00:25.430526+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "688f341e699c46ec3dee0411f2fc04e9e99601e0ba7a056bf752d115dff38cab",
+      "bytes_hashed": 621641,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

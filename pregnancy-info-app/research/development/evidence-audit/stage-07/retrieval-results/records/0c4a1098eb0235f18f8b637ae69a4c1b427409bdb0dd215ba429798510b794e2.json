@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-011"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.791534+00:00",
+  "retrieved_at": "2026-11-29T00:59:56.344264+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "EBB 196 - Pelvic Biomechanics and Movement in Labor with Brittany Sharpe McCollum - Evidence Based Birth®",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "EBB 196 - Pelvic Biomechanics and Movement in Labor with Brittany Sharpe McCollum - Evidence Based Birth®",
+        "article:published_time": "2021-10-12T09:10:05+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://evidencebasedbirth.com/pelvic-biomechanics-and-movement-in-labor-with-brittany-sharpe-mccollum/",
+      "retrieved_at": "2026-11-29T00:59:56.344322+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "70c82c6463edce3998ab8f463e2af45485692dc7c26a9202a62d183615336adb",
+      "bytes_hashed": 461266,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-002"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.789864+00:00",
+  "retrieved_at": "2026-11-29T00:59:41.436843+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "EBB 414 - Evidence on Natural Labor Induction: Acupuncture, Acupressure, and Breast Stimulation - Evidence Based Birth®",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "EBB 414 - Evidence on Natural Labor Induction: Acupuncture, Acupressure, and Breast Stimulation - Evidence Based Birth®",
+        "article:published_time": "2026-10-07T04:00:03+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://evidencebasedbirth.com/ebb-414-evidence-on-natural-labor-induction-acupuncture-acupressure-and-breast-stimulation/",
+      "retrieved_at": "2026-11-29T00:59:41.436953+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "fc5a4bc88f4bcea603925d74f98ee9b96a450411ad74d38794ea19fc8f7e9bca",
+      "bytes_hashed": 398239,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

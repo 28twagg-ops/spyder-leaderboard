@@ -3,11 +3,30 @@
   "record_ids": [
     "MED3-086"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.804206+00:00",
+  "retrieved_at": "2026-11-29T01:01:13.149737+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Episode #136 – Healthy births, saving mothers",
+      "metadata": {
+        "og:title": "Episode #136 – Healthy births, saving mothers"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.who.int/podcasts/series/science-in-5/episode-136-healthy-births-saving-mothers",
+      "retrieved_at": "2026-11-29T01:01:13.149792+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "24045c34afe95c2c126af92984604480b0d32265eceb93d6e60c711bbd578261",
+      "bytes_hashed": 120512,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

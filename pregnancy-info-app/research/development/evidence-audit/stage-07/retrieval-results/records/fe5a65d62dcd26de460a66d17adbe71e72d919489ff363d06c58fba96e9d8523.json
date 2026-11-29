@@ -3,11 +3,28 @@
   "record_ids": [
     "UX18"
   ],
-  "retrieved_at": "2026-11-28T22:58:06.224727+00:00",
+  "retrieved_at": "2026-11-29T00:53:14.934996+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Section 4.6 Engage people with interactive content and graphics - Health Literacy Online | odphp.health.gov",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://odphp.health.gov/healthliteracyonline/create-actionable-content/engage-people-interactive-content-and-graphics",
+      "retrieved_at": "2026-11-29T00:53:14.935051+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "3ab6488d008581efc67b30a54af89ea15440ed489ecdb884ae6c62b5ba59aa7a",
+      "bytes_hashed": 48834,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

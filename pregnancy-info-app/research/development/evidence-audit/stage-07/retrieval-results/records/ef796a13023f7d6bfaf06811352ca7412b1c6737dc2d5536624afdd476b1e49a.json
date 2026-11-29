@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-B02-004"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.807454+00:00",
+  "retrieved_at": "2026-11-29T01:01:40.669680+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Radio UNAM | Podcast",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "Escucha el programa 01_Mas_Salud_Alimentacion_Embarazo_J050522 de la serie \"Más Salud\" en el podcast de @RadioUNAM  "
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.radiopodcast.unam.mx/podcast/audio/28828",
+      "retrieved_at": "2026-11-29T01:01:40.669737+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "07a70e4a35f2bf232c9624b34f576c10f106a82debb559d87980e1f6910e1417",
+      "bytes_hashed": 46911,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

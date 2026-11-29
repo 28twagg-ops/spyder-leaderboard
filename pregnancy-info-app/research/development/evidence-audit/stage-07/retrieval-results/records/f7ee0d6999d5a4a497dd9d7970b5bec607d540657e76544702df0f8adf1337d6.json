@@ -3,11 +3,31 @@
   "record_ids": [
     "PED-IRON"
   ],
-  "retrieved_at": "2026-11-28T22:59:39.236342+00:00",
+  "retrieved_at": "2026-11-29T00:54:03.473026+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Iron - Consumer",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Iron - Consumer"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://ods.od.nih.gov/factsheets/iron-consumer/",
+      "retrieved_at": "2026-11-29T00:54:03.473082+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "320d45c772f798245f5582999555b5408ce220b08965edfbfc28520dfbe33048",
+      "bytes_hashed": 145715,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

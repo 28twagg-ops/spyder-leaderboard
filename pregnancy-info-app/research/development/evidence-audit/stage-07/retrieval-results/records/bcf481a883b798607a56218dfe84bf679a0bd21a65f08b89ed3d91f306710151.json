@@ -3,11 +3,32 @@
   "record_ids": [
     "M07"
   ],
-  "retrieved_at": "2026-11-28T22:03:08.851173+00:00",
+  "retrieved_at": "2026-11-29T00:49:44.878449+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Supporting your body through pregnancy and after birth - South East London ICS",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Supporting your body through pregnancy and after birth - South East London ICS",
+        "article:published_time": "2025-07-25T13:14:38+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.selondonics.org/supporting-your-body-through-pregnancy-and-after-birth/",
+      "retrieved_at": "2026-11-29T00:49:44.878500+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "c03c77d82f57242e0b710ffdcf31209798b91f1e8b8cd2f0cbfa2cbf908a9944",
+      "bytes_hashed": 63185,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

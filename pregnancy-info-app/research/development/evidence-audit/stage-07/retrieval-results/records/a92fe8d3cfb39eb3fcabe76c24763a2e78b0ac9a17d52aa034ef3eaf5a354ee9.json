@@ -3,11 +3,272 @@
   "record_ids": [
     "VIS6-057"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.819321+00:00",
-  "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "retrieved_at": "2026-11-29T01:03:16.944331+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "url_identifiers": {
+      "doi": "10.1371/journal.pmed.1002857"
+    },
+    "europe_pmc": {
+      "pmid": "31335871",
+      "pmcid": "PMC6650045",
+      "doi": "10.1371/journal.pmed.1002857",
+      "title": "Mediterranean-style diet in pregnant women with metabolic risk factors (ESTEEM): A pragmatic multicentre randomised trial.",
+      "authorString": "H Al Wattar B, Dodds J, Placzek A, Beresford L, Spyreli E, Moore A, Gonzalez Carreras FJ, Austin F, Murugesu N, Roseboom TJ, Bes-Rastrollo M, Hitman GA, Hooper R, Khan KS, Thangaratinam S, ESTEEM study group.",
+      "pubYear": "2019",
+      "isOpenAccess": "Y",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Multicenter Study",
+          "Pragmatic Clinical Trial",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Barts Charity",
+            "acronym": "G-",
+            "grantId": "212563",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institute for Health Research (NIHR)",
+            "grantId": "CL-2016-08-001",
+            "orderIn": 0
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5084-7312"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8287-9271"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1063-0917"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2289-8101"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3043-7495"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4254-460X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6041-1456"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7754-8053"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9139-4206"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0564-5994"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2679-1907"
+          }
+        ]
+      },
+      "commentCorrectionList": null
+    },
+    "crossref": {
+      "DOI": "10.1371/journal.pmed.1002857",
+      "title": [
+        "Mediterranean-style diet in pregnant women with metabolic risk factors (ESTEEM): A pragmatic multicentre randomised trial"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "DOI": "10.13039/100015652",
+          "name": "Barts Charity",
+          "doi-asserted-by": "crossref",
+          "award": [
+            "212563"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "212563"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100015652",
+              "id-type": "DOI",
+              "asserted-by": "crossref"
+            }
+          ]
+        }
+      ],
+      "relation": {
+        "has-part": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.g001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.g002",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.t001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.t002",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.t003",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.t004",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.t005",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.s001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.s002",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.s003",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.s004",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.s005",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.s006",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.s007",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.s008",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1371/journal.pmed.1002857.s009",
+            "asserted-by": "subject"
+          }
+        ]
+      },
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                7,
+                23
+              ]
+            ],
+            "date-time": "2019-07-23T00:00:00Z",
+            "timestamp": 1563840000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            7,
+            23
+          ]
+        ]
+      }
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC6650045",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "funding-statement1",
+          "heading": "Funding Statement",
+          "text_sha256": "2a50f012b2f22851136c5a14209bb972902204d1bc643483c2102dbbf0f884e9",
+          "characters": 403
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1371%2Fjournal.pmed.1002857%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T01:03:18.141765+00:00",
+      "sha256": "6a5e36f051e2b9c94e2cc93c3a4a9e6f31de35569fbb02fb8c55ed3ccb9e05f8"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1371%2Fjournal.pmed.1002857",
+      "retrieved_at": "2026-11-29T01:03:18.962339+00:00",
+      "sha256": "b7b24e8cafdb4f9967c759c83fe4c32d0afbfac8d85dcc9013efd419eef2e66b"
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6650045/fullTextXML",
+      "retrieved_at": "2026-11-29T01:03:34.885453+00:00",
+      "sha256": "08b066668771f19ea9fb472b730eef54207353a79319d180a5bd5a960c5b0a0c"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-016"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.792381+00:00",
+  "retrieved_at": "2026-11-29T01:00:02.863003+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "To Nipple Shield or not to Nipple Shield?",
+      "metadata": {
+        "og:title": "To Nipple Shield or not to Nipple Shield? - The Midwives' Cauldron",
+        "og:type": "video.episode"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.buzzsprout.com/1178486/episodes/15341484-to-nipple-shield-or-not-to-nipple-shield",
+      "retrieved_at": "2026-11-29T01:00:02.863061+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "e7ac1123a8f01a28f765666c29dbb9d64e945b9e080e556eb9083a9b63237605",
+      "bytes_hashed": 162248,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

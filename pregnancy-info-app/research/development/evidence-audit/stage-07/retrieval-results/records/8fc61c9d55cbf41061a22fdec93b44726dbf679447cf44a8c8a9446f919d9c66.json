@@ -3,11 +3,28 @@
   "record_ids": [
     "IA002"
   ],
-  "retrieved_at": "2026-11-28T22:01:42.123939+00:00",
+  "retrieved_at": "2026-11-29T00:49:31.481722+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "EXPOSURE TO HYDROQUINONE IN PREGNANCY – UKTIS",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://uktis.org/monographs/exposure-to-hydroquinone-in-pregnancy/",
+      "retrieved_at": "2026-11-29T00:49:31.481775+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "6aeeb5b7b7dbf53ee328b3c24d6fb7954a4090b56b5538d3b8a4cb34f621b296",
+      "bytes_hashed": 49233,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

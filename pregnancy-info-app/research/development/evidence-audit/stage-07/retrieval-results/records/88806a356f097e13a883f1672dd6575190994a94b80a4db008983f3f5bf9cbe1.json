@@ -3,11 +3,64 @@
   "record_ids": [
     "H005"
   ],
-  "retrieved_at": "2026-11-28T21:56:34.385280+00:00",
+  "retrieved_at": "2026-11-29T00:47:11.368484+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC9848211"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "Fish Oil And/Or Probiotics Intervention in Overweight/Obese Pregnant Women and Overweight Risk in 24-Month-Old Children - PMC Lock",
+      "metadata": {
+        "citation_title": "Fish Oil And/Or Probiotics Intervention in Overweight/Obese Pregnant Women and Overweight Risk in 24-Month-Old Children",
+        "citation_publication_date": "2022 Nov 23",
+        "citation_doi": "10.1097/MPG.0000000000003659",
+        "citation_pmid": "36705702",
+        "og:title": "Fish Oil And/Or Probiotics Intervention in Overweight/Obese Pregnant Women and Overweight Risk in 24-Month-Old Children",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC9848211",
+      "disclosure_section_candidates": [
+        {
+          "tag": "fn",
+          "id": null,
+          "heading": "",
+          "text_sha256": "ebefd4baa45b0dd1d06dc6cb38979c25c25af2d3499590976616a4b55a3c8cd2",
+          "characters": 429
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC9848211%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:47:12.547239+00:00",
+      "sha256": "3aaec3af72d77fe34d884ce3ba52284a3c150b115c517ccc1ffd6ac0c20e5a0a",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9848211/",
+      "retrieved_at": "2026-11-29T00:47:12.547314+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "e23cfcd7945a5464fa8732bef622d2a8c259ab45b44f5694d60ff52578d20d08",
+      "bytes_hashed": 230323,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9848211/fullTextXML",
+      "retrieved_at": "2026-11-29T00:47:25.777132+00:00",
+      "sha256": "843a85df108c12a528df75c52565948f29ef7b4e863ba965fbff89257290460b"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

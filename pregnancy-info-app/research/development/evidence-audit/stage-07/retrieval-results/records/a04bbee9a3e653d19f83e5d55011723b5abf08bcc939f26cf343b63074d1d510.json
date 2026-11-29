@@ -3,11 +3,30 @@
   "record_ids": [
     "H014"
   ],
-  "retrieved_at": "2026-11-28T21:56:53.288647+00:00",
+  "retrieved_at": "2026-11-29T00:47:33.014042+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Antenatal iron supplementation",
+      "metadata": {
+        "og:title": "Antenatal iron supplementation"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.who.int/data/nutrition/nlis/info/antenatal-iron-supplementation",
+      "retrieved_at": "2026-11-29T00:47:33.014092+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "786f11a3a4c8b925b3d5fa9c6e9795651825417ffc2722fe285a2e2c3d04be93",
+      "bytes_hashed": 97420,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,31 @@
   "record_ids": [
     "VIS6-003"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.813732+00:00",
+  "retrieved_at": "2026-11-29T01:02:32.156133+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Fetus - Servier Medical Art",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Fetus - Servier Medical Art"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://smart.servier.com/smart_image/smart-fetus/",
+      "retrieved_at": "2026-11-29T01:02:32.156186+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "c16fed33c814e12305427b110418903fbc7ed08a75d3395cb039d0a38ec727c4",
+      "bytes_hashed": 55515,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,31 @@
   "record_ids": [
     "VIS6-010"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.814865+00:00",
+  "retrieved_at": "2026-11-29T01:02:43.646613+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Female genital apparatus - Servier Medical Art",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Female genital apparatus - Servier Medical Art"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://smart.servier.com/smart_image/genital-apparatus/",
+      "retrieved_at": "2026-11-29T01:02:43.646672+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "5dfda1c0e1a0cf08e9bb424e541d7b781b085c1e97317b8998c43e5e2c57ca7d",
+      "bytes_hashed": 55052,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

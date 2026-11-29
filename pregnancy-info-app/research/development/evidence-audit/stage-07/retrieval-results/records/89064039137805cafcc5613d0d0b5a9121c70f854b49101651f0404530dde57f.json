@@ -3,11 +3,71 @@
   "record_ids": [
     "P7-29"
   ],
-  "retrieved_at": "2026-11-28T23:10:34.652289+00:00",
+  "retrieved_at": "2026-11-29T00:59:00.261738+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC13094685"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "Effects from a single application of photobiomodulation on pain intensity from perineal trauma related to childbirth: A randomized controlled trial - PMC Lock",
+      "metadata": {
+        "citation_title": "Effects from a single application of photobiomodulation on pain intensity from perineal trauma related to childbirth: A randomized controlled trial",
+        "citation_publication_date": "2025 Nov 19",
+        "citation_doi": "10.1002/ijgo.70674",
+        "citation_pmid": "41255349",
+        "og:title": "Effects from a single application of photobiomodulation on pain intensity from perineal trauma related to childbirth: A randomized controlled trial",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC13094685",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "ijgo70674-sec-0018",
+          "heading": "FUNDING INFORMATION",
+          "text_sha256": "355327ff0b4e91f38b3dc0059d1b9930e5ce4e2f024587c86b5c950c07099621",
+          "characters": 161
+        },
+        {
+          "tag": "sec",
+          "id": "ijgo70674-sec-0019",
+          "heading": "CONFLICT OF INTEREST STATEMENT",
+          "text_sha256": "8b444a36b21c9b4f88a37a218404dae2ee877de1000586ee1170c1f4ce92320d",
+          "characters": 72
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC13094685%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:59:04.625497+00:00",
+      "sha256": "7f3da87608509d406ef4cf81d2d8571a31020b09373181e02ce91a7970d5544b",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13094685/",
+      "retrieved_at": "2026-11-29T00:59:04.625579+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "978cafb503d8a5dbe93287ebfd187cbc885ddb3d3d4336e881396fb0ca4cc79d",
+      "bytes_hashed": 198347,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13094685/fullTextXML",
+      "retrieved_at": "2026-11-29T00:59:09.222284+00:00",
+      "sha256": "4eed9a8fcdc2c9a9e32dd8501202690dc681e0baeb01bd8b9cfc98691ad444fd"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

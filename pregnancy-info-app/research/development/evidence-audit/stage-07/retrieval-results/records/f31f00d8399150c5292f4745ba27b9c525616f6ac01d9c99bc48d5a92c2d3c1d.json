@@ -3,11 +3,31 @@
   "record_ids": [
     "P6-G18"
   ],
-  "retrieved_at": "2026-11-28T23:09:34.659182+00:00",
+  "retrieved_at": "2026-11-29T00:56:02.769670+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Carbon Monoxide Poisoning Prevention",
+      "metadata": {
+        "og:title": "Carbon Monoxide Poisoning Prevention",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.usfa.fema.gov/prevention/life-safety-hazards/carbon-monoxide/",
+      "retrieved_at": "2026-11-29T00:56:02.769729+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "b37e693b0bc5314453ddce216c5cf462fa225a8db64af974faef4f6b8962d19e",
+      "bytes_hashed": 63514,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

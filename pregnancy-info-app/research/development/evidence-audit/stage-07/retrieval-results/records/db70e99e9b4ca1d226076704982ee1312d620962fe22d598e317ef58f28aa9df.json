@@ -3,11 +3,112 @@
   "record_ids": [
     "UP4-060"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.872376+00:00",
+  "retrieved_at": "2026-11-29T00:43:13.977491+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "nct": "NCT05456438"
+    },
+    "registry_candidate": {
+      "identificationModule": {
+        "nctId": "NCT05456438",
+        "orgStudyIdInfo": {
+          "id": "2020-27"
+        },
+        "organization": {
+          "fullName": "Hitit University",
+          "class": "OTHER"
+        },
+        "briefTitle": "Effect of Tea Tree Oil and Coconut Oil on Nipple Crack Formation",
+        "officialTitle": "Effect of Tea Tree Oil and Coconut Oil on Nipple Crack Formation in the Early Postpartum Period"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2022-07",
+        "overallStatus": "COMPLETED",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2021-02-14",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2021-06-14",
+          "type": "ACTUAL"
+        },
+        "completionDateStruct": {
+          "date": "2022-01-16",
+          "type": "ACTUAL"
+        },
+        "studyFirstSubmitDate": "2022-07-05",
+        "studyFirstSubmitQcDate": "2022-07-12",
+        "studyFirstPostDateStruct": {
+          "date": "2022-07-13",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2022-07-12",
+        "lastUpdatePostDateStruct": {
+          "date": "2022-07-13",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "PRINCIPAL_INVESTIGATOR",
+          "investigatorFullName": "Fatma Yildirim",
+          "investigatorTitle": "Principal Investigator,",
+          "investigatorAffiliation": "Hitit University"
+        },
+        "leadSponsor": {
+          "name": "Hitit University",
+          "class": "OTHER"
+        }
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "RANDOMIZED",
+          "interventionModel": "CROSSOVER",
+          "primaryPurpose": "PREVENTION",
+          "maskingInfo": {
+            "masking": "SINGLE",
+            "whoMasked": [
+              "PARTICIPANT"
+            ]
+          }
+        },
+        "enrollmentInfo": {
+          "count": 90,
+          "type": "ACTUAL"
+        }
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "VAS Pain score",
+            "description": "It is assessed on a line with 10 cm length marked at 1 cm intervals. On the scale, 0 cm represents no pain, 5 cm is moderate levels of pain and 10 cm is unbearable pain. The scale was used to assess the severity of nipple pain perceived by mothers.",
+            "timeFrame": "12 months"
+          }
+        ]
+      },
+      "oversightModule": {
+        "oversightHasDmc": false,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false
+      }
+    }
+  },
+  "provenance": {
+    "registry_candidate": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT05456438",
+      "retrieved_at": "2026-11-29T00:43:14.653020+00:00",
+      "sha256": "22b9897ea9911697f45e828b5a7e5460bb2268ab2d8f6f4d5809e78ee46efcac"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

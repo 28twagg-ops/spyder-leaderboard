@@ -3,11 +3,31 @@
   "record_ids": [
     "VIS6-004"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.813889+00:00",
+  "retrieved_at": "2026-11-29T01:02:33.881679+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Fetus in utero - Servier Medical Art",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Fetus in utero - Servier Medical Art"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://smart.servier.com/smart_image/fetus-in-utero/",
+      "retrieved_at": "2026-11-29T01:02:33.881736+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "5a15132130e20085e803f69d7777ede27d718fede4729b46a0d616d3df199a7b",
+      "bytes_hashed": 54797,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

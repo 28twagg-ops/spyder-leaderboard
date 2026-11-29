@@ -3,10 +3,19 @@
   "record_ids": [
     "MED3-078"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.802778+00:00",
+  "retrieved_at": "2026-11-29T01:01:04.078880+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://sph.umich.edu/podcast/coronavirus/pregnancy-during-the-coronavirus-pandemic.html",
+      "retrieved_at": "2026-11-29T01:01:04.078933+00:00",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

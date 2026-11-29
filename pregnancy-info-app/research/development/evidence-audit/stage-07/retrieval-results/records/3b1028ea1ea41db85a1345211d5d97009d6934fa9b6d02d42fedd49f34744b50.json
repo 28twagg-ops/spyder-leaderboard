@@ -3,11 +3,28 @@
   "record_ids": [
     "S181"
   ],
-  "retrieved_at": "2026-11-28T22:47:26.680410+00:00",
+  "retrieved_at": "2026-11-29T00:52:45.061523+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Considering a caesarean birth | RCOG",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/considering-a-caesarean-birth",
+      "retrieved_at": "2026-11-29T00:52:45.061573+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "5b757d3c8d30f6c132908c3386b6f25078a6a42498e02bb9305ea291b6128c4f",
+      "bytes_hashed": 80102,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

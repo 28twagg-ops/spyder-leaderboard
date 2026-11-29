@@ -3,10 +3,19 @@
   "record_ids": [
     "TH2-012"
   ],
-  "retrieved_at": "2026-11-28T21:34:35.993080+00:00",
+  "retrieved_at": "2026-11-29T00:38:42.256051+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://academic.oup.com/shm/article/24/1/74/1669107",
+      "retrieved_at": "2026-11-29T00:38:42.256122+00:00",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

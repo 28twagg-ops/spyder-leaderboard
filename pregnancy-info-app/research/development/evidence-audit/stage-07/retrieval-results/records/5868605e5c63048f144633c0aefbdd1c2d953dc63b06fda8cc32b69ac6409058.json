@@ -3,11 +3,35 @@
   "record_ids": [
     "H004"
   ],
-  "retrieved_at": "2026-11-28T21:56:34.384954+00:00",
+  "retrieved_at": "2026-11-29T00:47:10.392969+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "The impact of probiotics in obese pregnancy to reduce maternal fasting glucose: A randomized controlled trial | Proceedings of the Nutrition Society | Cambridge Core Logo for Cambridge Core from Cambridge University Press. Click to return to homepage. Logo for Cambridge Core from Cambridge University Press. Click to return to homepage.",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "The impact of probiotics in obese pregnancy to reduce maternal fasting glucose: A randomized controlled trial | Proceedings of the Nutrition Society | Cambridge Core",
+        "dc.identifier": "doi:10.1017/S0029665114000792",
+        "citation_title": "The impact of probiotics in obese pregnancy to reduce maternal fasting glucose: A randomized controlled trial",
+        "citation_publication_date": "2014/01",
+        "citation_doi": "10.1017/S0029665114000792"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.cambridge.org/core/journals/proceedings-of-the-nutrition-society/article/impact-of-probiotics-in-obese-pregnancy-to-reduce-maternal-fasting-glucose-a-randomized-controlled-trial/148C58F917D58383AA680569CC2B76DC",
+      "retrieved_at": "2026-11-29T00:47:10.393023+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "bfb1d19f2f15d406b44325940e10e707b97f4be6eb20abcc0b1b46b70af70291",
+      "bytes_hashed": 984911,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,64 @@
   "record_ids": [
     "P7-16"
   ],
-  "retrieved_at": "2026-11-28T23:09:34.661627+00:00",
+  "retrieved_at": "2026-11-29T00:58:08.107442+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC12984763"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "Aromatherapy for Labour Pain Management: Umbrella Review - PMC Lock",
+      "metadata": {
+        "citation_title": "Aromatherapy for Labour Pain Management: Umbrella Review",
+        "citation_publication_date": "2026 Feb 25",
+        "citation_doi": "10.3390/healthcare14050573",
+        "citation_pmid": "41827525",
+        "og:title": "Aromatherapy for Labour Pain Management: Umbrella Review",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC12984763",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "1cd68a91ab9ded6c245656872d678c6f107f0e3fb9fb10ec2113e74127ff6e08",
+          "characters": 43
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC12984763%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:58:09.245092+00:00",
+      "sha256": "8bc65af301fa0fdf33fb8ece56e180901048278994ac63a88cbf5d402a05d282",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12984763/",
+      "retrieved_at": "2026-11-29T00:58:09.245168+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "a400872c8df85c9398c718ae0a51cd3ba8fd7daeb43c9be6d22b9d86bdbae6c7",
+      "bytes_hashed": 241947,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12984763/fullTextXML",
+      "retrieved_at": "2026-11-29T00:58:27.752553+00:00",
+      "sha256": "89fcf00eea67c9e403a8fbec6ab2741cd04b8097e10f5bac0f2e081c20fdfa46"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

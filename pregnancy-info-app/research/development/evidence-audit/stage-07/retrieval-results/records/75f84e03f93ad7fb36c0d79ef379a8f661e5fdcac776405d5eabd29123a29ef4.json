@@ -3,11 +3,31 @@
   "record_ids": [
     "UP4-004"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.862862+00:00",
+  "retrieved_at": "2026-11-29T00:40:12.897283+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Social, health and lifestyle predictors of sleep during pregnancy - White Rose eTheses Online",
+      "metadata": {
+        "dc.title": "Social, health and lifestyle predictors of sleep during pregnancy",
+        "dc.identifier": "https://etheses.whiterose.ac.uk/id/eprint/17030/1/Nora%20Alafif%20Thesis.pdf"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://etheses.whiterose.ac.uk/id/eprint/17030/",
+      "retrieved_at": "2026-11-29T00:40:12.897331+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "31692b3ba9d60ad4d16ee72fc2b110886d6e79cf64c0e4e7bbb51f9957e807ec",
+      "bytes_hashed": 36580,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

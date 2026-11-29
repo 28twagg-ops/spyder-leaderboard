@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-049"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.797962+00:00",
+  "retrieved_at": "2026-11-29T01:00:33.894320+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Infant sleep training: Gentle alternatives to \"cry it out\"",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Infant sleep training: Gentle alternatives to \"cry it out\"",
+        "article:published_time": "2022-07-13T01:00:00+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://parentingscience.com/infant-sleep-training/",
+      "retrieved_at": "2026-11-29T01:00:33.894377+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "f3c773c075231e7154f6cde267a4690dbf2a32a62d12c9dbf1a6eb8d2fc5615a",
+      "bytes_hashed": 347292,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

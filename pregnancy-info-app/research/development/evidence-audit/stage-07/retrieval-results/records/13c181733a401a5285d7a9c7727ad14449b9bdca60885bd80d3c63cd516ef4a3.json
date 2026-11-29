@@ -3,11 +3,56 @@
   "record_ids": [
     "CL03"
   ],
-  "retrieved_at": "2026-11-28T21:48:56.426459+00:00",
+  "retrieved_at": "2026-11-29T00:43:47.352904+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC11539013"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "Pressure-Mediated Biofeedback With Pelvic Floor Muscle Training for Urinary Incontinence: A Randomized Clinical Trial - PMC Lock",
+      "metadata": {
+        "citation_title": "Pressure-Mediated Biofeedback With Pelvic Floor Muscle Training for Urinary Incontinence: A Randomized Clinical Trial",
+        "citation_publication_date": "2024 Nov 5",
+        "citation_doi": "10.1001/jamanetworkopen.2024.42925",
+        "citation_pmid": "39499517",
+        "og:title": "Pressure-Mediated Biofeedback With Pelvic Floor Muscle Training for Urinary Incontinence: A Randomized Clinical Trial",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC11539013",
+      "disclosure_section_candidates": [],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC11539013%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:43:58.573616+00:00",
+      "sha256": "a1478ad02141212dcdf66210f57aef1f2837cfbc3704cfe02020e654af9d22b5",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11539013/",
+      "retrieved_at": "2026-11-29T00:43:58.573698+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "e0f5642975c8798b96e1e798e19113f1d65cae9f6a5f45908886aa16ad2f075e",
+      "bytes_hashed": 249403,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11539013/fullTextXML",
+      "retrieved_at": "2026-11-29T00:44:14.788243+00:00",
+      "sha256": "6bf07ba15246a404cdd0be7b10833da85222db94d0f2b40e6f4aafba98b04dd5"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

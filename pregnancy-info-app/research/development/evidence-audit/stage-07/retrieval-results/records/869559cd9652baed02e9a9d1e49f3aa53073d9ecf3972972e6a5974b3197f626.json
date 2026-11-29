@@ -3,10 +3,19 @@
   "record_ids": [
     "PED-FETUS"
   ],
-  "retrieved_at": "2026-11-28T22:59:38.641914+00:00",
+  "retrieved_at": "2026-11-29T00:53:45.072815+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.acog.org/womens-health/faqs/how-your-fetus-grows-during-pregnancy",
+      "retrieved_at": "2026-11-29T00:53:45.072900+00:00",
+      "error": "TimeoutError: The read operation timed out"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

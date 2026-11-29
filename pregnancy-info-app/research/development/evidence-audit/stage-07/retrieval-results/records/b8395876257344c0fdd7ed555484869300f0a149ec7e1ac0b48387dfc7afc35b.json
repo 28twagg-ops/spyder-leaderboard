@@ -3,11 +3,30 @@
   "record_ids": [
     "S159"
   ],
-  "retrieved_at": "2026-11-28T22:41:54.335958+00:00",
+  "retrieved_at": "2026-11-29T00:52:36.916304+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Pregnancy | American Dental Association",
+      "metadata": {
+        "og:title": "Pregnancy"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.ada.org/resources/ada-library/oral-health-topics/pregnancy",
+      "retrieved_at": "2026-11-29T00:52:36.916355+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "3e7add48f0f7f659be7d2e2d9077590a7e4388e1fc28de3a841ca85b7da1d511",
+      "bytes_hashed": 66474,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

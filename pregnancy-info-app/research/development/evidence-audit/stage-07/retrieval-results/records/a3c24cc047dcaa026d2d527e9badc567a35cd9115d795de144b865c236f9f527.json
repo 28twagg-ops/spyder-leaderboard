@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-B02-003"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.807275+00:00",
+  "retrieved_at": "2026-11-29T01:01:39.700366+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Radio UNAM | Podcast",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "Escucha el programa 23_Mas_Salud_Lactancia_Materna_Invertir_en_el_Futuro_J070825 de la serie \"Más Salud\" en el podcast de @RadioUNAM  "
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.radiopodcast.unam.mx/podcast/audio/43422",
+      "retrieved_at": "2026-11-29T01:01:39.700415+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "48c7f5f925adec27e11a7eaa352139eaaaa67afde11b449caac08f6d89fd48ab",
+      "bytes_hashed": 46488,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

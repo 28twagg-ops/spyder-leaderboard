@@ -3,11 +3,30 @@
   "record_ids": [
     "S223"
   ],
-  "retrieved_at": "2026-11-28T22:55:52.452086+00:00",
+  "retrieved_at": "2026-11-29T00:53:08.326516+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Daily iron and folic acid supplementation during pregnancy",
+      "metadata": {
+        "og:title": "Daily iron and folic acid supplementation during pregnancy"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.who.int/tools/elena/interventions/daily-iron-pregnancy",
+      "retrieved_at": "2026-11-29T00:53:08.326585+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "01dbee25b95d236156d23687f2ec8c8992bcf11051f6dd48c31ffada34dab62a",
+      "bytes_hashed": 266979,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

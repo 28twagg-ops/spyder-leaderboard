@@ -3,11 +3,27 @@
   "record_ids": [
     "PED-WINDOW"
   ],
-  "retrieved_at": "2026-11-28T22:59:39.234909+00:00",
+  "retrieved_at": "2026-11-29T00:53:57.349930+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "content_type": "application/pdf",
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://cdn.who.int/media/docs/default-source/child-growth/child-growth-standards/indicators/motor-development-milestones/mm_windows_table.pdf",
+      "retrieved_at": "2026-11-29T00:53:57.349993+00:00",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "prefix_sha256": "732bc03d9b8e6e98fb6263e4f0ea539df7ddba82abfb2062b430389c9ef9fb6c",
+      "bytes_hashed": 37542,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

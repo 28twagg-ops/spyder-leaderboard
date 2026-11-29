@@ -3,11 +3,31 @@
   "record_ids": [
     "UP4-010"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.863875+00:00",
+  "retrieved_at": "2026-11-29T00:40:21.723525+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "The Associations between Poor Sleep in Pregnancy and Obstetric, Perinatal and Neonatal Outcomes - White Rose eTheses Online",
+      "metadata": {
+        "dc.title": "The Associations between Poor Sleep in Pregnancy and Obstetric, Perinatal and Neonatal Outcomes",
+        "dc.identifier": "https://etheses.whiterose.ac.uk/id/eprint/18998/1/Amal%20Alghamdi%20PhD%20thesis%20corrected%205.pdf"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://etheses.whiterose.ac.uk/id/eprint/18998/",
+      "retrieved_at": "2026-11-29T00:40:21.723572+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "2e0190023063b9657861ed3df0f5f4af51c4c3fbedf08123efb177d0c5b24f54",
+      "bytes_hashed": 34925,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

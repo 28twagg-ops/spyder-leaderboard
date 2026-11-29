@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-B02-012"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.808757+00:00",
+  "retrieved_at": "2026-11-29T01:01:50.123591+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Con Ovarios, una lucha contra el abuso médico",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "Con Ovarios, una lucha contra el abuso médico"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.spreaker.com/episode/con-ovarios-una-lucha-contra-el-abuso-medico--64714248",
+      "retrieved_at": "2026-11-29T01:01:50.123649+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "5a5553b4d662f93b04130075377b90f1dc5ed01507b06ef0ee715f332efdf612",
+      "bytes_hashed": 365634,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

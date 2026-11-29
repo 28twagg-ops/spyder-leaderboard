@@ -3,10 +3,19 @@
   "record_ids": [
     "P9-G14"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.789538+00:00",
+  "retrieved_at": "2026-11-29T00:59:39.040725+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.cdc.gov/act-early/about/developmental-monitoring-and-screening.html",
+      "retrieved_at": "2026-11-29T00:59:39.040793+00:00",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

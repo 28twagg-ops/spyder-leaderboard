@@ -3,11 +3,30 @@
   "record_ids": [
     "PED-FEED"
   ],
-  "retrieved_at": "2026-11-28T22:59:39.236582+00:00",
+  "retrieved_at": "2026-11-29T00:54:04.316932+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "WHO Guideline for complementary feeding of infants and young children 6-23 months of age",
+      "metadata": {
+        "og:title": "WHO Guideline for complementary feeding of infants and young children 6-23 months of age"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.who.int/publications/i/item/9789240081864",
+      "retrieved_at": "2026-11-29T00:54:04.316984+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "28f8e68c0f71b24969c59b11ab4ea98742c212801705a019609bdc03d74da6ad",
+      "bytes_hashed": 110457,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

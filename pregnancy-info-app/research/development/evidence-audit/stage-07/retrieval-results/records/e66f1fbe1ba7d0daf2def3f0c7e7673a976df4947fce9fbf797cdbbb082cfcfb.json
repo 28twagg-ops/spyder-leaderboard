@@ -3,11 +3,30 @@
   "record_ids": [
     "MED3-085"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.804048+00:00",
+  "retrieved_at": "2026-11-29T01:01:11.578630+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Episode #144 – Little lungs, big risks: the RSV threat to infants",
+      "metadata": {
+        "og:title": "Episode #144 – Little lungs, big risks: the RSV threat to infants"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.who.int/podcasts/episode/science-in-5/episode-144-little-lungs-big-risks-the-rsv-threat-to-infants",
+      "retrieved_at": "2026-11-29T01:01:11.578686+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "02af0453d6861eaa5a7b3874f86679c91fb4b5f40638bfce6a188a982ed86529",
+      "bytes_hashed": 107326,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

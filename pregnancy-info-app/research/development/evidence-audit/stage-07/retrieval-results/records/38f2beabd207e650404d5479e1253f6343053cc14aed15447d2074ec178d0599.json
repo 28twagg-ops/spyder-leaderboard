@@ -3,11 +3,33 @@
   "record_ids": [
     "P6-05"
   ],
-  "retrieved_at": "2026-11-28T23:03:01.559656+00:00",
+  "retrieved_at": "2026-11-29T00:54:46.817889+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Basic Information about Lead in Drinking Water | US EPALockPrimary navigationOpen Sidenav MenuClose Sidenav Menu",
+      "metadata": {
+        "dc.title": "Basic Information about Lead in Drinking Water",
+        "og:type": "Basic page",
+        "og:title": "Basic Information about Lead in Drinking Water | US EPA",
+        "article:published_time": "2016-02-02T11:34:33-05:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water",
+      "retrieved_at": "2026-11-29T00:54:46.817951+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "fd9005ec1697bf9be95557e0306cf25570a1e3214f21f36f5f1b81f86f53d565",
+      "bytes_hashed": 81821,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

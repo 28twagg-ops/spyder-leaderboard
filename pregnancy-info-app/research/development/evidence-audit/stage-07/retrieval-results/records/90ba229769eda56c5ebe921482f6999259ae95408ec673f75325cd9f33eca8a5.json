@@ -3,11 +3,33 @@
   "record_ids": [
     "P6-G09"
   ],
-  "retrieved_at": "2026-11-28T23:09:34.657623+00:00",
+  "retrieved_at": "2026-11-29T00:55:56.629609+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Wildfire Smoke and Pregnancy | US EPALockPrimary navigationOpen Sidenav MenuClose Sidenav Menuexpand or collapse the child menuexpand or collapse the child menuexpand or collapse the child menuexpand or collapse the child menuexpand or collapse the child menu",
+      "metadata": {
+        "dc.title": "Wildfire Smoke and Pregnancy",
+        "og:type": "Basic page",
+        "og:title": "Wildfire Smoke and Pregnancy | US EPA",
+        "article:published_time": "2024-06-26T23:01:09-04:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.epa.gov/children/wildfire-smoke-and-pregnancy",
+      "retrieved_at": "2026-11-29T00:55:56.629670+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "e296973123cda6b4c3b55cd07930f1c74f7978203f84a2beaad2cd03a80d6c8c",
+      "bytes_hashed": 69851,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

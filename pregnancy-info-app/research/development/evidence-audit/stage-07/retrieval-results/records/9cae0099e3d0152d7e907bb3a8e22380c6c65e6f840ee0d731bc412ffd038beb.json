@@ -3,11 +3,71 @@
   "record_ids": [
     "H028"
   ],
-  "retrieved_at": "2026-11-28T20:33:39.503347+00:00",
+  "retrieved_at": "2026-11-29T00:35:38.237360+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC5307851"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "Assessment of DHA on reducing early preterm birth: the ADORE randomized controlled trial protocol - PMC Lock",
+      "metadata": {
+        "citation_title": "Assessment of DHA on reducing early preterm birth: the ADORE randomized controlled trial protocol",
+        "citation_publication_date": "2017 Feb 13",
+        "citation_doi": "10.1186/s12884-017-1244-5",
+        "citation_pmid": "28193189",
+        "og:title": "Assessment of DHA on reducing early preterm birth: the ADORE randomized controlled trial protocol",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC5307851",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "FPar1",
+          "heading": "Funding",
+          "text_sha256": "5cfa7bb692528b994147b36247f57ec93d7fbcbc3f01f87deca675cc4117c20f",
+          "characters": 174
+        },
+        {
+          "tag": "sec",
+          "id": "FPar4",
+          "heading": "Competing interests",
+          "text_sha256": "3b789a48ec84d47d9fbca95acfc0ef8f87ad520533b76f05c9ba53958244757e",
+          "characters": 246
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC5307851%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:35:45.259156+00:00",
+      "sha256": "be90e865fc293442e03be4df481065cca17b8a860034e2aca9ce8467eef98402",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5307851/",
+      "retrieved_at": "2026-11-29T00:35:45.259242+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "502071908d41f77341a0c3908b91ba08b536c91cff1bf40c9bb8dd73b37c7d3e",
+      "bytes_hashed": 286019,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5307851/fullTextXML",
+      "retrieved_at": "2026-11-29T00:36:02.972314+00:00",
+      "sha256": "d0efce65859e5adc77ff06b33b0106f8348a40b05352bd9d698abcc5d67610e2"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

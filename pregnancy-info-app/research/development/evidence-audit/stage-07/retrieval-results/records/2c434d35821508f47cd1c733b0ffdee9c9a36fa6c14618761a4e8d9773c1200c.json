@@ -3,11 +3,28 @@
   "record_ids": [
     "MED3-096"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.805845+00:00",
+  "retrieved_at": "2026-11-29T01:01:30.507754+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "One moment, please...Loader",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.inserm.fr/podcast/la-petite-fille-et-lespolluants-les-volontaires-s01e01/",
+      "retrieved_at": "2026-11-29T01:01:30.507817+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "0d968f2fe8cb4647244c40d36d09c6b4a0a38e9e46689ea77a879a14b9ffac18",
+      "bytes_hashed": 12147,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

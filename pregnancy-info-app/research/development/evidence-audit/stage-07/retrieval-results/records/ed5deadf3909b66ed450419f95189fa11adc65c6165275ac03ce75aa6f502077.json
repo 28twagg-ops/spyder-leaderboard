@@ -3,11 +3,31 @@
   "record_ids": [
     "VIS6-009"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.814708+00:00",
+  "retrieved_at": "2026-11-29T01:02:41.961476+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Ectopic pregnancy - Servier Medical Art",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Ectopic pregnancy - Servier Medical Art"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://smart.servier.com/smart_image/ectopic-pregnancy/",
+      "retrieved_at": "2026-11-29T01:02:41.961531+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "56986ff7459967997ee68ac23b9dfeabcdc829789038f58ccb0ea2fc0635ad61",
+      "bytes_hashed": 54848,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

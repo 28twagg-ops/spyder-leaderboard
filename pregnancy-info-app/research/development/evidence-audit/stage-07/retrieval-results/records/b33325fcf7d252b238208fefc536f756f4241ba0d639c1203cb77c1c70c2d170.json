@@ -3,11 +3,30 @@
   "record_ids": [
     "MED3-B02-030"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.811788+00:00",
+  "retrieved_at": "2026-11-29T01:02:13.896445+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Neues Video: Breast Crawl- Netzwerk Gesund ins Leben",
+      "metadata": {
+        "og:title": "Neues Video: Breast Crawl"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.gesund-ins-leben.de/netzwerk-gesund-ins-leben/aktuelle-meldungen/meldungen-2022/neues-video-breast-crawl/",
+      "retrieved_at": "2026-11-29T01:02:13.896508+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "403de195679b45281e5dcf7328dde640ad9f16744ed5035a882ca1ad145d364e",
+      "bytes_hashed": 92727,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,71 @@
   "record_ids": [
     "P7-47"
   ],
-  "retrieved_at": "2026-11-28T23:11:04.836271+00:00",
+  "retrieved_at": "2026-11-29T00:59:13.606147+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC11216248"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "Spinal manipulation and mobilisation in paediatrics – an international evidence-based position statement for physiotherapists - PMC Lock",
+      "metadata": {
+        "citation_title": "Spinal manipulation and mobilisation in paediatrics – an international evidence-based position statement for physiotherapists",
+        "citation_publication_date": "2024 Jun 10",
+        "citation_doi": "10.1080/10669817.2024.2332026",
+        "citation_pmid": "38855972",
+        "og:title": "Spinal manipulation and mobilisation in paediatrics – an international evidence-based position statement for physiotherapists",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC11216248",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "funding-statement1",
+          "heading": "Funding Statement",
+          "text_sha256": "8803a732f70ca6a97c2e74931d64adc141e4667f14b671e5d860f3621c34079f",
+          "characters": 140
+        },
+        {
+          "tag": "sec",
+          "id": "s0006",
+          "heading": "Disclosure statement",
+          "text_sha256": "e35c1dc93808a92c595fb13c6440e24c6dc779d1bcc9f1bdd366c89337b75dab",
+          "characters": 84
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC11216248%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:59:17.006976+00:00",
+      "sha256": "2b377925a827b1c16323784231cd39937035e4372aa1781e15b0682acd51b433",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11216248/",
+      "retrieved_at": "2026-11-29T00:59:17.007061+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "be280c8c9254fa2a45c87aae9571cec9d60c8711bd79c0d7a3134fcec10187ed",
+      "bytes_hashed": 253830,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11216248/fullTextXML",
+      "retrieved_at": "2026-11-29T00:59:24.076977+00:00",
+      "sha256": "4265dd39f93050b952372c7d170ba0caaf2216d81c5e8f0f7a24c99a460faf04"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

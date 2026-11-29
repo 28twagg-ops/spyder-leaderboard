@@ -3,11 +3,31 @@
   "record_ids": [
     "P2-33"
   ],
-  "retrieved_at": "2026-11-28T22:11:34.195617+00:00",
+  "retrieved_at": "2026-11-29T00:51:06.597147+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "21 CFR § 107.100 - Nutrient specifications. | Electronic Code of Federal Regulations (e-CFR) | US Law | LII / Legal Information Institute",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "21 CFR § 107.100 - Nutrient specifications."
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.law.cornell.edu/cfr/text/21/107.100",
+      "retrieved_at": "2026-11-29T00:51:06.597205+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "b46c8d327f3b4a7eeb3925c8ea6bc959a0d2a9be11db2bceb47d4e1547483a06",
+      "bytes_hashed": 38563,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-B02-018"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.809730+00:00",
+  "retrieved_at": "2026-11-29T01:01:59.345064+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Projeto Florescer: gestação um processo que transforma – IdeiaSUS Fiocruz",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Projeto Florescer: gestação um processo que transforma",
+        "article:published_time": "2026-05-07T07:04:26-03:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://ideiasus.fiocruz.br/praticas/projeto-florescer-gestacao-um-processo-que-transforma/",
+      "retrieved_at": "2026-11-29T01:01:59.345132+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "c11cfeeb5d39cb4b7709bb5dddeece67a5c60a858b5626b522214d4128cc1d82",
+      "bytes_hashed": 164865,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

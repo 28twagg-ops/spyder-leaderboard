@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-034"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.795481+00:00",
+  "retrieved_at": "2026-11-29T01:00:16.806709+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Vegetarian Diet in Pregnancy: Nutrients of Concern - Lily Nichols RDN",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Vegetarian Diet in Pregnancy: Nutrients of Concern - Lily Nichols RDN",
+        "article:published_time": "2018-05-15T11:45:34+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://lilynicholsrdn.com/vegetarian-diet-in-pregnancy/",
+      "retrieved_at": "2026-11-29T01:00:16.806766+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "dc2a75f2b511692da9585890b3256f6fe2ac16c633a1bcda896c8ec3aa7db915",
+      "bytes_hashed": 664006,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

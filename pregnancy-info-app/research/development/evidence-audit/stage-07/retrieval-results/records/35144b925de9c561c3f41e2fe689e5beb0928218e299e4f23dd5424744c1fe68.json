@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-B02-013"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.808917+00:00",
+  "retrieved_at": "2026-11-29T01:01:51.833150+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "E14 • Mitos de redes vs. Ciencia: La verdad sobre el ultrasonido • Dra Maria Amparo Podcast",
+      "metadata": {
+        "og:type": "website",
+        "og:title": "E14 • Mitos de redes vs. Ciencia: La verdad sobre el ultrasonido • Dra Maria Amparo Podcast"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.spreaker.com/episode/e14-mitos-de-redes-vs-ciencia-la-verdad-sobre-el-ultrasonido-dra-maria-amparo-podcast--75079837",
+      "retrieved_at": "2026-11-29T01:01:51.833207+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "5a64765a8ea5ad1784e4f473a47d4be963a810d84d05d665f5b87a8392d12b71",
+      "bytes_hashed": 387262,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

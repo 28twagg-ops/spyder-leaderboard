@@ -3,11 +3,398 @@
   "record_ids": [
     "UP4-053"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.871224+00:00",
+  "retrieved_at": "2026-11-29T00:43:09.253951+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "nct": "NCT04401384"
+    },
+    "registry_candidate": {
+      "identificationModule": {
+        "nctId": "NCT04401384",
+        "orgStudyIdInfo": {
+          "id": "NVPAct"
+        },
+        "organization": {
+          "fullName": "Heilongjiang University of Chinese Medicine",
+          "class": "OTHER"
+        },
+        "briefTitle": "Effectiveness of Acupuncture and Doxylamine/Pyridoxine for Moderate to Severe Nausea and Vomiting in Pregnancy",
+        "officialTitle": "Effectiveness of Acupuncture and Doxylamine/Pyridoxine for Moderate to Severe Nausea and Vomiting in Pregnancy: A Randomized Controlled Two-by-two Factorial Trial"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2022-03",
+        "overallStatus": "COMPLETED",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2020-06-21",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2021-06-23",
+          "type": "ACTUAL"
+        },
+        "completionDateStruct": {
+          "date": "2022-01-31",
+          "type": "ACTUAL"
+        },
+        "studyFirstSubmitDate": "2020-05-18",
+        "studyFirstSubmitQcDate": "2020-05-20",
+        "studyFirstPostDateStruct": {
+          "date": "2020-05-26",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2022-03-31",
+        "lastUpdatePostDateStruct": {
+          "date": "2022-04-04",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "SPONSOR_INVESTIGATOR",
+          "investigatorFullName": "Xiaoke Wu",
+          "investigatorTitle": "Director of obstetrics and Gynecology Department",
+          "investigatorAffiliation": "Heilongjiang University of Chinese Medicine"
+        },
+        "leadSponsor": {
+          "name": "Xiaoke Wu",
+          "class": "OTHER"
+        },
+        "collaborators": [
+          {
+            "name": "Ningxia Hui Autonomous Region Hospital of TCM",
+            "class": "UNKNOWN"
+          },
+          {
+            "name": "Jiangxi Maternal and Child Health Hospital",
+            "class": "OTHER"
+          },
+          {
+            "name": "Jixi Maternal and Child Health Hospital",
+            "class": "UNKNOWN"
+          },
+          {
+            "name": "Luoyang Hospital of TCM",
+            "class": "UNKNOWN"
+          },
+          {
+            "name": "Xuzhou Central Hospital",
+            "class": "OTHER"
+          },
+          {
+            "name": "First Affiliated Hospital of Heilongjiang Chinese Medicine University",
+            "class": "OTHER"
+          },
+          {
+            "name": "Shuangyashan Maternal and Child Health Hospital",
+            "class": "UNKNOWN"
+          },
+          {
+            "name": "Heilongjiang Provicial Hospital",
+            "class": "OTHER"
+          },
+          {
+            "name": "Jiamusi Maternal and Child Health Hospital",
+            "class": "UNKNOWN"
+          },
+          {
+            "name": "Hegang Maternal and Child Health Hospital",
+            "class": "UNKNOWN"
+          },
+          {
+            "name": "Suihua Maternal and Child Health Hospital",
+            "class": "UNKNOWN"
+          },
+          {
+            "name": "Mudanjaing Maternal and Child Health Hospital",
+            "class": "UNKNOWN"
+          },
+          {
+            "name": "Affiliated Hospital of Jiamusi Medical University",
+            "class": "UNKNOWN"
+          }
+        ]
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "PHASE3"
+        ],
+        "designInfo": {
+          "allocation": "RANDOMIZED",
+          "interventionModel": "FACTORIAL",
+          "interventionModelDescription": "Two by two factorial design",
+          "primaryPurpose": "TREATMENT",
+          "maskingInfo": {
+            "masking": "QUADRUPLE",
+            "whoMasked": [
+              "PARTICIPANT",
+              "CARE_PROVIDER",
+              "INVESTIGATOR",
+              "OUTCOMES_ASSESSOR"
+            ]
+          }
+        },
+        "enrollmentInfo": {
+          "count": 352,
+          "type": "ACTUAL"
+        }
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Score change of pregnancy unique quantification of emesis (PUQE) scale from baseline to day 15",
+            "description": "Score change of pregnancy unique quantification of emesis (PUQE) scale from baseline to day 15",
+            "timeFrame": "Baseline to day 15; Scores ranged 3 to 15, with higher scores indicating more"
+          }
+        ],
+        "secondaryOutcomes": [
+          {
+            "measure": "Score change of maternal weight from baseline to the last visit",
+            "description": "Score change of maternal weight from baseline to the last visit",
+            "timeFrame": "Baseline to day 15; no range of variation"
+          },
+          {
+            "measure": "Change of electrolyte index (sodium)",
+            "description": "Value changes from baseline to last Visit. Unit: mmol/L",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of electrolyte index (potassium)",
+            "description": "Value changes from baseline to last Visit. Unit: mmol/L",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of electrolyte index (calcium)",
+            "description": "Value changes from baseline to last Visit. Unit: mmol/L",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of electrolyte index (chlorine)",
+            "description": "Value changes from baseline to last Visit. Unit: mmol/L",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of electrolyte index (phosphorus)",
+            "description": "Value changes from baseline to last Visit. Unit: mmol/L",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of electrolyte index (magnesium)",
+            "description": "Value changes from baseline to last Visit. Unit: mmol/L",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of electrolyte index (iron)",
+            "description": "Value changes from baseline to last Visit. Unit: μmol/L",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of electrolyte index (zinc)",
+            "description": "Value changes from baseline to last Visit. Unit: μmol/L",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of AST",
+            "description": "Value changes from baseline to last Visit. Unit: U/L",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of ALT",
+            "description": "Value changes from baseline to last Visit. Unit: U/L",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of ALP",
+            "description": "Value changes from baseline to last Visit. Unit: U/L",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of creatinine",
+            "description": "Value changes from baseline to last Visit. Unit: μmol/L",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of urea",
+            "description": "Value changes from baseline to last Visit. Unit: mmol/L",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of TSH",
+            "description": "Value changes from baseline to last Visit. Unit: mIU/L",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of free triiodothyronine",
+            "description": "Value changes from baseline to last Visit. Unit: pmol/L",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of free thyroxine",
+            "description": "Value changes from baseline to last Visit. Unit: pmol/L",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of vitamin b1",
+            "description": "Value changes from baseline to last Visit. Unit: ng/ml",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of vitamin b6",
+            "description": "Value changes from baseline to last Visit. Unit: ng/ml",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of vitamin b12",
+            "description": "Value changes from baseline to last Visit. Unit: ng/ml",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of cortisol",
+            "description": "Value changes from baseline to last Visit. Unit: ug/dL",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of ghrelin",
+            "description": "Value changes from baseline to last Visit. Unit: ng/ml",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of leptin",
+            "description": "Value changes from baseline to last Visit. Unit: ng/ml",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of 5-hydroxytryptamine",
+            "description": "Value changes from baseline to last Visit. Unit: ng/ml",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of substance P",
+            "description": "Value changes from baseline to last Visit. Unit: pg/ml",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of arginine vasopressin plasma",
+            "description": "Value changes from baseline to last Visit. Unit: pg/ml",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of GDF 15",
+            "description": "Value changes from baseline to last Visit. Unit: pg/ml",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Change of IGFBP 7",
+            "description": "Value changes from baseline to last Visit. Unit: ng/ml",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Intravenous fluid treatment during treatment",
+            "description": "Intravenous fluid treatment during treatment",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Concomitant treatment",
+            "description": "Concomitant treatment",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Hospital admission during treatment",
+            "description": "Hospital admission during treatment",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Termination of pregnancy",
+            "description": "Termination of pregnancy. If the patient is suffering further aggravation of hyperemesis gravidarum, the termination of a wanted pregnancy will be done due to life in danger. Or congenital anomalies are found by ultrasound, the termination of a wanted pregnancy will be done.",
+            "timeFrame": "Data collected from baseline to the end of follow-up period (four weeks after the end of treatment)."
+          },
+          {
+            "measure": "Maternal outcomes",
+            "description": "Including pregnancy complications, termination of pregnancy and birth outcomes. Pregnancy complications including miscarriage (in the first trimester and in the second trimester), hypertensive disorders, and gestational diabetes; birth outcomes including live birth, vaginal delivery, cesarean section, gestational age, preterm, birth weight and small for gestational age.",
+            "timeFrame": "Data collected from baseline to 42 days after postpartum."
+          },
+          {
+            "measure": "Patient satisfaction with treatment",
+            "description": "Such as loss of confidence or intolerance to daily acupuncture and so on",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Treatment compliance",
+            "description": "Such as the percentage of drug or needle used; or drug tablets or acupuncture sessions.",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Offspring outcomes",
+            "description": "Including fetal and neonatal congenital anomalies, fetal and neonatal mortality, neonatal hypoglycemia and NICU admission.",
+            "timeFrame": "Data collected from baseline to to 42 days after postpartum."
+          },
+          {
+            "measure": "Area under the curve (AUC) of PUQE score over treatment",
+            "description": "Scores ranged 3 to 15, with higher scores indicating more severe NVP",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "PUQE score reduction based on different TCM patterns",
+            "description": "PUQE score reduction based on different TCM patterns",
+            "timeFrame": "Scores ranged 3 to 15, with higher reduction indicating the better"
+          },
+          {
+            "measure": "Adverse events and serious adverse events",
+            "description": "The percentage of adverse events and serious adverse events",
+            "timeFrame": "Baseline to the end of follow-up (four weeks after the end of treatment)"
+          },
+          {
+            "measure": "Quality of life: NVPQoL",
+            "description": "Range 30-210, high being poor QoL",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Quality of life: VAS",
+            "description": "Ranged 0-10, high being more severe symptoms",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Quality of life: SDS",
+            "description": "Range 25-10, high being more severe",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Quality of life: SAS",
+            "description": "Range 25-100, high being more severe",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "Quality of life: global assessment of well-being",
+            "description": "Range 0-10, low being more severe",
+            "timeFrame": "Baseline to day 15"
+          },
+          {
+            "measure": "PUQE score reduction at different levels of NVP",
+            "description": "PUQE score reduction at different levels of NVP",
+            "timeFrame": "Scores ranged 3 to 15, with higher reduction indicating the better"
+          }
+        ]
+      },
+      "oversightModule": {
+        "oversightHasDmc": true,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false,
+        "isUsExport": false
+      }
+    }
+  },
+  "provenance": {
+    "registry_candidate": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04401384",
+      "retrieved_at": "2026-11-29T00:43:09.929875+00:00",
+      "sha256": "64aa69d19cb6a2e81df8938bd17c1d44abe36d561e4dfb50585443e3f4d7d611"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

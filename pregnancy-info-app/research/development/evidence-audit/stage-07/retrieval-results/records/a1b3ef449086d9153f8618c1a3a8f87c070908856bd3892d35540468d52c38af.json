@@ -3,11 +3,28 @@
   "record_ids": [
     "MED3-B02-031"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.811945+00:00",
+  "retrieved_at": "2026-11-29T01:02:15.989981+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Einzelansicht Nachrichten | kindergesundheit-info.de",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.kindergesundheit-info.de/infomaterial-service/nachrichten/artikel/artikel/neue-nzfh-filme-informieren-ueber-stillbeginn-und-schwere-gefuehle-vor-und-nach-der-geburt/",
+      "retrieved_at": "2026-11-29T01:02:15.990033+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "32344e78ff21afb011aebb2e3afcb3964bfd2e96783511cfb50a4c1eee08ed2f",
+      "bytes_hashed": 98548,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

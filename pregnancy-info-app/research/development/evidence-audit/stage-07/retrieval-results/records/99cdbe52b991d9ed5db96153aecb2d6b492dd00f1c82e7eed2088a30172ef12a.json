@@ -3,11 +3,30 @@
   "record_ids": [
     "H024"
   ],
-  "retrieved_at": "2026-11-28T21:57:26.620039+00:00",
+  "retrieved_at": "2026-11-29T00:49:10.578625+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Preface - Anatomy and Physiology 2e | OpenStaxSearchSearchSearch",
+      "metadata": {
+        "og:title": "Preface  - Anatomy and Physiology 2e | OpenStax"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/preface",
+      "retrieved_at": "2026-11-29T00:49:10.578677+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "93e5f1441e52594361b64f2b5040d5f7e38f60a89771083ca83910860295643b",
+      "bytes_hashed": 361486,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

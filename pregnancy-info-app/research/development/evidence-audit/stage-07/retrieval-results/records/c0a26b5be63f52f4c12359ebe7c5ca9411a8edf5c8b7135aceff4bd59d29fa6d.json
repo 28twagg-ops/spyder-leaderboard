@@ -3,11 +3,30 @@
   "record_ids": [
     "M12"
   ],
-  "retrieved_at": "2026-11-28T22:03:08.852144+00:00",
+  "retrieved_at": "2026-11-29T00:49:52.006283+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Nutrition and pregnancy video series",
+      "metadata": {
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://myhealth.alberta.ca/Alberta/Pages/nutrition-pregnancy-video-series.aspx",
+      "retrieved_at": "2026-11-29T00:49:52.006344+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "7d04b3cc48fb674b08eabc341596bef5cf54d92ecffc4c08beead1177b2e8240",
+      "bytes_hashed": 71420,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

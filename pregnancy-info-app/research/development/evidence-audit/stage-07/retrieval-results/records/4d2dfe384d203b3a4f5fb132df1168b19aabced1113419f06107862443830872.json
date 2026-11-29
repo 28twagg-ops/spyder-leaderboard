@@ -3,11 +3,31 @@
   "record_ids": [
     "MED3-017"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.792555+00:00",
+  "retrieved_at": "2026-11-29T01:00:03.652237+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "OP position in pregnancy, labour and birth",
+      "metadata": {
+        "og:title": "OP position in pregnancy, labour and birth - The Midwives' Cauldron",
+        "og:type": "video.episode"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.buzzsprout.com/1178486/episodes/15197092-op-position-in-pregnancy-labour-and-birth",
+      "retrieved_at": "2026-11-29T01:00:03.652287+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "6e5afe8ba2fd4aa05593dc1a08e860cb0203810ac606dad6b370ae6c06f2039b",
+      "bytes_hashed": 162704,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

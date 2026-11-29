@@ -3,11 +3,28 @@
   "record_ids": [
     "P7-13"
   ],
-  "retrieved_at": "2026-11-28T23:09:34.661113+00:00",
+  "retrieved_at": "2026-11-29T00:57:07.407917+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Massage, reflexology and other manual methods for managing pain in labour | Cochrane",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.cochrane.org/evidence/CD009290_massage-reflexology-and-other-manual-methods-managing-pain-labour",
+      "retrieved_at": "2026-11-29T00:57:07.407968+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "336962eee8f3bfff68d96cd343be91a16efe684717f6327d82289d75b60c8f61",
+      "bytes_hashed": 86596,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

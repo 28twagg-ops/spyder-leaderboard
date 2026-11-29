@@ -4,10 +4,19 @@
     "S171",
     "P9-G10"
   ],
-  "retrieved_at": "2026-11-28T22:47:24.668521+00:00",
+  "retrieved_at": "2026-11-29T00:52:38.596613+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.cdc.gov/vaccines-pregnancy/recommended-vaccines/",
+      "retrieved_at": "2026-11-29T00:52:38.596665+00:00",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

@@ -3,11 +3,116 @@
   "record_ids": [
     "UP4-059"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.872204+00:00",
+  "retrieved_at": "2026-11-29T00:43:13.312271+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "nct": "NCT03496753"
+    },
+    "registry_candidate": {
+      "identificationModule": {
+        "nctId": "NCT03496753",
+        "orgStudyIdInfo": {
+          "id": "LEDNipple01"
+        },
+        "organization": {
+          "fullName": "University of Nove de Julho",
+          "class": "OTHER"
+        },
+        "briefTitle": "Effect of LED Therapy for Treatment Nipple Fissure",
+        "officialTitle": "Effect of LED Therapy for the Treatment Nipple Fissures: a Randomized Controlled Trial",
+        "acronym": "ELTTNF"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2018-04",
+        "overallStatus": "UNKNOWN",
+        "lastKnownStatus": "NOT_YET_RECRUITING",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2018-08-20",
+          "type": "ESTIMATED"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2018-09-20",
+          "type": "ESTIMATED"
+        },
+        "completionDateStruct": {
+          "date": "2019-08-20",
+          "type": "ESTIMATED"
+        },
+        "studyFirstSubmitDate": "2018-03-28",
+        "studyFirstSubmitQcDate": "2018-04-05",
+        "studyFirstPostDateStruct": {
+          "date": "2018-04-12",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2018-04-05",
+        "lastUpdatePostDateStruct": {
+          "date": "2018-04-12",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "PRINCIPAL_INVESTIGATOR",
+          "investigatorFullName": "Lara Jansiski Motta",
+          "investigatorTitle": "Principal Investigator",
+          "investigatorAffiliation": "University of Nove de Julho"
+        },
+        "leadSponsor": {
+          "name": "University of Nove de Julho",
+          "class": "OTHER"
+        }
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "RANDOMIZED",
+          "interventionModel": "PARALLEL",
+          "interventionModelDescription": "Randomized clinical trial",
+          "primaryPurpose": "TREATMENT",
+          "maskingInfo": {
+            "masking": "SINGLE",
+            "maskingDescription": "Statistic analysis",
+            "whoMasked": [
+              "OUTCOMES_ASSESSOR"
+            ]
+          }
+        },
+        "enrollmentInfo": {
+          "count": 100,
+          "type": "ESTIMATED"
+        }
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Nipple fissure",
+            "description": "Nipple fissure will be evaluate with digital calipers - Black Bull Scale",
+            "timeFrame": "1 week"
+          }
+        ]
+      },
+      "oversightModule": {
+        "oversightHasDmc": false,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false
+      }
+    }
+  },
+  "provenance": {
+    "registry_candidate": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT03496753",
+      "retrieved_at": "2026-11-29T00:43:13.976902+00:00",
+      "sha256": "1cdc4a3262b7d5503a1e5685e71bc108639d07859355576ab80077c8415e3ac5"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

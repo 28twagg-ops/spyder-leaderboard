@@ -3,11 +3,31 @@
   "record_ids": [
     "UP4-029"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.867167+00:00",
+  "retrieved_at": "2026-11-29T00:42:29.502134+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Adherence to iron prophylactic therapy during pregnancy in an urban regional hospital in Durban, South Africa.",
+      "metadata": {
+        "citation_title": "Adherence to iron prophylactic therapy during pregnancy in an urban regional hospital in Durban, South Africa.",
+        "citation_publication_date": "2017"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://researchspace.ukzn.ac.za/items/afa33648-28a6-4053-b1b1-973e4711dae5/full",
+      "retrieved_at": "2026-11-29T00:42:29.502193+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "b5995d2ca5efb499a2546bf82bfa57cf0c22d4025ebcf43f557f71ae86fb500b",
+      "bytes_hashed": 490764,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

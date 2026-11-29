@@ -3,11 +3,28 @@
   "record_ids": [
     "S123"
   ],
-  "retrieved_at": "2026-11-28T22:35:49.785400+00:00",
+  "retrieved_at": "2026-11-29T00:52:26.038732+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Perineal wound breakdown | RCOG",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.rcog.org.uk/for-the-public/perineal-tears-and-episiotomies-in-childbirth/perineal-wound-breakdown",
+      "retrieved_at": "2026-11-29T00:52:26.038787+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "e491dcbd05a5e804efe3eedd10f2d8954e6a4f6196a366019222b5ed594e7ce4",
+      "bytes_hashed": 50152,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

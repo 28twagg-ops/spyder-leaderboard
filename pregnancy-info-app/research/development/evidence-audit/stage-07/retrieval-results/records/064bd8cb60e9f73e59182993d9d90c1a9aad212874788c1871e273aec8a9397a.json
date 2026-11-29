@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-041"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.796623+00:00",
+  "retrieved_at": "2026-11-29T01:00:24.731295+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Real Food for Pregnancy 5 year anniversary: 10 recently published studies - Lily Nichols RDN",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Real Food for Pregnancy 5 year anniversary: 10 recently published studies - Lily Nichols RDN",
+        "article:published_time": "2023-02-21T13:49:20+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://lilynicholsrdn.com/5-year-anniversary-real-food-for-pregnancy/",
+      "retrieved_at": "2026-11-29T01:00:24.731352+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "a8e90aa886f2e3fbaba83bd5adda3e6e86a86306a4f691ad7cc4b9fbdde9b18f",
+      "bytes_hashed": 578087,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

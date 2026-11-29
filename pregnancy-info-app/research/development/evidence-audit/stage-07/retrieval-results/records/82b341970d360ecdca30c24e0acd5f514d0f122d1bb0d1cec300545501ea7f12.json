@@ -3,11 +3,71 @@
   "record_ids": [
     "DR020"
   ],
-  "retrieved_at": "2026-11-28T21:54:04.966838+00:00",
+  "retrieved_at": "2026-11-29T00:45:15.480042+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC12276387"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "Mediterranean Diet, Semen Quality, and Medically Assisted Reproductive Outcomes in the Male Population: A Systematic Review and Meta-Analysis - PMC Lock",
+      "metadata": {
+        "citation_title": "Mediterranean Diet, Semen Quality, and Medically Assisted Reproductive Outcomes in the Male Population: A Systematic Review and Meta-Analysis",
+        "citation_publication_date": "2025 May 24",
+        "citation_doi": "10.1016/j.advnut.2025.100454",
+        "citation_pmid": "40419219",
+        "og:title": "Mediterranean Diet, Semen Quality, and Medically Assisted Reproductive Outcomes in the Male Population: A Systematic Review and Meta-Analysis",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC12276387",
+      "disclosure_section_candidates": [
+        {
+          "tag": "sec",
+          "id": "sec7",
+          "heading": "Funding",
+          "text_sha256": "fa4db48dcf8037610a4141e1eef01cb1f5c7845937466e66dfcb6aa724119316",
+          "characters": 793
+        },
+        {
+          "tag": "sec",
+          "id": "coi0010",
+          "heading": "Conflict of interest",
+          "text_sha256": "68ae63bbd6699346ca7897ea0adfaeb17e0421e61a91d983927e3f417699c1fb",
+          "characters": 65
+        }
+      ],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC12276387%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:45:24.257660+00:00",
+      "sha256": "8513da93828fcb14c33d198cd5c856a27af586c82351faec91ca8d4c00189219",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12276387/",
+      "retrieved_at": "2026-11-29T00:45:24.257745+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "1ff9651b3449403436c1e2359b743cbfc9d2cdbd756d91187b9f4b95954d9fb6",
+      "bytes_hashed": 275967,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12276387/fullTextXML",
+      "retrieved_at": "2026-11-29T00:45:45.628589+00:00",
+      "sha256": "9262cf32e32f9b53276dd993d9d78e522c7ead9e005ea538d2c5d0456face8c1"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

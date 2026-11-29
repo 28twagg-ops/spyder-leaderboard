@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-035"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.795641+00:00",
+  "retrieved_at": "2026-11-29T01:00:17.524521+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Metabolic Health Starts in Utero: Evidence-Based Ways Pregnancy Diet Influences Baby’s Health - Lily Nichols RDN",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Metabolic Health Starts in Utero: Evidence-Based Ways Pregnancy Diet Influences Baby’s Health - Lily Nichols RDN",
+        "article:published_time": "2026-02-10T08:00:25+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://lilynicholsrdn.com/metabolic-health-starts-in-utero/",
+      "retrieved_at": "2026-11-29T01:00:17.524573+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "cd406383f9318c19d48dca837909079e776e7327673bdcaa1ba9c263406e4e55",
+      "bytes_hashed": 621524,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

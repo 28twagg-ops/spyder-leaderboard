@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-044"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.797103+00:00",
+  "retrieved_at": "2026-11-29T01:00:26.904446+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "The infant sleep aid: Evidence-based tips for better baby sleep",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "The infant sleep aid: Evidence-based tips for better baby sleep",
+        "article:published_time": "2023-09-23T22:00:00+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://parentingscience.com/infant-sleep-aid/",
+      "retrieved_at": "2026-11-29T01:00:26.904514+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "808d1b2800903f38667d72ace6ad0227052cc5411caf7bb730c1408a218e099f",
+      "bytes_hashed": 375292,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

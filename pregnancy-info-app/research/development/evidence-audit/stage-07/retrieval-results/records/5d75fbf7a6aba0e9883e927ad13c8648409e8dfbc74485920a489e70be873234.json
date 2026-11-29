@@ -3,11 +3,31 @@
   "record_ids": [
     "N320"
   ],
-  "retrieved_at": "2026-11-28T22:03:25.590661+00:00",
+  "retrieved_at": "2026-11-29T00:50:22.874470+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Ginger - MotherToBaby",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "Ginger"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://mothertobaby.org/fact-sheets/ginger-pregnancy/",
+      "retrieved_at": "2026-11-29T00:50:22.874519+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "6ba2b2e6cdbbc47f72b2fda10767650a5a5c646907dd74dcdad9174052585dc0",
+      "bytes_hashed": 109215,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

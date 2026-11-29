@@ -3,11 +3,56 @@
   "record_ids": [
     "N304"
   ],
-  "retrieved_at": "2026-11-28T22:03:25.000092+00:00",
+  "retrieved_at": "2026-11-29T00:49:59.854288+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC13486146"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "IUGA International Guidelines on Obstetric Anal Sphincter Injuries - PMC Lock",
+      "metadata": {
+        "citation_title": "IUGA International Guidelines on Obstetric Anal Sphincter Injuries",
+        "citation_publication_date": "2026 Jul 10",
+        "citation_doi": "10.1007/s00192-026-06642-3",
+        "citation_pmid": "42429937",
+        "og:title": "IUGA International Guidelines on Obstetric Anal Sphincter Injuries",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC13486146",
+      "disclosure_section_candidates": [],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC13486146%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:50:01.030360+00:00",
+      "sha256": "a4018d0273651959e59487724c96c99218f37e28d4f832caca3cc65bbb3d257a",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13486146/",
+      "retrieved_at": "2026-11-29T00:50:01.030440+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "e193a8d29301ff51841ed87e28f2f71fe5d1db7374e7042b1df2d1349db3bfa5",
+      "bytes_hashed": 758511,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13486146/fullTextXML",
+      "retrieved_at": "2026-11-29T00:50:17.891569+00:00",
+      "sha256": "13d1228a5c9dfe505b97e9bed24771d6f4360c4a3381a3ce4c788373528d37f1"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

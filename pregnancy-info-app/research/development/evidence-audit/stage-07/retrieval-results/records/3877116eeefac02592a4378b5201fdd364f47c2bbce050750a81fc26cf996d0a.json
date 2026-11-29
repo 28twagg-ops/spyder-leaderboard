@@ -3,11 +3,28 @@
   "record_ids": [
     "H006"
   ],
-  "retrieved_at": "2026-11-28T21:56:34.385515+00:00",
+  "retrieved_at": "2026-11-29T00:47:25.782423+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "MARC's remarks: March 2023 meeting",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://medsafe.govt.nz/profs/PUArticles/June2023/MARCs-remarks-June-2023-meeting.html",
+      "retrieved_at": "2026-11-29T00:47:25.782478+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "68f882ade37357b171a9142c19ad566106a011de022006c57c26ea94bb240c95",
+      "bytes_hashed": 14296,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

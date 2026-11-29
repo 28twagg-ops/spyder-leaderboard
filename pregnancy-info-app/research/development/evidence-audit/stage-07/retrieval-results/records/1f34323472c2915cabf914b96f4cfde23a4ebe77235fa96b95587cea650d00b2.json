@@ -3,11 +3,27 @@
   "record_ids": [
     "S105"
   ],
-  "retrieved_at": "2026-11-28T22:33:39.205764+00:00",
+  "retrieved_at": "2026-11-29T00:52:21.908894+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "content_type": "application/pdf",
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://mothertobaby.org/fact-sheets/topical-acne-treatments-pregnancy/pdf/",
+      "retrieved_at": "2026-11-29T00:52:21.908946+00:00",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "prefix_sha256": "7c102a3e0f9363511cc112ea8ccade2982e549cee4c72d953aac12781175b2f7",
+      "bytes_hashed": 72841,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

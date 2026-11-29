@@ -3,11 +3,114 @@
   "record_ids": [
     "UP4-055"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.871559+00:00",
+  "retrieved_at": "2026-11-29T00:43:10.597311+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "nct": "NCT06246240"
+    },
+    "registry_candidate": {
+      "identificationModule": {
+        "nctId": "NCT06246240",
+        "orgStudyIdInfo": {
+          "id": "Hitituniversity_1"
+        },
+        "organization": {
+          "fullName": "Hitit University",
+          "class": "OTHER"
+        },
+        "briefTitle": "Vitamin C Chewing Gum, Pregnancy Nausea and Vomiting",
+        "officialTitle": "Effect of Vitamin C Chewing Gum on Pregnancy Nausea and Vomiting Severity: Randomized Controlled Study",
+        "acronym": "PregnancyNause"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2024-01",
+        "overallStatus": "UNKNOWN",
+        "lastKnownStatus": "RECRUITING",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2023-10-08",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2024-01-05",
+          "type": "ACTUAL"
+        },
+        "completionDateStruct": {
+          "date": "2024-03-05",
+          "type": "ESTIMATED"
+        },
+        "studyFirstSubmitDate": "2024-01-30",
+        "studyFirstSubmitQcDate": "2024-01-30",
+        "studyFirstPostDateStruct": {
+          "date": "2024-02-07",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2024-01-30",
+        "lastUpdatePostDateStruct": {
+          "date": "2024-02-07",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "PRINCIPAL_INVESTIGATOR",
+          "investigatorFullName": "Fatma Yildirim",
+          "investigatorTitle": "Dr.",
+          "investigatorAffiliation": "Hitit University"
+        },
+        "leadSponsor": {
+          "name": "Hitit University",
+          "class": "OTHER"
+        }
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "RANDOMIZED",
+          "interventionModel": "FACTORIAL",
+          "primaryPurpose": "SUPPORTIVE_CARE",
+          "maskingInfo": {
+            "masking": "SINGLE",
+            "whoMasked": [
+              "PARTICIPANT"
+            ]
+          }
+        },
+        "enrollmentInfo": {
+          "count": 78,
+          "type": "ESTIMATED"
+        }
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Visual Analog Scale",
+            "description": "It will be used to measure the severity of nausea and vomiting.",
+            "timeFrame": "0-60-120. munites"
+          }
+        ]
+      },
+      "oversightModule": {
+        "oversightHasDmc": true,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false
+      }
+    }
+  },
+  "provenance": {
+    "registry_candidate": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06246240",
+      "retrieved_at": "2026-11-29T00:43:11.257889+00:00",
+      "sha256": "2d6a07f45545398e8e3071cf6f7878d61d9b0e7e382a07787ec05d1443ce0f35"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

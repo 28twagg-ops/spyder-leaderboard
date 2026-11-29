@@ -3,10 +3,19 @@
   "record_ids": [
     "MED3-B02-033"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.812261+00:00",
+  "retrieved_at": "2026-11-29T01:02:18.810341+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.youtube.com/watch?v=9iUv1CcE6Og",
+      "retrieved_at": "2026-11-29T01:02:18.810392+00:00",
+      "error": "HTTPError: HTTP Error 302: Found"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

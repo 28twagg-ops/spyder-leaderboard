@@ -3,10 +3,19 @@
   "record_ids": [
     "MED3-101"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.806676+00:00",
+  "retrieved_at": "2026-11-29T01:01:36.564906+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": null
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://portaldeboaspraticas.iff.fiocruz.br/atencao-mulher/fiocruz-apresenta-resultados-ineditos-sobre-gestacao-parto-e-nascimento-no-rj/",
+      "retrieved_at": "2026-11-29T01:01:36.564955+00:00",
+      "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    }
+  },
   "status": "manual_url_identity_media_or_rights_review",
   "clinical_review": false,
   "publish": false,

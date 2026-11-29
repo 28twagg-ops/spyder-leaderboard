@@ -3,11 +3,35 @@
   "record_ids": [
     "S117"
   ],
-  "retrieved_at": "2026-11-28T22:35:35.217512+00:00",
+  "retrieved_at": "2026-11-29T00:52:24.566905+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Minoxidil - Drugs and Lactation Database (LactMed®) - NCBI BookshelfTwitterFacebookLinkedInGitHubNCBI Insights BlogTwitterFacebookYoutube",
+      "metadata": {
+        "citation_title": "Minoxidil",
+        "citation_pmid": "30000091",
+        "dc.title": "Minoxidil",
+        "dc.identifier": "https://www.ncbi.nlm.nih.gov/sites/books/NBK501032/",
+        "og:title": "Minoxidil",
+        "og:type": "book"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK501032/",
+      "retrieved_at": "2026-11-29T00:52:24.566960+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "a6fff25b39419fec8713d07f887912a6528dcca3cbf4cf9525f877bcb9f6afc4",
+      "bytes_hashed": 56556,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

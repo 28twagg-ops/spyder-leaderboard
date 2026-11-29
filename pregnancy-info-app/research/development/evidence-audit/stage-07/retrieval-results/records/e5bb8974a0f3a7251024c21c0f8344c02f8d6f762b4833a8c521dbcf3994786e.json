@@ -3,11 +3,32 @@
   "record_ids": [
     "MED3-037"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.795959+00:00",
+  "retrieved_at": "2026-11-29T01:00:20.370375+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "The Truth About Carbohydrates and Pregnancy - Lily Nichols RDN",
+      "metadata": {
+        "og:type": "article",
+        "og:title": "The Truth About Carbohydrates and Pregnancy - Lily Nichols RDN",
+        "article:published_time": "2015-07-07T11:37:32+00:00"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://lilynicholsrdn.com/the-truth-about-carbohydrates-and-pregnancy/",
+      "retrieved_at": "2026-11-29T01:00:20.370436+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "a0afcbf99d2b858379d4ccdf010764a334d92782aef50a8a1ddb14f62190f57a",
+      "bytes_hashed": 579402,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

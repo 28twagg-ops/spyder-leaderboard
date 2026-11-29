@@ -3,11 +3,30 @@
   "record_ids": [
     "COMP04"
   ],
-  "retrieved_at": "2026-11-28T21:49:10.058595+00:00",
+  "retrieved_at": "2026-11-29T00:44:26.394530+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "‎Ovia Cycle & Pregnancy Tracker App - App Store",
+      "metadata": {
+        "og:title": "Ovia Cycle & Pregnancy Tracker App - App Store"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://apps.apple.com/us/app/ovia-cycle-pregnancy-tracker/id570244389",
+      "retrieved_at": "2026-11-29T00:44:26.394585+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "643c677d762ef82ebd807d667d4a3f277c0a5499606593b222e074aaa1e75707",
+      "bytes_hashed": 773187,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,158 @@
   "record_ids": [
     "UP4-049"
   ],
-  "retrieved_at": "2026-11-28T21:48:18.870587+00:00",
+  "retrieved_at": "2026-11-29T00:43:06.554748+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "nct": "NCT07313683"
+    },
+    "registry_candidate": {
+      "identificationModule": {
+        "nctId": "NCT07313683",
+        "orgStudyIdInfo": {
+          "id": "CEIP/2025/3/069"
+        },
+        "organization": {
+          "fullName": "University of Alcala",
+          "class": "OTHER"
+        },
+        "briefTitle": "Therapeutic Exercise for Postpartum Recovery",
+        "officialTitle": "Lumbopelvic Stabilization Exercises vs. Hypopressive Exercises for Postpartum Recovery: A Randomized Clinical Trial",
+        "acronym": "PelviRecover"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2025-12",
+        "overallStatus": "RECRUITING",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2026-05-15",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2028-09",
+          "type": "ESTIMATED"
+        },
+        "completionDateStruct": {
+          "date": "2029-02",
+          "type": "ESTIMATED"
+        },
+        "studyFirstSubmitDate": "2025-11-17",
+        "studyFirstSubmitQcDate": "2025-12-22",
+        "studyFirstPostDateStruct": {
+          "date": "2026-01-02",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2026-09-30",
+        "lastUpdatePostDateStruct": {
+          "date": "2026-10-01",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "PRINCIPAL_INVESTIGATOR",
+          "investigatorFullName": "Virginia Prieto Gómez",
+          "investigatorTitle": "Principal Investigator",
+          "investigatorAffiliation": "University of Alcala"
+        },
+        "leadSponsor": {
+          "name": "University of Alcala",
+          "class": "OTHER"
+        }
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "RANDOMIZED",
+          "interventionModel": "PARALLEL",
+          "primaryPurpose": "PREVENTION",
+          "maskingInfo": {
+            "masking": "SINGLE",
+            "maskingDescription": "The investigator responsible for participant randomization and the statistician performing the data analysis will be masked to group allocation.",
+            "whoMasked": [
+              "OUTCOMES_ASSESSOR"
+            ]
+          }
+        },
+        "enrollmentInfo": {
+          "count": 84,
+          "type": "ESTIMATED"
+        }
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Health-related quality of life (HRQoL)",
+            "description": "Self-administration of the PFDI-20 questionnaire, which evaluates urogenital, anorectal, and prolapse-related symptoms. Each subscale ranges from 0 to 100, with lower scores indicating better quality of life (less symptom distress).",
+            "timeFrame": "Baseline (V0); immediately after completing the intervention (V1); 3 months (V2); 6 months (V3); and 12 months (V4) after intervention."
+          }
+        ],
+        "secondaryOutcomes": [
+          {
+            "measure": "Sexual function",
+            "description": "Self-administration of the Female Sexual Function Index (FSFI), which assesses sexual function across six domains: desire, arousal, lubrication, orgasm, satisfaction, and pain. The FSFI total score ranges from 2 to 36. A cutoff score of \\<27 is commonly used to indicate sexual dysfunction",
+            "timeFrame": "Baseline (V0); immediately after completing the intervention (V1); 3 months (V2); 6 months (V3); and 12 months (V4) after intervention."
+          },
+          {
+            "measure": "Physical activity level",
+            "description": "Self-administration of the International Physical Activity Questionnaire (IPAQ). This instrument estimates weekly physical activity based on energy expenditure expressed in MET·min/week, taking into account the frequency, duration, and intensity of the activities performed. It classifies individuals into three categories: low (inactive), moderate, or high.",
+            "timeFrame": "Baseline (V0); immediately after completing the intervention (V1); 3 months (V2); 6 months (V3); and 12 months (V4) after intervention."
+          },
+          {
+            "measure": "Urogenital hiatus distance",
+            "description": "2D transperineal ultrasound (Mindray M7, Shenzhen, China): sagittal plane, measuring the distance between the inferior margin of the pubic symphysis and the anorectal angle. Measurements will be obtained at rest and during maximal pelvic floor muscle contraction.",
+            "timeFrame": "Baseline (V0); immediately after completing the intervention (V1); 3 months (V2); 6 months (V3); and 12 months (V4) after intervention."
+          },
+          {
+            "measure": "Pelvic floor muscle tone and strength",
+            "description": "Vaginal dynamometry (Pelvimetre, Phenix Vivaltis, Montpellier, France): in the lithotomy position, resting tone will be recorded as the lowest value obtained with the pelvic floor muscles relaxed, and strength will be determined as the mean of three maximal voluntary contractions.",
+            "timeFrame": "Baseline (V0); immediately after completing the intervention (V1); 3 months (V2); 6 months (V3); and 12 months (V4) after intervention."
+          },
+          {
+            "measure": "Perceived self-efficacy",
+            "description": "Self-administration of the Broome Pelvic Muscle Self-Efficacy Scale: this instrument evaluates self-efficacy expectations regarding the performance of specific pelvic floor muscle exercises and the anticipated outcomes. The maximum score is 100, indicating high self-efficacy, while scores below 33 reflect low self-efficacy.",
+            "timeFrame": "Baseline (V0); immediately after completing the intervention (V1); 3 months (V2); 6 months (V3); and 12 months (V4) after intervention."
+          },
+          {
+            "measure": "Functional capacity",
+            "description": "30-Second Sit-to-Stand Test: records the total number of complete repetitions of standing up from and sitting down on a standard armless chair, with the arms crossed over the chest, performed within a 30-second interval.",
+            "timeFrame": "Baseline (V0); immediately after completing the intervention (V1); 3 months (V2); 6 months (V3); and 12 months (V4) after intervention."
+          }
+        ],
+        "otherOutcomes": [
+          {
+            "measure": "Treatment safety",
+            "description": "All adverse events occurring during the intervention period will be recorded, including the onset of pain, medical consultations related to the treatment, medication use, postponement of sessions due to treatment-related issues, or withdrawal from the intervention.",
+            "timeFrame": "After each weekly session during the 8-week intervention (Weeks 1-8); immediately post-intervention (V1, Week 8); 3 months (V2), 6 months (V3), and 12 months (V4) post-intervention."
+          },
+          {
+            "measure": "Satisfaction level",
+            "description": "Verbal numerical scale ranging from 0 to 10, where 0 indicates complete dissatisfaction with the treatment and 10 represents excellent satisfaction.",
+            "timeFrame": "Immediately after completing the intervention (V1)"
+          }
+        ]
+      },
+      "oversightModule": {
+        "oversightHasDmc": false,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false
+      }
+    }
+  },
+  "provenance": {
+    "registry_candidate": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07313683",
+      "retrieved_at": "2026-11-29T00:43:07.224933+00:00",
+      "sha256": "afc8ece212c8dc3c39c9d64cfc3a822d3c41e342bdf4e84378b613e7ee8da49e"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

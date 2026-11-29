@@ -3,11 +3,30 @@
   "record_ids": [
     "MED3-067"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.800970+00:00",
+  "retrieved_at": "2026-11-29T01:00:46.131582+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Professor José Villar | University of Oxford Podcasts",
+      "metadata": {
+        "og:title": "Professor José Villar"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://podcasts.ox.ac.uk/professor-jose-villar",
+      "retrieved_at": "2026-11-29T01:00:46.131631+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "d3ae2a6f11f597bfdcffc9f58b0db8a25a5c9631f6e8908a31532abbef98b732",
+      "bytes_hashed": 32489,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

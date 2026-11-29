@@ -3,11 +3,56 @@
   "record_ids": [
     "P4-11"
   ],
-  "retrieved_at": "2026-11-28T22:18:30.751906+00:00",
+  "retrieved_at": "2026-11-29T00:51:41.066847+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC12299952"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "The Effect of Maternal Choline Intake on Offspring Cognition in Adolescence: Protocol for a 14-year Follow-Up of a Randomized Controlled Feeding Trial - PMC Lock",
+      "metadata": {
+        "citation_title": "The Effect of Maternal Choline Intake on Offspring Cognition in Adolescence: Protocol for a 14-year Follow-Up of a Randomized Controlled Feeding Trial",
+        "citation_publication_date": "2025 Jul 11",
+        "citation_doi": "10.2196/73508",
+        "citation_pmid": "40644695",
+        "og:title": "The Effect of Maternal Choline Intake on Offspring Cognition in Adolescence: Protocol for a 14-year Follow-Up of a Randomized Controlled Feeding Trial",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC12299952",
+      "disclosure_section_candidates": [],
+      "license_candidates": [
+        {}
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC12299952%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:51:48.098518+00:00",
+      "sha256": "f0b41507f001a4bddb5afe4811007ffd816617a7e8492d44f6c226fa48493856",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12299952/",
+      "retrieved_at": "2026-11-29T00:51:48.098596+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "d4cb3a4c6fe7b7e47f060df362f8e9dcedaed066ebf6b8cceca4ed97644d9356",
+      "bytes_hashed": 193789,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12299952/fullTextXML",
+      "retrieved_at": "2026-11-29T00:52:13.546924+00:00",
+      "sha256": "da82daf060a3170c34ede1cd111b9ff18c6d594bdb17f990c41460e16374577b"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

@@ -3,11 +3,99 @@
   "record_ids": [
     "P7-02"
   ],
-  "retrieved_at": "2026-11-28T23:09:34.659949+00:00",
-  "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "retrieved_at": "2026-11-29T00:56:21.013378+00:00",
+  "metadata_retrieved": true,
+  "evidence": {
+    "url_identifiers": {
+      "doi": "10.1186/s12906-026-05647-1"
+    },
+    "europe_pmc": null,
+    "page_candidate": null,
+    "crossref": {
+      "DOI": "10.1186/s12906-026-05647-1",
+      "title": [
+        "Plant-derived complementary therapies for nausea and vomiting of pregnancy: a systematic review and network meta-analysis of randomized controlled trials"
+      ],
+      "type": "journal-article",
+      "funder": [
+        {
+          "name": "HRH Princess Mahachakri Sirindhorn Medical Center, Faculty of Medicine, Srinakharinwirot University.",
+          "id": [
+            {
+              "id": "https://ror.org/04718hx42",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "updated-by": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                17
+              ]
+            ],
+            "date-time": "2026-10-17T00:00:00Z",
+            "timestamp": 1792195200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                17
+              ]
+            ],
+            "date-time": "2026-10-17T00:00:00Z",
+            "timestamp": 1792195200000
+          },
+          "content-version": "am",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            17
+          ]
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2Fs12906-026-05647-1%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:56:22.170937+00:00",
+      "sha256": "e977ecd98c7bae8819662df184225410e9c6b7bcea71c09150ac81b83af513fd",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://link.springer.com/article/10.1186/s12906-026-05647-1",
+      "retrieved_at": "2026-11-29T00:56:22.171030+00:00",
+      "error": "HTTPError: HTTP Error 303: See Other"
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1186%2Fs12906-026-05647-1",
+      "retrieved_at": "2026-11-29T00:56:23.784833+00:00",
+      "sha256": "4a9a64926cd805609de1661915461eb3137f9bd2b1da3f4f71e93e290a038e66"
+    }
+  },
+  "status": "retrieved_candidate_requires_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

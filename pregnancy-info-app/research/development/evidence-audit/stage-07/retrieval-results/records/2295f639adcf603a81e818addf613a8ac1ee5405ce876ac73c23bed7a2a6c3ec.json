@@ -4,11 +4,30 @@
     "VIS6-022",
     "VIS6-023"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.816907+00:00",
+  "retrieved_at": "2026-11-29T01:03:04.044826+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "28.1 Fertilization - Anatomy and Physiology 2e | OpenStaxSearchSearchSearch",
+      "metadata": {
+        "og:title": "28.1 Fertilization  - Anatomy and Physiology 2e | OpenStax"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-1-fertilization",
+      "retrieved_at": "2026-11-29T01:03:04.044923+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "ca018c5c01badd36e430677dbae79790f267f373186cbef5c8214cdc6a36f171",
+      "bytes_hashed": 349778,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

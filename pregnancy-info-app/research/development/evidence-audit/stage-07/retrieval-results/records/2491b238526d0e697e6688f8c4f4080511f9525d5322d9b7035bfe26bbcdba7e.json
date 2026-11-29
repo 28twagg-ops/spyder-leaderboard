@@ -3,11 +3,28 @@
   "record_ids": [
     "S148"
   ],
-  "retrieved_at": "2026-11-28T22:39:19.258475+00:00",
+  "retrieved_at": "2026-11-29T00:52:35.743317+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Evidence Summary: Perinatal Depression: Preventive Interventions | United States Preventive Services Taskforce",
+      "metadata": {},
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/document/evidence-summary/perinatal-depression-preventive-interventions",
+      "retrieved_at": "2026-11-29T00:52:35.743372+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "ad8de9ff09b745c506d5cb7b8d8fb2d3da9c72b5849e976f33ec3da7884d6152",
+      "bytes_hashed": 152558,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

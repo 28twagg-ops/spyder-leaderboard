@@ -3,11 +3,66 @@
   "record_ids": [
     "DR007"
   ],
-  "retrieved_at": "2026-11-28T21:50:47.619079+00:00",
+  "retrieved_at": "2026-11-29T00:44:34.143352+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {
+      "pmcid": "PMC5305059"
+    },
+    "europe_pmc": null,
+    "page_candidate": {
+      "page_title": "A prospective study of breast anthropomorphic measurements, volume and ptosis in 605 Asian patients with breast cancer or benign breast disease - PMC Lock",
+      "metadata": {
+        "citation_title": "A prospective study of breast anthropomorphic measurements, volume and ptosis in 605 Asian patients with breast cancer or benign breast disease",
+        "citation_publication_date": "2017 Feb 13",
+        "citation_doi": "10.1371/journal.pone.0172122",
+        "citation_pmid": "28192525",
+        "og:title": "A prospective study of breast anthropomorphic measurements, volume and ptosis in 605 Asian patients with breast cancer or benign breast disease",
+        "og:type": "article"
+      },
+      "identity_requires_manual_review": true
+    },
+    "fulltext_locators": {
+      "pmcid": "PMC5305059",
+      "disclosure_section_candidates": [
+        {
+          "tag": "funding-group",
+          "id": null,
+          "heading": "",
+          "text_sha256": "29ab1c76e96dfea9116976ced8566b0e46f3fc32343a7f1cf9b77cb289605514",
+          "characters": 55
+        }
+      ],
+      "license_candidates": [
+        {
+          "{http://www.w3.org/1999/xlink}href": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "europe_pmc": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3A%22PMC5305059%22&format=json&resultType=core&pageSize=25",
+      "retrieved_at": "2026-11-29T00:44:35.280763+00:00",
+      "sha256": "f6b41de2506751174b967413004182e8920ee4c46c43e8b2d5f2131824673128",
+      "error": "no unique exact match"
+    },
+    "page_candidate": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5305059/",
+      "retrieved_at": "2026-11-29T00:44:35.280846+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "c9ed497d9438e14f76ede1cc1c61586cb183795e3c937ad04ffe6f8e2ff3f898",
+      "bytes_hashed": 169622,
+      "truncated": false
+    },
+    "fulltext_locators": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5305059/fullTextXML",
+      "retrieved_at": "2026-11-29T00:44:38.068078+00:00",
+      "sha256": "9f6b119564657bdf32413dc2bed70a8168a5f1492b0d6aedbd042c47d438dc7f"
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,

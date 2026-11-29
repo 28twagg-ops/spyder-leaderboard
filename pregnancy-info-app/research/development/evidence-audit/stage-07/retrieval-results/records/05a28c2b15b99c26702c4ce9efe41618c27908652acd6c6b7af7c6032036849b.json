@@ -4,11 +4,30 @@
     "VIS6-037",
     "VIS6-038"
   ],
-  "retrieved_at": "2026-11-28T23:11:56.817229+00:00",
+  "retrieved_at": "2026-11-29T01:03:05.274500+00:00",
   "metadata_retrieved": false,
-  "evidence": {},
-  "provenance": {},
-  "status": "manual_url_identity_media_or_rights_review",
+  "evidence": {
+    "url_identifiers": {},
+    "page_candidate": {
+      "page_title": "Weight-for-age",
+      "metadata": {
+        "og:title": "Weight-for-age"
+      },
+      "identity_requires_manual_review": true
+    }
+  },
+  "provenance": {
+    "page_candidate": {
+      "url": "https://www.who.int/tools/child-growth-standards/standards/weight-for-age",
+      "retrieved_at": "2026-11-29T01:03:05.274549+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "prefix_sha256": "5095f9c8b9755bb7f9ea383500844866dca5222e29c314b51ab08ea2089d4004",
+      "bytes_hashed": 116605,
+      "truncated": false
+    }
+  },
+  "status": "url_candidate_requires_manual_identity_and_scientific_review",
   "clinical_review": false,
   "publish": false,
   "automation_allowed": false,
