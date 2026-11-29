@@ -1,0 +1,46 @@
+name: Everwell full-text verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/everwell-fulltext-verification.yml'
+      - 'pregnancy-info-app/research/development/evidence-audit/stage-07/verify_fulltext_dependencies.py'
+permissions:
+  contents: write
+concurrency:
+  group: everwell-fulltext-verification
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    defaults:
+      run:
+        working-directory: pregnancy-info-app/research/development/evidence-audit/stage-07/
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check exact full-text identity, retraction references and disclosure locators
+        run: python verify_fulltext_dependencies.py
+      - name: Save verification evidence even on failure
+        if: always()
+        run: |
+          if [ ! -d fulltext-verification ]; then exit 0; fi
+          git config user.name "everwell-evidence-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- fulltext-verification/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Everwell: save full-text verification and citation dependency results"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: everwell-fulltext-verification
+          path: pregnancy-info-app/research/development/evidence-audit/stage-07/fulltext-verification/
+          if-no-files-found: warn
