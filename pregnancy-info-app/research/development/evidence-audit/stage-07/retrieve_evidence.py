@@ -97,9 +97,21 @@ def fulltext(pmc):
         return {"pmcid":pmc,"disclosure_section_candidates":nodes,"license_candidates":[x.attrib for x in root.findall(".//license")]},prov
     except ET.ParseError: return None,dict(prov,error="invalid XML")
 
-class NoRedirect(urllib.request.HTTPRedirectHandler):
+def safe_redirect(original, target):
+    try:
+        a=urllib.parse.urlsplit(original); b=urllib.parse.urlsplit(target)
+        return (b.scheme=="https" and b.hostname is not None and not b.username and not b.password
+                and b.port in (None,443) and
+                (b.hostname==a.hostname or b.hostname.removeprefix("www.")==a.hostname.removeprefix("www.") or b.hostname in URL_HOSTS))
+    except (ValueError,AttributeError):
+        return False
+
+class RestrictedRedirect(urllib.request.HTTPRedirectHandler):
+    max_redirections=4
+    max_repeats=2
     def redirect_request(self, req, fp, code, msg, headers, newurl):
-        return None
+        if not safe_redirect(req.full_url,newurl): return None
+        return super().redirect_request(req,fp,code,msg,headers,newurl)
 
 class PageMetadata(HTMLParser):
     def __init__(self):
@@ -127,6 +139,12 @@ def url_identifiers(url):
         m=re.search(r"/(?:study|ct2/show)/(NCT\d{8})(?:/|$)",u.path,re.I)
         if m: out["nct"]=m.group(1).upper()
     decoded=urllib.parse.unquote(u.path)
+    if u.hostname=="www.bmj.com":
+        m=re.fullmatch(r"/content/\d+/(?:bmj\.)?([a-z]\d+)(?:\.full|\.abstract|\.pdf)?/?",decoded)
+        if m: out["doi"]="10.1136/bmj."+m.group(1)
+    if u.hostname=="www.isrctn.com":
+        m=re.fullmatch(r"/(ISRCTN\d{8})/?",decoded,re.I)
+        if m: out["doi"]="10.1186/"+m.group(1).upper()
     if u.hostname=="link.springer.com":
         m=re.search(r"/article/(10\.\d{4,9}/[^/]+)",decoded)
         if m: out["doi"]=m.group(1)
@@ -146,18 +164,53 @@ def page_candidate(url):
     try:
         time.sleep(.55)
         req=urllib.request.Request(url,headers={"User-Agent":"EverwellEvidenceAudit/2.0","Accept":"text/html,application/pdf;q=0.5,*/*;q=0.1"})
-        with urllib.request.build_opener(NoRedirect()).open(req,timeout=8) as resp:
+        with urllib.request.build_opener(RestrictedRedirect()).open(req,timeout=12) as resp:
             typ=resp.headers.get_content_type()
             b=resp.read(1_000_001)
             truncated=len(b)>1_000_000; b=b[:1_000_000]
-            prov.update({"http_status":resp.status,"content_type":typ,"prefix_sha256":hashlib.sha256(b).hexdigest(),"bytes_hashed":len(b),"truncated":truncated})
+            prov.update({"http_status":resp.status,"final_url":resp.geturl(),"content_type":typ,"prefix_sha256":hashlib.sha256(b).hexdigest(),"bytes_hashed":len(b),"truncated":truncated})
             if typ not in ("text/html","application/xhtml+xml"):
-                return {"content_type":typ,"identity_requires_manual_review":True},prov
+                if b.startswith(b"%PDF-") or (typ.startswith("image/") and len(b)>100):
+                    return {"content_type":typ,"identity_requires_manual_review":True},prov
+                return None,dict(prov,error="non-HTML response without recognized document or image signature")
             parser=PageMetadata();parser.feed(b.decode(resp.headers.get_content_charset() or "utf-8",errors="replace"))
-            return {"page_title":" ".join("".join(parser.title).split())[:1000],"metadata":parser.meta,"identity_requires_manual_review":True},prov
+            title=" ".join("".join(parser.title).split())[:1000]
+            label=parser.meta.get("citation_title") or parser.meta.get("dc.title") or parser.meta.get("og:title") or title
+            if not label or re.search(r"access denied|just a moment|attention required|page not found|request blocked|verify (that )?you are human|robot check|403 forbidden|404 not found|captcha",label,re.I):
+                return None,dict(prov,error="missing title or access/error page")
+            return {"page_title":title,"metadata":parser.meta,"identity_requires_manual_review":True},prov
     except Exception as e:
         prov["error"]=type(e).__name__+": "+str(e)[:200]
         return None,prov
+
+def norm_title(s):
+    return re.sub(r"[\W_]+"," ",s.casefold()).strip()
+
+def exact_title_candidate(titles):
+    # Archived labels can be paraphrases; accept only one exact normalized title
+    # across all returned DOIs, with sufficient specificity. Never infer identity.
+    titles=list(dict.fromkeys(t.strip() for t in titles if isinstance(t,str) and len(t.split())>=6 and len(t)<=400))[:2]
+    for title in titles:
+        b,prov=request(CROSS,{"query.bibliographic":title,"rows":8})
+        try:
+            hits=json.loads(b)["message"]["items"] if b else []
+            exact={h["DOI"].lower():h for h in hits if h.get("DOI") and any(norm_title(t)==norm_title(title) for t in h.get("title",[]) if isinstance(t,str))}
+            if len(exact)==1:
+                x=next(iter(exact.values()))
+                return {"matched_archive_title":title,"identity_requires_manual_review":True,"metadata":{k:x.get(k) for k in ("DOI","title","type","funder","relation","update-to","updated-by","license","published")}},prov
+        except (ValueError,KeyError,TypeError): pass
+    return None,{"error":"no unique exact archived title in public Crossref results","attempted_titles":titles}
+
+def youtube_candidate(url):
+    u=urllib.parse.urlsplit(url)
+    v=urllib.parse.parse_qs(u.query).get("v",[""])[0]
+    if u.hostname!="www.youtube.com" or not re.fullmatch(r"[A-Za-z0-9_-]{11}",v): return None,{"error":"not an exact public video identifier"}
+    b,prov=request("https://www.youtube.com/oembed",{"url":"https://www.youtube.com/watch?v="+v,"format":"json"})
+    try:
+        x=json.loads(b) if b else {}
+        if not x.get("title") or x.get("provider_name")!="YouTube": return None,dict(prov,error="no public oEmbed metadata")
+        return {"video_id":v,"title":x["title"],"author_name":x.get("author_name"),"author_url":x.get("author_url"),"identity_requires_manual_review":True},prov
+    except (ValueError,TypeError): return None,dict(prov,error="invalid oEmbed JSON")
 
 def registry_candidate(nct):
     b,prov=request("https://clinicaltrials.gov/api/v2/studies/"+nct)
@@ -177,7 +230,9 @@ def run(limit, refresh):
     def pending(k):
         p=path_for(k)
         if refresh or not p.exists(): return True
-        try: return not json.loads(p.read_text()).get("metadata_retrieved")
+        try:
+            previous=json.loads(p.read_text())
+            return not (previous.get("metadata_retrieved") or any(previous.get("evidence",{}).get(a) for a in ("registry_candidate","page_candidate","fulltext_locators","title_candidate","media_candidate")))
         except (ValueError,OSError): return True
     keys=[k for k in groups if pending(k)]
     chosen=keys[:limit] if limit else keys
@@ -208,6 +263,12 @@ def run(limit, refresh):
                 z,p2=registry_candidate(identifiers["nct"]);result["evidence"]["registry_candidate"]=z;result["provenance"]["registry_candidate"]=p2
             if not result["evidence"].get("europe_pmc") and not result["evidence"].get("registry_candidate"):
                 z,p2=page_candidate(url);result["evidence"]["page_candidate"]=z;result["provenance"]["page_candidate"]=p2
+            host=urllib.parse.urlsplit(url).hostname
+            if not result["evidence"].get("page_candidate") and host=="www.youtube.com":
+                z,p2=youtube_candidate(url);result["evidence"]["media_candidate"]=z;result["provenance"]["media_candidate"]=p2
+            academic={"jamanetwork.com","www.sciencedirect.com","www.scielo.br","new.scielo.br","publications.aap.org","academic.oup.com","www.bmj.com","bjsm.bmj.com","www.ajogmfm.org","diabetesjournals.org","teses.usp.br","irep.ntu.ac.uk"}
+            if not any(result["evidence"].get(a) for a in ("page_candidate","europe_pmc","registry_candidate")) and not identifiers.get("doi") and host in academic:
+                z,p2=exact_title_candidate([r.get("title") for r in groups[k]]);result["evidence"]["title_candidate"]=z;result["provenance"]["title_candidate"]=p2
         x=result["evidence"].get("pubmed") or {}
         y=result["evidence"].get("europe_pmc") or {}
         doi=(x.get("ids") or {}).get("doi") or y.get("doi") or (k[4:] if k.startswith("doi:") else (result["evidence"].get("url_identifiers") or {}).get("doi"))
@@ -218,7 +279,7 @@ def run(limit, refresh):
             z,p4=fulltext(pmc);result["evidence"]["fulltext_locators"]=z;result["provenance"]["fulltext_locators"]=p4
         result["metadata_retrieved"]=any(result["evidence"].get(a) for a in ("pubmed","europe_pmc","crossref"))
         if result["metadata_retrieved"]: result["status"]="retrieved_candidate_requires_identity_and_scientific_review"
-        elif result["evidence"].get("registry_candidate") or result["evidence"].get("page_candidate") or result["evidence"].get("fulltext_locators"):
+        elif result["evidence"].get("registry_candidate") or result["evidence"].get("page_candidate") or result["evidence"].get("fulltext_locators") or result["evidence"].get("title_candidate") or result["evidence"].get("media_candidate"):
             result["status"]="url_candidate_requires_manual_identity_and_scientific_review"
         save(path_for(k),result)
     records=[]
@@ -228,7 +289,7 @@ def run(limit, refresh):
             x=json.loads(p.read_text());assert x["key"]==k
             assert set(x["record_ids"])=={r["id"] for r in groups[k]}
             assert not x["full_appraisal"] and not x["publish"] and not x["clinical_review"] and not x["automation_allowed"]
-            records.append({"key":k,"record_ids":x["record_ids"],"status":x["status"],"metadata_retrieved":x["metadata_retrieved"],"url_candidate_retrieved":bool(x["evidence"].get("registry_candidate") or x["evidence"].get("page_candidate") or x["evidence"].get("fulltext_locators")),"file":str(p.relative_to(OUT))})
+            records.append({"key":k,"record_ids":x["record_ids"],"status":x["status"],"metadata_retrieved":x["metadata_retrieved"],"url_candidate_retrieved":bool(x["evidence"].get("registry_candidate") or x["evidence"].get("page_candidate") or x["evidence"].get("fulltext_locators") or x["evidence"].get("title_candidate") or x["evidence"].get("media_candidate")),"file":str(p.relative_to(OUT))})
     summary={"generated_at":now(),"inventory":len(rows),"groups":len(groups),"attempted_this_run":len(chosen),"groups_with_saved_result":len(records),"metadata_groups":sum(r["metadata_retrieved"] for r in records),"metadata_record_ids":sum(len(r["record_ids"]) for r in records if r["metadata_retrieved"]),"url_candidate_only_groups":sum(r["url_candidate_retrieved"] and not r["metadata_retrieved"] for r in records),"url_candidate_only_record_ids":sum(len(r["record_ids"]) for r in records if r["url_candidate_retrieved"] and not r["metadata_retrieved"]),"new_full_appraisals":0,"records":records}
     save(OUT/"summary.json",summary)
     print(json.dumps({k:v for k,v in summary.items() if k!="records"},indent=2))
@@ -241,7 +302,13 @@ def self_test():
     assert url_identifiers("https://clinicaltrials.gov/study/NCT12345678")=={"nct":"NCT12345678"}
     assert url_identifiers("https://example.invalid/")=={}
     parser=PageMetadata(); parser.feed('<title>Example</title><meta name="citation_doi" content="10.1234/test">'); assert parser.title==["Example"] and parser.meta["citation_doi"]=="10.1234/test"
-    print("Offline inventory, URL parsing and XML fixture checks passed.")
+    assert safe_redirect("https://www.fda.gov/a","https://www.fda.gov/b")
+    assert not safe_redirect("https://www.fda.gov/a","http://www.fda.gov/b")
+    assert not safe_redirect("https://www.fda.gov/a","https://127.0.0.1/")
+    assert url_identifiers("https://www.bmj.com/content/348/bmj.g2107.full")=={"doi":"10.1136/bmj.g2107"}
+    assert url_identifiers("https://www.isrctn.com/ISRCTN16425597")=={"doi":"10.1186/ISRCTN16425597"}
+    assert norm_title("An Example: Test!")=="an example test"
+    print("Offline inventory, URL parsing, redirect and XML fixture checks passed.")
 if __name__=="__main__":
     ap=argparse.ArgumentParser();ap.add_argument("--limit",type=int,default=0,help="0 = all pending groups");ap.add_argument("--refresh",action="store_true");ap.add_argument("--self-test",action="store_true");args=ap.parse_args()
     if args.limit<0: ap.error("limit must be nonnegative")
