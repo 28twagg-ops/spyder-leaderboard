@@ -3,6 +3,10 @@
 import argparse, datetime, hashlib, json, os, re, time, urllib.request, urllib.parse
 from pathlib import Path
 import xml.etree.ElementTree as ET
+from html.parser import HTMLParser
+
+# Exact public source hosts from the archived inventory; no arbitrary redirects.
+URL_HOSTS = set(["academic.oup.com","afro.who.int","apps.apple.com","bjsm.bmj.com","bjsmbmj.podbean.com","bornathomefilm.com","bornforthis.us","cdn.who.int","clinicaltrials.gov","commons.wikimedia.org","dailymed.nlm.nih.gov","diabetesjournals.org","educare.fiocruz.br","embryology.med.unsw.edu.au","etheses.whiterose.ac.uk","evidencebasedbirth.com","globalhealthmedia.org","ideiasus.fiocruz.br","irep.ntu.ac.uk","jamanetwork.com","journals.plos.org","lilynicholsrdn.com","link.springer.com","maternalwarningsigns.org","medlineplus.gov","medsafe.govt.nz","mothertobaby.org","myhealth.alberta.ca","new.scielo.br","newbornscreening.hrsa.gov","odphp.health.gov","ods.od.nih.gov","onehealthtrust.org","openstax.org","ourarchive.otago.ac.nz","parentingscience.com","pehsu.net","pmc.ncbi.nlm.nih.gov","podcasts.apple.com","podcasts.ox.ac.uk","portaldeboaspraticas.iff.fiocruz.br","presse.inserm.fr","publications.aap.org","pure.kaist.ac.kr","raisingchildren.net.au","realfoodforpregnancy.com","repository.up.ac.za","researchspace.ukzn.ac.za","signhealth.org.uk","smart.servier.com","sph.brown.edu","sph.umich.edu","teses.usp.br","thebirthhour.com","thepogp.co.uk","uktis.org","wellcomecollection.org","westernhealth.org.au","www.3dembryoatlas.com","www.aad.org","www.acog.org","www.ada.org","www.afro.who.int","www.ahrq.gov","www.ajogmfm.org","www.anzctr.org.au","www.asrm.org","www.atsdr.cdc.gov","www.bmj.com","www.buzzsprout.com","www.cambridge.org","www.canada.ca","www.canalsaude.fiocruz.br","www.cdc.gov","www.cochrane.org","www.cpsc.gov","www.crumii.com","www.dejavu.org","www.efsa.europa.eu","www.ema.europa.eu","www.emjreviews.com","www.epa.gov","www.epsjv.fiocruz.br","www.europe1.fr","www.fda.gov","www.gao.gov","www.gesund-ins-leben.de","www.gov.uk","www.healthychildren.org","www.hhs.gov","www.inserm.fr","www.isrctn.com","www.jstage.jst.go.jp","www.jwomenssportsmed.org","www.kindergesundheit-info.de","www.law.cornell.edu","www.leedsth.nhs.uk","www.medicinesinpregnancy.org","www.medlineplus.gov","www.medrxiv.org","www.nationalacademies.org","www.ncbi.nlm.nih.gov","www.nccih.nih.gov","www.nct.org.uk","www.nestlefoundation.org","www.nhs.uk","www.nhtsa.gov","www.niaid.nih.gov","www.nice.org.uk","www.nichd.nih.gov","www.nsw.gov.au","www.nuh.nhs.uk","www.nwlondonicb.nhs.uk","www.oviahealth.com","www.podcasts.ox.ac.uk","www.poison.org","www.radiopodcast.unam.mx","www.rcog.org.uk","www.redcross.org","www.researchbank.ac.nz","www.scielo.br","www.sciencedirect.com","www.selondonics.org","www.spreaker.com","www.thebusinessof.life","www.thewomens.org.au","www.tommys.org","www.uhbristol.nhs.uk","www.unicef.org","www.usfa.fema.gov","www.uspreventiveservicestaskforce.org","www.w3.org","www.who.int","www.whynothome.com","www.youtube.com"])
 
 ROOT=Path(__file__).resolve().parent
 OUT=ROOT/"retrieval-results"
@@ -64,7 +68,7 @@ def europe(field,value):
     b,prov=request(EPMC+"search",{"query":query,"format":"json","resultType":"core","pageSize":25})
     try:
         hits=json.loads(b)["resultList"]["result"] if b else []
-        exact=[x for x in hits if str(x.get("pmid") or x.get("id"))==value] if field=="EXT_ID" else [x for x in hits if str(x.get("doi","")).lower()==value.lower()]
+        exact=[x for x in hits if str(x.get("pmid") or x.get("id"))==value] if field=="EXT_ID" else [x for x in hits if str(x.get("pmcid","")).upper()==value.upper()] if field=="PMCID" else [x for x in hits if str(x.get("doi","")).lower()==value.lower()]
         if len(exact)!=1: return None,dict(prov,error="no unique exact match")
         x=exact[0]
         return {k:x.get(k) for k in ("pmid","pmcid","doi","title","authorString","pubYear","isOpenAccess","pubTypeList","grantsList","authorIdList","commentCorrectionList")},prov
@@ -92,6 +96,78 @@ def fulltext(pmc):
                 nodes.append({"tag":tag,"id":x.get("id"),"heading":heading,"text_sha256":hashlib.sha256(content.encode()).hexdigest(),"characters":len(content)})
         return {"pmcid":pmc,"disclosure_section_candidates":nodes,"license_candidates":[x.attrib for x in root.findall(".//license")]},prov
     except ET.ParseError: return None,dict(prov,error="invalid XML")
+
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+class PageMetadata(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True); self.title=[]; self.inside=False; self.meta={}
+    def handle_starttag(self, tag, attrs):
+        a=dict(attrs)
+        if tag=="title": self.inside=True
+        if tag=="meta":
+            name=(a.get("name") or a.get("property") or "").lower()
+            if name in {"citation_title","citation_doi","citation_pmid","citation_publication_date","dc.identifier","dc.title","og:title","og:type","article:published_time"}:
+                self.meta.setdefault(name,(a.get("content") or "")[:1000])
+    def handle_endtag(self, tag):
+        if tag=="title": self.inside=False
+    def handle_data(self, data):
+        if self.inside and sum(map(len,self.title))<2000: self.title.append(data[:2000])
+
+def url_identifiers(url):
+    u=urllib.parse.urlsplit(url)
+    if u.scheme!="https" or u.hostname not in URL_HOSTS or u.username or u.password or u.port not in (None,443): return {}
+    out={}
+    if u.hostname=="pmc.ncbi.nlm.nih.gov":
+        m=re.search(r"/articles/(PMC\d+)(?:/|$)",u.path,re.I)
+        if m: out["pmcid"]=m.group(1).upper()
+    if u.hostname=="clinicaltrials.gov":
+        m=re.search(r"/(?:study|ct2/show)/(NCT\d{8})(?:/|$)",u.path,re.I)
+        if m: out["nct"]=m.group(1).upper()
+    decoded=urllib.parse.unquote(u.path)
+    if u.hostname=="link.springer.com":
+        m=re.search(r"/article/(10\.\d{4,9}/[^/]+)",decoded)
+        if m: out["doi"]=m.group(1)
+    if u.hostname=="journals.plos.org":
+        d=urllib.parse.parse_qs(u.query).get("id",[""])[0]
+        if re.fullmatch(r"10\.\d{4,9}/\S+",d): out["doi"]=d
+    if u.hostname=="www.medrxiv.org":
+        m=re.search(r"/content/(10\.\d{4,9}/[^/]+)",decoded)
+        if m: out["doi"]=re.sub(r"v\d+$","",m.group(1)); out["versioned_url"]=url
+    return out
+
+def page_candidate(url):
+    u=urllib.parse.urlsplit(url)
+    if u.scheme!="https" or u.hostname not in URL_HOSTS or u.username or u.password or u.port not in (None,443):
+        return None,{"error":"URL outside public HTTPS inventory allowlist"}
+    prov={"url":url,"retrieved_at":now()}
+    try:
+        time.sleep(.55)
+        req=urllib.request.Request(url,headers={"User-Agent":"EverwellEvidenceAudit/2.0","Accept":"text/html,application/pdf;q=0.5,*/*;q=0.1"})
+        with urllib.request.build_opener(NoRedirect()).open(req,timeout=8) as resp:
+            typ=resp.headers.get_content_type()
+            b=resp.read(1_000_001)
+            truncated=len(b)>1_000_000; b=b[:1_000_000]
+            prov.update({"http_status":resp.status,"content_type":typ,"prefix_sha256":hashlib.sha256(b).hexdigest(),"bytes_hashed":len(b),"truncated":truncated})
+            if typ not in ("text/html","application/xhtml+xml"):
+                return {"content_type":typ,"identity_requires_manual_review":True},prov
+            parser=PageMetadata();parser.feed(b.decode(resp.headers.get_content_charset() or "utf-8",errors="replace"))
+            return {"page_title":" ".join("".join(parser.title).split())[:1000],"metadata":parser.meta,"identity_requires_manual_review":True},prov
+    except Exception as e:
+        prov["error"]=type(e).__name__+": "+str(e)[:200]
+        return None,prov
+
+def registry_candidate(nct):
+    b,prov=request("https://clinicaltrials.gov/api/v2/studies/"+nct)
+    try:
+        x=json.loads(b)["protocolSection"] if b else {}
+        i=x.get("identificationModule",{})
+        if i.get("nctId")!=nct: return None,dict(prov,error="registry ID mismatch")
+        return {k:x.get(k) for k in ("identificationModule","statusModule","sponsorCollaboratorsModule","designModule","outcomesModule","oversightModule")},prov
+    except (ValueError,KeyError,TypeError): return None,dict(prov,error="invalid registry response")
+
 def key(r):
     return "pmid:"+str(r["pmid"]) if r.get("pmid") else "doi:"+r["doi"].lower() if r.get("doi") else "url:"+str(r.get("url"))
 def path_for(k): return OUT/"records"/(hashlib.sha256(k.encode()).hexdigest()+".json")
@@ -121,16 +197,29 @@ def run(limit, refresh):
             x2,p2=europe("DOI",k[4:]);result["evidence"]["europe_pmc"]=x2;result["provenance"]["europe_pmc"]=p2
         else:
             result["status"]="manual_url_identity_media_or_rights_review"
+            url=k[4:]
+            identifiers=url_identifiers(url)
+            result["evidence"]["url_identifiers"]=identifiers
+            if identifiers.get("pmcid"):
+                z,p2=europe("PMCID",identifiers["pmcid"]);result["evidence"]["europe_pmc"]=z;result["provenance"]["europe_pmc"]=p2
+            elif identifiers.get("doi"):
+                z,p2=europe("DOI",identifiers["doi"]);result["evidence"]["europe_pmc"]=z;result["provenance"]["europe_pmc"]=p2
+            if identifiers.get("nct"):
+                z,p2=registry_candidate(identifiers["nct"]);result["evidence"]["registry_candidate"]=z;result["provenance"]["registry_candidate"]=p2
+            if not result["evidence"].get("europe_pmc") and not result["evidence"].get("registry_candidate"):
+                z,p2=page_candidate(url);result["evidence"]["page_candidate"]=z;result["provenance"]["page_candidate"]=p2
         x=result["evidence"].get("pubmed") or {}
         y=result["evidence"].get("europe_pmc") or {}
-        doi=(x.get("ids") or {}).get("doi") or y.get("doi") or (k[4:] if k.startswith("doi:") else None)
+        doi=(x.get("ids") or {}).get("doi") or y.get("doi") or (k[4:] if k.startswith("doi:") else (result["evidence"].get("url_identifiers") or {}).get("doi"))
         if doi and re.fullmatch(r"10\.\d{4,9}/\S+",doi):
             z,p3=crossref(doi);result["evidence"]["crossref"]=z;result["provenance"]["crossref"]=p3
-        pmc=(x.get("ids") or {}).get("pmc") or y.get("pmcid")
+        pmc=(x.get("ids") or {}).get("pmc") or y.get("pmcid") or (result["evidence"].get("url_identifiers") or {}).get("pmcid")
         if pmc:
             z,p4=fulltext(pmc);result["evidence"]["fulltext_locators"]=z;result["provenance"]["fulltext_locators"]=p4
         result["metadata_retrieved"]=any(result["evidence"].get(a) for a in ("pubmed","europe_pmc","crossref"))
         if result["metadata_retrieved"]: result["status"]="retrieved_candidate_requires_identity_and_scientific_review"
+        elif result["evidence"].get("registry_candidate") or result["evidence"].get("page_candidate") or result["evidence"].get("fulltext_locators"):
+            result["status"]="url_candidate_requires_manual_identity_and_scientific_review"
         save(path_for(k),result)
     records=[]
     for k in groups:
@@ -139,8 +228,8 @@ def run(limit, refresh):
             x=json.loads(p.read_text());assert x["key"]==k
             assert set(x["record_ids"])=={r["id"] for r in groups[k]}
             assert not x["full_appraisal"] and not x["publish"] and not x["clinical_review"] and not x["automation_allowed"]
-            records.append({"key":k,"record_ids":x["record_ids"],"status":x["status"],"metadata_retrieved":x["metadata_retrieved"],"file":str(p.relative_to(OUT))})
-    summary={"generated_at":now(),"inventory":len(rows),"groups":len(groups),"attempted_this_run":len(chosen),"groups_with_saved_result":len(records),"metadata_groups":sum(r["metadata_retrieved"] for r in records),"metadata_record_ids":sum(len(r["record_ids"]) for r in records if r["metadata_retrieved"]),"new_full_appraisals":0,"records":records}
+            records.append({"key":k,"record_ids":x["record_ids"],"status":x["status"],"metadata_retrieved":x["metadata_retrieved"],"url_candidate_retrieved":bool(x["evidence"].get("registry_candidate") or x["evidence"].get("page_candidate") or x["evidence"].get("fulltext_locators")),"file":str(p.relative_to(OUT))})
+    summary={"generated_at":now(),"inventory":len(rows),"groups":len(groups),"attempted_this_run":len(chosen),"groups_with_saved_result":len(records),"metadata_groups":sum(r["metadata_retrieved"] for r in records),"metadata_record_ids":sum(len(r["record_ids"]) for r in records if r["metadata_retrieved"]),"url_candidate_only_groups":sum(r["url_candidate_retrieved"] and not r["metadata_retrieved"] for r in records),"url_candidate_only_record_ids":sum(len(r["record_ids"]) for r in records if r["url_candidate_retrieved"] and not r["metadata_retrieved"]),"new_full_appraisals":0,"records":records}
     save(OUT/"summary.json",summary)
     print(json.dumps({k:v for k,v in summary.items() if k!="records"},indent=2))
 def self_test():
@@ -148,7 +237,11 @@ def self_test():
     xml=b'<PubmedArticleSet><PubmedArticle><MedlineCitation><PMID>123</PMID><Article><ArticleTitle>Test</ArticleTitle><GrantList><Grant><GrantID>G1</GrantID></Grant></GrantList></Article><CoiStatement>Disclosure</CoiStatement><CommentsCorrectionsList><CommentsCorrections RefType="RetractionIn"><PMID>456</PMID></CommentsCorrections></CommentsCorrectionsList></MedlineCitation><PubmedData><ArticleIdList><ArticleId IdType="doi">10.1234/test</ArticleId></ArticleIdList></PubmedData></PubmedArticle></PubmedArticleSet>'
     x=pubmed_parse(xml)["123"];assert x["grants"][0]["id"]=="G1" and x["integrity_links"][0]["type"]=="RetractionIn" and x["coi_statement"]=="Disclosure"
     assert key({"pmid":"123"})=="pmid:123"
-    print("Offline inventory and XML fixture checks passed.")
+    assert url_identifiers("https://pmc.ncbi.nlm.nih.gov/articles/PMC123/")=={"pmcid":"PMC123"}
+    assert url_identifiers("https://clinicaltrials.gov/study/NCT12345678")=={"nct":"NCT12345678"}
+    assert url_identifiers("https://example.invalid/")=={}
+    parser=PageMetadata(); parser.feed('<title>Example</title><meta name="citation_doi" content="10.1234/test">'); assert parser.title==["Example"] and parser.meta["citation_doi"]=="10.1234/test"
+    print("Offline inventory, URL parsing and XML fixture checks passed.")
 if __name__=="__main__":
     ap=argparse.ArgumentParser();ap.add_argument("--limit",type=int,default=0,help="0 = all pending groups");ap.add_argument("--refresh",action="store_true");ap.add_argument("--self-test",action="store_true");args=ap.parse_args()
     if args.limit<0: ap.error("limit must be nonnegative")
