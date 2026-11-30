@@ -136,10 +136,10 @@ then switch themes in Settings → Appearance:
 
 ## 4. Optional cleanups (easy)
 
-- [ ] Fix the 4 `only-export-components` lint warnings by moving non-component exports out of
+- [x] Fix the 4 `only-export-components` lint warnings by moving non-component exports out of
   `src/components/EditorialArticle.tsx` (lines 7, 21) and `src/components/Week22Reading.tsx` (lines 5, 16)
   into small helper or data modules.
-- [ ] `src/data/syntheticContent.ts` still exports the three old placeholder `urgentSigns`, which no screen
+- [x] `src/data/syntheticContent.ts` still exports the three old placeholder `urgentSigns`, which no screen
   uses now. Delete them only if `rg urgentSigns src` shows no other user.
 
 ## 5. Docs (easy)

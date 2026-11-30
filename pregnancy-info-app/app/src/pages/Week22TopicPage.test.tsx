@@ -9,7 +9,7 @@ import {skinSections,slug,sourceGroups,sourceAliasHeld,subsectionOutcomes} from 
 import {getVisual} from '../data/visualCatalog'
 import {midReadings,midReferences} from '../data/midPregnancyReadings'
 import {weeklyFeatures} from '../data/weeklyFeatures'
-import {weekConnections} from '../components/Week22Reading'
+import {weekConnections} from '../data/weekConnections'
 import {healthResearchGroups,nutrientSpotlights} from '../data/healthResearchGroups'
 import {topicEditorial,skinSpecific} from '../data/weekEditorial'
 afterEach(()=>{cleanup();localStorage.clear()})

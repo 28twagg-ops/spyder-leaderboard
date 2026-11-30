@@ -19,13 +19,6 @@ export interface TopicCard {
   safety: SafetyFlags
 }
 
-export interface UrgentSign {
-  id: string
-  title: string
-  detail: string
-  audience: 'maternal' | 'infant' | 'either'
-}
-
 export const APP_DISCLAIMER =
   'Everwell is a research draft, not medical advice. It cannot diagnose or treat you. A qualified health professional must review the content before release. Do not use it instead of medical care.'
 
@@ -154,27 +147,6 @@ export const topics: TopicCard[] = [
       publicationStatus: 'synthetic_demo',
       contentKind: 'synthetic',
     }),
-  },
-]
-
-export const urgentSigns: UrgentSign[] = [
-  {
-    id: 'u-maternal-bleeding',
-    title: 'Heavy bleeding or severe belly pain in pregnancy',
-    detail: 'Get medical help right away. This app cannot tell how serious an emergency is.',
-    audience: 'maternal',
-  },
-  {
-    id: 'u-postpartum-mood',
-    title: 'Thoughts of hurting yourself or the baby',
-    detail: 'Get urgent help from emergency services or a crisis line. You are not alone.',
-    audience: 'maternal',
-  },
-  {
-    id: 'u-infant-breathing',
-    title: 'Baby has trouble breathing, blue lips, or does not respond',
-    detail: 'Call emergency services immediately.',
-    audience: 'infant',
   },
 ]
 
