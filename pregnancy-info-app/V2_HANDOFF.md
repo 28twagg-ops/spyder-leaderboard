@@ -1,4 +1,4 @@
-# Everwell version 2 — handoff checklist
+﻿# Everwell version 2 — handoff checklist
 
 Work in progress for Everwell 2.0.0. The hard parts are done and committed on branch
 `everwell-v2-wip` (commit a386279). Everything below is routine. Do the steps in order and
@@ -123,15 +123,15 @@ Edit the `aliases` map in `src/data/topicSearch.ts`. Search the articles first
 Run `npm run dev` in `pregnancy-info-app/app` (prints a localhost URL). Check at 390×844 in Morning Stone,
 then switch themes in Settings → Appearance:
 
-- [ ] Home without a due date, and with one (Settings → due date). Check the "This week" card and the
+- [x] Home without a due date, and with one (Settings → due date). Check the "This week" card and the
   three small links above the disclaimer.
-- [ ] `/safety`: the list, category pills, one opened answer, and `/safety/acetaminophen`.
-- [ ] `/urgent`: call buttons fit on one row each, and the sign list reads well.
-- [ ] `/timeline/week/22?subject=baby`: the "This week in brief" section sits under the size card.
-- [ ] `/settings`: the Reading options toggles.
-- [ ] `/contraception`: the opt-in card, then turn it on. There should be no inner scrollbars.
-- [ ] Search for "fewer kicks" and for "sushi".
-- [ ] Fix CSS only in the v2 block at the end of `src/index.css` if something overlaps or has poor contrast.
+- [x] `/safety`: the list, category pills, one opened answer, and `/safety/acetaminophen`.
+- [x] `/urgent`: call buttons fit on one row each, and the sign list reads well.
+- [x] `/timeline/week/22?subject=baby`: the "This week in brief" section sits under the size card.
+- [x] `/settings`: the Reading options toggles.
+- [x] `/contraception`: the opt-in card, then turn it on. There should be no inner scrollbars.
+- [x] Search for "fewer kicks" and for "sushi".
+- [x] Fix CSS only in the v2 block at the end of `src/index.css` if something overlaps or has poor contrast.
   Save screenshots for the owner.
 
 ## 4. Optional cleanups (easy)

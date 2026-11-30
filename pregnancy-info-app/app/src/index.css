@@ -1056,8 +1056,8 @@ a, button, summary, [role="button"] {
 
 /* Urgent help: call options and the verbatim CDC warning-sign list. */
 .urgent-call-list{display:grid;gap:.5rem}
-.urgent-call{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:.6rem;padding:.5rem .65rem;border:1px solid var(--line);border-radius:10px;background:var(--bg-elevated)}
-.urgent-call-button{min-height:44px;white-space:nowrap}
+.urgent-call{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.4rem .6rem;padding:.6rem;border:1px solid var(--line);border-radius:10px;background:var(--bg-elevated)}
+.urgent-call-button{grid-column:1/-1;display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:.65rem;background:var(--button-surface);color:var(--btn-primary-ink);font-weight:700;font-size:.98rem;text-decoration:none}
 .urgent-call strong{display:block;font-size:.9rem}
 .urgent-call small{display:block;font-size:.72rem;color:var(--ink-muted);line-height:1.35}
 .urgent-text-link{color:var(--accent-text);font-weight:650;font-size:.8rem;min-height:44px;display:inline-flex;align-items:center}
@@ -1078,7 +1078,8 @@ a, button, summary, [role="button"] {
 .safety-filters button{min-height:36px;padding:0 .75rem;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 .78rem var(--font-body);cursor:pointer}
 .safety-filters button[aria-pressed=true]{background:var(--accent-soft);border-color:var(--accent)}
 .safety-row{border-bottom:1px solid var(--line)}
-.safety-row summary{min-height:48px;display:flex;align-items:center;font-weight:650;cursor:pointer;padding:.25rem 0}
+.safety-row summary{min-height:48px;display:flex;align-items:center;font-weight:650;cursor:pointer;padding:.25rem .8rem}
+.safety-row .safety-answer{padding-inline:.8rem}
 .safety-answer{padding:.2rem 0 .8rem}
 .safety-answer blockquote{margin:0;padding:.1rem 0 .1rem .75rem;border-left:2px solid var(--line);font-size:.9rem;line-height:1.55}
 .safety-list p{margin:0 0 .2rem;font-weight:600;font-size:.85rem}
@@ -1107,7 +1108,8 @@ a, button, summary, [role="button"] {
 .settings-toggle input{width:20px;height:20px;margin-top:.15rem}
 .settings-toggle strong{display:block;font-size:.9rem}
 .settings-toggle small{display:block;font-size:.76rem;color:var(--ink-muted);line-height:1.4}
-.bc-title-actions{display:flex;gap:.25rem}
+.bc-title-actions{display:flex;gap:.25rem;flex-shrink:0;white-space:nowrap}
+.bc-compact-title:has(.bc-title-actions){flex-wrap:wrap}
 .bc-optin p{margin:0;font-size:.86rem;line-height:1.5}
 .bc-optin .btn{justify-self:start}
 .bc-live-table,.bc-compact-results-list{max-height:none;overflow:visible}
