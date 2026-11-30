@@ -144,9 +144,9 @@ then switch themes in Settings → Appearance:
 
 ## 5. Docs (easy)
 
-- [ ] `pregnancy-info-app/CHANGELOG.md`: add a "2.0.0 — 2026-11-29" entry. Summarize the commit message of
+- [x] `pregnancy-info-app/CHANGELOG.md`: add a "2.0.0 — 2026-11-29" entry. Summarize the commit message of
   a386279 and the list above.
-- [ ] `pregnancy-info-app/CURRENT_TRANSFER.md`: add a short "Version 2 checkpoint" covering what changed,
+- [x] `pregnancy-info-app/CURRENT_TRANSFER.md`: add a short "Version 2 checkpoint" covering what changed,
   that v1 is tag `everwell-v1`, the new routes (`/safety`, `/safety/:id`), the two new local preferences
   (`showReviewDetails`, `showPreferenceRanking`, both off by default), and that the governance rules are unchanged.
 - [ ] Mirror those two docs to `main` as a docs-only commit, from a fresh worktree:
