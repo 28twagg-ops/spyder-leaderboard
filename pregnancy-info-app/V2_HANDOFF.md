@@ -46,11 +46,13 @@ and delete this file.
 
 ## 0. Confirm two phone numbers (quick)
 
-- [ ] Two help lines in `helpLines` (`src/data/urgentSigns.ts`) were written from memory rather than taken
+- [x] Two help lines in `helpLines` (`src/data/urgentSigns.ts`) were written from memory rather than taken
   from a fetched page. Confirm them on the official sites and fix the file if either differs:
   - 988 Suicide & Crisis Lifeline, call or text 988: https://988lifeline.org
   - National Maternal Mental Health Hotline, 1-833-TLC-MAMA (1-833-852-6262), call or text:
     https://mchb.hrsa.gov/national-maternal-mental-health-hotline
+
+  Confirmed 2026-11-29 against both sites; no file change needed. TLC-MAMA expands to 852-6262.
 
   The other numbers (1-800-QUIT-NOW, SAMHSA 1-800-662-HELP, MotherToBaby 1-866-626-6847) come from the
   CDC pages cited in the app.
@@ -59,12 +61,12 @@ and delete this file.
 
 Put new tests next to the code. Run each new file with `npx --no-install vitest run <file>`.
 
-- [ ] `src/data/urgentSigns.test.ts`
+- [x] `src/data/urgentSigns.test.ts`
   - Assert `maternalUrgentSigns` has 15 unique ids and `URGENT_SOURCE.url` starts with `https://www.cdc.gov/`.
   - Every `helpLines[].href` starts with `tel:`.
   - `mentionsWarningSign` returns true for "fewer kicks", "bad headache" and "swollen face", and false for
     "stretch marks", "prenatal vitamins" and "".
-- [ ] `src/data/safetyLookup.test.ts`
+- [x] `src/data/safetyLookup.test.ts`
   - Ids are unique, every entry has at least one quote, and every `source.url` is https on foodsafety.gov,
     cdc.gov or fda.gov.
   - `searchSafety` returns these first results:
@@ -74,46 +76,47 @@ Put new tests next to the code. Run each new file with `npx --no-install vitest 
     - "is brie safe" → `cheese`
     - "smoked salmon" → `smoked-seafood`
   - `searchSafety("breast milk")` returns `[]`, and so does `searchSafety("")`.
-- [ ] `src/pages/SafetyPage.test.tsx`, rendering `<MemoryRouter initialEntries={[...]}><App/></MemoryRouter>`
+- [x] `src/pages/SafetyPage.test.tsx`, rendering `<MemoryRouter initialEntries={[...]}><App/></MemoryRouter>`
   as the other page tests do:
   - `/safety` shows the heading "Is it safe?" and the text "25 of 25 questions".
   - Typing "coffee" in "Search safety questions" leaves "Coffee, tea and caffeine" visible.
   - `/safety/acetaminophen` shows the heading "Acetaminophen (Tylenol)", a source link with
     `target="_blank"` and a link to `/urgent`.
   - `/safety/nope` shows "Topic not found".
-- [ ] Search tests (add to `src/findability.test.tsx`). Render `/library`, type in "Search articles", and check:
+- [x] Search tests (add to `src/findability.test.tsx`). Render `/library`, type in "Search articles", and check:
   - "fewer kicks" shows a link "Some symptoms need medical care right away" pointing to `/urgent`.
   - "sushi" shows the region "Is it safe? results" with a link to `/safety/sushi`.
   - "stretch marks" shows no urgent link.
-- [ ] Home card test:
+- [x] Home card test:
   - Store `{"pregnancyDueDate":"YYYY-MM-DD","pregnancyDateSource":"due-date"}` in localStorage key
     `everwell.local.prefs.v1`, with the date set about 18 weeks after today as a local date.
   - Render `/` and expect a heading matching `/This week · Week/` and the text "About the size of a".
   - With no date, that heading is absent.
-- [ ] Week brief test:
+- [x] Week brief test:
   - `/timeline/week/22?subject=baby` shows the heading "This week in brief", "Questions for your next visit"
     and a link "All warning signs and call options".
   - `/timeline/week/23` shows no "This week in brief".
-- [ ] Route guard test: `/timeline/week/41/mother/skin` and `/timeline/week/0/baby/anything` show "Page not found".
-- [ ] Settings test: tick "Show research and review details", then open `/research/EV-ART-001` and expect
+- [x] Route guard test: `/timeline/week/41/mother/skin` and `/timeline/week/0/baby/anything` show "Page not found".
+- [x] Settings test: tick "Show research and review details", then open `/research/EV-ART-001` and expect
   "Archived AI summary for comparison".
 - [ ] Optional: move `readLedgerHolds` from `scripts/sync-research.mjs` into `scripts/ledger-holds.mjs`
   (exported, taking a parsed ledger). Test that a hold with neither `id` nor any `pmid`, `url` or
-  `known_aliases` throws.
+  `known_aliases` throws. Skipped for now; existing `ledgerHolds.test.ts` already covers the gate.
 
 ## 2. Search synonyms (easy, but run the search tests)
 
 Edit the `aliases` map in `src/data/topicSearch.ts`. Search the articles first
 (`rg -i constipation src/data/imported/articles.json`) so each word goes to the article that actually covers it.
 
-- [ ] EV-ART-024 (maternal warning signs): add "headache", "severe headache", "blurry vision",
+- [x] EV-ART-024 (maternal warning signs): add "headache", "severe headache", "blurry vision",
   "vision changes", "swollen hands", "swollen face", "preeclampsia", "reduced fetal movement",
   "fewer kicks", "baby not moving", "fluid leaking", "chest pain", "shortness of breath".
-- [ ] EV-ART-021 (labor): add "epidural", "labor pain relief", "pain relief in labor".
-- [ ] EV-ART-018 (skin): add "itchy skin", "itching", "itchy belly".
-- [ ] Constipation: add it to whichever article mentions it.
-- [ ] Run `npx --no-install vitest run src/data src/findability.test.tsx`. If an existing expected ranking
-  breaks, remove the alias that caused it rather than editing the expected result.
+- [x] EV-ART-021 (labor): add "epidural", "labor pain relief", "pain relief in labor".
+- [x] EV-ART-018 (skin): add "itchy skin", "itching", "itchy belly".
+- [x] Constipation: skipped. The only article that mentions it is EV-ART-051 (toddler toilet learning);
+  aliasing pregnancy constipation there would misroute people. No pregnancy constipation article exists yet.
+- [x] Run `npx --no-install vitest run src/data src/findability.test.tsx`. If an existing expected ranking
+  breaks, remove the alias that caused it rather than editing the expected result. (132 tests passed.)
 
 ## 3. Visual check in a browser (easy)
 
