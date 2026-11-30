@@ -44,6 +44,17 @@ and delete this file.
 - PowerShell: commit with `git commit -F <file>`. A `-m` message containing double quotes gets split
   into fragments that git reads as file names.
 
+## 0. Confirm two phone numbers (quick)
+
+- [ ] Two help lines in `helpLines` (`src/data/urgentSigns.ts`) were written from memory rather than taken
+  from a fetched page. Confirm them on the official sites and fix the file if either differs:
+  - 988 Suicide & Crisis Lifeline, call or text 988: https://988lifeline.org
+  - National Maternal Mental Health Hotline, 1-833-TLC-MAMA (1-833-852-6262), call or text:
+    https://mchb.hrsa.gov/national-maternal-mental-health-hotline
+
+  The other numbers (1-800-QUIT-NOW, SAMHSA 1-800-662-HELP, MotherToBaby 1-866-626-6847) come from the
+  CDC pages cited in the app.
+
 ## 1. Add tests (easy)
 
 Put new tests next to the code. Run each new file with `npx --no-install vitest run <file>`.
