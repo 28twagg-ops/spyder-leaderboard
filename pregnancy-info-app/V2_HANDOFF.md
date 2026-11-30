@@ -149,7 +149,7 @@ then switch themes in Settings → Appearance:
 - [x] `pregnancy-info-app/CURRENT_TRANSFER.md`: add a short "Version 2 checkpoint" covering what changed,
   that v1 is tag `everwell-v1`, the new routes (`/safety`, `/safety/:id`), the two new local preferences
   (`showReviewDetails`, `showPreferenceRanking`, both off by default), and that the governance rules are unchanged.
-- [ ] Mirror those two docs to `main` as a docs-only commit, from a fresh worktree:
+- [x] Mirror those two docs to `main` as a docs-only commit, from a fresh worktree:
   `git worktree add -B main-docs-v2 ..\everwell-main-docs origin/main`, copy the two files, commit,
   `git push origin main-docs-v2:main`. This must be a fast-forward. Never force-push.
 
