@@ -14,11 +14,11 @@ describe('visual-first research reading',()=>{
   expect(screen.queryByRole('note',{name:'Content status'})).not.toBeInTheDocument()
   const understand=screen.getByText('Understand more').closest('details')!
   expect(understand).not.toHaveAttribute('open')
-  expect(screen.getByText('Archived AI summary for comparison').closest('details')).not.toHaveAttribute('open')
+  expect(screen.queryByText('Archived AI summary for comparison')).not.toBeInTheDocument()
   fireEvent.click(screen.getByText('Understand more'))
   expect(understand).toHaveAttribute('open')
   expect(screen.getByText(plainReading(id)!.detail)).toBeVisible()
-  expect(screen.getByText('Archived AI summary for comparison').closest('details')).not.toHaveAttribute('open')
+  expect(screen.queryByText('Archived AI summary for comparison')).not.toBeInTheDocument()
   expect(screen.queryAllByRole('img')).toHaveLength(0)
   expect(document.querySelectorAll('.reader-page details').length).toBeLessThanOrEqual(3)
   expect(document.querySelector('.reader-page details details')).toBeNull()

@@ -44,6 +44,7 @@ export function ResearchPage() {
   const plain=plainReading(article.id)
   const emergencyTopic=article.priority==='urgent'
   const urgent=emergencyTopic||article.high_risk===true
+  const review=prefs.showReviewDetails
   const why=purpose&&<section className="reader-purpose-block"><h2 className="section-title">Why it matters</h2><p className="reader-purpose"><ArticleCrossReferences text={purpose.why}/></p></section>
 
   return (
@@ -74,12 +75,13 @@ export function ResearchPage() {
       {externalVisuals.length>0&&<a className="ref-row editorial-reading-row" href={safeVisualUrl(externalVisuals[0][1])} target="_blank" rel="noreferrer"><span className="ref-row-icon"><Glyph name="image"/></span><span><strong>{externalVisuals[0][0]}</strong><small>{externalVisuals[0][2]} · original reference</small></span><span aria-hidden="true">↗</span></a>}
       <div id="research-details"><WeekDisclosure id={'library/'+article.id+'/sources'} title="Studies & references">
         {!urgent&&<section className="research-group"><h3>Topic-specific safety</h3><p>{plain?.safety??article.visible_safety}</p>{plain&&plain.safety!==article.visible_safety&&<p>{article.visible_safety}</p>}</section>}
-        <section className="research-group"><h3>Archived AI summary for comparison</h3>
+        {!review&&<p className="small-copy muted">A draft for learning; a clinician has not reviewed it. Reviewers can show archived drafts and review status in <Link to="/settings">Settings</Link>.</p>}
+        {review&&<section className="research-group"><h3>Archived AI summary for comparison</h3>
         <p>This is a draft, not medical advice. Experts still need to check the studies and the health information.</p>
         <p><ArticleCrossReferences text={article.quick_answer}/></p><p className="muted"><ArticleCrossReferences text={article.learn_more}/></p>
-      </section>
+      </section>}
 
-      {relatedActions.length>0&&<section className="research-group">
+      {review&&relatedActions.length>0&&<section className="research-group">
         <h3>Archived draft actions ({relatedActions.length})</h3>
         <p className="muted">
           These are draft records to compare, not a care plan or steps to follow. The app does not turn them into tasks.
@@ -100,7 +102,7 @@ export function ResearchPage() {
         </ul>
       </section>}
 
-      {relatedFaqs.length>0&&<section className="research-group">
+      {review&&relatedFaqs.length>0&&<section className="research-group">
         <h3>Archived FAQ ({relatedFaqs.length})</h3>
         <p className="muted">Draft answers, not advice for your own care.</p>
         <ul className="list-clean">
@@ -127,11 +129,11 @@ export function ResearchPage() {
       </section>}
       <section className="research-group">
         <h3>Original studies</h3>
-        <p className="muted">
+        {review&&<p className="muted">
           Review status:{' '}
           <strong>{guidanceBlocked ? 'Medical review pending; not cleared for clinical guidance' : 'allowed'}</strong>
-        </p>
-        {heldSources.length > 0 && (
+        </p>}
+        {review&&heldSources.length > 0 && (
           <p className="muted">
             Held / excluded source IDs omitted from recommendation paths:{' '}
             {heldSources.join(', ')}

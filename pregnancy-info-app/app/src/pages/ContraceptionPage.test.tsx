@@ -1,10 +1,24 @@
 import {cleanup,fireEvent,render,screen,within} from '@testing-library/react'
 import {MemoryRouter} from 'react-router-dom'
-import {afterEach,describe,expect,it} from 'vitest'
+import {afterEach,beforeEach,describe,expect,it} from 'vitest'
 import App from '../App'
 import {contraception} from '../data/contraception'
 afterEach(()=>{cleanup();localStorage.clear()})
+describe('opt-in preference ranking',()=>{
+ it('keeps the ranking hidden until the reader turns it on',async()=>{
+  render(<MemoryRouter initialEntries={['/contraception']}><App/></MemoryRouter>)
+  const panel=await screen.findByRole('region',{name:'Personal preference comparison'})
+  expect(within(panel).queryByRole('region',{name:'Live top three matches'})).not.toBeInTheDocument()
+  expect(within(panel).getByText(/not medical advice, has not been clinically reviewed/)).toBeVisible()
+  fireEvent.click(within(panel).getByRole('button',{name:'Show the preference ranking'}))
+  expect(await screen.findByRole('region',{name:'Live top three matches'})).toBeInTheDocument()
+  expect(JSON.parse(localStorage.getItem('everwell.local.prefs.v1')??'{}').showPreferenceRanking).toBe(true)
+  fireEvent.click(screen.getByRole('button',{name:'Hide ranking'}))
+  expect(screen.queryByRole('region',{name:'Live top three matches'})).not.toBeInTheDocument()
+ })
+})
 describe('preconception contraception navigation',()=>{
+ beforeEach(()=>localStorage.setItem('everwell.local.prefs.v1',JSON.stringify({showPreferenceRanking:true})))
  it('shows live yearly cost estimates alongside method rankings',async()=>{
   render(<MemoryRouter initialEntries={['/contraception']}><App/></MemoryRouter>)
   const panel=await screen.findByRole('region',{name:'Personal preference comparison'})
@@ -68,7 +82,7 @@ describe('preconception contraception navigation',()=>{
   for(const slider of within(group).getAllByRole('slider'))fireEvent.change(slider,{target:{value:'0'}})
   fireEvent.change(within(group).getByRole('slider',{name:'Future fertility'}),{target:{value:'10'}})
   expect(within(live).getAllByRole('link')).toHaveLength(14)
-  expect(within(live).getByText(/All methods sharing a podium rank/)).toBeVisible()
+  expect(within(live).getByText(/Methods with the same score are all shown/)).toBeVisible()
  })
  it('keeps all methods in the live table and opens individual product links',async()=>{
   render(<MemoryRouter initialEntries={['/contraception']}><App/></MemoryRouter>)
@@ -124,7 +138,7 @@ describe('preconception contraception navigation',()=>{
   render(<MemoryRouter initialEntries={['/contraception']}><App/></MemoryRouter>)
   const panel=await screen.findByRole('region',{name:'Personal preference comparison'})
   const live=within(panel).getByRole('region',{name:'Live top three matches'})
-  expect(within(live).getByRole('heading',{name:'Your top three matches'})).toBeVisible()
+  expect(within(live).getByRole('heading',{name:'Closest to your priorities'})).toBeVisible()
   const group=within(panel).getByRole('group',{name:'Seven priority sliders'})
   const sliders=within(group).getAllByRole('slider')
   expect(sliders).toHaveLength(7)
@@ -183,7 +197,7 @@ describe('preconception contraception navigation',()=>{
  it('finds the copper IUD in Search and goes back to the original query',async()=>{
   render(<MemoryRouter initialEntries={['/library']}><App/></MemoryRouter>)
   fireEvent.change(screen.getByLabelText('Search articles'),{target:{value:'copper iud'}})
-  fireEvent.click(within(screen.getByRole('region',{name:'Birth control results'})).getByRole('link',{name:/Copper IUD: no added hormones/}))
+  fireEvent.click(within(await screen.findByRole('region',{name:'Birth control results'})).getByRole('link',{name:/Copper IUD: no added hormones/}))
   expect(await screen.findByRole('heading',{name:'Copper IUD: no added hormones'})).toBeVisible()
   fireEvent.click(screen.getByRole('button',{name:'Back'}))
   expect(await screen.findByLabelText('Search articles')).toHaveValue('copper iud')

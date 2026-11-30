@@ -40,10 +40,12 @@ const summary = {
   files: [],
 }
 
+const ledgerRel = 'development/evidence-audit/stage-07/MASTER_LEDGER.json'
+
 function writeSynced(outName, sourceRel, parsed, rawBytes) {
   const dest = path.join(outDir, outName)
   const text = JSON.stringify(parsed)
-  fs.writeFileSync(dest, text)
+  if (!fs.existsSync(dest) || fs.readFileSync(dest, 'utf8') !== text) fs.writeFileSync(dest, text)
   summary.files.push({
     source: sourceRel,
     output: outName,
@@ -61,7 +63,8 @@ function readRequired(rel, outName, jsonl = false) {
   if (!fs.existsSync(src)) {
     throw new Error(`Required research input missing: ${rel}`)
   }
-  const raw = fs.readFileSync(src, 'utf8')
+  // Windows checkouts may carry CRLF; normalize so outputs match CI byte for byte.
+  const raw = fs.readFileSync(src, 'utf8').replace(/\r\n/g, '\n')
   let parsed
   try {
     parsed = jsonl
@@ -85,16 +88,66 @@ function readRequired(rel, outName, jsonl = false) {
   return { rel, outName, parsed, bytes: Buffer.byteLength(raw) }
 }
 
+// Every master-ledger hold must reach the app gate. Holds without a source ID are
+// kept by PubMed ID, DOI or URL; a hold with no identifier at all stops the sync.
+function readLedgerHolds() {
+  const src = path.join(researchRoot, ledgerRel)
+  if (!fs.existsSync(src)) throw new Error(`Required research input missing: ${ledgerRel}`)
+  let ledger
+  try {
+    ledger = JSON.parse(fs.readFileSync(src, 'utf8'))
+  } catch (error) {
+    throw new Error(`Invalid research input: ${ledgerRel}`, { cause: error })
+  }
+  if (!Array.isArray(ledger?.holds) || ledger.holds.length === 0) throw new Error('Master ledger is missing its holds list')
+  const ids = new Set()
+  const quarantined = []
+  for (const hold of ledger.holds) {
+    if (typeof hold?.id === 'string' && hold.id.trim()) {
+      ids.add(hold.id.trim())
+      continue
+    }
+    const r = hold?.record ?? {}
+    const identifiers = [...new Set([
+      r.pmid && `pmid:${r.pmid}`,
+      r.original_pmid && `pmid:${r.original_pmid}`,
+      r.url,
+      r.original_url,
+      ...(Array.isArray(r.known_aliases) ? r.known_aliases : []),
+    ].filter((value) => typeof value === 'string' && value.trim()).map((value) => value.trim()))]
+    if (!identifiers.length) throw new Error(`Master ledger hold has neither an ID nor a source identifier: ${hold?.path ?? 'unknown path'}`)
+    quarantined.push({ identifiers, status: String(r.status ?? 'quarantined'), origin: String(hold.path ?? '') })
+  }
+  return { ids: [...ids].sort(), quarantined }
+}
+
 const inputs = [
   ...jsonFiles.map(([rel, outName]) => readRequired(rel, outName)),
   ...jsonlFiles.map(([rel, outName]) => readRequired(rel, outName, true)),
 ]
+const ledgerHolds = readLedgerHolds()
 const prepared=prepareDisplayData(inputs)
 summary.display_projection=prepared.diagnostics
+summary.ledger_holds = { source: ledgerRel, source_ids: ledgerHolds.ids.length, quarantined_records: ledgerHolds.quarantined.length }
 fs.mkdirSync(outDir, { recursive: true })
 for (const { rel, outName, parsed, bytes } of prepared.inputs) {
-  writeSynced(outName, rel, parsed, bytes)
+  const output = outName === 'publication_gate.json'
+    ? { ...parsed, ledger_source_holds: ledgerHolds.ids, ledger_quarantined_sources: ledgerHolds.quarantined }
+    : parsed
+  writeSynced(outName, rel, output, bytes)
 }
 
-fs.writeFileSync(path.join(outDir, 'sync_meta.json'), JSON.stringify(summary, null, 2))
-console.log('wrote sync_meta.json')
+const metaPath = path.join(outDir, 'sync_meta.json')
+const comparable = (meta) => JSON.stringify({ ...meta, synced_at: null })
+let previous = null
+try {
+  previous = JSON.parse(fs.readFileSync(metaPath, 'utf8'))
+} catch {
+  previous = null
+}
+if (previous && comparable(previous) === comparable(summary)) {
+  console.log('sync_meta.json unchanged')
+} else {
+  fs.writeFileSync(metaPath, JSON.stringify(summary, null, 2))
+  console.log('wrote sync_meta.json')
+}

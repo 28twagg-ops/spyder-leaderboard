@@ -574,7 +574,7 @@ export const referenceRules:ReferenceRule[]=[
 {"phrases":["fennel oil","herbal colic remedies","honey for cough"],"to":"/research-pathways/traditional-child","label":"Traditional childhood remedies"}
 ]
 export type TextPart={text:string;to?:string;label?:string}
-const escapeRegExp=(text:string)=>text.replace(/[.*+?^$\{\}()|[\]\\]/g,'\\$&')
+const escapeRegExp=(text:string)=>text.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')
 const normalized=(path:string)=>path.replace(/\/+$/,'')
 /** Preserve the current gestational week where a verified detailed reading exists. */
 export function referenceDestination(rule:ReferenceRule,pathname:string){

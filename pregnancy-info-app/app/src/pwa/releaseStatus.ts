@@ -1,6 +1,9 @@
 /** Same-origin release marker; no personal data or telemetry. */
 declare const __EVERWELL_BUILD__:string
+declare const __EVERWELL_VERSION__:string
 export const BUILD_ID=typeof __EVERWELL_BUILD__==='string'?__EVERWELL_BUILD__:'development'
+export const APP_VERSION=typeof __EVERWELL_VERSION__==='string'?__EVERWELL_VERSION__:'development'
+export const APP_VERSION_LABEL=/^\d+\./.test(APP_VERSION)?'Version '+APP_VERSION.split('.')[0]:'Development version'
 export type ReleaseStatus='idle'|'checking'|'current'|'updating'|'ready'|'offline'|'unverified'
 export type ReleaseSnapshot={status:ReleaseStatus;remote:string|null}
 let snapshot:ReleaseSnapshot={status:'idle',remote:null}

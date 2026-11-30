@@ -7,6 +7,8 @@ export interface PublicationGateFile {
   source_or_outcome_review_blocks: string[]
   clinical_review: boolean
   runtime_enforced: boolean
+  ledger_source_holds?: string[]
+  ledger_quarantined_sources?: { identifiers: string[]; status: string; origin: string }[]
 }
 
 const gate = publicationGate as PublicationGateFile
@@ -14,11 +16,25 @@ const gate = publicationGate as PublicationGateFile
 /** Source IDs that must never drive charts, recommendations, or automation. */
 export const EXCLUDED_SOURCE_IDS = new Set(gate.source_exclusions ?? [])
 
-/** Source/outcome IDs under review hold (fail-closed). */
+/** Source/outcome IDs under review hold (fail-closed), including master-ledger holds. */
 export const HELD_SOURCE_OR_OUTCOME_IDS = new Set([
   ...(gate.source_exclusions ?? []),
   ...(gate.source_or_outcome_review_blocks ?? []),
+  ...(gate.ledger_source_holds ?? []),
 ])
+
+export function normalizeSourceIdentifier(value: string): string {
+  return value.trim().toLowerCase().replace(/^https?:\/\/(www\.)?/, '').replace(/\/+$/, '')
+}
+
+/** PubMed IDs, DOIs and URLs of retracted or flagged records that have no source ID. */
+export const QUARANTINED_SOURCE_IDENTIFIERS = new Set(
+  (gate.ledger_quarantined_sources ?? []).flatMap((entry) => entry.identifiers.map(normalizeSourceIdentifier)),
+)
+
+export function isSourceIdentifierQuarantined(value: string | null | undefined): boolean {
+  return typeof value === 'string' && value.trim() !== '' && QUARANTINED_SOURCE_IDENTIFIERS.has(normalizeSourceIdentifier(value))
+}
 
 export const CLINICAL_REVIEW_COMPLETE = gate.clinical_review === true
 

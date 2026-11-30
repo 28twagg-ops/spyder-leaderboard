@@ -1,5 +1,6 @@
 /// <reference types="vitest/config" />
 import react from '@vitejs/plugin-react'
+import { readFileSync } from 'node:fs'
 import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
@@ -8,7 +9,7 @@ export default defineConfig(({mode}) => {
   const buildId=process.env.GITHUB_SHA??process.env.VERCEL_GIT_COMMIT_SHA??(mode==='test'||mode==='development'?'development':new Date().toISOString())
   return {
   base,
-  define:{__EVERWELL_BUILD__:JSON.stringify(buildId)},
+  define:{__EVERWELL_BUILD__:JSON.stringify(buildId),__EVERWELL_VERSION__:JSON.stringify(JSON.parse(readFileSync(new URL('./package.json',import.meta.url),'utf8')).version)},
   plugins: [
     react(),
     {name:'everwell-release-marker',apply:'build',generateBundle(){if(mode!=='portable')this.emitFile({type:'asset',fileName:'version.json',source:JSON.stringify({build:buildId})})}},
@@ -74,6 +75,8 @@ export default defineConfig(({mode}) => {
     environment: 'jsdom',
     setupFiles: './src/test/setup.ts',
     css: true,
+    // Route-level integration tests load lazy chunks; parallel runs on slower machines exceed the 5 s default.
+    testTimeout: 20000,
   },
   }
 })

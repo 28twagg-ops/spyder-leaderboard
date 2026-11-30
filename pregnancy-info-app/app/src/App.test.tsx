@@ -59,13 +59,20 @@ describe('Everwell shell', () => {
     expect(screen.getByRole('link', { name: 'Browse library' })).toBeInTheDocument()
   })
 
-  it('keeps archived article interpretations collapsed on arrival', () => {
+  it('hides archived AI material from readers and keeps it collapsed for reviewers', () => {
+    const reader = render(<MemoryRouter initialEntries={['/research/EV-ART-001']}><App /></MemoryRouter>)
+    expect(screen.queryByText('Archived AI summary for comparison')).not.toBeInTheDocument()
+    expect(screen.queryByText(/Archived draft actions/)).not.toBeInTheDocument()
+    expect(screen.queryByText(/Review status/)).not.toBeInTheDocument()
+    expect(screen.getByText('Topic-specific safety')).toBeInTheDocument()
+    reader.unmount()
+    localStorage.setItem('everwell.local.prefs.v1', JSON.stringify({ showReviewDetails: true }))
     render(<MemoryRouter initialEntries={['/research/EV-ART-001']}><App /></MemoryRouter>)
     const archive = screen.getByText('Archived AI summary for comparison').closest('details')
     expect(archive).toBeInTheDocument()
     expect(archive).not.toHaveAttribute('open')
+    expect(screen.getByText(/Review status/)).toBeInTheDocument()
     expect(screen.queryByRole('note',{name:'Content status'})).not.toBeInTheDocument()
-    expect(screen.getByText('Topic-specific safety')).toBeInTheDocument()
   })
 
   it('searches, saves and clears articles without storing search text', () => {

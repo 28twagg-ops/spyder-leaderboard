@@ -17,6 +17,8 @@ export interface LocalPrefs {
   readArticles: string[]
   reducedMotion: boolean
   themeId: ThemeId
+  showReviewDetails: boolean
+  showPreferenceRanking: boolean
 }
 
 export const PREFS_KEY = 'everwell.local.prefs.v1'
@@ -30,6 +32,8 @@ const defaults: LocalPrefs = {
   readArticles: [],
   reducedMotion: false,
   themeId: DEFAULT_THEME,
+  showReviewDetails: false,
+  showPreferenceRanking: false,
 }
 
 function validPhase(id:unknown):id is string{return typeof id==='string'&&timeline.some(p=>p.id===id)}
@@ -49,6 +53,8 @@ function readPrefs(): LocalPrefs {
       readArticles: knownArticles(parsed.readArticles),
       reducedMotion: parsed.reducedMotion === true,
       themeId: isThemeId(parsed.themeId) ? parsed.themeId : DEFAULT_THEME,
+      showReviewDetails: parsed.showReviewDetails === true,
+      showPreferenceRanking: parsed.showPreferenceRanking === true,
     }
   } catch {
     return { ...defaults }
@@ -117,6 +123,14 @@ function usePrefsState() {
     setPrefs((prev) => ({ ...prev, themeId }))
   }
 
+  function setShowReviewDetails(showReviewDetails: boolean) {
+    setPrefs((prev) => ({ ...prev, showReviewDetails }))
+  }
+
+  function setShowPreferenceRanking(showPreferenceRanking: boolean) {
+    setPrefs((prev) => ({ ...prev, showPreferenceRanking }))
+  }
+
   function exportPrefs() {
     return JSON.stringify(prefs, null, 2)
   }
@@ -140,6 +154,8 @@ function usePrefsState() {
     setPhase,
     setPregnancyDate,
     setTheme,
+    setShowReviewDetails,
+    setShowPreferenceRanking,
     exportPrefs,
     clearPrefs,
   }

@@ -3,6 +3,7 @@ import { AppUpdateStatus } from '../components/AppUpdateStatus'
 import brandMark from '../assets/everwell-mark.svg'
 import { Link,useNavigate } from 'react-router-dom'
 import { PregnancyDateCard } from '../components/PregnancyDateCard'
+import { ThisWeekCard } from '../components/ThisWeekCard'
 import { QuickTopics } from '../components/QuickTopics'
 import { DraftBanner } from '../components/DraftBanner'
 import { Glyph } from '../components/Glyph'
@@ -28,9 +29,10 @@ export function TodayPage({activePhaseId,currentWeek,onSearch}:{activePhaseId:st
  <section className="home-intro"><h2>Your {phase?stageNames[phase.track]??'family':'family'} journey.</h2><p>Find what you need, when you need it.</p></section>
  <section className="ref-phase" aria-labelledby="start-heading"><span className="ref-phase-label">Your life stage</span><h2 id="start-heading">{phase?.label??'Explore at your own pace'}</h2><p>{phase?plainPhaseFocus(phase.id,phase.focus):'Choose your stage, or explore without setting one.'}</p><div className="ref-phase-actions"><Link to={currentWeek!==null?`/timeline/week/${currentWeek}`:phase?`/timeline/${phase.track}/${phase.id}`:'/timeline'}>Explore timeline <span aria-hidden="true">›</span></Link><PhasePicker/></div></section>
  {(!phase||phase.track==='pregnancy'||prefs.pregnancyDueDate)&&<PregnancyDateCard/>}
- <section aria-labelledby="quick-topics-heading"><div className="ref-section-head"><h2 id="quick-topics-heading">Explore by topic</h2><Link to="/explore">All topics <span aria-hidden="true">›</span></Link></div><QuickTopics week={currentWeek}/>{currentWeek===null&&<p className="small-copy muted topic-reference-note">Pregnancy topics open a shared reference week until you set your date. You can browse any week.</p>}</section>
+ {currentWeek!==null&&<ThisWeekCard week={currentWeek}/>}
+ <section aria-labelledby="quick-topics-heading"><div className="ref-section-head"><h2 id="quick-topics-heading">Explore by topic</h2><Link to="/explore">All topics <span aria-hidden="true">›</span></Link></div><QuickTopics week={currentWeek}/>{currentWeek===null&&<p className="small-copy muted topic-reference-note">Until you add your due date, pregnancy topics open at an example week. You can browse any week.</p>}</section>
  <section aria-labelledby="reading-heading"><div className="ref-section-head"><h2 id="reading-heading">Start reading</h2><Link to="/library">See all <span aria-hidden="true">›</span></Link></div><div className="ref-rows">{articles.map(a=><Link className="ref-row" key={a.id} to={`/research/${a.id}`}><span className="ref-row-icon"><Glyph name={readingIcon(a.domain)}/></span><span><strong>{a.title}</strong><small>{domainNames[a.domain]??a.domain}</small></span><span className="ref-chevron" aria-hidden="true">›</span></Link>)}</div></section>
- <div className="ref-secondary"><Link to="/explore/body"><Glyph name="body"/>Your body <span aria-hidden="true">›</span></Link><Link to="/evidence"><Glyph name="book"/>Research &amp; sources <span aria-hidden="true">›</span></Link></div>
+ <div className="ref-secondary"><Link to="/safety"><Glyph name="check"/>Is it safe? <span aria-hidden="true">›</span></Link><Link to="/explore/body"><Glyph name="body"/>Your body <span aria-hidden="true">›</span></Link><Link to="/evidence"><Glyph name="book"/>Research &amp; sources <span aria-hidden="true">›</span></Link></div>
  <DraftBanner status="research_only"/>
  <Link to="/settings" className="app-release-link"><AppUpdateStatus compact/></Link>
  </div>
