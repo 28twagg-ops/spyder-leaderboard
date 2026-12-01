@@ -9,7 +9,7 @@ import { ReadingRow } from '../components/ReadingUI'
 import { WeekDisclosure } from '../components/Week22Reading'
 import { EditorialReadingRow } from '../components/EditorialArticle'
 import { articlesByDomain } from '../data/researchCatalog'
-import { articleVisuals } from '../data/visualCatalog'
+import { articleVisuals, articleVideos } from '../data/visualCatalog'
 import { useLocalPrefs } from '../hooks/useLocalPrefs'
 import { Link, useParams } from 'react-router-dom'
 import { maySurfaceAsGuidance } from '../data/publicationGate'
@@ -36,6 +36,7 @@ export function ResearchPage() {
   const { article, relatedActions, relatedFaqs, sources, heldSources, safety } = bundle
   const guidanceBlocked = !maySurfaceAsGuidance(safety)
   const visuals = articleVisuals(article.id, article.visual_ids ?? [])
+  const videos = articleVideos(article.id)
   const purpose=readingOverview(article.id)
   const related=articlesByDomain(article.domain).filter(a=>a.id!==article.id).slice(0,3)
   const externalVisuals=textbookLinks[article.id]??[]
@@ -79,6 +80,11 @@ export function ResearchPage() {
         {plain&&plain.safety!==article.visible_safety&&<p>{article.visible_safety}</p>}
       </section>}
       {externalVisuals.length>0&&<a className="ref-row editorial-reading-row" href={safeVisualUrl(externalVisuals[0][1])} target="_blank" rel="noreferrer"><span className="ref-row-icon"><Glyph name="image"/></span><span><strong>{externalVisuals[0][0]}</strong><small>{externalVisuals[0][2]} · original reference</small></span><span aria-hidden="true">↗</span></a>}
+      {videos.length>0&&<section className="reader-purpose-block" aria-label="Watch and learn">
+        <h2 className="section-title">Watch &amp; learn</h2>
+        <div className="ref-rows">{videos.map(({record,note})=><a className="ref-row editorial-reading-row" key={record.id} href={safeVisualUrl(record.url)} target="_blank" rel="noopener noreferrer"><span className="ref-row-icon"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" strokeWidth="1.5"/><path d="M10 8l6 4-6 4Z" fill="currentColor"/></svg></span><span><strong>{record.title}</strong><small>{record.creator} · Opens original video page</small><small>{note}</small></span><span aria-hidden="true">↗</span></a>)}</div>
+        <p className="small-copy muted">External educational references; full clinical and media review pending. Opens the provider’s site, which may have its own tracking.</p>
+      </section>}
       <div id="research-details"><WeekDisclosure id={'library/'+article.id+'/sources'} title="Studies & references">
         {!review&&<p className="small-copy muted">A draft for learning; a clinician has not reviewed it. Reviewers can show archived drafts and review status in <Link to="/settings">Settings</Link>.</p>}
         {review&&<section className="research-group"><h3>Archived AI summary for comparison</h3>
