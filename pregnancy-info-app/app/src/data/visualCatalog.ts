@@ -268,18 +268,21 @@ export function searchVisuals(query = '', topic = 'all') {
 
 // Original-source video links only: no embedded players, remote thumbnails or autoplay.
 // Source pages checked 2026-12-01. Full playback, clinical suitability and reuse rights remain pending.
-const articleVideoLinks: Record<string, readonly {id: string; note: string}[]> = {
+const articleVideoLinks: Record<string, readonly {id: string; note: string; watchUrl?: string}[]> = {
   'EV-ART-016': [{id:'EV-V030',note:'45-minute general prenatal/postnatal yoga video. Ask your care team whether the exercise is appropriate for you.'}],
   'EV-ART-020': [{id:'EV-V027',note:'Pelvic floor physiotherapy demonstrations. Strengthening is not suitable for every symptom; discuss individual needs with a clinician.'}],
   'EV-ART-027': [{id:'EV-V029',note:'An NHS explanation of abdominal separation after birth. Not a self-diagnosis or personal exercise prescription.'}],
   'EV-ART-028': [{id:'EV-V028',note:'Postnatal physiotherapy videos. Recovery timing, pain and wound healing vary; seek individual advice.'},{id:'EV-V027',note:'Pelvic floor exercise demonstrations for discussion with a pelvic-health clinician.'}],
+  'EV-ART-032': [{id:'EV-V032',watchUrl:'https://www.youtube.com/watch?v=wjt-Ashodw8',note:'Global Health Media Project demonstration of breast attachment; individual feeding concerns need skilled support.'}],
+  'EV-ART-034': [{id:'EV-V032',watchUrl:'https://www.youtube.com/watch?v=wjt-Ashodw8',note:'Breast attachment demonstration for breastfeeding families; not a milk-supply assessment.'}],
   'EV-ART-036': [{id:'EV-V031',note:'Safe infant sleep videos from NICHD, including short versions and text alternatives.'}],
   'EV-ART-043': [{id:'EV-V025',note:'Age-group examples of movement and other developmental milestones; not a diagnostic test.'}],
   'EV-ART-044': [{id:'EV-V025',note:'Real examples of developmental milestones from infancy to age five; not a diagnostic test.'}],
 }
 export function articleVideos(articleId: string) {
-  return (articleVideoLinks[articleId] ?? []).flatMap(({id,note}) => {
+  return (articleVideoLinks[articleId] ?? []).flatMap(({id,note,watchUrl}) => {
     const record = getVisual(id)
-    return record && safeVisualUrl(record.url) ? [{record,note}] : []
+    const url = safeVisualUrl(watchUrl ?? record?.url)
+    return record && url ? [{record,note,url}] : []
   })
 }
