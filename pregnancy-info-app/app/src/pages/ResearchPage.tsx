@@ -2,8 +2,6 @@ import {ArticleCrossReferences} from '../components/ArticleCrossReferences'
 import { Glyph } from '../components/Glyph'
 import { plainReading } from '../data/plainReading'
 import { readingOverview, textbookLinks } from '../data/readingOverviews'
-import { RememberedReadingDetails } from '../components/RememberedReadingDetails'
-import { TopicOverview } from '../components/TopicOverview'
 import { useAppBack } from '../hooks/navigationContext'
 import { safeVisualUrl } from '../data/visualCatalog'
 import { domainLabels } from '../data/browseState'
@@ -69,12 +67,18 @@ export function ResearchPage() {
       </section>}
 
       {urgent&&why}
-      <TopicOverview key={article.id} id={article.id} visuals={visuals} compact>
-        {plain&&<RememberedReadingDetails articleId={article.id}><p><ArticleCrossReferences text={plain.detail}/></p><Link className="topic-link" to={{hash:"#research-details"}}>Explore the science ›</Link></RememberedReadingDetails>}
-      </TopicOverview>
+      {plain&&<section className="reader-purpose-block" id="understand-more">
+        <h2 className="section-title">What the research says</h2>
+        <p className="reader-purpose"><ArticleCrossReferences text={plain.detail}/></p>
+        <Link className="topic-link" to={{hash:"#research-details"}}>Explore the science ›</Link>
+      </section>}
+      {!urgent&&<section className="research-group">
+        <h2 className="section-title">Safety to keep in mind</h2>
+        <p>{plain?.safety??article.visible_safety}</p>
+        {plain&&plain.safety!==article.visible_safety&&<p>{article.visible_safety}</p>}
+      </section>}
       {externalVisuals.length>0&&<a className="ref-row editorial-reading-row" href={safeVisualUrl(externalVisuals[0][1])} target="_blank" rel="noreferrer"><span className="ref-row-icon"><Glyph name="image"/></span><span><strong>{externalVisuals[0][0]}</strong><small>{externalVisuals[0][2]} · original reference</small></span><span aria-hidden="true">↗</span></a>}
       <div id="research-details"><WeekDisclosure id={'library/'+article.id+'/sources'} title="Studies & references">
-        {!urgent&&<section className="research-group"><h3>Topic-specific safety</h3><p>{plain?.safety??article.visible_safety}</p>{plain&&plain.safety!==article.visible_safety&&<p>{article.visible_safety}</p>}</section>}
         {!review&&<p className="small-copy muted">A draft for learning; a clinician has not reviewed it. Reviewers can show archived drafts and review status in <Link to="/settings">Settings</Link>.</p>}
         {review&&<section className="research-group"><h3>Archived AI summary for comparison</h3>
         <p>This is a draft, not medical advice. Experts still need to check the studies and the health information.</p>
