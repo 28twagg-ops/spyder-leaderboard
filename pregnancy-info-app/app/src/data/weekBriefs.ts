@@ -92,12 +92,12 @@ export function getWeekBrief(week: number): WeekBrief | undefined {
   const features = weeklyFeatures[week]
   const base = '/timeline/week/' + week
   const reading = (feature: WeeklyFeature): BriefPoint => ({
-    text: feature.title + ' — ' + feature.window + '.',
+    text: feature.description + ' (' + feature.window + ')',
     to: base + '/' + feature.path,
-    linkLabel: 'Explore topic',
+    linkLabel: feature.title,
     source: { label: 'Original stage reference', url: feature.source },
   })
-  const movementNotice = week >= 20
+  const movementNotice = week >= 16
     ? [{ text: 'There is no specific number of movements that is considered normal. A change in your baby’s movement is what is important.', quote: true, source: CDC_SIGNS }]
     : [{ text: week <= 2
       ? 'Use this stage to review preparation questions; gestational dating alone does not confirm pregnancy.'
@@ -110,7 +110,7 @@ export function getWeekBrief(week: number): WeekBrief | undefined {
     notice: movementNotice,
     evidence: question ? [{ text: question, to: '/research-pathways/development', linkLabel: 'Explore the evidence' }] : [],
     questions: [visitPrompts[week]],
-    callSignIds: week < 20
+    callSignIds: week < 16
       ? ['bleeding-during', 'belly', 'dizziness', 'nausea', 'fever']
       : ['movement', 'bleeding-during', 'belly', 'headache', 'vision', 'swelling'],
   }
