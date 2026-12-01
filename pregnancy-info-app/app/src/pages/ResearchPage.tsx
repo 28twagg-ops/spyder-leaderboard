@@ -58,6 +58,7 @@ export function ResearchPage() {
       </header>
 
 
+      <p className="small-copy muted">Research draft for learning · clinical review pending.</p>
       {!urgent&&why}
       {urgent&&<section className="panel stack safety-panel">
         <h2 className="section-title danger">When to seek help &amp; safety</h2>
