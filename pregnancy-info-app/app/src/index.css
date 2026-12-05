@@ -1126,3 +1126,45 @@ a, button, summary, [role="button"] {
 .bc-no-matches .bc-reset, .bc-title-actions .bc-reset { min-height: 44px; }
 .bc-podium-row .bc-live-points small { display: block; font-size: .65rem; line-height: 1.15; }
 .bc-result-copy .bc-outcome { margin-top: .22rem; }
+
+/* Owner-reviewed Home entry and progressively disclosed birth control. */
+.home-stage-browse{display:grid;gap:.75rem}
+.home-stage-browse h2{font-family:var(--font-display);font-size:clamp(2rem,8vw,2.85rem);margin:0;line-height:1.05;letter-spacing:-.035em}
+.home-date-entry{border:1px solid #987d70;border-radius:.85rem;background:#f7ece3;overflow:hidden}
+.home-date-trigger{display:flex;align-items:center;justify-content:space-between;text-align:left;gap:.5rem;width:100%;min-height:62px;padding:.7rem .9rem;border:0;background:#f7ece3;color:#3b2823;font:inherit;cursor:pointer}
+.home-date-trigger strong,.home-trust strong{display:block;font-weight:750}
+.home-date-trigger small,.home-trust small,.home-stage-pregnancy small,.bc-browse-first small{display:block;font-size:.8rem;line-height:1.35}
+.home-date-trigger>span:last-child,.home-trust>span:last-child{font-size:1.35rem}
+.home-date-entry .date-editor{margin:.3rem .9rem .9rem}
+.home-stage-pregnancy{display:flex;align-items:center;gap:.6rem;width:100%;min-height:118px;padding:.85rem 1rem;text-align:left;border:1px solid #d3aa9c;border-radius:1rem;background:#ead0c6;color:#4a2924;font:inherit;cursor:pointer}
+.home-stage-pregnancy>span:first-child{flex:1}
+.home-stage-pregnancy strong,.bc-browse-first strong{display:block;font-family:var(--font-display);font-size:1.6rem;font-weight:550;line-height:1.05;margin-bottom:.25rem}
+.home-stage-pregnancy svg{width:82px;height:82px;flex:0 0 auto}
+.home-stage-pregnancy>span:last-child{font-size:1.35rem}
+.home-stage-selected{cursor:auto;flex-wrap:wrap;justify-content:space-between}
+.home-stage-selected svg{width:52px;height:52px}
+.home-stage-back{min-height:44px;border:0;background:none;color:#4a2924;text-decoration:underline;font:inherit;cursor:pointer}
+.home-stage-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+.home-stage-grid a,.home-trust,.bc-entry-links a{display:flex;align-items:center;gap:.55rem;text-decoration:none;color:#3b2823}
+.home-stage-grid a{min-height:57px;padding:.35rem .55rem;border-radius:.75rem;border:1px solid #ddcbbf;background:#f6efe7;font-size:.82rem;line-height:1.15}
+.home-stage-grid a:nth-child(4n+2){background:#f0e1dc}
+.home-stage-grid a:nth-child(4n+3){background:#ece8dd}
+.home-stage-grid svg{width:30px;height:30px;flex:0 0 30px}
+.home-stage-grid a strong,.home-trust span:nth-child(2),.bc-entry-links strong{flex:1}
+.home-trust{padding:.7rem .7rem .7rem .85rem;border-left:3px solid #936455;background:#f2e5db;border-radius:0 .72rem .72rem 0;min-height:60px}
+.home-trust svg,.bc-entry-links svg{width:23px;height:23px;flex:0 0 23px}
+.home-phase-choice{display:flex;justify-content:flex-start}
+.evidence-mission{font-size:1.15rem;color:#4d322b;margin:0}
+.evidence-scope{display:grid;gap:.1rem;margin:0;padding:.1rem 0 .1rem .8rem;border-left:3px solid #936455;color:#4d322b}
+.evidence-scope span{font-size:.86rem}
+.evidence-steps{display:grid;gap:.7rem}
+.evidence-steps section{padding:.85rem 1rem;border:1px solid #ddcbbf;border-radius:.75rem;background:#f7efe7}
+.evidence-steps h2{font-size:1.1rem;margin:0 0 .3rem}
+.evidence-steps p{margin:0;line-height:1.46}
+.bc-browse-first{display:flex;align-items:center;gap:.75rem;min-height:110px;padding:1rem;border-radius:1rem;color:#482b26;background:#ead0c6;border:1px solid #d4ac9e;text-decoration:none}
+.bc-browse-first>span:first-child{flex:1}
+.bc-browse-first svg{width:66px;height:66px;flex:0 0 66px}
+.bc-entry-links{display:grid}
+.bc-entry-links a{min-height:51px;border-bottom:1px solid #decfc4;padding:.55rem .25rem}
+.bc-method-disclosure>summary,.bc-priority-disclosure>summary{min-height:44px;align-content:center}
+.bc-compact-decision .bc-note>summary{min-height:44px;align-content:center}

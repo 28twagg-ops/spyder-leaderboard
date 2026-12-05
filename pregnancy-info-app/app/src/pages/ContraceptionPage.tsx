@@ -3,6 +3,7 @@ import {useState} from 'react'
 import {Link,useParams} from 'react-router-dom'
 import {ReadingRow,ScreenHeading} from '../components/ReadingUI'
 import {ContraceptionPreferences} from '../components/ContraceptionPreferences'
+import {Glyph} from '../components/Glyph'
 import {ContraceptionArt} from '../components/ContraceptionArt'
 import {contraception,contraceptionPath} from '../data/contraception'
 const {sources,sections,methods,evidencePanels,products}=contraception
@@ -98,20 +99,25 @@ function ProductArticle({product}:{product:typeof products[number]}){
 }
 
 function Overview(){
- return <div className="bc-page stack-lg"><ScreenHeading title="Birth control & family planning" subtitle="Preparing for pregnancy" back="/timeline/preconception" historyBack/>
- <ContraceptionPreferences/>
- <button type="button" className="bc-more" onClick={()=>document.getElementById("bc-research-comparisons")?.scrollIntoView({block:"start"})}>Jump to comparison graphs <span aria-hidden="true">↓</span></button><MethodDirectory/><ReadingRow to={path('products')} title="Explore specific brands & formulations" subtitle={products.length+' product profiles · pills, IUDs, patches, rings, gels and more'}/><ResearchDashboard/>
- <section className="bc-section"><div className="bc-heading"><h2>Read more</h2></div><div className="surface-list">{['decision-guide','after-conception','sexual-health','side-effects','emergency-postpartum'].map(id=>{const s=sections.find(x=>x.id===id)!;return <ReadingRow key={id} to={path(id)} title={s.title} subtitle={s.summary}/>})}<ReadingRow to="/explore/prep" title="More preparation for pregnancy"/></div></section>
- <References ids={sources.map(s=>s.id)}/><p className="small-copy muted">Source-linked educational research. Full independent and qualified clinical review pending.</p></div>
+ return <div className="bc-page stack-lg"><ScreenHeading title="Birth control" back="/timeline/preconception" historyBack/>
+ <Link className="bc-browse-first" to={path('methods')}><span><strong>Browse methods</strong><small>Pills, devices, barriers and more</small></span><ContraceptionArt kind="pill"/><span aria-hidden="true">›</span></Link>
+ <div className="bc-entry-links">
+  <Link to={path('personal-preferences')}><Glyph name="check"/><strong>Compare by your priorities</strong><span aria-hidden="true">›</span></Link>
+  <Link to={path('compare')}><Glyph name="chart"/><strong>Compare pregnancy prevention</strong><span aria-hidden="true">›</span></Link>
+  <Link to={path('research-comparisons')}><Glyph name="book"/><strong>Studies &amp; sources</strong><span aria-hidden="true">›</span></Link>
+ </div>
+ <ReadingRow to={path('emergency-postpartum')} title="Emergency contraception &amp; postpartum"/>
+ <details className="panel disclosure"><summary>More birth control topics</summary><div className="surface-list">{['decision-guide','after-conception','sexual-health','side-effects'].map(id=>{const s=sections.find(x=>x.id===id)!;return <ReadingRow key={id} to={path(id)} title={s.title}/>})}<ReadingRow to={path('products')} title="Brands &amp; formulations"/><ReadingRow to="/explore/prep" title="More preparation for pregnancy"/></div></details>
+ <p className="small-copy muted">Educational. Independent and clinical review pending.</p></div>
 }
 function IndividualMethod({m}:{m:Method}){
  const related=sections.find(s=>s.id===m.related)!
  const ids=unique([m.source,...m.profileSources,m.costId,'CT-41',...related.paragraphs.flatMap(p=>p[2] as string[])])
  return <div className="bc-page stack-lg"><ScreenHeading title={m.name} subtitle={m.short} back={contraceptionPath} historyBack/><div className="bc-method-hero"><ContraceptionArt kind={m.art}/><div><small>Typical-use first-year pregnancy estimate</small><strong>{rate(m)}</strong><small>per 100 users <SourceLinks ids={[m.source]}/></small></div></div>
  <section className="bc-section"><div className="bc-heading"><h2>At a glance</h2></div><div className="bc-pro-con"><div><h3>Advantages</h3><p><ArticleCrossReferences text={m.pro}/></p></div><div><h3>Trade-offs</h3><p>{m.con}</p></div></div><p className="bc-subtle">Source context <SourceLinks ids={[m.source,...m.profileSources]}/></p></section>
- <section className="bc-section"><div className="bc-heading"><h2>Cost &amp; comfort</h2></div><div className="bc-detail-grid"><div><small>US cost example</small><strong>{m.price}</strong><p>{m.priceContext} <SourceLinks ids={[m.costId,'CT-41']}/></p></div><div><small>Placement &amp; removal</small><strong>{m.art==='iud'?'Clinician procedure':m.art==='implant'?'Skin procedure':m.art==='injection'?'Injection':'No invasive placement'}</strong><p>{m.pain} <SourceLinks ids={m.art==='iud'?['CT-21','CT-22','CT-39']:['CT-03',m.source]}/></p></div></div>{m.art==='iud'&&<ReadingRow to={path('placement-pain')} title="See actual IUD pain studies" subtitle="Anesthetic options and measured pain scales"/>}</section>
- <section className="bc-section"><div className="bc-heading"><h2>Health &amp; future pregnancy</h2></div><dl className="bc-facts"><dt>Hormone exposure</dt><dd>{m.hormones}</dd><dt>Physical effects</dt><dd><ArticleCrossReferences text={m.physical}/></dd><dt>Mental &amp; sexual wellbeing</dt><dd><ArticleCrossReferences text={m.mental}/></dd><dt>Return to fertility</dt><dd><ArticleCrossReferences text={m.fertility}/></dd></dl><p className="bc-subtle">Source context <SourceLinks ids={m.profileSources}/></p><ReadingRow to={path('return-to-fertility')} title="When you're ready to conceive"/></section>
- <ProductDirectory method={m.slug}/><section className="bc-section"><div className="bc-heading"><h2>Explore the research</h2></div><div className="surface-list"><ReadingRow to={path(m.related)} title={related.title} subtitle={related.summary}/><ReadingRow to={path('physical-long-term')} title="Long-term physical effects"/><ReadingRow to={path('mental-health')} title="Mental health &amp; mood"/><ReadingRow to={path('sexual-health')} title="Sexual wellbeing"/></div></section><References ids={m.art==='iud'?unique([...ids,'CT-21','CT-22','CT-39']):ids}/><Link className="bc-read" to={contraceptionPath}>Back to all comparisons ›</Link></div>
+ <details className="panel disclosure bc-method-disclosure"><summary>Cost &amp; comfort</summary><div className="bc-detail-grid"><div><small>US cost example</small><strong>{m.price}</strong><p>{m.priceContext} <SourceLinks ids={[m.costId,'CT-41']}/></p></div><div><small>Placement &amp; removal</small><strong>{m.art==='iud'?'Clinician procedure':m.art==='implant'?'Skin procedure':m.art==='injection'?'Injection':'No invasive placement'}</strong><p>{m.pain} <SourceLinks ids={m.art==='iud'?['CT-21','CT-22','CT-39']:['CT-03',m.source]}/></p></div></div>{m.art==='iud'&&<ReadingRow to={path('placement-pain')} title="See actual IUD pain studies" subtitle="Anesthetic options and measured pain scales"/>}</details>
+ <details className="panel disclosure bc-method-disclosure"><summary>Health, safety &amp; future pregnancy</summary><dl className="bc-facts"><dt>Hormone exposure</dt><dd>{m.hormones}</dd><dt>Physical effects</dt><dd><ArticleCrossReferences text={m.physical}/></dd><dt>Mental &amp; sexual wellbeing</dt><dd><ArticleCrossReferences text={m.mental}/></dd><dt>Return to fertility</dt><dd><ArticleCrossReferences text={m.fertility}/></dd></dl><p className="bc-subtle">Source context <SourceLinks ids={m.profileSources}/></p><ReadingRow to={path('return-to-fertility')} title="When you're ready to conceive"/></details>
+ <details className="panel disclosure bc-method-disclosure"><summary>Brands &amp; related research</summary><ProductDirectory method={m.slug}/><div className="surface-list"><ReadingRow to={path(m.related)} title={related.title} subtitle={related.summary}/><ReadingRow to={path('physical-long-term')} title="Long-term physical effects"/><ReadingRow to={path('mental-health')} title="Mental health &amp; mood"/><ReadingRow to={path('sexual-health')} title="Sexual wellbeing"/></div></details><References ids={m.art==='iud'?unique([...ids,'CT-21','CT-22','CT-39']):ids}/><Link className="bc-read" to={contraceptionPath}>Back to all comparisons ›</Link></div>
 }
 function PriorityGuide(){
  const [priority,setPriority]=useState('hormone-free')
@@ -128,10 +134,12 @@ function PriorityGuide(){
 export function ContraceptionPage(){
  const {topic}=useParams()
  if(!topic)return <Overview/>
+ if(topic==='methods')return <div className="bc-page stack-lg"><ScreenHeading title="Birth control methods" back={contraceptionPath} historyBack/><MethodDirectory/><ReadingRow to={path('products')} title="Brands &amp; formulations"/></div>
+ if(topic==='research-comparisons')return <div className="bc-page stack-lg"><ScreenHeading title="Studies &amp; sources" back={contraceptionPath} historyBack/><ResearchDashboard/><References ids={sources.map(s=>s.id)}/><ReadingRow to="/evidence/standards" title="How Everwell reviews evidence"/></div>
  if(topic==='products')return <div className="bc-page stack-lg"><ScreenHeading title="Brands & formulations" subtitle="Product-level contraceptive research" back={contraceptionPath} historyBack/><ProductDirectory full/></div>
  const product=products.find(p=>p.id===topic)
  if(product)return <ProductArticle product={product}/>
- if(topic==='personal-preferences')return <div className="bc-page stack-lg"><ScreenHeading title="Your contraception priorities" subtitle="Compare features on your terms" back={contraceptionPath} historyBack/><ContraceptionPreferences/></div>
+ if(topic==='personal-preferences')return <div className="bc-page stack-lg"><ScreenHeading title="Compare your priorities" back={contraceptionPath} historyBack/><ContraceptionPreferences/></div>
  if(topic.startsWith('method-')){const m=methods.find(x=>'method-'+x.slug===topic);if(m)return <IndividualMethod m={m}/>}
  const section=sections.find(s=>s.id===topic)
  if(!section)return <div className="stack"><ScreenHeading title="Topic not found" back={contraceptionPath} backLabel="Birth control"/></div>

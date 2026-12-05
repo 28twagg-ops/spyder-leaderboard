@@ -23,7 +23,7 @@ describe('home and topic findability',()=>{
  })
  it('remembers a user-entered due date, links directly to the current week and allows deletion',()=>{
   const first=view()
-  fireEvent.click(screen.getByRole('button',{name:'Set pregnancy date'}))
+  fireEvent.click(screen.getByRole('button',{name:/Set your due date/}))
   const date=dueDateFromAge(22,3,localCalendarDay())!
   fireEvent.change(screen.getByLabelText('Estimated due date'),{target:{value:date}})
   fireEvent.click(screen.getByRole('button',{name:'Save pregnancy date'}))
@@ -39,13 +39,24 @@ describe('home and topic findability',()=>{
  })
  it('offers an alternative weeks-and-days entry',()=>{
   view()
-  fireEvent.click(screen.getByRole('button',{name:'Set pregnancy date'}))
+  fireEvent.click(screen.getByRole('button',{name:/Set your due date/}))
   fireEvent.click(screen.getByLabelText('I know my current weeks and days'))
   fireEvent.change(screen.getByLabelText('Weeks'),{target:{value:'12'}})
   fireEvent.change(screen.getByLabelText('Days'),{target:{value:'4'}})
   fireEvent.click(screen.getByRole('button',{name:'Save pregnancy date'}))
   expect(screen.getByText('12 weeks + 4 days',{exact:true})).toBeVisible()
   expect(JSON.parse(localStorage.getItem(PREFS_KEY)!).pregnancyDateSource).toBe('week-days')
+ })
+ it('opens pregnancy browsing without a saved date and exposes research standards',async()=>{
+  view()
+  expect(screen.getByRole('heading',{name:'Find your stage'})).toBeVisible()
+  fireEvent.click(screen.getByRole('button',{name:"Pregnancy"}))
+  expect(screen.getByRole('heading',{name:'Pregnancy'})).toHaveFocus()
+  expect(screen.getByRole('link',{name:'Browse pregnancy weeks'})).toHaveAttribute('href','/timeline/pregnancy')
+  expect(localStorage.getItem(PREFS_KEY)).toBeNull()
+  fireEvent.click(screen.getByRole('link',{name:/How we choose what to trust/}))
+  expect(await screen.findByRole('heading',{name:'How we choose what to trust'})).toBeVisible()
+  expect(screen.getByRole('heading',{name:'Follow the funding'})).toBeVisible()
  })
  it('provides a visible direct week grid and preserves the legacy week selector',()=>{
   view('/timeline/pregnancy')

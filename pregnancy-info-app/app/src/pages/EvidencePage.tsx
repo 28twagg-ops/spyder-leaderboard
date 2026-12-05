@@ -11,6 +11,9 @@ import {
 const lifeStages = [...new Set(nutrients.map((row) => row.life_stage).filter((stage): stage is string => Boolean(stage)))].sort()
 const pageSize = 8
 const stats = evidenceStats()
+// Scope recorded in research/development/evidence-audit/stage-07/MASTER_LEDGER.json,
+// verified at review baseline 136325c. The app search uses its separate indexed export.
+const masterInventoryRecords = 1437
 
 function displayValue(value: unknown): string {
   if (typeof value === 'number' && Number.isFinite(value)) return String(value)
@@ -78,8 +81,21 @@ export function EvidencePage() {
   const nutrientPage = paginate(matchingNutrients, page, pageSize)
   const current = mode === 'outcomes' ? outcomePage : nutrientPage
 
+  if(collection==='standards')return <div className="stack-lg evidence-standards">
+    <ScreenHeading title="How we choose what to trust" back="/" backLabel="Home"/>
+    <p className="evidence-mission">We look for research that can help you make decisions, and show you what it can and can’t tell you.</p>
+    <p className="evidence-scope"><strong>{masterInventoryRecords.toLocaleString('en-US')} source records</strong><span>Master inventory · records can overlap or still be under review.</span></p>
+    <div className="evidence-steps">
+      <section><h2>Check the original research</h2><p>We look across countries and sources and check who was studied, what was measured, and whether credible independent research agrees.</p></section>
+      <section><h2>Follow the funding</h2><p>Studies funded by companies with a direct stake stay in the inventory. They don’t drive conclusions about benefits. Unknown funding is marked separately.</p></section>
+      <section><h2>Show what’s still uncertain</h2><p>When independent evidence falls short, we withhold recommendations. We keep important safety signals and disagreements visible for review.</p></section>
+    </div>
+    {import.meta.env.MODE==='owner-review'&&<FeatureCard to="/timeline/week/22/editorial/sound" title="See how we read a study" subtitle="Week 22 · Sound · editorial draft" icon="book"/>}
+    <FeatureCard to="/evidence" title="Explore the research inventory" subtitle="Source records, funding notes and review holds" icon="chart"/>
+    <p className="small-copy muted">The inventory includes draft records. An entry does not mean it has completed independent appraisal or clinical review.</p>
+  </div>
   if(collection&&collection!=='outcomes'&&collection!=='nutrients')return <div className="stack-lg"><ScreenHeading title="Collection not found" back="/evidence" backLabel="Research & sources"/><p>Choose a research collection.</p></div>
-  if(!collection) return <div className="stack-lg"><ScreenHeading title="Research & sources" subtitle="Explore the science behind Everwell." back="/explore" backLabel="Explore"/><FeatureCard to="/evidence/outcomes" title="Scientific outcomes" subtitle={`${stats.outcomes} research records · ${stats.heldOutcomes} held`} icon="chart"/><FeatureCard to="/evidence/nutrients" title="Nutrition references" subtitle={`${stats.nutrients} reference records · ${stats.heldNutrients} held`} icon="leaf"/><section className="panel stack"><h2 className="section-title">Understanding the evidence</h2><p className="muted">Records are not independent study counts. Held values are hidden. Other records are unverified drafts, not individual risk estimates or supplement prescriptions.</p><p className="muted">Original sources and funding information are available within each record.</p></section></div>
+  if(!collection) return <div className="stack-lg"><ScreenHeading title="Research & sources" subtitle="Explore the science behind Everwell." back="/explore" backLabel="Explore"/><Link className="topic-link" to="/evidence/standards">How we choose what to trust ›</Link><FeatureCard to="/evidence/outcomes" title="Scientific outcomes" subtitle={`${stats.outcomes} research records · ${stats.heldOutcomes} held`} icon="chart"/><FeatureCard to="/evidence/nutrients" title="Nutrition references" subtitle={`${stats.nutrients} reference records · ${stats.heldNutrients} held`} icon="leaf"/><section className="panel stack"><h2 className="section-title">Understanding the evidence</h2><p className="muted">Records are not independent study counts. Held values are hidden. Other records are unverified drafts, not individual risk estimates or supplement prescriptions.</p><p className="muted">Original sources and funding information are available within each record.</p></section></div>
   return (
     <div className="stack-lg">
       <ScreenHeading title={mode==='outcomes'?'Scientific outcomes':'Nutrition references'} subtitle="Browse draft records and their original sources." back="/evidence" backLabel="Research & sources"/>
