@@ -20,6 +20,10 @@
 - **Evidence.** Home links directly to **How we choose what to trust** at `/evidence/standards`, with the scope of independent conclusions, disclosure of commercially interested work, unknown funding and withheld recommendations. The route leads to the actual inventory and, in owner-review mode, to the Week 22 Sound article with a real original study, acknowledged support, what was measured and limits. The mission view labels 1,437 as the master inventory record count at `136325c`, not unique studies, app-index entries, or completed appraisals. Its source is [the master ledger](research/development/evidence-audit/stage-07/MASTER_LEDGER.json). There is no verified like-for-like industry comparison in this example. Keep funding treatment topic-specific and keep the existing article and clinical gates. See `app/src/pages/EvidencePage.tsx` and the existing `app/src/components/WeeklyEditorialReview.tsx`.
 - **Review.** Fresh 390 × 844 Chromium captures cover first visit, pregnancy selection, return, birth control, and Sound evidence. At the same viewport and defaults, the visible first screen of birth control went from 112 words to 54. The browser passed 41 assertions, including 15 route/width probes at 320, 390 and 430 CSS px. Check on a physical phone with Larger Text and VoiceOver before integration. Confirm the original review branch opt-out, check Vercel for this branch, and keep main and deployment untouched.
 
+## December 5 research visual pilot
+
+Tyler approved the first-visit Home at `996eb8d`. Keep it intact. The next research entry hypothesis is a low-reading, tappable map that shows who funded a clearly labeled sample. See [the funding-map pilot](design/FUNDING_MAP_PILOT.md) for the six-paper scope, exact primary disclosures, accessible list behavior, separate support types, and rules for any future sizing. This is a standalone review prototype.
+
 ## Visual source and prior decisions
 
 The [visual review source map](design/EDITORIAL_REVIEW_SOURCE_MAP.md) records the exact references, their limits, and the separate review packet filenames.
