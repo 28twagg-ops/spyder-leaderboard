@@ -11,3 +11,12 @@ for (const name of readdirSync(source).filter(name => name.endsWith('.svg'))) {
   assert(!output.some(file => file.includes(bytes) || file.includes(bytes.toString('base64'))),
     `Development illustration shipped in production: ${name}`)
 }
+
+const editorial = 'src/assets/editorial-review'
+for (const name of readdirSync(editorial)) {
+  const bytes = readFileSync(join(editorial, name))
+  assert(!output.some(file => file.includes(bytes) || file.includes(bytes.toString('base64'))),
+    `Owner-review editorial media shipped in production: ${name}`)
+}
+assert(!output.some(file => file.includes('How researchers studied sound before birth')),
+  'Owner-review editorial reading shipped in production')

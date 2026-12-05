@@ -1113,3 +1113,16 @@ a, button, summary, [role="button"] {
 .bc-optin p{margin:0;font-size:.86rem;line-height:1.5}
 .bc-optin .btn{justify-self:start}
 .bc-live-table,.bc-compact-results-list{max-height:none;overflow:visible}
+
+/* Dated Home and comparison recovery controls */
+.home-current-week .date-current-age { margin: 0; }
+.home-current-week .home-week-action { display: flex; align-items: center; justify-content: space-between; gap: .5rem; text-decoration: none; }
+.home-current-week .date-edit { min-height: 44px; }
+.bc-no-matches { display: flex; flex-wrap: wrap; column-gap: .85rem; align-items: center; }
+.bc-no-matches p { flex: 1 0 100%; }
+.bc-reset-review { margin: .55rem 0; padding: .65rem .8rem; border: 1px solid var(--line); border-radius: .75rem; background: var(--bg-elevated); }
+.bc-reset-review h3 { margin: 0; }
+.bc-reset-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.bc-no-matches .bc-reset, .bc-title-actions .bc-reset { min-height: 44px; }
+.bc-podium-row .bc-live-points small { display: block; font-size: .65rem; line-height: 1.15; }
+.bc-result-copy .bc-outcome { margin-top: .22rem; }

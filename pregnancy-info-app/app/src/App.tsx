@@ -32,6 +32,10 @@ const SkinTopicPage=lazy(async()=>({default:(await import('./pages/SkinTopicPage
 
 const DevelopmentEvidencePage=lazy(async()=>({default:(await import('./pages/DevelopmentEvidencePage')).DevelopmentEvidencePage}))
 
+const WeeklyEditorialStory = import.meta.env.MODE === 'owner-review'
+  ? lazy(async () => ({ default: (await import('./components/WeeklyEditorialReview')).WeeklyEditorialStory }))
+  : null
+
 const EvidencePage = lazy(async () => {
   const mod = await import('./pages/EvidencePage')
   return { default: mod.EvidencePage }
@@ -76,6 +80,8 @@ function AppShell() {
             <Route path="/timeline" element={<TimelinePage selectedPhaseId={activePhaseId} currentWeek={currentWeek} />} />
             <Route path="/timeline/:track" element={<TimelinePage selectedPhaseId={activePhaseId} currentWeek={currentWeek} />} />
             <Route path="/timeline/:track/:phaseId" element={<TimelinePage selectedPhaseId={activePhaseId} currentWeek={currentWeek} />} />
+            {WeeklyEditorialStory && <Route path="/timeline/week/:weekNumber/editorial/:storyId" element={<WeeklyEditorialStory/>}/>}
+            {WeeklyEditorialStory && <Route path="/timeline/week/:weekNumber/editorial/:storyId/evidence" element={<WeeklyEditorialStory deep/>}/>}
             <Route path="/timeline/week/:weekNumber/mother/skin" element={skinTopic}/>
             <Route path="/timeline/week/:weekNumber/mother/skin/:section" element={skinTopic}/>
             <Route path="/timeline/week/:weekNumber/mother/skin/:section/:child" element={skinTopic}/>

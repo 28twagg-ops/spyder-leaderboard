@@ -1,4 +1,5 @@
 {
+  "git": { "deploymentEnabled": { "everwell-weekly-editorial-review": false } },
   "rewrites": [
     {
       "source": "/(.*)",

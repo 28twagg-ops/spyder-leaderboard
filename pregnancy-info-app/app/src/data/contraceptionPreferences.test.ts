@@ -1,6 +1,16 @@
 import {describe,it,expect} from 'vitest'
-import {comparePreferences,defaultPreferenceWeights,defaultPreferenceFilters,themePreferences,themeFilters,preferenceFormats,normalizedMatchScore} from './contraceptionPreferences'
+import {comparePreferences,defaultPreferenceWeights,defaultPreferenceFilters,themePreferences,themeFilters,preferenceFormats,normalizedMatchScore,matchesRequirements,typicalUseEstimate} from './contraceptionPreferences'
 describe('contraception feature preference matching',()=>{
+ it('requires affirmative data for each hard filter and rejects invalid or overlapping ranges',()=>{
+  const method={hormones:'None',art:'barrier',low:0.5,high:0.8,slug:'example'}
+  const strict={...defaultPreferenceFilters,hormoneFree:true,noProcedure:true,underOne:true}
+  expect(matchesRequirements(method,strict)).toBe(true)
+  expect(matchesRequirements({...method,art:''},strict)).toBe(false)
+  expect(matchesRequirements({...method,hormones:''},strict)).toBe(false)
+  expect(matchesRequirements({...method,low:Number.NaN},strict)).toBe(false)
+  expect(matchesRequirements({...method,high:1.3},strict)).toBe(false)
+  expect(typicalUseEstimate({...method,high:0.3})).toBe('Unavailable')
+ })
  it('recomputes competitive ranks after excluding individual methods',()=>{
   const weights={effectivenessScale:10}
   const base=comparePreferences(weights,defaultPreferenceFilters)

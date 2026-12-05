@@ -144,3 +144,13 @@ Evidence: prior preview 8b51b5f76a0d4624cf2c1879021c52da98f82de1; preference/sea
 
 - [x] Traditional practices: 28 targeted source checks, five draft pathways, media leads and cross-links authored.
 - [ ] Complete full-text, trial-level funding/COI/retraction/overlap, historical/ethnographic and nonacademic media search, clinical and device review; verify new CI.
+
+## 2026-12-05 editorial review checkpoint
+
+- [x] Verify baseline and isolate implementation on an Everwell review branch.
+- [x] Exercise the Week 22 gallery and readers, early and late examples, Home entry and contraception recovery in a local phone-width browser.
+- [x] Verify ordinary build excludes draft editorial copy and media.
+- [ ] Owner chooses or combines speculative Home and contraception directions.
+- [ ] Complete real-device accessibility and separate clinical and asset-clearance reviews before releasing editorial routes.
+
+See [design and implementation handoff](DESIGN_DECISIONS.md).
