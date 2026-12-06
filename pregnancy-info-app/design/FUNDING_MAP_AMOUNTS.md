@@ -1,5 +1,7 @@
 # Funding map sized by disclosed money
 
+> **Archived, rejected on December 6, 2026.** Tyler closed the funding visualization direction, including the map, bubbles and sizing demo. Preserve this file as audit history. The design criteria below document the old prototype.
+
 Tyler corrected the sizing rule on December 6. Circle area represents attributable funding amounts only. The previous equal-circle map is a dated research prototype. Leave the approved Home and app routes intact. The replacement is [a standalone HTML prototype](funding-map-by-amount.html) on the review branch.
 
 ## Original sample exact amount audit

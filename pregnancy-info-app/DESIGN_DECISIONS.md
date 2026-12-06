@@ -20,13 +20,9 @@
 - **Evidence.** Home links directly to **How we choose what to trust** at `/evidence/standards`, with the scope of independent conclusions, disclosure of commercially interested work, unknown funding and withheld recommendations. The route leads to the actual inventory and, in owner-review mode, to the Week 22 Sound article with a real original study, acknowledged support, what was measured and limits. The mission view labels 1,437 as the master inventory record count at `136325c`, not unique studies, app-index entries, or completed appraisals. Its source is [the master ledger](research/development/evidence-audit/stage-07/MASTER_LEDGER.json). There is no verified like-for-like industry comparison in this example. Keep funding treatment topic-specific and keep the existing article and clinical gates. See `app/src/pages/EvidencePage.tsx` and the existing `app/src/components/WeeklyEditorialReview.tsx`.
 - **Review.** Fresh 390 × 844 Chromium captures cover first visit, pregnancy selection, return, birth control, and Sound evidence. At the same viewport and defaults, the visible first screen of birth control went from 112 words to 54. The browser passed 41 assertions, including 15 route/width probes at 320, 390 and 430 CSS px. Check on a physical phone with Larger Text and VoiceOver before integration. Confirm the original review branch opt-out, check Vercel for this branch, and keep main and deployment untouched.
 
-## December 5 research visual pilot
+## December 6 owner decision on funding visualizations
 
-Tyler approved the first-visit Home at `996eb8d`. Keep it intact. The next research entry hypothesis is a low-reading, tappable map that shows who funded a clearly labeled sample. See [the funding-map pilot](design/FUNDING_MAP_PILOT.md) for the six-paper scope, exact primary disclosures, accessible list behavior, separate support types, and rules for any future sizing. This is a standalone review prototype.
-
-## December 6 monetary sizing correction
-
-Tyler wants funding circle **area scaled by verified money**. [The revised standalone prototype](design/funding-map-by-amount.html) keeps real disclosures separate from a fictional size demo, with no estimated values for missing disclosures. See [the amount audit and chart rules](design/FUNDING_MAP_AMOUNTS.md) for the original six-paper denominator, a separate verified grant, the aggregation basis and the unresolved gaps. This is a review artifact and does not change Home or the app.
+**Rejected and closed.** Tyler rejected the funding map, including the bubble views and sizing demo. Leave them out of Everwell and close this design direction to further iteration. Keep regular written source citations and funder disclosures in the existing research and evidence screens. The standalone prototypes, [six-paper audit](design/FUNDING_MAP_PILOT.md), and [amount audit](design/FUNDING_MAP_AMOUNTS.md) remain archived review history.
 
 ## Visual source and prior decisions
 

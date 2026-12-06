@@ -145,6 +145,10 @@ Evidence: prior preview 8b51b5f76a0d4624cf2c1879021c52da98f82de1; preference/sea
 - [x] Traditional practices: 28 targeted source checks, five draft pathways, media leads and cross-links authored.
 - [ ] Complete full-text, trial-level funding/COI/retraction/overlap, historical/ethnographic and nonacademic media search, clinical and device review; verify new CI.
 
+## 2026-12-06 funding visualization decision
+
+- [x] Close the rejected funding map, bubbles and sizing demo. Keep them out of the product and future design work. Retain the existing written source and funding disclosures.
+
 ## 2026-12-05 editorial review checkpoint
 
 - [x] Verify baseline and isolate implementation on an Everwell review branch.

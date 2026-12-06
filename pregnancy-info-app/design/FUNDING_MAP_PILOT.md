@@ -1,5 +1,7 @@
 # Funding-map pilot for the research entry
 
+> **Archived, rejected on December 6, 2026.** Tyler closed the funding visualization direction, including the map, bubbles and sizing demo. Preserve this file as audit history. The design criteria below document the old prototype.
+
 Tyler approved the first-visit Home at `996eb8d`. The December 5 feedback called for a visual research entry that makes the funding question clear at a glance. Test the map as a private standalone prototype. Keep the Home implementation, weekly interface, review holds and existing application routes intact.
 
 ## Sample and discovery
