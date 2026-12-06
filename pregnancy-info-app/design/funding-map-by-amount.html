@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Everwell | Funding by amount</title>
+<style>
+:root{color:#332a25;background:#ebe5da;font:15px/1.45 system-ui,sans-serif;--paper:#faf6ee;--ink:#332a25;--muted:#62564b;--edge:#d9cabc;--green:#283f35}
+*{box-sizing:border-box}body{margin:0}button,a,summary{font:inherit;color:inherit}button,summary{cursor:pointer}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #835528;outline-offset:3px}[hidden]{display:none!important}
+main{max-width:430px;min-height:100dvh;margin:auto;padding:0 22px 24px;background:var(--paper)}
+header{min-height:62px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--edge);gap:8px}
+.brand{display:flex;align-items:center;gap:7px;font:bold 24px/1 Georgia,serif;letter-spacing:-.04em}.mark{background:var(--green);color:#fff5e6;border-radius:8px;width:24px;height:24px;text-align:center;font:18px/24px Georgia,serif}
+.eyebrow{margin:0;color:#625446;font-size:10px;letter-spacing:.13em;text-transform:uppercase;font-weight:780}
+nav{margin:14px 0 21px;display:flex;gap:8px}nav button{min-height:44px;padding:5px 13px;background:none;border:1px solid var(--edge);border-radius:9px;font-weight:670;font-size:13px}nav [aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff9ef}
+h1,h2,h3{font-family:Georgia,serif;letter-spacing:-.035em;line-height:1.06;margin:0}h1{font-size:clamp(37px,10vw,46px);margin:6px 0 10px}h2{font-size:25px}h3{font-size:23px}
+.deck{color:var(--muted);margin:0 0 16px;font-size:14px}.section-head{display:flex;align-items:center;justify-content:space-between;gap:9px;margin-bottom:8px}
+.missing-card,.grant-card,.plot{padding:15px;border:1px solid var(--edge);border-radius:18px}.missing-card{display:grid;grid-template-columns:64px 1fr;align-items:center;gap:13px;background:#eee9de;margin-bottom:17px}
+.missing-symbol{display:grid;place-items:center;width:62px;aspect-ratio:1;border:1.5px dashed #866b52;border-radius:50%;font:32px Georgia,serif;color:#654d39}
+.missing-card strong{font:700 22px/1.14 Georgia,serif}.missing-card p,.grant-card p{margin:4px 0 0;font-size:13px;color:var(--muted)}
+.funder-list{list-style:none;margin:0 0 17px;padding:0;border-top:1px solid var(--edge)}.funder-list button{padding:7px 2px;display:flex;gap:7px;align-items:center;width:100%;min-height:47px;text-align:left;background:none;border:0;border-bottom:1px solid var(--edge);font-size:13px;line-height:1.17}
+.funder-list strong{flex:1}.funder-list small{font-size:11px;color:var(--muted);text-align:right}.funder-list button>span:last-child{font-size:17px;color:#806754;min-width:8px}
+.grant-card{background:#e6ebe0;margin-top:10px}.grant-card h2{margin:8px 0 4px}.grant-card .value{font:700 28px/1.05 Georgia,serif;color:var(--green)}.grant-card button{border:0;background:none;text-decoration:underline;text-underline-offset:3px;padding:0;min-height:44px;font-weight:700;text-align:left;font-size:13px}
+.scope{border-top:1px solid var(--edge);margin-top:15px}.scope summary,.dialog-more summary{min-height:44px;align-content:center;font-weight:700}.scope p,.dialog-more p{font-size:13px;color:var(--muted);margin:4px 0 10px}
+.demo-warning{border-left:3px solid #a77754;background:#f1e5d5;padding:9px 12px;font-size:13px;font-weight:650;margin:0 0 11px}
+.plot{margin:0 0 12px;padding:13px 10px;background:radial-gradient(ellipse at 45% 45%,#e8e8dc,#f6ede3 83%)}
+.bubbles{display:flex;justify-content:space-around;align-items:center;height:200px;gap:6px}.bubble-target{display:grid;place-items:center;min-width:44px;min-height:44px;padding:0;border:0;background:none;border-radius:46%}
+.bubble{width:var(--diameter);height:var(--diameter);border:1px solid #547568;border-radius:50%;background:#bbd0c3;display:grid;place-items:center;color:#1f382e;font-size:11px;font-weight:780;white-space:nowrap}
+.bubble-target:nth-child(2) .bubble{background:#e7cdbb;border-color:#ad856d;color:#51362c}.bubble-target:nth-child(3) .bubble{background:#e4d5a9;border-color:#a28b53;color:#483916}
+.legend{border-top:1px solid var(--edge);padding-top:7px;color:var(--muted);font-size:12px}.demo-list{margin-top:15px}.real-plot-title{font-weight:700;margin:0 0 4px}.real-amounts{margin:0 0 12px;padding-inline-start:20px}.real-amounts li{margin-block:5px}.bubbles+.bubbles{margin-top:8px}
+dialog{width:min(calc(100% - 20px),404px);max-height:83dvh;margin:auto auto max(10px,env(safe-area-inset-bottom));padding:17px 20px 21px;border:1px solid var(--edge);border-radius:22px;color:var(--ink);background:var(--paper)}
+dialog::backdrop{background:#251f1c80}.dialog-head{display:flex;align-items:center;justify-content:space-between;gap:5px}.close{min-width:44px;min-height:44px;border-radius:50%;background:none;border:1px solid var(--edge);font-size:21px}
+dialog h2{font-size:30px;margin:0 0 9px}dialog p{margin:8px 0}.paper-lead{font-weight:740}.paper-source{display:flex;align-items:center;min-height:44px;color:#304d3e;text-decoration:underline;text-underline-offset:3px;font-weight:700}.details-small{font-size:13px;color:var(--muted)}
+@media(max-width:350px){main{padding-inline:14px}nav{margin-bottom:17px}.bubbles{height:165px}.missing-card{gap:9px}.funder-list small{font-size:10px}}
+</style>
+</head>
+<body>
+<main>
+<header><span class="brand"><span class="mark" aria-hidden="true">e</span>Everwell</span><span class="eyebrow">Research pilot</span></header>
+<nav aria-label="Funding view"><button id="real-tab" type="button" aria-pressed="true" aria-controls="real">Real disclosures</button><button id="demo-tab" type="button" aria-pressed="false" aria-controls="demo">Fictional size demo</button></nav>
+<section id="real" aria-labelledby="real-title">
+ <p class="eyebrow">Baby &amp; child research</p><h1 id="real-title">How much was disclosed?</h1>
+ <p class="deck">Diaper-area skin care · original six-paper sample</p>
+ <div class="missing-card"><span class="missing-symbol" aria-hidden="true">?</span><div><strong id="money-count">0 of 6 papers with a verified amount</strong><p id="money-explanation">Nothing can be sized by money in this sample.</p></div></div>
+ <div id="real-charts"></div>
+ <div class="section-head"><h2>Funding disclosures</h2></div>
+ <ul class="funder-list" id="real-list"></ul>
+ <section class="grant-card" aria-labelledby="grant-title">
+  <p class="eyebrow">One related trial · outside the six</p><h2 id="grant-title">One exact amount</h2><strong class="value" id="related-amount"></strong>
+  <p>Karadeniz Technical University · reported project support</p>
+  <button type="button" id="grant-button" aria-haspopup="dialog">Open funding statement ›</button>
+ </section>
+ <details class="scope"><summary>What is counted</summary>
+ <p>The original six papers include four named funders with undisclosed amounts, one paper reporting no specific grant, and one whose funding was unverified. No specific grant and unverified funding do not imply zero. In-kind supplies, writing payments and affiliations stay separate.</p>
+ <p>The related study is outside that set. Its grant is shown in nominal Turkish lira as reported, with no currency or inflation conversion. An author-reported amount may differ from disbursed funds or total study costs.</p>
+ <p>Circle area can compare verified, nonduplicated amounts only when they share the same sample, currency and funding basis. Funding records do not measure sponsor influence or research quality.</p></details>
+</section>
+<section id="demo" aria-labelledby="demo-title" hidden>
+ <p class="eyebrow">Fictional size demo</p><h1 id="demo-title">More funding,<br>larger circle.</h1>
+ <p class="demo-warning">Made-up funders and amounts for three example awards. No study data.</p>
+ <figure class="plot"><div id="bubbles" aria-label="Illustrative money-scaled circles"></div><figcaption class="legend">Circle area tracks the dollars shown. Example awards in nominal USD.</figcaption></figure>
+ <section class="demo-list" aria-labelledby="demo-list-title"><h2 id="demo-list-title">Amounts in a list</h2><ul class="funder-list" id="example-list"></ul></section>
+</section>
+</main>
+<dialog aria-labelledby="dialog-title"><div class="dialog-head"><p class="eyebrow" id="dialog-kind"></p><button class="close" type="button" aria-label="Close details">×</button></div><h2 id="dialog-title"></h2><div id="detail"></div></dialog>
+<script id="study-data" type="application/json">[{"id": "pg", "label": "Procter & Gamble", "lines": ["Procter", "& Gamble"], "kind": "company", "connection": "Company funding", "paper": "Comparison of two disposable diapers", "author": "O’Connor et al. · 2019", "funding": "The paper names the Procter & Gamble Company as the research funder.", "other": "Several authors were company employees. The paper separately credits P&G product and paid writing support.", "arms": "Honest vs Pampers Pure Protection. The Pampers brand belongs to P&G. Honest was the comparison product.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6515712/", "sourceLabel": "Original paper · Funding and conflicts", "citation": "10.1177/0009922819841136", "secondary": "https://us.pg.com/brands/", "secondaryLabel": "Brand ownership · P&G", "status": "Amount undisclosed", "money": null, "inKind": "Company product support is credited separately. No monetary valuation found; paid writing support is also separate."}, {"id": "jj", "label": "Johnson & Johnson", "lines": ["Johnson &", "Johnson"], "kind": "company", "connection": "Company funding", "paper": "Baby wipes versus water in newborns", "author": "Lavender et al. · 2012", "funding": "The paper names Johnson & Johnson as the study funder.", "other": "The authors disclosed grant support and advisory honoraria. They report that the trial team made the research decisions and the funder had no access to study data.", "arms": "A formulated baby wipe vs cotton wool and water.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3418152/", "sourceLabel": "Original paper · Competing interests and Funding", "citation": "10.1186/1471-2431-12-59", "status": "Amount undisclosed", "money": null, "inKind": "The study supplied families with products. The paper does not give a separately priced in-kind contribution from the sponsor."}, {"id": "khon", "label": "Khon Kaen University", "lines": ["Khon Kaen", "University"], "kind": "university", "connection": "University grant", "paper": "Diaper rash survey in children under two", "author": "Sukhneewat et al. · 2019", "funding": "The paper reports a grant from the Faculty of Medicine, Khon Kaen University, Thailand (IN58332).", "other": "The disclosure says the grant supported the study from design through writing. The authors declared no competing interests.", "arms": "Observational survey. No assigned treatment arms.", "url": "https://link.springer.com/article/10.1186/s12895-019-0089-1", "sourceLabel": "Original paper · Funding and competing interests", "citation": "10.1186/s12895-019-0089-1", "status": "Amount undisclosed", "money": null}, {"id": "irish", "label": "Irish Breeze", "lines": ["Irish", "Breeze"], "kind": "company", "connection": "Company funding", "paper": "BaSICS comparison of three baby wipes", "author": "Price et al. · 2021", "funding": "The authors name Irish Breeze as the funder and identify its brand, WaterWipes, as one of the tested wipes.", "other": "A disclosed company payment supported one author’s writing participation. Families received wipes and diapers during the study.", "arms": "WaterWipes and two unnamed comparison brands. These were arms of one study.", "url": "https://pubmed.ncbi.nlm.nih.gov/33221203/#conflict-of-interest", "sourceLabel": "Original article record · Conflict of interest", "citation": "10.1016/j.pedneo.2020.10.003", "status": "Amount undisclosed", "money": null, "inKind": "Families received diapers and wipes. The original record gives no monetary value or allocation for those supplies."}, {"id": "nogrant", "label": "No specific grant reported", "lines": ["No specific", "grant"], "kind": "no-grant", "connection": "No specific grant reported", "paper": "Diaper-area care education in rural Türkiye", "author": "Başkale & Çelik · 2024", "funding": "The paper reports no specific grant from public, commercial, or nonprofit funding agencies.", "other": "The authors declared no competing interests. This statement does not independently establish financial independence.", "arms": "Topical breast milk, caregiver education, and a control group.", "url": "https://www.sciencedirect.com/science/article/pii/S0882596324000095", "sourceLabel": "Publisher article · Funding statement", "citation": "10.1016/j.pedn.2024.01.009", "secondary": "https://pubmed.ncbi.nlm.nih.gov/38245386/#conflict-of-interest", "secondaryLabel": "Article record · Competing interests", "status": "No specific grant reported", "money": null}, {"id": "unknown", "label": "Funding unverified", "lines": ["Funding", "unverified"], "kind": "unknown", "connection": "Funding unverified", "paper": "Diaper-rash prevention in a neonatal unit", "author": "Stoltman et al. · 2025", "funding": "The accessible original article record did not verify a funder. Full-text disclosure remains unresolved.", "other": "Hospital and university affiliations are listed. They do not establish who paid for the study.", "arms": "Earlier unit care vs later topical human milk protocol. A before-and-after study.", "url": "https://pubmed.ncbi.nlm.nih.gov/40938668/", "sourceLabel": "Original article record · Abstract and affiliations", "citation": "10.1097/ANC.0000000000001290", "status": "Funding unverified", "money": null}]</script>
+<script id="related-data" type="application/json">[{"id": "tdk-2023-10881", "funder": "Karadeniz Technical University", "amountMinor": 5341438, "currency": "TRY", "basis": "Reported study-specific project support", "scope": "Related trial · outside the original six", "author": "Aksoy et al. · 2026", "paper": "A trial of skin care for infants with diaper dermatitis", "url": "https://www.sciencedirect.com/science/article/pii/S0882596326000242", "citation": "10.1016/j.pedn.2026.01.014", "project": "TDK-2023-10881", "note": "The paper gives an amount for the study’s graduate-thesis project. The figure is nominal Turkish lira as disclosed. It does not establish actual disbursement, total study cost, or funding for the original six papers."}]</script>
+<script>
+'use strict';
+const papers=JSON.parse(document.querySelector('#study-data').textContent);
+const related=JSON.parse(document.querySelector('#related-data').textContent);
+const realScope='Original six-paper sample';
+const demoScope='Fictional sample';
+const demoBasis='Example award amount';
+const exampleAwards=[
+ {id:'alder-1',funder:'Alder Fund',amountMinor:2500000},
+ {id:'birch-1',funder:'Birch Fund',amountMinor:10000000},
+ {id:'cedar-1',funder:'Cedar Fund',amountMinor:22500000}
+].map(row=>({...row,currency:'USD',basis:demoBasis,scope:demoScope}));
+
+// Money is stored as integer minor units. A stable award ID is counted once.
+// Conflicting duplicate IDs are held out, as are incomplete or off-basis entries.
+function summarizeAwards(records,{scope,currency,basis}){
+ const awards=new Map(),conflicts=new Set();
+ for(const row of records){
+  if(row.scope!==scope||row.currency!==currency||row.basis!==basis||!row.id||!row.funder||!Number.isSafeInteger(row.amountMinor)||row.amountMinor<=0)continue;
+  const previous=awards.get(row.id);
+  if(previous&&(previous.funder!==row.funder||previous.amountMinor!==row.amountMinor))conflicts.add(row.id);
+  else if(!previous)awards.set(row.id,row);
+ }
+ const totals=new Map();
+ for(const row of awards.values()){
+  if(conflicts.has(row.id))continue;
+  const total=totals.get(row.funder)??{funder:row.funder,amountMinor:0,awards:[]};
+  total.amountMinor+=row.amountMinor;
+  total.awards.push(row.id);
+  totals.set(row.funder,total);
+ }
+ return [...totals.values()];
+}
+const money=(minor,currency)=>new Intl.NumberFormat('en-US',{style:'currency',currency,maximumFractionDigits:minor%100===0?0:2}).format(minor/100);
+const diameter=(amount,maximum)=>Math.sqrt(amount/maximum);
+const dialog=document.querySelector('dialog'),detail=document.querySelector('#detail');
+let trigger;
+function add(parent,tag,value,cls){
+ const el=document.createElement(tag);
+ if(cls)el.className=cls;
+ if(value)el.textContent=value;
+ parent.append(el);
+ return el;
+}
+function link(parent,url,label){
+ const el=add(parent,'a',label+' ↗','paper-source');el.href=url;el.target='_blank';el.rel='noreferrer';
+}
+function display(triggerButton,kind,title,render){
+ trigger=triggerButton;
+ document.querySelector('#dialog-kind').textContent=kind;
+ document.querySelector('#dialog-title').textContent=title;
+ detail.replaceChildren();
+ render(detail);
+ dialog.showModal();
+}
+function row(list,label,status,action){
+ const b=add(add(list,'li'),'button');
+ b.type='button';b.setAttribute('aria-haspopup','dialog');
+ add(b,'strong',label);add(b,'small',status);add(b,'span','›').setAttribute('aria-hidden','true');
+ b.addEventListener('click',()=>action(b));
+}
+for(const paper of papers){
+ row(document.querySelector('#real-list'),paper.label,paper.status,b=>display(b,paper.status,paper.label,panel=>{
+  add(panel,'p',paper.paper,'paper-lead');add(panel,'p',paper.author,'details-small');
+  add(panel,'p',paper.funding);
+  if(paper.status==='Amount undisclosed')add(panel,'p','A named funder is documented, with no attributable amount verified.');
+  if(paper.inKind)add(panel,'p',paper.inKind,'details-small');
+  link(panel,paper.url,paper.sourceLabel);
+  const more=add(panel,'details',null,'dialog-more');
+  add(more,'summary','Other disclosures and study groups');add(more,'p',paper.other);add(more,'p',paper.arms);add(more,'p',paper.citation);
+  if(paper.secondary)link(more,paper.secondary,paper.secondaryLabel);
+ }));
+}
+const [grant]=related;
+const [grantTotal]=summarizeAwards(related,grant);
+document.querySelector('#related-amount').textContent=money(grantTotal.amountMinor,grant.currency);
+document.querySelector('#grant-button').addEventListener('click',event=>display(event.currentTarget,'Related trial · separate from original sample',grant.funder,panel=>{
+ add(panel,'p',money(grantTotal.amountMinor,grant.currency)+' (TRY) · '+grant.basis,'paper-lead');
+ add(panel,'p',grant.paper+' · '+grant.author,'details-small');
+ add(panel,'p',grant.note);add(panel,'p','Project '+grant.project+' · DOI '+grant.citation,'details-small');
+ link(panel,grant.url,'Original paper · Funding statement');
+}));
+function drawBubbles(plot,totals,currency,show){
+ const biggest=Math.max(...totals.map(total=>total.amountMinor));
+ for(let i=0;i<totals.length;i+=3){
+  const container=add(plot,'div',null,'bubbles');
+  for(const total of totals.slice(i,i+3)){
+   const amount=money(total.amountMinor,currency);
+   const ratio=diameter(total.amountMinor,biggest);
+   const b=add(container,'button',null,'bubble-target');
+   b.type='button';b.setAttribute('aria-label',total.funder+' · '+amount+' '+currency);
+   b.setAttribute('aria-haspopup','dialog');
+   const bubble=add(b,'span',ratio>=1/3?amount:null,'bubble');
+   bubble.style.setProperty('--diameter','calc('+ratio+' * min(37vw, 144px))');
+   b.addEventListener('click',()=>show(b,total,amount));
+  }
+ }
+}
+function showRealAmounts(records){
+ const eligible=records.filter(r=>r.scope===realScope&&r.currency&&r.basis&&r.url&&r.paperId);
+ const groups=new Map();
+ for(const entry of eligible){
+  const key=JSON.stringify([entry.currency,entry.basis]);
+  if(!groups.has(key))groups.set(key,[]);
+  groups.get(key).push(entry);
+ }
+ const accepted=new Set();
+ let comparisons=0;
+ for(const entries of groups.values()){
+  const {currency,basis}=entries[0];
+  const totals=summarizeAwards(entries,{scope:realScope,currency,basis});
+  if(!totals.length)continue;
+  const validIds=new Set(totals.flatMap(total=>total.awards));
+  const acceptedEntries=entries.filter(entry=>validIds.has(entry.id));
+  for(const entry of acceptedEntries)accepted.add(entry.paperId);
+  const show=(b,total,amount)=>display(b,'Verified disclosed amount',total.funder,panel=>{
+   add(panel,'p',amount+' '+currency+' · '+basis,'paper-lead');
+   for(const id of total.awards){
+    const source=acceptedEntries.find(entry=>entry.id===id);
+    link(panel,source.url,source.sourceLabel||'Original funding disclosure');
+   }
+  });
+  const chart=add(document.querySelector('#real-charts'),'section');
+  add(chart,'h2',currency+' · '+basis,'real-plot-title');
+  if(totals.length>1){
+   comparisons+=1;
+   const plot=add(chart,'figure',null,'plot');
+   drawBubbles(plot,totals,currency,show);
+   add(plot,'figcaption','Circle area shows attributable funding in '+currency+'.','legend');
+  }
+  const list=add(chart,'ul',null,'funder-list');
+  for(const total of totals){
+   const amount=money(total.amountMinor,currency);
+   row(list,total.funder,amount+' '+currency,b=>show(b,total,amount));
+  }
+ }
+ document.querySelector('#money-count').textContent=accepted.size+' of '+papers.length+' papers with a verified amount';
+ document.querySelector('#money-explanation').textContent=comparisons?'Comparable amounts are shown together below.':
+  accepted.size?'No pair of funder amounts shares a comparable basis.':'Nothing can be sized by money in this sample.';
+}
+showRealAmounts(papers.flatMap(paper=>(paper.money??[]).map(entry=>({...entry,paperId:paper.id}))));
+const exampleTotals=summarizeAwards(exampleAwards,{scope:demoScope,currency:'USD',basis:demoBasis});
+const showExample=(b,total,amount)=>display(b,'Fictional example',total.funder,panel=>{
+ add(panel,'p',amount+' USD · example award','paper-lead');add(panel,'p','This illustration has no connection to an actual funder or study.');
+});
+drawBubbles(document.querySelector('#bubbles'),exampleTotals,'USD',showExample);
+for(const total of exampleTotals){
+ const amount=money(total.amountMinor,'USD');
+ row(document.querySelector('#example-list'),total.funder,amount+' USD',b=>showExample(b,total,amount));
+}
+for(const id of ['real','demo']){
+ const button=document.querySelector('#'+id+'-tab');
+ button.addEventListener('click',()=>{
+  for(const name of ['real','demo']){
+   document.querySelector('#'+name).hidden=name!==id;
+   document.querySelector('#'+name+'-tab').setAttribute('aria-pressed',String(name===id));
+  }
+ });
+}
+document.querySelector('.close').addEventListener('click',()=>dialog.close());
+dialog.addEventListener('close',()=>trigger?.focus());
+</script>
+</body>
+</html>

@@ -24,6 +24,10 @@
 
 Tyler approved the first-visit Home at `996eb8d`. Keep it intact. The next research entry hypothesis is a low-reading, tappable map that shows who funded a clearly labeled sample. See [the funding-map pilot](design/FUNDING_MAP_PILOT.md) for the six-paper scope, exact primary disclosures, accessible list behavior, separate support types, and rules for any future sizing. This is a standalone review prototype.
 
+## December 6 monetary sizing correction
+
+Tyler wants funding circle **area scaled by verified money**. [The revised standalone prototype](design/funding-map-by-amount.html) keeps real disclosures separate from a fictional size demo, with no estimated values for missing disclosures. See [the amount audit and chart rules](design/FUNDING_MAP_AMOUNTS.md) for the original six-paper denominator, a separate verified grant, the aggregation basis and the unresolved gaps. This is a review artifact and does not change Home or the app.
+
 ## Visual source and prior decisions
 
 The [visual review source map](design/EDITORIAL_REVIEW_SOURCE_MAP.md) records the exact references, their limits, and the separate review packet filenames.
