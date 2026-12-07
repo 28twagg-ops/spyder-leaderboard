@@ -1130,11 +1130,16 @@ a, button, summary, [role="button"] {
 /* Owner-reviewed Home entry and progressively disclosed birth control. */
 .home-stage-browse{display:grid;gap:.75rem}
 .home-stage-browse h2{font-family:var(--font-display);font-size:clamp(2rem,8vw,2.85rem);margin:0;line-height:1.05;letter-spacing:-.035em}
-.home-date-entry{border:1px solid #987d70;border-radius:.85rem;background:#f7ece3;overflow:hidden}
+.home-date-entry{display:grid;justify-items:start}
+.home-date-field{width:100%;border:1px solid #987d70;border-radius:.85rem;background:#f7ece3;overflow:hidden}
 .home-date-trigger{display:flex;align-items:center;justify-content:space-between;text-align:left;gap:.5rem;width:100%;min-height:62px;padding:.7rem .9rem;border:0;background:#f7ece3;color:#3b2823;font:inherit;cursor:pointer}
+.home-date-trigger:focus-visible{outline-offset:-3px}
 .home-date-trigger strong,.home-trust strong{display:block;font-weight:750}
-.home-date-trigger small,.home-trust small,.home-stage-pregnancy small,.bc-browse-first small{display:block;font-size:.8rem;line-height:1.35}
-.home-date-trigger>span:last-child,.home-trust>span:last-child{font-size:1.35rem}
+.home-date-value{display:flex;align-items:center;justify-content:flex-end;gap:.55rem;text-align:right}
+.home-date-value svg{width:21px;height:21px;flex:none}
+.home-date-skip{min-height:44px;padding:0 .35rem;border:0;background:none;color:#4a2924;text-decoration:underline;text-underline-offset:.18em;font:inherit;cursor:pointer}
+.home-trust small,.home-stage-pregnancy small,.bc-browse-first small{display:block;font-size:.8rem;line-height:1.35}
+.home-trust>span:last-child{font-size:1.35rem}
 .home-date-entry .date-editor{margin:.3rem .9rem .9rem}
 .home-stage-pregnancy{display:flex;align-items:center;gap:.6rem;width:100%;min-height:118px;padding:.85rem 1rem;text-align:left;border:1px solid #d3aa9c;border-radius:1rem;background:#ead0c6;color:#4a2924;font:inherit;cursor:pointer}
 .home-stage-pregnancy>span:first-child{flex:1}

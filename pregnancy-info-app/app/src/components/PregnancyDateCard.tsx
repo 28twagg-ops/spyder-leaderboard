@@ -1,5 +1,6 @@
 import {useState} from 'react'
 import {Link} from 'react-router-dom'
+import {Glyph} from './Glyph'
 import {useLocalPrefs} from '../hooks/useLocalPrefs'
 import {useCalendarDay} from '../hooks/useCalendarDay'
 import {canSavePregnancyDate,dueDateFromAge,formatCalendarDay,pregnancyPosition,shiftCalendarDay,type PregnancyDateSource} from '../data/pregnancyCalendar'
@@ -27,16 +28,20 @@ export function PregnancyDateEditor({onDone}:{onDone?:()=>void}){
   {prefs.pregnancyDueDate&&<button className="btn btn-ghost" type="button" onClick={()=>{setPregnancyDate(null);onDone?.()}}>Remove saved pregnancy date</button>}
  </form>
 }
-export function PregnancyDateCard({settings=false,primaryWeek=false,firstVisit=false}:{settings?:boolean;primaryWeek?:boolean;firstVisit?:boolean}){
+export function PregnancyDateCard({settings=false,primaryWeek=false,firstVisit=false,onSkip}:{settings?:boolean;primaryWeek?:boolean;firstVisit?:boolean;onSkip?:()=>void}){
  const {prefs,storageAvailable}=useLocalPrefs()
  const today=useCalendarDay()
  const [editing,setEditing]=useState(false)
  const position=pregnancyPosition(prefs.pregnancyDueDate,today)
  if(firstVisit)return <section className="home-date-entry" aria-label="Optional pregnancy date">
-  <button type="button" className="home-date-trigger" aria-expanded={editing} aria-controls={editing?'home-date-editor':undefined} onClick={()=>setEditing(value=>!value)}>
-   <span><strong>Set your due date</strong><small>Optional · use a date or your current week</small></span><span aria-hidden="true">{editing?'−':'›'}</span>
-  </button>
-  {editing&&<div id="home-date-editor"><PregnancyDateEditor onDone={()=>setEditing(false)}/></div>}
+  <div className="home-date-field">
+   <button type="button" className="home-date-trigger" aria-labelledby="home-due-date-label home-due-date-value" aria-expanded={editing} aria-controls="home-date-editor" onClick={()=>setEditing(value=>!value)}>
+    <strong id="home-due-date-label">Due date</strong>
+    <span id="home-due-date-value" className="home-date-value">{prefs.pregnancyDueDate?formatCalendarDay(prefs.pregnancyDueDate):'Select a date'}<Glyph name="calendar"/></span>
+   </button>
+   <div id="home-date-editor" hidden={!editing}>{editing&&<PregnancyDateEditor onDone={()=>setEditing(false)}/>}</div>
+  </div>
+  <button type="button" className="home-date-skip" onClick={()=>{setEditing(false);onSkip?.()}}>Skip for now</button>
  </section>
  return <section className={primaryWeek?"pregnancy-date-card home-current-week":"pregnancy-date-card"} aria-labelledby={settings?'settings-date-title':'home-date-title'}>
   <div className="date-card-top"><div><p className="date-kicker">Your pregnancy</p><h2 id={settings?'settings-date-title':'home-date-title'}>{position&&!position.pastReadingWindow?(primaryWeek?'This week · Week '+position.readingWeek:position.weeks+' weeks + '+position.days+' days'):position?'Estimated due date passed':'Follow your pregnancy week'}</h2></div>{position&&<button type="button" className="date-edit" onClick={()=>setEditing(x=>!x)}>{editing?'Cancel':'Edit date'}</button>}</div>

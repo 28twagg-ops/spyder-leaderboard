@@ -19,6 +19,7 @@ export function TodayPage({activePhaseId,currentWeek,onSearch}:{activePhaseId:st
  const [search,setSearch]=useState('')
  const [pregnancySelected,setPregnancySelected]=useState(false)
  const stageHeading=useRef<HTMLHeadingElement>(null)
+ const browseStage=useRef<HTMLAnchorElement>(null)
  const stageChanged=useRef(false)
  const choosePregnancy=(selected:boolean)=>{stageChanged.current=true;setPregnancySelected(selected)}
  useEffect(()=>{if(stageChanged.current){stageHeading.current?.focus();stageChanged.current=false}},[pregnancySelected])
@@ -33,16 +34,15 @@ export function TodayPage({activePhaseId,currentWeek,onSearch}:{activePhaseId:st
  {currentWeek!==null&&<PregnancyDateCard primaryWeek/>}
  {showStages&&<section className="home-stage-browse" aria-labelledby="home-stage-title">
   <h2 id="home-stage-title" ref={stageHeading} tabIndex={-1}>{pregnancySelected?'Pregnancy':'Find your stage'}</h2>
-  <PregnancyDateCard firstVisit/>
   {pregnancySelected?<div className="home-stage-pregnancy home-stage-selected">
-   <StageArt stage="pregnancy"/><Link className="btn" to="/timeline/pregnancy">Browse pregnancy weeks</Link>
+   <StageArt stage="pregnancy"/><Link ref={browseStage} className="btn" to="/timeline/pregnancy">Browse pregnancy weeks</Link>
    <button className="home-stage-back" type="button" onClick={()=>choosePregnancy(false)}>All life stages</button>
-  </div>:<>
+  </div>:
    <button className="home-stage-pregnancy" type="button" aria-label="Pregnancy" onClick={()=>choosePregnancy(true)}>
     <span><strong>Pregnancy</strong><small>Week-by-week guide</small></span><StageArt stage="pregnancy"/><span aria-hidden="true">›</span>
-   </button>
-   <div className="home-stage-grid">{[['preconception','Before pregnancy'],['shared_birth','Birth'],['maternal','Postpartum'],['child','Baby & child']].map(([id,title])=><Link to={'/timeline/'+id} key={id}><StageArt stage={id}/><strong>{title}</strong><span aria-hidden="true">›</span></Link>)}</div>
-  </>}
+   </button>}
+  <PregnancyDateCard firstVisit onSkip={()=>browseStage.current?.focus()}/>
+  {!pregnancySelected&&<div className="home-stage-grid">{[['preconception','Before pregnancy'],['shared_birth','Birth'],['maternal','Postpartum'],['child','Baby & child']].map(([id,title])=><Link ref={id==='preconception'?browseStage:undefined} to={'/timeline/'+id} key={id}><StageArt stage={id}/><strong>{title}</strong><span aria-hidden="true">›</span></Link>)}</div>}
  </section>}
  <Link className="home-trust" to="/evidence/standards"><Glyph name="book"/><span><strong>How we choose what to trust</strong><small>See what supports an answer, who funded it, and what’s still uncertain.</small></span><span aria-hidden="true">›</span></Link>
  <form className="home-search" onSubmit={e=>{e.preventDefault();onSearch(search.trim());navigate('/library')}}><label className="visually-hidden" htmlFor="home-search">Search Everwell</label><div className="home-search-input"><Glyph name="search"/><input id="home-search" type="search" placeholder="Find any topic..." value={search} onChange={e=>setSearch(e.target.value)} autoComplete="off" maxLength={200}/></div><button type="submit" aria-label="Search topics">Search</button></form>
